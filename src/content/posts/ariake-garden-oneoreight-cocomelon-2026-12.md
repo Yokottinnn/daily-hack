@@ -146,6 +146,9 @@ ONE OR EIGHTの<strong>「Yellow Brick Road」ミュージックカード</stron
 
 - ONE OR EIGHTの公式YouTubeは、リリースイベントの舞台裏を「イチバチ！スピンオフ」として出していて、#04 は<strong>7万回以上</strong>見られている
 - 同じ公式チャンネルには、アジアツアーの舞台裏の回（#6）も上がっている
+- 公式Xは2026年11月21日に、有明ガーデンでのリリースイベントを告知している
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">［📢]ONE OR EIGHT「Yellow Brick Road」 リリースイベント🌅 📅 12/5(土) 13:00/16:00 START 📍東京・有明ガーデン…</p>&mdash; ONE OR EIGHT (@oneoreight__) <a href="https://twitter.com/oneoreight__/status/2124065299523600815">2026年11月21日</a></blockquote>
 
 <div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/8EBfefNHnAM" title="イチバチ！スピンオフ #6 【舞台裏に密着！アジアツアー V8】（ONE OR EIGHT）" loading="lazy" allowfullscreen
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>

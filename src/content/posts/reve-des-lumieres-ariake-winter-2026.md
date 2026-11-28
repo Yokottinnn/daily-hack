@@ -192,11 +192,16 @@ event:
   <figcaption>同時上映の『Gaudi』（約10分）。<cite>画像：<a href="https://tdp.tv-asahi.co.jp/reve-lumieres/" target="_blank" rel="noopener">RÊVE DES LUMIÈRES 公式サイト</a>（©CULTURESPACES）</cite></figcaption>
 </figure>
 
-YouTube には、行ってきた人の動画がいくつも上がっている。
+X とYouTube には、行ってきた人の声がいくつも上がっている。
 
 - 「ゴッホの世界に入り込む」と題した体験の動画は<strong>1.5万回以上</strong>見られている
 - 公式チャンネルは、2026年12月〜2027年1月の「26-27 Winter Special」の紹介映像を出している
 - ひとり旅や観光の Vlog でも、東京ドリームパークの新しい名所として取り上げられている
+- X では「絵の世界に入った気分」「平日だからか、とても空いていてよかった」という声。上野のゴッホ展とはしごした人もいる
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">今日はレーヴ・デ・リュミエールに行ってきた！やっぱゴッホ好きだし、絵の世界に入った気分になれた！ちょっと侮ってた😅実際に見る価値大アリです。</p>&mdash; (@yukkechan_8) <a href="https://twitter.com/yukkechan_8/status/2115789462928249296">2026年10月29日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">上野で大ゴッホ展を見てから、有明に移動してReve des Lumieresへ。平日だからか、とても空いていてよかった。…</p>&mdash; (@__884898_) <a href="https://twitter.com/__884898_/status/2074882333501767790">2026年7月8日</a></blockquote>
 
 <div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/wdc1h8MzyCY" title="【東京新スポット】ゴッホの世界に入り込む！話題の没入型アート「RÊVE DES LUMIÈRES」へ行ってきた" loading="lazy" allowfullscreen
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
