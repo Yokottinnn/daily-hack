@@ -77,6 +77,15 @@ export function buildInventory() {
       } else if (u.hostname === 'hb.afl.rakuten.co.jp') {
         const t = rakutenTarget(u.searchParams.get('pc') || '');
         add('楽天', `${t.group}：${t.item}`);
+      } else if (u.hostname === 'r10.to') {
+        add('楽天', '楽天の短縮リンク（r10.to）');
+      } else if (/(^|\.)moshimo\.com$/.test(u.hostname) && /\/af/.test(u.pathname + u.hostname)) {
+        add('もしもアフィリエイト', u.searchParams.get('a_id') ? `案件（a_id ${u.searchParams.get('a_id')}）` : 'もしものリンク');
+      } else if (/valuecommerce\.(com|ne\.jp)$/.test(u.hostname)) {
+        add('バリューコマース', 'バリューコマースのリンク');
+      } else if (/(^|\.)amazon\.co\.jp$/.test(u.hostname) && u.searchParams.get('tag') === 'dailyhack-22') {
+        // Amazon アソシエイトのタグ付きリンク（2026-11-29 に足した。それまで一覧に出ていなかった）
+        add('Amazon（タグ付きリンク）', decodeURIComponent(u.pathname).replace(/\/$/, '').slice(0, 50) || 'トップ');
       } else {
         const v = VC.find(([re]) => re.test(u.hostname));
         if (v) add(isPR ? 'バリューコマース（LinkSwitch）' : 'バリューコマース（PR 表記なし・差し替えない）', v[1]);

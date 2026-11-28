@@ -48,6 +48,15 @@ for (const f of fs.readdirSync(POSTS_DIR).filter((x) => x.endsWith('.md'))) {
     cats: ((fm.match(/^category:\s*(.*)$/m) || [])[1] || '').match(/[a-z-]+/g) || [] };
 }
 const postList = Object.values(posts);
+// 「成果リンクのある記事」の数え方を 1 つにそろえた（2026-11-29）。
+// 11/28 までは、ここ（本文を AFF の正規表現で数える。11/28 の報告で 183 本）と、成果リンクの一覧 aff-inventory.mjs（11/27 の報告で 222 本）の 2 つがあった。
+// AFF は 3 店ボタン（<div data-shop-…>。リンクは描画のときに作る）を数えられず、3 店ボタンだけの比較記事 50 本を「0」にしていた。
+// 一方で rel="sponsored" を付けただけの普通のリンク（銀行・証券の公式ページ。報酬は出ない）を成果リンクに数えていた。
+// いまは一覧（aff-inventory.mjs）の total を正にする。作戦室の「成果リンクのある記事」・所見の「成果リンク 0」・一覧の数が同じになる
+{
+  const invTotal = new Map(buildInventory().map((a) => [a.slug, a.total]));
+  for (const p of postList) p.aff = invTotal.get(p.slug) || 0;
+}
 
 // ---------- 検索（GSC） ----------
 let gscFile = 'reports/board/gsc-weekly.json';
