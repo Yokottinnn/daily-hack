@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-11-27T21:12:00.968Z**
+生成: **2026-11-28T21:12:06.125Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -17,11 +17,10 @@
 | MyLink一括変換 | https://aff.valuecommerce.ne.jp/tools/mylinkEcList |
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| 遊び予約／レジャーチケット購入サイト「アソビュー！」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2130178?tag=cm&spot=d |
 | 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
 | Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=4933233 |
 | VAIOストア 販売促進プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2169074?tag=cm&spot=d |
-| 【LYPプレミアム（旧Yahoo!プレミアム）】 会員獲得プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2082539 |
+| 電子コミックサイト ブッコミ 月額コース契約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2171815?tag=cm&spot=d |
 | 国内総合プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2003520 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
@@ -36,9 +35,8 @@
 ```text
 ログアウト
 人気ワード：
-資生堂|
-進研ゼミ|
-JTBショッピング
+こどもちゃれんじ|
+Renta!
 ダッシュボード
 レポート
 詳細検索
@@ -69,11 +67,11 @@ Chrome拡張機能
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/10/27 ～ 2026/11/27
+レポート期間： 2026/10/28 ～ 2026/11/28
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
-ジャルパック 国内ツアー [提携申請済] 287 68 広告プログラムを見る
+ジャルパック 国内ツアー [提携申請済] 260 64 広告プログラムを見る
 Softbank 光 124 46 広告プログラムを見る
 ふるさとチョイス 37 37 広告プログラムを見る
 ジャルパック 海外ツアー [提携申請済] 115 30 広告プログラムを見る
@@ -81,7 +79,7 @@ Softbank 光 124 46 広告プログラムを見る
 エアトリ 30 20 広告プログラムを見る
 TOWER RECORDS ONLINE 32 16 広告プログラムを見る
 LOHACO by ASKUL 35 12 広告プログラムを見る
-サムスンオンラインショップ 30 5 広告プログラムを見る
+サムスンオンラインショップ 48 8 広告プログラムを見る
 JTB旅物語公式サイト 4 4 広告プログラムを見る
 【J-TRIP】国内旅行・国内ツアーのジェイトリップツアー [提携申請済] 6 4 広告プログラムを見る
 【JTB】国内旅行(宿泊+ツアー)予約サイト [提携申請済] 4 2 広告プログラムを見る
