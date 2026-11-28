@@ -1,6 +1,6 @@
 ---
 title: "有明ガーデン 2026年12月5日（土）・6日（日）のステージ｜ONE OR EIGHTのミニライブは観覧自由・ハイタッチ券は1,188円、6日はココメロンのミニステージ12時と14時"
-description: "有明ガーデンのモール3F「みんなのテラス」で、2026年12月5日（土）13時・16時にONE OR EIGHTのミニライブとハイタッチ会（ミュージックカード1,188円で参加券）、12月6日（日）12時・14時に「フワフワココメロン ミニステージショー」。"
+description: "有明ガーデンのモール3F「みんなのテラス」で、2026年12月5日（土）13時・16時にONE OR EIGHTのミニライブとハイタッチ会（ミュージックカード1,188円で参加券）、2026年12月6日（日）12時・14時に「フワフワココメロン ミニステージショー」。"
 publishDate: 2026-11-29
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "有明", "有明ガーデン", "ONE OR EIGHT", "ココメロン", "リリースイベント", "子連れ", "2026年"]
@@ -24,7 +24,7 @@ event:
   organizer: "有明ガーデン"
 ---
 
-有明ガーデンのモール3F<strong>「みんなのテラス」</strong>で、<strong>2026年12月5日（土）</strong>は8人組<strong>ONE OR EIGHT</strong>のミニライブとハイタッチ会（1部13:00・2部16:00）、<strong>12月6日（日）</strong>は子ども向けの<strong>「フワフワココメロン ミニステージショー」</strong>（12:00・14:00）がある。ONE OR EIGHTのミニライブは<strong>誰でも観覧できる</strong>。
+有明ガーデンのモール3F<strong>「みんなのテラス」</strong>で、<strong>2026年12月5日（土）</strong>は<strong>ONE OR EIGHT</strong>のミニライブとハイタッチ会（1部13:00・2部16:00）、<strong>2026年12月6日（日）</strong>は子ども向けの<strong>「フワフワココメロン ミニステージショー」</strong>（12:00・14:00）がある。ONE OR EIGHTのミニライブは<strong>誰でも観覧できる</strong>。
 
 「ハイタッチするには何を買えばいい？」「ココメロンは何時に並べばいい？」——有明ガーデンと主催者のページが、2026年11月27日ごろから案内を出している。
 
@@ -36,7 +36,7 @@ event:
 
 <p class="source-note">この記事の中身は、2026年11月28日に有明ガーデン・ONE OR EIGHT公式サイト・ユニバーサル ミュージックのページで確かめたもの。屋外の会場なので、天気で中身が変わることがある。</p>
 
-## 30秒で分かる、有明ガーデンの12月5日・6日
+## 30秒で分かる、有明ガーデンの2026年12月5日・6日
 
 <div class="event-picks">
   <a class="event-pick" href="#2026年12月5日土one-or-eightのミニライブとハイタッチ会" style="--pick-img:url('/images/ariake-garden-oneoreight-cocomelon-2026-12/photos/oneoreight-yt.jpg')">
@@ -45,7 +45,7 @@ event:
     <p>13:00・16:00。<strong>ミニライブは観覧自由</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
-  <a class="event-pick" href="#2026年12月5日土one-or-eightのミニライブとハイタッチ会" style="--pick-img:url('/images/ariake-garden-oneoreight-cocomelon-2026-12/photos/hmv.jpg')">
+  <a class="event-pick" href="#sns-ではこう言われている" style="--pick-img:url('/images/ariake-garden-oneoreight-cocomelon-2026-12/photos/hmv.jpg')">
     <span class="pick-date">参加券</span>
     <h4>1枚1,188円</h4>
     <p>ミュージックカード1枚で<strong>優先エリア券＋ハイタッチ券</strong>。</p>
@@ -180,8 +180,10 @@ ONE OR EIGHTの<strong>「Yellow Brick Road」ミュージックカード</stron
   </table>
 </div>
 
+<p class="source-note">行き方の出典：<a href="https://ariake.shopping-sumitomo-rd.com/access/" target="_blank" rel="noopener">有明ガーデン「アクセス」</a></p>
+
 <p class="source-note">有明・豊洲・晴海のほかのニュースは <a href="/tags/湾岸ニュース/">湾岸ニュースの一覧</a> と <a href="/category/wangan-life/">湾岸ライフ</a> にまとめている。</p>
 
 <div class="hakkako-says">
-  <div class="hakkako-quote"><strong>12月5日（土）はONE OR EIGHT、6日（日）はココメロン</strong>。どっちも有明ガーデンの3Fみんなのテラスよ。ハイタッチ狙いなら<strong>朝10:00の販売</strong>に合わせなさい。</div>
+  <div class="hakkako-quote"><strong>2026年12月5日（土）はONE OR EIGHT、6日（日）はココメロン</strong>。どっちも有明ガーデンの3Fみんなのテラスよ。ハイタッチ狙いなら<strong>朝10:00の販売</strong>に合わせなさい。</div>
 </div>

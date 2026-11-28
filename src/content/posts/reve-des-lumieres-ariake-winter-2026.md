@@ -1,6 +1,6 @@
 ---
-title: "レーヴ・デ・リュミエール 有明 2026年のクリスマス｜12月23日〜25日にメッセージ上映48組（応募は12月4日まで）、12月1日からペア前売り平日4,800円・大人1名で小学生1名無料"
-description: "有明の東京ドリームパーク8階「RÊVE DES LUMIÈRES」。2026年12月23日（水）〜25日（金）の17・18・19時に自分のメッセージを上映する「LOVE♡RÊVE」は48組、応募は12月4日（金）23:59まで。12月1日〜2027年1月31日はペア前売り平日4,800円などの冬の割引券。"
+title: "レーヴ・デ・リュミエール 有明 2026年のクリスマス｜2026年12月23日〜25日にメッセージ上映48組（応募は2026年12月4日まで）、ペア前売りは平日4,800円"
+description: "有明・東京ドリームパーク8階の「RÊVE DES LUMIÈRES」。2026年12月23日（水）〜25日（金）にメッセージを上映する「LOVE♡RÊVE」は48組、応募は2026年12月4日（金）23:59まで。2026年12月1日〜2027年1月31日はペア前売り平日4,800円など。"
 publishDate: 2026-11-29
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "有明", "レーヴ・デ・リュミエール", "東京ドリームパーク", "クリスマス", "デジタルアート", "2026年"]
@@ -39,22 +39,22 @@ event:
 ## 30秒で分かる、レーヴ・デ・リュミエールのクリスマス
 
 <div class="event-picks">
-  <a class="event-pick" href="#love-rêve2026年12月23日水25日金のメッセージ上映" style="--pick-img:url('/images/reve-des-lumieres-ariake-winter-2026/photos/pr-3.jpg')">
+  <a class="event-pick" href="#loverêve2026年12月23日水25日金のメッセージ上映" style="--pick-img:url('/images/reve-des-lumieres-ariake-winter-2026/photos/pr-3.jpg')">
     <span class="pick-date">2026年12月23日〜25日</span>
     <h4>メッセージ上映48組</h4>
-    <p>応募は<strong>12月4日（金）23:59まで</strong>。</p>
+    <p>応募は<strong>2026年12月4日（金）23:59まで</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#冬のチケット2026年12月1日2027年1月31日" style="--pick-img:url('/images/reve-des-lumieres-ariake-winter-2026/photos/vangogh_02.jpg')">
     <span class="pick-date">2026年12月1日から</span>
     <h4>ペア前売り4,800円</h4>
-    <p>平日の大人2名。通常は<strong>6,000円</strong>。</p>
+    <p>平日の大人2名（通常6,000円）。<strong>大人1名で小学生1名無料</strong>の券も。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
-  <a class="event-pick" href="#冬のチケット2026年12月1日2027年1月31日" style="--pick-img:url('/images/reve-des-lumieres-ariake-winter-2026/photos/gaudi_02.jpg')">
-    <span class="pick-date">2027年1月31日まで</span>
-    <h4>小学生1名が無料</h4>
-    <p>大人1名につき1名。<strong>専用のチケット</strong>で買う。</p>
+  <a class="event-pick" href="#2026年12月と年末年始の営業時間" style="--pick-img:url('/images/reve-des-lumieres-ariake-winter-2026/photos/gaudi_02.jpg')">
+    <span class="pick-date">年末年始</span>
+    <h4>2026年12月31日は17時まで</h4>
+    <p>2027年1月1日は<strong>13時から</strong>。平日は20時まで。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
 </div>
@@ -239,5 +239,5 @@ YouTube には、行ってきた人の動画がいくつも上がっている。
 <p class="source-note">表紙は「LOVE♡RÊVE」のキービジュアル。出典：<a href="https://prtimes.jp/main/html/rd/p/000000568.000030888.html" target="_blank" rel="noopener">RÊVE DES LUMIÈRES のプレスリリース（2026年11月27日）</a>／<a href="https://tdp.tv-asahi.co.jp/reve-lumieres/" target="_blank" rel="noopener">公式サイト</a>。</p>
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">メッセージ上映は<strong>2026年12月4日（金）23:59</strong>が締め切り。行くだけなら<strong>12月1日からのペア前売り（平日4,800円）</strong>がいちばん得よ。</div>
+  <div class="hakkako-quote">メッセージ上映は<strong>2026年12月4日（金）23:59</strong>が締め切り。行くだけなら<strong>2026年12月1日からのペア前売り（平日4,800円）</strong>がいちばん得よ。</div>
 </div>

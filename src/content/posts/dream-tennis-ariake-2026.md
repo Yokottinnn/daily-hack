@@ -7,7 +7,7 @@ tags: ["湾岸ニュース", "有明", "有明コロシアム", "テニス", "�
 isPR: true
 draft: false
 eyecatchUrl: "/images/dream-tennis-ariake-2026/eyecatch.jpg"
-eyecatchAlt: "U-NEXT presents ドリームテニスARIAKE 12月6日（日）13:00開始 有明コロシアム の告知画像"
+eyecatchAlt: "U-NEXT presents ドリームテニスARIAKE 2026年12月6日（日）13:00開始 有明コロシアム の告知画像"
 author: "hacker-ko"
 references:
   - "https://prtimes.jp/main/html/rd/p/000001488.000078149.html"
@@ -117,6 +117,15 @@ event:
 ## 見る方法｜U-NEXTでライブ配信
 
 会場のチケットは完売しているので、これから見るなら<strong>U-NEXTのライブ配信</strong>。プレスリリースには「当日の模様は動画配信サービス『U-NEXT』でライブ配信」と書かれている。
+
+<div class="cmp-table-wrap">
+  <table class="cmp-table spec-table">
+    <tbody>
+      <tr><th>会場で見る</th><td><strong>チケット完売</strong>（来場予定10,000人）</td></tr>
+      <tr><th>配信で見る</th><td><strong>U-NEXTでライブ配信</strong>。2026年12月6日（日）13:00試合開始</td></tr>
+    </tbody>
+  </table>
+</div>
 
 <ul class="checklist">
   <li><div class="checklist-body"><strong>チケットは完売</strong><p>来場予定1万人分は売り切れ。転売のチケットに手を出さない。</p></div></li>
