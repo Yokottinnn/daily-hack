@@ -59,8 +59,13 @@ function num(v) {
     await page.goto('https://x.com/i/account_analytics', { waitUntil: 'domcontentloaded', timeout: 40000 });
     await page.waitForTimeout(6000);
     // **期間は前回押したものが残る**（2026-10-19、7D と 3M が同じ 173.6K で出た）。先に 7D を押してから読む
-    const d7tab = page.getByText('7D', { exact: true }).first();
-    if (await d7tab.count()) { await d7tab.click({ timeout: 8000 }).catch(() => {}); await page.waitForTimeout(5000); }
+    // 2026-11-29: 11/26 から 7D・3M のタブが見つからず、前回の 3 か月の表示のまま「7 日」として 23 万を記録していた。
+    // **タブが見つからなければ 7 日の数字は null にする**（間違った数字を出すより、読めないと出す）。見えたタブの文字を残す
+    const findTab = async (labels) => { for (const l of labels) { const x = page.getByText(l, { exact: true }).first(); if (await x.count()) return x; } return null; };
+    const d7tab = await findTab(['7D', '7日', '7日間', '1W']);
+    const d7found = !!d7tab;
+    if (d7tab) { await d7tab.click({ timeout: 8000 }).catch(() => {}); await page.waitForTimeout(5000); }
+    else { r.debugTabs = await page.$$eval('[role="tab"], button, a', (xs) => [...new Set(xs.map((x) => (x.innerText || '').trim()).filter((s) => s && s.length <= 8))].slice(0, 40)).catch(() => []); }
     let t = await page.evaluate(() => document.body.innerText);
     const ver = t.match(/認証済みのフォロワー\n([\d,]+)\n[\s\S]*?\/ \n([\d,]+)/);
     r.d7 = {
@@ -70,9 +75,10 @@ function num(v) {
       verifiedFollowers: ver ? num(ver[1]) : null,
       followersOnPage: ver ? num(ver[2]) : null,
     };
+    if (!d7found) { r.d7.impressions = null; r.d7.profileVisits = null; r.d7.engagements = null; r.d7.note = '7D のタブが見つからない（期間が分からないので数字を出さない）'; }
     // ③ 3 か月（タブを押すだけ。設定は変えない）
-    const tab = page.getByText('3M', { exact: true }).first();
-    if (await tab.count()) {
+    const tab = await findTab(['3M', '3か月', '3ヶ月', '90日', '90日間']);
+    if (tab) {
       await tab.click({ timeout: 8000 }).catch(() => {});
       await page.waitForTimeout(5000);
       t = await page.evaluate(() => document.body.innerText);
