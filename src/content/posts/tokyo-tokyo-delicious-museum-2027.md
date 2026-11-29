@@ -1,6 +1,6 @@
 ---
 title: "Tokyo Tokyo Delicious Museum 2027｜2027年5月21日（金）〜23日（日）に有明・シンボルプロムナード公園で開催予定、出店者の募集は2026年12月25日（金）まで"
-description: "東京都の食のイベント「Tokyo Tokyo Delicious Museum 2027」は2027年5月21日（金）〜23日（日）、有明のシンボルプロムナード公園（東京ビッグサイト前）で開催予定。飲食・物販・体験ブースの出店者を2026年11月27日（金）〜12月25日（金）に募集。2026年の回は入場無料で約6.5万人が来た。"
+description: "東京都の食のイベント「Tokyo Tokyo Delicious Museum 2027」は2027年5月21日（金）〜23日（日）、有明のシンボルプロムナード公園で開催予定。飲食・物販・体験の出店者を2026年12月25日（金）まで募集。2026年の回は入場無料で約6.5万人。"
 publishDate: 2026-11-30
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "有明", "シンボルプロムナード公園", "グルメ", "東京都", "2027年"]
@@ -154,6 +154,24 @@ event:
     </a></li>
   </ul>
 </aside>
+
+## SNS ではこう言われている
+
+- 2026年の回には、有明の近くに住む人の「全部美味しくて大満足」「これはお金を使うべきイベント」という声があった
+- 東雲の人は前日に下見して「想像以上の規模感、ラインナップ」と書いている
+- 東京都の公式YouTubeは2026年の回のニュース映像を、イベントの公式チャンネルは過去の回のPR動画を出している
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">もちろん有明民たるもの参加せずにはいられない デリシャスミュージアム❕行ってきました❕ 全部美味しくて大満足🙌これはお金を使うべきイベントだと思いました 特に牡蠣リゾットとお鮨は期間内にまた食べる🥺</p>&mdash; 有明大好き (@k_t20250101) <a href="https://twitter.com/k_t20250101/status/2055259408964391214">2026年5月15日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">今日から3日間(5/15〜17)、有明でフードフェス「デリシャスミュージアム」が開催されるとのことなので、視察してきました。 想像以上の規模感、ラインナップ。</p>&mdash; 東雲エンジニア (@shinonomeengin1) <a href="https://twitter.com/shinonomeengin1/status/2055034199929995651">2026年5月14日</a></blockquote>
+
+<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/9UEotx50vh4" title="Tokyo Tokyo Delicious Museum 2026（令和8年5月26日 東京デイリーニュース No.844）（東京都）" loading="lazy" allowfullscreen
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+
+<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/1sFgR58Q7DY" title="Tokyo Tokyo Delicious Museum2025（30秒ver.）" loading="lazy" allowfullscreen
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+
+<p class="source-note">動画：YouTube「Tokyo Tokyo Delicious Museum 2026（東京デイリーニュース No.844）」（東京都 公式）／「Tokyo Tokyo Delicious Museum2025（30秒ver.）」（Tokyo Tokyo Delicious Museum 公式）。</p>
 
 ## よくある質問
 

@@ -1,6 +1,6 @@
 ---
 title: "えびちゅう×有明ガーデン「Ariake is GR8」2027｜2027年1月27日（水）〜2月7日（日）、1,500円ごとにトレカ1枚・2月5日までは3,000円ごとにクリアPPスタンドも"
-description: "有明ガーデンは私立恵比寿中学の東京ガーデンシアター公演「大学芸会2027 This is GR8」（2027年2月6日・7日）を記念して、2027年1月27日（水）〜2月7日（日）にコラボ。当日のレシート1,500円（税込・合算不可）ごとにトレーディングカード（全8種）1枚、1月27日〜2月5日は3,000円ごとにクリアPPスタンド（全8種）も。"
+description: "私立恵比寿中学の東京ガーデンシアター公演（2027年2月6日・7日）を記念し、有明ガーデンが2027年1月27日（水）〜2月7日（日）にコラボ。レシート1,500円（税込・合算不可）ごとにトレカ1枚、2月5日までは3,000円ごとにクリアPPスタンドも。"
 publishDate: 2026-11-30
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "有明", "有明ガーデン", "東京ガーデンシアター", "私立恵比寿中学", "コラボ", "2027年"]
@@ -38,16 +38,16 @@ event:
 ## 30秒で分かる、えびちゅう×有明ガーデン2027
 
 <div class="event-picks">
-  <a class="event-pick" href="#ノベルティのもらい方1500円ごとにトレカ" style="--pick-img:url('/images/ariake-garden-ebichu-gr8-2027/photos/kv.png')">
-    <span class="pick-date">2027年1月27日（水）〜2月7日（日）</span>
-    <h4>1,500円ごとにトレカ</h4>
-    <p>当日のレシート（<strong>税込・合算不可</strong>）で全8種から1枚。</p>
+  <a class="event-pick" href="#公演大学芸会2027-this-is-gr8東京ガーデンシアター" style="--pick-img:url('/images/ariake-garden-ebichu-gr8-2027/photos/kv.png')">
+    <span class="pick-date">2027年2月6日（土）・7日（日）</span>
+    <h4>東京ガーデンシアター公演</h4>
+    <p>コラボのきっかけ。3次先行は<strong>2026年12月9日まで</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#ノベルティのもらい方1500円ごとにトレカ" style="--pick-img:url('/images/ariake-garden-ebichu-gr8-2027/photos/novelty.png')">
-    <span class="pick-date">2027年2月5日（金）まで</span>
-    <h4>クリアPPスタンド</h4>
-    <p>3,000円ごとに<strong>もう1つ</strong>。ライブ当日はもらえない。</p>
+    <span class="pick-date">2027年1月27日（水）〜2月7日（日）</span>
+    <h4>1,500円ごとにトレカ</h4>
+    <p>2月5日までは3,000円ごとに<strong>クリアPPスタンド</strong>も。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#コラボメニューと館内ジャック" style="--pick-img:url('/images/ariake-garden-ebichu-gr8-2027/photos/kv.png')">
@@ -155,6 +155,20 @@ event:
     </a></li>
   </ul>
 </aside>
+
+## SNS ではこう言われている
+
+- 私立恵比寿中学の公式Xと、東京ガーデンシアター／有明ガーデンの公式Xが、2026年11月27日に同時にコラボを告知した。どちらも数百のいいねが付いている
+- 公式YouTubeでは、前回の「新春大学芸会2026」のライブ映像が公開されている
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">📢えびちゅう × 有明ガーデン “Ariake is GR8”🍤 大学芸会開催を記念して有明ガーデンとのコラボが開催されます🎪 ぜひチェックしてください💌</p>&mdash; 私立恵比寿中学（えびちゅう） (@ebichu_staff) <a href="https://twitter.com/ebichu_staff/status/2126245420162789772">2026年11月27日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">✨コラボ情報✨ 『私⽴恵⽐寿中学 大学芸会2027 This is GR8』公演の開催を記念して、有明ガーデンとのコラボキャンペーンを実施いたします！ 🎪ノベルティプレゼントキャンペーン 🎪コラボメニュー など 📅1/27(水)～2/7(日)</p>&mdash; 【公式】東京ガーデンシアター/有明ガーデン (@TokyoGT_2020) <a href="https://twitter.com/TokyoGT_2020/status/2126239929454019013">2026年11月27日</a></blockquote>
+
+<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/uDwICkdSryU" title="【ライブ】YELL@新春大学芸会2026 −SEIJIN CHUGAKUSEI GT−（私立恵比寿中学）" loading="lazy" allowfullscreen
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+
+<p class="source-note">動画：YouTube「【ライブ】YELL@新春大学芸会2026 −SEIJIN CHUGAKUSEI GT−」（私立恵比寿中学 公式）。</p>
 
 ## よくある質問
 

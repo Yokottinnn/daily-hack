@@ -1,6 +1,6 @@
 ---
 title: "アイドルマスターのマンホールが豊洲に 2026｜七尾百合子のデザインマンホールは2027年3月ごろ設置予定、パネルは2026年11月25日から豊洲シビックセンターで先行展示（無料）"
-description: "アイドルマスター20周年の「ふたマス!!!!!!」で、江東区には「ミリオンライブ！」の七尾百合子のデザインマンホールが付く。場所はアーバンドック ららぽーと豊洲前（江東区豊洲二丁目付近）、設置は2027年3月ごろの予定。2026年11月25日（水）からは豊洲シビックセンター3階の豊洲特別出張所でパネルを無料で先行展示。絵柄は東京ゲートブリッジ・サザンカ・マグロ。"
+description: "アイドルマスター20周年「ふたマス!!!!!!」で、ららぽーと豊洲前（江東区豊洲二丁目付近）に七尾百合子のマンホールが2027年3月ごろ付く予定。2026年11月25日（水）から豊洲シビックセンター3階の豊洲特別出張所でパネルを無料で先行展示。"
 publishDate: 2026-11-24
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "豊洲", "アイドルマスター", "ミリオンライブ", "マンホール", "ららぽーと豊洲", "2026年"]
@@ -96,6 +96,12 @@ references: ["https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyos
 <ul class="checklist">
   <li><div class="checklist-body"><strong>展示物にはさわらない</strong><p>区のお願い。出張所には手続きに来た人もいるので、撮るときは周りのじゃまにならないように。</p></div></li>
 </ul>
+
+SNSでは、2026年11月25日（水）の初日から見に行った人の投稿が出ている。「3月頃設置予定との事」と書く人のほか、「豊洲シビックセンターは土日祝やっていないので行かれる方は注意を」という声もある。
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">ちょろっと見てきました！ 豊洲シビックセンターの 百合子マンホール！ 3月頃設置予定との事でしたので、 設置後も撮りに行きたいなぁ… #ふたマス #ミリオンライブ</p>&mdash; てんP (@gI11UASTXo36654) <a href="https://twitter.com/gI11UASTXo36654/status/2125843269649400279">2026年11月26日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">七尾百合子マンホール展示(豊洲シビックセンター)と設置予定地 ※豊洲シビックセンターは土日祝やっていないので行かれる方は注意を… #ふたマス</p>&mdash; RN kashiwa (@kashiwa_radio) <a href="https://twitter.com/kashiwa_radio/status/2126173283011993794">2026年11月27日</a></blockquote>
 
 <p class="source-note">出典：<a href="https://www.city.koto.lg.jp/103000/design_manhole/manhole-exhibition.html" target="_blank" rel="noopener">江東区「デザインマンホールのパネルを先行展示します！」</a>（2026年11月24日更新・2026年11月29日に確認）。</p>
 

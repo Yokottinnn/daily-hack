@@ -33,13 +33,13 @@ references:
   <a class="event-pick" href="#2026年12月の混み方3つの時期" style="--pick-img:url('/images/tsukiji-outer-market-december-2026/photos/kaidashi.jpg')">
     <span class="pick-date">〜2026年12月11日（金）ごろ</span>
     <h4>ゆっくり買える</h4>
-    <p>食材の<strong>予約や発送の相談</strong>もできる。平日がおすすめ。</p>
+    <p><strong>25日（金）〜30日（水）は全店営業</strong>で朝6時ごろから。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
-  <a class="event-pick" href="#2026年12月の混み方3つの時期" style="--pick-img:url('/images/tsukiji-outer-market-december-2026/photos/kaidashi.jpg')">
-    <span class="pick-date">2026年12月25日（金）〜30日（水）</span>
-    <h4>全店営業</h4>
-    <p>買い出しのピーク。お店は<strong>朝6時ごろ</strong>から。</p>
+  <a class="event-pick" href="#すべての人へのお願い5つ" style="--pick-img:url('/images/tsukiji-outer-market-december-2026/photos/kaidashi.jpg')">
+    <span class="pick-date">12月のお願い</span>
+    <h4>少人数・電車で</h4>
+    <p>大きな荷物は<strong>コインロッカー</strong>へ。スリにも注意。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#ツアーへのお願い1グループ5名以下9時前は控える" style="--pick-img:url('/images/tsukiji-outer-market-december-2026/photos/tour.jpg')">
@@ -143,6 +143,24 @@ references:
     </a></li>
   </ul>
 </aside>
+
+## SNS ではこう言われている
+
+- 築地魚河岸の店は2025年12月20日に「来週からはもう一段、さらに混雑も増してくる」と書いていた。年末の最後の週がいちばん混むのは、毎年の話
+- 2026年11月には「始発で築地場外市場行ってきた」という投稿もある。年末の品は値上がりが続いている、という声も
+- YouTubeでは、初心者向けの年末の買い物ガイドや、2025年12月27日の「大混雑」の様子の動画がよく見られている
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">12/21(日)は、#豊洲市場 #休市日 に伴い #栗辰 を含む #築地魚河岸 もお休みです。 昨日、20日(土)も築地場外市場はたくさんの人が訪れていた。来週からはもう一段、さらに混雑も増してくるだろう。</p>&mdash; 栗辰 築地魚河岸 kuritatsu_tsukiji (@Kuritatsutsukij) <a href="https://twitter.com/Kuritatsutsukij/status/2002508210851508617">2025年12月20日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">始発で築地場外市場行ってきたけどまだ出回ってないみたい 毎年値上がりしてるしもし出回っても今年こそは買えなくなるかもしれんなぁ…</p>&mdash; hachi-co.147 (@hasechie10969) <a href="https://twitter.com/hasechie10969/status/2121369504831926596">2026年11月13日</a></blockquote>
+
+<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/8G511sSvG6k" title="【最新⭐︎築地場外市場】初心者安心🔰ガイドブックにないリアル情報！年末の買い物完璧ガイドです。（Tsukiji Mom）" loading="lazy" allowfullscreen
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+
+<div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/SbDdfIHOPiA" title="築地場外市場2025 年末12月27日 大混雑！特大たらばがに、ずわいがに（kibikibi）" loading="lazy" allowfullscreen
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+
+<p class="source-note">動画：YouTube「【最新⭐︎築地場外市場】初心者安心🔰ガイドブックにないリアル情報！年末の買い物完璧ガイドです。」（Tsukiji Mom）／「築地場外市場2025 年末12月27日 大混雑！」（kibikibi）。</p>
 
 ## よくある質問
 
