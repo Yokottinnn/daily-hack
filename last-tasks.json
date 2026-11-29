@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x557-read-spam-label-weekly.sh", "rc": 0, "out": "- 読めた行 181・当てはまった行 0 - 読めた行 118・当てはまった行 0"},
+      {"task": "x558-read-rocketnow-terms.sh", "rc": 0, "out": "8"}
+  ]
