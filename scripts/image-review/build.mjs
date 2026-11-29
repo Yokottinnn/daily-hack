@@ -24,6 +24,8 @@ const OUT = process.argv[2] || path.join(ROOT, ".image-review.built.html");
 
 // 画像を足す・差し替えるときはここと page.html の SETS を**両方** 直す
 const FILES = {
+  // **予約済み**（2026-11-29）。Rocket Now の紹介
+  "x-rocketnow-invite-2026": ["1-cover.jpg", "2-coupons.jpg"],
   // "cruise-port-ranking-2026" は投稿済み（2026-11-25）。2026-11-28 にページの容量（16MB）のため外した。戻すときは page.html の blog-cruise-ranking も戻す
   // **未投稿**（2026-11-28）。湾岸の週まとめ 第 2 回
   "x-news-wangan-week-1130": ["1-cover.jpg", "2-kimatta.jpg"],
