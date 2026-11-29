@@ -1,0 +1,25 @@
+{
+ "_doc": "node scripts/gen-x-panels.mjs ops/data/x-cards/x-rocketnow-invite-2026.panels.json",
+ "_note": "2026-11-29 利用者の依頼（Rocket Now の紹介の告知・案A）。1枚目の上は利用者が送ったアプリの招待画面のスクリーンショット（Rocket Now の画像）。2枚目は自作。投稿は規約の確認（x558）と利用者の「投稿して」のあと",
+ "imageBase": "public/images/x-rocketnow-invite-2026",
+ "out": "public/images/x-rocketnow-invite-2026/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-cover.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"bn\"><img src=\"photos/invite-screen.png\" alt=\"\"></div><div class=\"card\"><div class=\"k\">デリバリー「Rocket Now」</div><div class=\"t\">最大<em>5,000円</em>の<br>クーポンの中身は<em>6枚</em></div><div class=\"s\">初回注文の前に、紹介リンクから入った人だけ</div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#FFE14D;overflow:hidden;color:#2A1923}\n.bn{position:absolute;left:0;top:0;width:1080px;height:408px;overflow:hidden;background:#FFE14D}\n.bn img{position:absolute;width:1260px;left:-90px;top:-374px}\n.card{position:absolute;left:44px;right:44px;top:408px;bottom:44px;background:#fff;border-radius:28px;padding:34px 40px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.12)}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#fff;background:#E8502F;border-radius:999px;padding:6px 22px}\n.t{font-size:66px;font-weight:900;line-height:1.18;margin-top:16px}\n.t em{font-style:normal;color:#E8502F}\n.s{font-size:34px;font-weight:700;margin-top:18px;color:#4a3a42}",
+   "alt": "デリバリーアプリ Rocket Now の招待画面のイラスト（ネコのキャラクターとクーポン）。文字：最大5,000円のクーポンの中身は6枚。初回注文の前に、紹介リンクから入った人だけ。画像：Rocket Now アプリの招待画面"
+  },
+  {
+   "file": "2-coupons.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">6枚を全部上限まで使って5,000円</div><div class=\"t\">大きいのは<em>70%OFF</em>の2枚</div><div class=\"g\"><div class=\"c big\"><div class=\"p\">70%OFF</div><div class=\"m\">最大2,000円引き</div></div><div class=\"c big\"><div class=\"p\">70%OFF</div><div class=\"m\">最大1,000円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大600円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大500円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大500円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大400円引き</div></div></div><div class=\"n\">どれも1回1,200円以上の注文で使える<br>すでに初回注文した人は対象外</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;padding:52px 48px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{font-size:58px;font-weight:900;line-height:1.2;margin-top:16px}\n.t em{font-style:normal;color:#EC5C90}\n.g{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}\n.c{background:#2E1E28;border:3px dashed #6b5560;border-radius:22px;padding:22px 26px;height:196px;display:flex;flex-direction:column;justify-content:center}\n.c.big{background:#E8502F;border-color:#fff}\n.p{font-size:62px;font-weight:900;line-height:1}\n.m{font-size:32px;font-weight:700;margin-top:10px}\n.n{margin-top:auto;font-size:30px;font-weight:700;line-height:1.5;color:#F5C518}",
+   "alt": "Rocket Now の紹介クーポン6枚の一覧。70%OFF（最大2,000円引き）、70%OFF（最大1,000円引き）、20%OFF（最大600円引き）、20%OFF（最大500円引き）2枚、20%OFF（最大400円引き）。どれも1回1,200円以上の注文で使える。すでに初回注文した人は対象外"
+  }
+ ]
+}
