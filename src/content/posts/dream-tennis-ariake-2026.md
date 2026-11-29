@@ -1,6 +1,6 @@
 ---
-title: "ドリームテニスARIAKE 2026｜2026年12月6日（日）13時から有明コロシアム、2026年11月28日（土）12時から追加席・見切れ席を発売。錦織圭・国枝慎吾・小田凱人ら"
-description: "「U-NEXT presents ドリームテニスARIAKE」は2026年12月6日（日）13:00試合開始（12時開場）、有明コロシアム。一度は完売したが、イープラスで2026年11月28日（土）12:00から追加席と見切れ席を発売。席は3,000〜25,000円。当日はU-NEXTでライブ配信。"
+title: "ドリームテニスARIAKE 2026｜2026年12月6日（日）13時から有明コロシアム、追加席・見切れ席も予定枚数に。見るならU-NEXTのライブ配信。錦織圭・国枝慎吾・小田凱人ら"
+description: "「U-NEXT presents ドリームテニスARIAKE」は2026年12月6日（日）13:00試合開始、有明コロシアム。2026年11月28日（土）発売の追加席・見切れ席も、29日にはイープラスで「予定枚数終了」。席は3,000〜25,000円。U-NEXTでライブ配信。"
 publishDate: 2026-11-29
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "有明", "有明コロシアム", "テニス", "錦織圭", "車いすテニス", "2026年"]
@@ -23,17 +23,17 @@ event:
   organizer: "MARI / IMG Tokyo"
 ---
 
-<strong>「U-NEXT presents ドリームテニスARIAKE」</strong>は<strong>2026年12月6日（日）13:00試合開始（12時開場）</strong>、会場は江東区の<strong>有明コロシアム</strong>。一度は完売したけど、<strong>2026年11月28日（土）12:00からイープラスで「追加席」と「見切れ席」</strong>を売り出した。当日は<strong>U-NEXTでライブ配信</strong>もある。
+<strong>「U-NEXT presents ドリームテニスARIAKE」</strong>は<strong>2026年12月6日（日）13:00試合開始（12時開場）</strong>、会場は江東区の<strong>有明コロシアム</strong>。一度は完売して、<strong>2026年11月28日（土）12:00からイープラスで「追加席」と「見切れ席」</strong>を売り出したけど、<strong>2026年11月29日にはイープラスの一般発売が「予定枚数終了」</strong>の表示になった。当日は<strong>U-NEXTでライブ配信</strong>がある。
 
 「もうチケットは無いの？」「だれが出るの？」——協賛するNECが2026年11月27日に「チケット完売」と出した翌日に、追加の席が出た。
 
 だからアタシがまとめた。土台は<strong>イープラスの大会のページ</strong>と<strong>NECのプレスリリース</strong>。チケットの取り方、出る選手、見る方法を並べたわよ。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>あきらめた人、まだ間に合うかもしれない</strong>わ。<strong>2026年11月28日（土）12:00からイープラスで追加席と見切れ席</strong>が出たの。売り切れたらそれまで。取れなければ<strong>U-NEXTのライブ配信</strong>で見られるわよ。</div>
+  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>2026年11月28日（土）に出た追加席と見切れ席も、29日にはイープラスで「予定枚数終了」</strong>。これから見るなら<strong>U-NEXTのライブ配信</strong>よ。正規の販売はイープラスだけだから、ほかで売られている券には手を出さないで。</div>
 </div>
 
-<p class="source-note">この記事の中身は、2026年11月28日にイープラスの大会のページとNECのプレスリリース（2026年11月27日）で確かめたもの。追加席がいま残っているかは、イープラスで確かめて。</p>
+<p class="source-note">この記事の中身は、2026年11月28日・29日にイープラスの大会のページとNECのプレスリリース（2026年11月27日）で確かめたもの。2026年11月29日のイープラスの申し込みのページでは、一般発売（先着）と車いす席が「予定枚数終了」。</p>
 
 ## 30秒で分かる、ドリームテニスARIAKE 2026
 
@@ -41,7 +41,7 @@ event:
   <a class="event-pick" href="#チケット2026年11月28日土12時から追加席見切れ席" style="--pick-img:url('/images/dream-tennis-ariake-2026/photos/flyer.jpg')">
     <span class="pick-date">2026年11月28日（土）12:00から</span>
     <h4>追加席・見切れ席</h4>
-    <p>イープラスで発売。<strong>正規の販売はイープラスだけ</strong>。</p>
+    <p>2026年11月29日には<strong>「予定枚数終了」</strong>の表示。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#出る選手錦織圭国枝慎吾小田凱人上地結衣ほか" style="--pick-img:url('/images/dream-tennis-ariake-2026/photos/flyer.jpg')">
@@ -66,7 +66,7 @@ event:
   <figcaption>大会の告知画像。<cite>画像：<a href="https://prtimes.jp/main/html/rd/p/000001488.000078149.html" target="_blank" rel="noopener">NEC「U-NEXT presents ドリームテニスARIAKE」に協賛（PR TIMES）</a></cite></figcaption>
 </figure>
 
-NECは2026年11月27日のプレスリリースで「会場チケットはすでに完売」「来場予定者数10,000人」と書いた。その翌日、<strong>2026年11月28日（土）12:00</strong>から、イープラスで<strong>「追加席」と「見切れ席」</strong>の発売が始まった。
+NECは2026年11月27日のプレスリリースで「会場チケットはすでに完売」「来場予定者数10,000人」と書いた。その翌日、<strong>2026年11月28日（土）12:00</strong>から、イープラスで<strong>「追加席」と「見切れ席」</strong>の発売が始まった。<strong>2026年11月29日</strong>にイープラスの申し込みのページを見ると、一般発売（先着）も車いす席も<strong>「予定枚数終了」</strong>になっていた。
 
 <div class="cmp-table-wrap">
   <table class="cmp-table">
@@ -85,7 +85,7 @@ NECは2026年11月27日のプレスリリースで「会場チケットはすで
   </table>
 </div>
 
-<p class="source-note">出典：<a href="https://eplus.jp/sf/word/0000186670" target="_blank" rel="noopener">イープラス「ドリームテニスARIAKE」</a>（2026年11月28日に確認）。追加席・見切れ席がどの席種で何枚出たかは、ページに書かれていない。</p>
+<p class="source-note">出典：<a href="https://eplus.jp/sf/word/0000186670" target="_blank" rel="noopener">イープラス「ドリームテニスARIAKE」</a>（2026年11月28日に確認）・<a href="https://eplus.jp/sf/detail/3745020002" target="_blank" rel="noopener">イープラスの申し込みのページ</a>（2026年11月29日に確認。一般発売と車いす席は「予定枚数終了」）。追加席・見切れ席がどの席種で何枚出たかは、ページに書かれていない。</p>
 
 <ul class="checklist">
   <li><div class="checklist-body"><strong>正規の販売はイープラスだけ</strong><p>オークションや二次流通のサイトで買ったチケットでは入れない。営利目的の転売は禁止。</p></div></li>
@@ -188,7 +188,7 @@ NECは2026年11月27日のプレスリリースで「会場チケットはすで
   <table class="cmp-table spec-table faq-table">
     <tbody>
       <tr><th>ドリームテニスARIAKE 2026はいつ？</th><td>2026年12月6日（日）13:00試合開始（12時開場）。会場は有明コロシアム（江東区有明2-2-22）。</td></tr>
-      <tr><th>チケットはまだ買える？</th><td>一度は完売したが、2026年11月28日（土）12:00からイープラスで追加席と見切れ席を発売した。残っているかはイープラスで確かめる。</td></tr>
+      <tr><th>チケットはまだ買える？</th><td>2026年11月28日（土）12:00からイープラスで追加席と見切れ席を発売したが、2026年11月29日にはイープラスの一般発売と車いす席が「予定枚数終了」の表示。見るならU-NEXTのライブ配信。</td></tr>
       <tr><th>チケットはいくら？</th><td>3階コートサイド3,000円から、プレミアムコートエンド25,000円まで。車いす席（2階）は6,000円。</td></tr>
       <tr><th>家で見る方法は？</th><td>U-NEXTでライブ配信される。</td></tr>
     </tbody>
@@ -200,5 +200,5 @@ NECは2026年11月27日のプレスリリースで「会場チケットはすで
 <p class="source-note">表紙は「U-NEXT presents ドリームテニスARIAKE」の告知画像。出典：<a href="https://eplus.jp/sf/word/0000186670" target="_blank" rel="noopener">イープラス</a>／<a href="https://prtimes.jp/main/html/rd/p/000001488.000078149.html" target="_blank" rel="noopener">NECのプレスリリース（2026年11月27日）</a>。</p>
 
 <div class="hakkako-says">
-  <div class="hakkako-quote"><strong>2026年12月6日（日）13:00、有明コロシアム</strong>。行きたい人は<strong>イープラスの追加席・見切れ席</strong>を今すぐ見なさい。取れなかったら<strong>U-NEXTのライブ配信</strong>よ。</div>
+  <div class="hakkako-quote"><strong>2026年12月6日（日）13:00、有明コロシアム</strong>。イープラスの追加席・見切れ席も<strong>予定枚数に達した</strong>から、これからは<strong>U-NEXTのライブ配信</strong>で見るのが確実よ。</div>
 </div>

@@ -1,6 +1,6 @@
 ---
-title: "アイドルマスターのマンホールが豊洲に 2026｜七尾百合子のデザインマンホールを、ららぽーと豊洲前（江東区豊洲二丁目付近）に2026年度中に設置予定"
-description: "アイドルマスター20周年の「ふたマス!!!!!!」で、江東区には「ミリオンライブ！」の七尾百合子のデザインマンホールが付く。場所はアーバンドック ららぽーと豊洲前（江東区豊洲二丁目付近）、設置は令和8年度（2026年度）中の予定。絵柄は東京ゲートブリッジ・サザンカ・マグロ。江東区が2026年11月19日に発表。"
+title: "アイドルマスターのマンホールが豊洲に 2026｜七尾百合子のデザインマンホールは2027年3月ごろ設置予定、パネルは2026年11月25日から豊洲シビックセンターで先行展示（無料）"
+description: "アイドルマスター20周年「ふたマス!!!!!!」で、ららぽーと豊洲前（江東区豊洲二丁目付近）に七尾百合子のマンホールが2027年3月ごろ付く予定。2026年11月25日（水）から豊洲シビックセンター3階の豊洲特別出張所でパネルを無料で先行展示。"
 publishDate: 2026-11-24
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "豊洲", "アイドルマスター", "ミリオンライブ", "マンホール", "ららぽーと豊洲", "2026年"]
@@ -9,24 +9,24 @@ draft: false
 eyecatchUrl: "/images/idolmaster-manhole-toyosu-2026/eyecatch.jpg"
 eyecatchAlt: "七尾百合子がマグロを抱え、背景に東京ゲートブリッジ、手前にサザンカが描かれたアイドルマスター20周年のデザインマンホール（江東区の公式サイトより）"
 author: "hacker-ko"
-references: ["https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyosu.html", "https://www.city.koto.lg.jp/103000/design_manhole/index.html"]
+references: ["https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyosu.html", "https://www.city.koto.lg.jp/103000/design_manhole/index.html", "https://www.city.koto.lg.jp/103000/design_manhole/manhole-exhibition.html"]
 ---
 
 『アイドルマスター』シリーズの<strong>20周年</strong>を記念して全国の自治体にアイドルのマンホールを付けるプロジェクト「<strong>ふたマス!!!!!!</strong>」で、江東区には「<strong>アイドルマスター ミリオンライブ！</strong>」の<strong>七尾百合子</strong>のマンホールが付く。場所は<strong>アーバンドック ららぽーと豊洲の前（江東区豊洲二丁目付近）</strong>、設置は<strong>令和8年度（2026年度）中の予定</strong>。江東区が<strong>2026年11月19日</strong>に公式サイトで発表したのよ。
 
 「豊洲のどこに付くの？」「いつから見られるの？」——だからアタシがまとめた。土台は<strong>江東区の公式サイト「七尾百合子さん（アイドルマスター ミリオンライブ！）」のページ</strong>。
 
-<p class="source-note">この記事の場所・時期・絵柄は2026年11月24日に江東区の公式サイトで確かめたもの。</p>
+<p class="source-note">この記事の場所・時期・絵柄は2026年11月24日に江東区の公式サイトで確かめたもの。パネルの先行展示と設置の時期（2027年3月ごろ）は2026年11月29日に確かめて足した。</p>
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>まだ付いていない</strong>。区が出しているのは「<strong>令和8年度中</strong>」、つまり<strong>2027年3月まで</strong>のどこかで付く予定ということ。日付が決まったら区のページが変わるはずだから、行く前に必ず確かめなさい。</div>
+  <div class="hakkako-quote">先に一番大事なことを言っとく。道にはまだ付いていない。区は<strong>2027年3月ごろ</strong>に付ける予定と書いている。でも<strong>2026年11月25日（水）から、豊洲シビックセンター3階の豊洲特別出張所でパネルが見られる</strong>の。無料よ。</div>
 </div>
 
 ## 30秒で分かる、豊洲のアイドルマスターのマンホール
 
 <div class="event-picks">
   <a class="event-pick" href="#設置場所と時期ららぽーと豊洲前令和8年度中の予定" style="--pick-img:url('/images/idolmaster-manhole-toyosu-2026/photos/manhole-design.png')">
-    <span class="pick-date">2026年度中（予定）</span>
+    <span class="pick-date">2027年3月ごろ（予定）</span>
     <h4>ららぽーと豊洲前</h4>
     <p>江東区<strong>豊洲二丁目付近</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
@@ -52,7 +52,7 @@ references: ["https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyos
   <table class="cmp-table spec-table">
     <tbody>
       <tr><th>場所（予定）</th><td><strong>東京都江東区豊洲二丁目付近</strong>（<a href="https://mitsui-shopping-park.com/urban/toyosu/" target="_blank" rel="noopener">アーバンドック ららぽーと豊洲</a>前）</td></tr>
-      <tr><th>設置の時期</th><td><strong>令和8年度（2026年4月〜2027年3月）中の予定</strong>。日付は未発表</td></tr>
+      <tr><th>設置の時期</th><td><strong>令和9年（2027年）3月ごろの予定</strong>（2026年11月24日の区の発表）。日付は未発表</td></tr>
       <tr><th>最寄り駅</th><td>東京メトロ有楽町線「<strong>豊洲</strong>」駅・ゆりかもめ「豊洲」駅から<strong>徒歩約8分</strong></td></tr>
       <tr><th>描かれる人</th><td>「アイドルマスター ミリオンライブ！」の<strong>七尾百合子</strong></td></tr>
       <tr><th>見る料金</th><td>道のマンホールなので<strong>無料</strong></td></tr>
@@ -75,6 +75,35 @@ references: ["https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyos
     </a></li>
   </ul>
 </aside>
+
+## 先に見られる｜2026年11月25日（水）から豊洲シビックセンターでパネルを展示
+
+江東区は2026年11月24日、デザインマンホールの<strong>展示用パネル</strong>を区内3か所で<strong>先行展示</strong>すると発表した。七尾百合子のマンホールのパネルは、<strong>豊洲シビックセンター3階の豊洲特別出張所</strong>に置かれている。道に付く前に、絵柄を近くで見られるわけ。
+
+<div class="cmp-table-wrap">
+  <table class="cmp-table spec-table">
+    <tbody>
+      <tr><th>展示の場所</th><td><strong>豊洲シビックセンター3階 豊洲特別出張所</strong>（江東区豊洲2丁目2番18号）</td></tr>
+      <tr><th>展示の期間</th><td><strong>2026年11月25日（水）から</strong>（終わりの日は書かれていない）</td></tr>
+      <tr><th>見られる時間</th><td>施設の開いている時間。休みの日は施設ごとに違うので、行く前に確かめる</td></tr>
+      <tr><th>料金</th><td><strong>無料</strong></td></tr>
+      <tr><th>道に付く時期</th><td>区は3種類のマンホールを<strong>令和9年（2027年）3月ごろ</strong>に設置する予定としている</td></tr>
+      <tr><th>ほかの2つ</th><td>「アイドルマスター SideM」の猫柳キリオ（深川東京モダン館・門前仲町）、江東区観光キャラクターのコトミちゃん（江東区観光協会・永代）</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<ul class="checklist">
+  <li><div class="checklist-body"><strong>展示物にはさわらない</strong><p>区のお願い。出張所には手続きに来た人もいるので、撮るときは周りのじゃまにならないように。</p></div></li>
+</ul>
+
+SNSでは、2026年11月25日（水）の初日から見に行った人の投稿が出ている。「3月頃設置予定との事」と書く人のほか、「豊洲シビックセンターは土日祝やっていないので行かれる方は注意を」という声もある。
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">ちょろっと見てきました！ 豊洲シビックセンターの 百合子マンホール！ 3月頃設置予定との事でしたので、 設置後も撮りに行きたいなぁ… #ふたマス #ミリオンライブ</p>&mdash; てんP (@gI11UASTXo36654) <a href="https://twitter.com/gI11UASTXo36654/status/2125843269649400279">2026年11月26日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">七尾百合子マンホール展示(豊洲シビックセンター)と設置予定地 ※豊洲シビックセンターは土日祝やっていないので行かれる方は注意を… #ふたマス</p>&mdash; RN kashiwa (@kashiwa_radio) <a href="https://twitter.com/kashiwa_radio/status/2126173283011993794">2026年11月27日</a></blockquote>
+
+<p class="source-note">出典：<a href="https://www.city.koto.lg.jp/103000/design_manhole/manhole-exhibition.html" target="_blank" rel="noopener">江東区「デザインマンホールのパネルを先行展示します！」</a>（2026年11月24日更新・2026年11月29日に確認）。</p>
 
 ## デザインの見どころ｜東京ゲートブリッジ・サザンカ・マグロ
 
@@ -131,7 +160,7 @@ references: ["https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyos
 <div class="cmp-table-wrap">
   <table class="cmp-table spec-table">
     <tbody>
-      <tr><th>付いたか</th><td>いまの表記は「<strong>令和8年度中予定</strong>」。設置の日が決まれば<a href="https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyosu.html" target="_blank" rel="noopener">江東区のページ</a>の「設置年月」が変わるはず</td></tr>
+      <tr><th>付いたか</th><td>七尾百合子のページの表記は「<strong>令和8年度中予定</strong>」、パネル展示のお知らせでは「<strong>令和9年3月頃</strong>」。設置の日が決まれば<a href="https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyosu.html" target="_blank" rel="noopener">江東区のページ</a>の「設置年月」が変わるはず</td></tr>
       <tr><th>場所の目印</th><td><strong>豊洲二丁目付近・ららぽーと豊洲前</strong>。江東区のページに地図の座標（北緯35度39分23.7秒・東経139度47分33.1秒）も載っている</td></tr>
       <tr><th>撮るとき</th><td>道に付くマンホールなので、人の通る場所。立ち止まるときは歩道のじゃまにならないように</td></tr>
     </tbody>
@@ -144,7 +173,7 @@ references: ["https://www.city.koto.lg.jp/103000/design_manhole/idolmaster-toyos
   <table class="cmp-table spec-table faq-table">
     <tbody>
       <tr><th>豊洲のアイドルマスターのマンホールはどこ？</th><td>江東区豊洲二丁目付近、アーバンドック ららぽーと豊洲の前に付く予定。東京メトロ有楽町線・ゆりかもめの「豊洲」駅から徒歩約8分。</td></tr>
-      <tr><th>いつから見られる？</th><td>江東区の発表では、設置は令和8年度（2026年4月〜2027年3月）中の予定。日付はまだ出ていない。</td></tr>
+      <tr><th>いつから見られる？</th><td>道への設置は2027年3月ごろの予定（日付は未発表）。展示用のパネルは2026年11月25日（水）から、豊洲シビックセンター3階の豊洲特別出張所で無料で見られる。</td></tr>
       <tr><th>誰が描かれている？</th><td>「アイドルマスター ミリオンライブ！」の七尾百合子。背景に東京ゲートブリッジ、手前に江東区の花のサザンカ、豊洲市場を思わせるマグロが入る。</td></tr>
       <tr><th>見るのにお金はかかる？</th><td>道に付くマンホールなので、見るだけなら無料。</td></tr>
     </tbody>
