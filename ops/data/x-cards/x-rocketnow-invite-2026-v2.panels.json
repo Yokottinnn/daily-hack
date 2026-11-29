@@ -1,0 +1,25 @@
+{
+ "_doc": "node scripts/gen-x-panels.mjs ops/data/x-cards/x-rocketnow-invite-2026-v2.panels.json",
+ "_note": "2026-11-30 作り直し。11/29 の版は利用者が削除した（サービス名が冒頭に無く、ロゴもアイコンも無いので何のサービスか分からない）。今回は1枚目の主役を Rocket Now のアプリのアイコン（App Store 掲載素材・logos/_manifest.json）と名前にし、2枚目にもアイコンと名前を入れた。出所は画像に出さず ALT に書く",
+ "imageBase": "public/images/x-rocketnow-invite-2026",
+ "out": "public/images/x-rocketnow-invite-2026/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "3-logo-cover.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"top\"><img class=\"ic\" src=\"logos/rocketnow-appicon.png\" alt=\"\"><div class=\"nm\"><div class=\"cat\">フードデリバリーアプリ</div><div class=\"en\">Rocket Now</div><div class=\"ja\">ロケットナウ</div></div></div><div class=\"card\"><div class=\"k\">紹介リンクから初めて登録した人</div><div class=\"t\">最大<em>5,000円分</em>の<br>クーポンが届く</div><div class=\"row\"><span class=\"chip\">クーポン6枚</span><span class=\"chip\">送料0円</span><span class=\"chip\">サービス料0円</span></div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#fff;color:#2A1923;display:flex;flex-direction:column}\n.top{display:flex;align-items:center;gap:44px;padding:70px 64px 50px}\n.ic{width:380px;height:380px;border-radius:84px;box-shadow:0 12px 36px rgba(0,0,0,.18);flex:none}\n.cat{font-size:34px;font-weight:800;color:#6b5560}\n.en{font-size:96px;font-weight:900;line-height:1.05;color:#FF5533;margin-top:8px;letter-spacing:-1px}\n.ja{font-size:46px;font-weight:900;margin-top:10px;color:#0A4AA0}\n.card{flex:1;background:#0A4AA0;color:#fff;padding:50px 64px;display:flex;flex-direction:column;justify-content:center}\n.k{align-self:flex-start;font-size:32px;font-weight:900;color:#0A4AA0;background:#fff;border-radius:999px;padding:6px 24px}\n.t{font-size:76px;font-weight:900;line-height:1.18;margin-top:20px}\n.t em{font-style:normal;color:#FFD84D}\n.row{display:flex;gap:16px;margin-top:30px}\n.chip{font-size:32px;font-weight:800;border:3px solid #fff;border-radius:16px;padding:6px 18px}",
+   "alt": "フードデリバリーアプリ「Rocket Now（ロケットナウ）」のアイコン。文字：紹介リンクから初めて登録した人に、最大5,000円分のクーポンが届く。クーポン6枚・送料0円・サービス料0円。アイコン：App Store の Rocket Now（CP One Japan）"
+  },
+  {
+   "file": "4-coupons-logo.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"h\"><img src=\"logos/rocketnow-appicon.png\" alt=\"\"><div><div class=\"en\">Rocket Now の紹介クーポン</div><div class=\"sub\">6枚を上限まで使うと合計5,000円引き</div></div></div><div class=\"g\"><div class=\"c big\"><div class=\"p\">70%OFF</div><div class=\"m\">最大2,000円引き</div></div><div class=\"c big\"><div class=\"p\">70%OFF</div><div class=\"m\">最大1,000円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大600円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大500円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大500円引き</div></div><div class=\"c\"><div class=\"p\">20%OFF</div><div class=\"m\">最大400円引き</div></div></div><div class=\"n\">どれも1回1,200円以上の注文で使える<br>初回注文がまだの人だけが対象</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#F4F7FC;color:#2A1923;padding:48px 48px;display:flex;flex-direction:column}\n.h{display:flex;align-items:center;gap:26px}\n.h img{width:150px;height:150px;border-radius:34px;box-shadow:0 6px 18px rgba(0,0,0,.15)}\n.en{font-size:54px;font-weight:900;color:#0A4AA0;line-height:1.15}\n.sub{font-size:32px;font-weight:800;margin-top:8px;color:#4a3a42}\n.g{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}\n.c{background:#fff;border:3px dashed #9fb3d6;border-radius:22px;padding:20px 26px;height:178px;display:flex;flex-direction:column;justify-content:center}\n.c.big{background:#FF5533;border:3px solid #FF5533;color:#fff}\n.p{font-size:62px;font-weight:900;line-height:1}\n.m{font-size:32px;font-weight:700;margin-top:10px}\n.n{margin-top:auto;font-size:32px;font-weight:800;line-height:1.5;color:#0A4AA0}",
+   "alt": "Rocket Now（ロケットナウ）の紹介クーポン6枚の一覧。70%OFF（最大2,000円引き）、70%OFF（最大1,000円引き）、20%OFF（最大600円引き）、20%OFF（最大500円引き）2枚、20%OFF（最大400円引き）。どれも1回1,200円以上の注文で使える。初回注文がまだの人だけが対象。アイコン：App Store の Rocket Now"
+  }
+ ]
+}
