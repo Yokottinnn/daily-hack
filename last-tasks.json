@@ -1,3 +1,3 @@
 [
-      {"task": "x561-schedule-rocketnow-invite.sh", "rc": 0, "out": "Rocket Now の紹介を 11/30 12:08 に予約した / x561-schedule-rocketnow-invite.md"}
+      {"task": "x562-post-rocketnow-now.sh", "rc": 0, "out": "後: status=posted x_tweet_id=2127014118775554119 last={ok:true,step:null,error:}"}
   ]
