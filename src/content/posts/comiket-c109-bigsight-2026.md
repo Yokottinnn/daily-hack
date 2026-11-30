@@ -1,5 +1,5 @@
 ---
-title: "コミックマーケット109（2026年冬コミ）｜2026年12月29日（火）〜31日（木）の3日間、東京ビッグサイト。リストバンドは12月5日（土）発売・午前1,210円、午後は店で440円"
+title: "コミックマーケット109（2026年冬コミ）｜2026年12月29日（火）〜31日（木）の3日間、東京ビッグサイト。リストバンドは2026年12月5日（土）発売・午前1,210円、午後は店で440円"
 description: "コミックマーケット109は2026年12月29日（火）〜31日（木）の3日間、東京ビッグサイト（東4〜6ホールは使えない）。チケットの抽選結果は12月4日（金）、午前・午後のリストバンドは12月5日（土）からアニメイト・とらのあな・メロンブックスで発売。午前1,210円、午後は店で440円・当日会場で1,000円。"
 publishDate: 2026-12-01
 category: ["wangan-life"]
@@ -35,7 +35,7 @@ event:
   <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>午後入場は前もって店で買えば440円、当日会場で買うと1,000円</strong>。準備会も事前に買うよう強くすすめてる。<strong>徹夜や前日からの待機は禁止</strong>よ。</div>
 </div>
 
-## 30秒で分かる、コミックマーケット109
+## 30秒で分かる、東京ビッグサイトのコミックマーケット109（2026年冬）
 
 <div class="event-picks">
   <a class="event-pick" href="#日にちと会場" style="--pick-img:url('/images/comiket-c109-bigsight-2026/photos/bigsight.jpg')">
@@ -147,7 +147,7 @@ event:
 ## 入場証券の日程
 
 <figure class="rn-figure">
-  <img src="/images/comiket-c109-bigsight-2026/photos/c109-schedule.png" alt="2026年11月と12月の入場証券販売スケジュール。チケットの抽選受付は11月16日から、抽選結果発表は12月4日、リストバンド型参加証の販売は12月5日から、冊子版カタログ販売は12月12日" loading="lazy" />
+  <img src="/images/comiket-c109-bigsight-2026/photos/c109-schedule.png" alt="2026年11月と12月の入場証券販売スケジュール。チケットの抽選受付は2026年11月16日から、抽選結果発表は2026年12月4日、リストバンド型参加証の販売は2026年12月5日から、冊子版カタログ販売は2026年12月12日" loading="lazy" />
   <figcaption>入場証券の販売スケジュール。<cite>画像：<a href="https://www.comiket.co.jp/info-a/C109/C109EntryTicket3.html" target="_blank" rel="noopener">コミックマーケット準備会「C109チケット販売について」</a></cite></figcaption>
 </figure>
 
@@ -201,6 +201,24 @@ event:
   </ul>
 </aside>
 
+## SNS ではこう言われている
+
+- <strong>リストバンドは通販の予約が早い</strong>：2026年11月の時点で、アニメイト・メロンブックスの通販でリストバンドを予約した人が出ていて、「発売日当日に買いに行っても物凄い行列」「送料払ってでも通販で予約」という声もある
+- <strong>支払いの注意</strong>：メロンブックスの通販でVisaが使えずPayPayにした、後払いなので支払い忘れが怖い、という書き込みがある
+- <strong>はじめて行く人</strong>：YouTubeには、初心者向けに午後入場の1日を追った現地の動画や、コミケの回り方の解説が上がっている
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">オタクのお前らｗｗｗ コミケのリストバンド型参加者証、発売日当日に買いに行っても物凄い行列に並ぶ羽目になって、 「速攻で売り切れになる」から、 「送料払ってでも通販で予約」しろｗｗｗ 間に合わなけなくなっても知らんぞｗｗｗ さぁ、すぐにこのリンクから予約するんだあくしろよｗｗｗ #C109</p>&mdash; 小林正幸 (@kobamasa1984) <a href="https://twitter.com/kobamasa1984/status/2119723384498184262">2026年11月9日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">C109午前リストバンド3日分予約完了👍 メロブ通販visa使えないからpaypayにしたけど後日決済なので支払い忘れだけ怖い</p>&mdash; あかりんご🍎 (@Apple_024) <a href="https://twitter.com/Apple_024/status/2120019406827008172">2026年11月10日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/N8j63y4KwV4" title="【コミケC107】初心者向け午後入場レポ！4回目参加者のリアルな1日を紹介　午後入場でも楽しめる？初心者向け現地Vlog｜待機列〜会場の様子" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/bxo8QuowIek" title="【C103/冬コミ】これ一つで大体全て解決！！初心者必見！！コミックマーケット解説！！" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
@@ -219,5 +237,5 @@ event:
 豊洲・有明・晴海のほかのニュースは[湾岸ニュースの一覧](/tags/湾岸ニュース/)と[湾岸ライフ](/category/wangan-life/)にまとめているわ。内容は2026年12月1日時点の公式サイトの案内のもの。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">年末の有明が一番混む3日間よ。<strong>リストバンドは12月5日から、午後なら店で440円</strong>。徹夜は禁止、ちゃんと寝てから来なさい。</div>
+  <div class="hakkako-quote">年末の有明が一番混む3日間よ。<strong>リストバンドは2026年12月5日から、午後なら店で440円</strong>。徹夜は禁止、ちゃんと寝てから来なさい。</div>
 </div>

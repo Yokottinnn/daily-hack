@@ -1,5 +1,5 @@
 ---
-title: "晴海トリトンのクリスマス2026｜2026年12月20日（日）あそびの学校「秘密のクリスマスBOX」は無料・各回30名（申込は12月13日まで）、ツリーのフォトスポットは12月25日まで"
+title: "晴海トリトンのクリスマス2026｜2026年12月20日（日）あそびの学校「秘密のクリスマスBOX」は無料・各回30名、申込は2026年12月13日（日）まで"
 description: "晴海トリトン（中央区晴海1丁目）で2026年12月20日（日）、あそびの学校「魔法の鍵で開く／秘密のクリスマスBOX」。4歳〜小学6年生、参加無料、13:00と14:30の各30名、事前申込は12月13日（日）まで。クリスマスフォトスポットと大型ツリーは12月25日（金）まで。"
 publishDate: 2026-12-01
 category: ["wangan-life"]
@@ -29,26 +29,26 @@ event:
 「無料なら並べば入れるの？」「申込の人数が多いとどうなるの？」——くわしい条件は晴海トリトンのお知らせではなく、あそびの学校の申込サイトに書いてある。だからアタシがまとめた。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>定員を超えたら自動の抽選</strong>。2026年12月1日の時点で、1部は<strong>30名の枠に23名</strong>、2部は<strong>30名の枠に25名</strong>の申込。まだ枠はあるけど、<strong>12月13日までに申し込んでおきなさい</strong>。</div>
+  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>定員を超えたら自動の抽選</strong>。2026年12月1日の時点で、1部は<strong>30名の枠に23名</strong>、2部は<strong>30名の枠に25名</strong>の申込。まだ枠はあるけど、<strong>2026年12月13日までに申し込んでおきなさい</strong>。</div>
 </div>
 
-## 30秒で分かる、晴海トリトンのクリスマス
+## 30秒で分かる、晴海トリトンのクリスマス2026（秘密のクリスマスBOX）
 
 <div class="event-picks">
-  <a class="event-pick" href="#秘密のクリスマスBOXを作る" style="--pick-img:url('/images/harumi-triton-asobi-christmas-box-2026/photos/christmas-box.jpg')">
+  <a class="event-pick" href="#秘密のクリスマスboxを作る" style="--pick-img:url('/images/harumi-triton-asobi-christmas-box-2026/photos/christmas-box.jpg')">
     <span class="pick-date">2026年12月20日（日）</span>
     <h4>秘密のクリスマスBOX</h4>
     <p>4歳〜小6・<strong>無料・各回30名</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#申込と当日のこと" style="--pick-img:url('/images/harumi-triton-asobi-christmas-box-2026/eyecatch.jpg')">
-    <span class="pick-date">12月13日（日）まで</span>
+    <span class="pick-date">2026年12月13日（日）まで</span>
     <h4>事前申込</h4>
-    <p>多ければ<strong>抽選</strong>。発表は12月14日から。</p>
+    <p>多ければ<strong>抽選</strong>。発表は2026年12月14日から。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#ツリーとフォトスポット" style="--pick-img:url('/images/harumi-triton-asobi-christmas-box-2026/photos/triton-photospot.jpg')">
-    <span class="pick-date">12月25日（金）まで</span>
+    <span class="pick-date">2026年12月25日（金）まで</span>
     <h4>ツリーとフォトスポット</h4>
     <p>2F トモズ横と<strong>神話の広場</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
@@ -155,9 +155,9 @@ event:
 <table class="cmp-table">
 <thead><tr><th>お店（階）</th><th>商品と値段（税込）</th><th>予約の締め切り</th><th>受け取り</th></tr></thead>
 <tbody>
-<tr><td>FRESHNESS BURGER（1F）</td><td>スペシャルチキンボックス 小1,780円・中2,480円・大3,080円</td><td><strong>2026年12月15日（火）</strong>（事前予約で各200円引き）</td><td>12月16日（水）〜25日（金）</td></tr>
-<tr><td>ローソン（2F）</td><td>苺のショートケーキ 5号（4〜6人用）5,500円</td><td><strong>2026年12月18日（金）</strong></td><td>12月23日（水）〜25日（金）</td></tr>
-<tr><td>セブン-イレブン（2F）</td><td>ガトーフレーズ 4号3,780円・5号5,832円</td><td><strong>2026年12月19日（土）</strong></td><td>12月19日（土）〜25日（金）</td></tr>
+<tr><td>FRESHNESS BURGER（1F）</td><td>スペシャルチキンボックス 小1,780円・中2,480円・大3,080円</td><td><strong>2026年12月15日（火）</strong>（事前予約で各200円引き）</td><td>2026年12月16日（水）〜25日（金）</td></tr>
+<tr><td>ローソン（2F）</td><td>苺のショートケーキ 5号（4〜6人用）5,500円</td><td><strong>2026年12月18日（金）</strong></td><td>2026年12月23日（水）〜25日（金）</td></tr>
+<tr><td>セブン-イレブン（2F）</td><td>ガトーフレーズ 4号3,780円・5号5,832円</td><td><strong>2026年12月19日（土）</strong></td><td>2026年12月19日（土）〜25日（金）</td></tr>
 <tr><td>サブウェイ（2F）</td><td>パーティートレイA（3〜4人前）3,500円</td><td>—</td><td>—</td></tr>
 </tbody>
 </table>
@@ -179,6 +179,20 @@ event:
   </ul>
 </aside>
 
+## SNS ではこう言われている
+
+- <strong>晴海トリトンのクリスマス</strong>：2025年のクリスマスには、晴海トリトンの中の「京はやしや 晴海直売所」の抹茶のクリスマスケーキを買った人が「晴海トリトンもクリスマス一色」と書いている
+- <strong>行き方</strong>：近くに住む人からは「晴海トリトンまではチャリ余裕」という声。晴海大橋の上りがつらいとも
+- <strong>どんな場所か</strong>：YouTubeには、晴海トリトンスクエアの中を歩いて回る動画が上がっている
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">2025年のクリスマスは 晴海トリトン内にある 『京はやしや　晴海直売所』 さんの 「抹茶のクリスマスケーキ」 後味の抹茶の渋みが心地よく コーヒーとの相性もバッチリ でした👌 晴海トリトンもクリスマス一色 です☺️ #抹茶のクリスマスケーキ #京はやしや晴海直売所 #晴海トリトン #MerryXmas</p>&mdash; @Saya38&amp;KO%1091 (@3838KO1091) <a href="https://twitter.com/3838KO1091/status/2003817520239903022">2025年12月24日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">晴海トリトンまではチャリ余裕なんだけど、晴海大橋を地味に登るのがツラいんだよww 中央区と江東区は至る場所で橋で繋がってます🤝🌉🤝</p>&mdash; †由詩†@V系メタラー🦇 (@luminan) <a href="https://twitter.com/luminan/status/2126904460907868451">2026年11月29日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/tiwIR-qQN4o" title="4K  晴海トリトンスクエア #晴海トリトンスクエア" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
@@ -186,7 +200,7 @@ event:
     <tbody>
       <tr><th>晴海トリトンのあそびの学校はいつ？</th><td>2026年12月20日（日）。1部は13:00〜14:15、2部は14:30〜15:45。場所は2階のセブン-イレブン前。</td></tr>
       <tr><th>いくら？誰が参加できる？</th><td>参加無料（晴海トリトンスクエアの協賛）。4歳〜小学6年生で、各回30名。保護者が一緒に来る。</td></tr>
-      <tr><th>申込はいつまで？</th><td>あそびの学校事前申込みサイトで2026年12月13日（日）23:59まで。定員を超えると抽選で、当選の発表は12月14日（月）9:00〜15日（火）17:00。</td></tr>
+      <tr><th>申込はいつまで？</th><td>あそびの学校事前申込みサイトで2026年12月13日（日）23:59まで。定員を超えると抽選で、当選の発表は2026年12月14日（月）9:00〜15日（火）17:00。</td></tr>
       <tr><th>晴海トリトンのツリーはいつまで？</th><td>クリスマスフォトスポット（2F トモズ横）は2026年12月25日（金）まで。大型ツリーは神話の広場。</td></tr>
     </tbody>
   </table>
@@ -197,5 +211,5 @@ event:
 豊洲・有明・晴海のほかのニュースは[湾岸ニュースの一覧](/tags/湾岸ニュース/)と[湾岸ライフ](/category/wangan-life/)にまとめているわ。内容は2026年12月1日時点の公式の案内のもの。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">無料で、鍵つきの箱を持って帰れるのよ。<strong>申込は12月13日まで</strong>、空いてる回を選ぶのがコツ。</div>
+  <div class="hakkako-quote">無料で、鍵つきの箱を持って帰れるのよ。<strong>申込は2026年12月13日まで</strong>、空いてる回を選ぶのがコツ。</div>
 </div>

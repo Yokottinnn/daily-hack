@@ -1,5 +1,5 @@
 ---
-title: "TUBC「真冬の夏祭り」2027｜1月19日（火）・23日（土）・24日（日）有明アリーナ、3試合パックは2Fスタンド自由席3試合で3,000円（2026年12月1日19時から）"
+title: "TUBC「真冬の夏祭り」｜2027年1月19日（火）・23日（土）・24日（日）有明アリーナ、3試合パックは2Fスタンド自由席3試合で3,000円（2026年12月1日19時から）"
 description: "東京ユナイテッドバスケットボールクラブ（TUBC）が2027年1月19日（火）・23日（土）・24日（日）に有明アリーナで「真冬の夏祭り」。クラウドファンディングは2026年12月1日（火）19:00〜12月31日（木）。2Fスタンド自由席3試合パックは通常7,500円が3,000円、提灯・法被・ユニフォームも。"
 publishDate: 2026-12-01
 category: ["wangan-life"]
@@ -14,6 +14,8 @@ references:
   - "https://tubc.tokyo/game_lp_20270119_1/"
   - "https://tubc.tokyo/game_lp_20270123_20270124_1/"
   - "https://tubc.tokyo/"
+  - "https://tubc.tokyo/news/detail/id=61523"
+  - "https://tubc.tokyo/news/detail/id=61533"
 event:
   name: "TUBC 真冬の夏祭り（B.LEAGUE ONE 2026-27 第18節・第19節 有明アリーナ）"
   startDate: "2027-01-19T17:30:00+09:00"
@@ -30,10 +32,10 @@ event:
 「真冬に夏祭りってなに？」「チケットはふつうに買うのとどっちが得？」——中身はクラウドファンディングのページと、TUBC公式サイトの試合ページに分かれて書いてある。だからアタシがまとめた。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>3試合とも行くつもりなら、3試合パック（2Fスタンド自由席・限定1,000）がいちばん安い</strong>。受付は<strong>2026年12月31日（木）23:59まで</strong>。提灯の協賛は<strong>12月15日まで</strong>よ。</div>
+  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>3試合とも行くつもりなら、3試合パック（2Fスタンド自由席・限定1,000）がいちばん安い</strong>。受付は<strong>2026年12月31日（木）23:59まで</strong>。提灯の協賛は<strong>2026年12月15日まで</strong>よ。</div>
 </div>
 
-## 30秒で分かる、TUBCの真冬の夏祭り
+## 30秒で分かる、有明アリーナのTUBC「真冬の夏祭り」2027
 
 <div class="event-picks">
   <a class="event-pick" href="#3試合の日にちと時間" style="--pick-img:url('/images/tubc-mafuyu-natsumatsuri-ariake-2027/photos/lp-kanazawa.png')">
@@ -49,7 +51,7 @@ event:
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#提灯法被ユニフォーム" style="--pick-img:url('/images/tubc-mafuyu-natsumatsuri-ariake-2027/photos/chochin.jpg')">
-    <span class="pick-date">提灯は12月15日まで</span>
+    <span class="pick-date">提灯は2026年12月15日まで</span>
     <h4>提灯・法被・ユニフォーム</h4>
     <p>提灯<strong>100個</strong>で会場を青く。</p>
     <span class="pick-go">詳しく見る →</span>
@@ -100,7 +102,7 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
 </tbody>
 </table>
 </div>
-<p class="source-note">出典：TUBC公式サイト「<a href="https://tubc.tokyo/game_lp_20270119_1/" target="_blank" rel="noopener">香川戦（2027年1月19日）</a>」「<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">金沢戦（2027年1月23日・24日）</a>」のタイムスケジュール。1月24日（日）の入場時間は書かれておらず、15:30頃に全選手入場。ファンクラブ会員は一般より先に入れる</p>
+<p class="source-note">出典：TUBC公式サイト「<a href="https://tubc.tokyo/game_lp_20270119_1/" target="_blank" rel="noopener">香川戦（2027年1月19日）</a>」「<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">金沢戦（2027年1月23日・24日）</a>」のタイムスケジュール。2027年1月24日（日）の入場時間は書かれておらず、15:30頃に全選手入場。ファンクラブ会員は一般より先に入れる</p>
 
 <div class="cmp-table-wrap">
 <table class="cmp-table spec-table">
@@ -112,7 +114,7 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
 </tbody>
 </table>
 </div>
-<p class="source-note">出典：<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">TUBC公式サイトの試合ページ</a>。チケットの値段は、試合ページに「以下は第4節・立川戦／第5節・山形戦の発表内容です。会場・試合により価格や席種が変わる」とあり、この3試合の値段はまだ出ていない</p>
+<p class="source-note">出典：<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">TUBC公式サイトの試合ページ</a>。チケットの値段は、試合ページに「以下は第4節・立川戦／第5節・山形戦の発表内容です。会場・試合により価格や席種が変わる」とある。この3試合のふつうのチケットは、<a href="https://tubc.tokyo/news/detail/id=61523" target="_blank" rel="noopener">TUBC公式サイトの2026年11月30日のお知らせ</a>で、ファンクラブ（TOP会員）の先行販売が2026年12月8日（火）12:00から。金沢戦は2026年11月25日に、もとの2027年1月24日（日）・25日（月）から23日（土）・24日（日）に変わっている</p>
 
 <aside class="related-block">
   <div class="related-block-head">
@@ -153,7 +155,7 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
 
 <div class="callout info">
 <p class="head">遠くから観に来るなら、有明に泊まると楽</p>
-<p style="margin:0">1月19日（火）は平日で、試合が終わるのは21:00頃。帰りの電車が気になるなら、有明・豊洲のホテルを<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+BNQN16+AD2+3B4MFL" target="_blank" rel="sponsored noopener nofollow">エアトリの国内ホテル予約</a>（PR）で先に押さえておくと安心よ。</p>
+<p style="margin:0">2027年1月19日（火）は平日で、試合が終わるのは21:00頃。帰りの電車が気になるなら、有明・豊洲のホテルを<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+BNQN16+AD2+3B4MFL" target="_blank" rel="sponsored noopener nofollow">エアトリの国内ホテル予約</a>（PR）で先に押さえておくと安心よ。</p>
 </div>
 
 <ul class="checklist">
@@ -176,8 +178,8 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
 <thead><tr><th>リターン</th><th>支援額</th><th>数</th><th>くわしく</th></tr></thead>
 <tbody>
 <tr><td><strong>ユナイト法被</strong></td><td>5,500円</td><td>40</td><td>マスコットのユナイトの柄の法被。サイズはフリー</td></tr>
-<tr><td><strong>選手・ユナイトダンサーズ提灯</strong></td><td>10,000円</td><td>100</td><td>選手・ダンサーズのサインを入れて郵送。<strong>応募は12月1日〜12月15日</strong></td></tr>
-<tr><td>TUBCオリジナル提灯協賛</td><td>20,000円</td><td>100</td><td>応募は12月1日〜12月15日</td></tr>
+<tr><td><strong>選手・ユナイトダンサーズ提灯</strong></td><td>10,000円</td><td>100</td><td>選手・ダンサーズのサインを入れて郵送。<strong>応募は2026年12月1日〜12月15日</strong></td></tr>
+<tr><td>TUBCオリジナル提灯協賛</td><td>20,000円</td><td>100</td><td>応募は2026年12月1日〜12月15日</td></tr>
 <tr><td>推し選手のぼり</td><td>10,000円</td><td>50</td><td>シーズン中は会場に出し、終わったら選手のサイン入りで届く</td></tr>
 <tr><td><strong>ARIAKE EDITION ユニフォーム</strong>（先行受注）</td><td>25,000円</td><td>50</td><td>選手が着るものと同じ仕様。背番号・背ネームは選手から選ぶ</td></tr>
 <tr><td>全選手サイン入りARIAKE EDITION ユニフォーム</td><td>50,000円</td><td>10</td><td>背番号・背ネームを自分で入れられる。試合後にコートで写真撮影</td></tr>
@@ -222,6 +224,27 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
 </ul>
 <p class="source-note">出典：<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">TUBC公式サイトの試合ページ</a></p>
 
+## SNS ではこう言われている
+
+- <strong>TUBC公式</strong>：2026年11月30日に「#真冬の夏祭り 開催決定」と告知。「提灯が灯り、法被が舞い、祭り囃子が響き」と、バスケと夏祭りを合わせた3日間だと打ち出している
+- <strong>前回も行った人</strong>：「真冬の夏祭り」は2026年1〜2月のホームゲームでも開かれていて、行った人は「子どもたちがみんな楽しそうだった」「また来冬も！」と書いている
+- <strong>はじめての人向け</strong>：有明アリーナの観戦に慣れた人は、初心者には「2階スタンド自由席。チケットも安くて全体が見やすい」とすすめている。3試合パックの席と同じ
+- <strong>公式YouTube</strong>：有明アリーナが「お祭り会場」になった試合のハイライトを出している
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">𝐓𝐔𝐁𝐂 𝐇𝐎𝐌𝐄 𝐆𝐀𝐌𝐄𝐒. 🔷#真冬の夏祭り 開催決定🔷 提灯が灯り、法被が舞い、祭り囃子が響き、コートの上では選手たちが熱い戦いを繰り広げる🌃 バスケットボールと日本の夏祭りが融合した、これまでにない3日間をぜひ”体感”してください✊🏼🔥 #TUBC</p>&mdash; 東京ユナイテッドBC🏀 (@TUBCofficial) <a href="https://twitter.com/TUBCofficial/status/2127283082135044286">2026年11月30日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">連勝したかったけど22点差?から立て直せたのはひとつの収穫。いやー、TO減らしたかった。 あと今節の真冬の夏祭りは最高でした。子どもたちがみんな楽しそうだった。スタッフ、ボランティアのみなさん本当にありがとうございました！また来冬も！ #TUBC #真冬の夏祭り</p>&mdash; ぼーちゃん@月島4号地 (@bobobooochan) <a href="https://twitter.com/bobobooochan/status/2017945624474447974">2026年2月1日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">TUBC有明アリーナの試合に行く方におすすめの座席(初心者向け) ①2階スタンド自由席 チケットも安くて全体が見やすい。中でもおすすめはコートサイド指定席側。早く行けるならそこの前列が良いです。 ②1階コートサイド指定席 いわゆる表側。指定席だと遅れて行っても大丈夫。僕の初観戦はここから。</p>&mdash; Dr.トリトン🐧📷@じびかのせんせい (@electrictower) <a href="https://twitter.com/electrictower/status/2100472959739769050">2026年9月17日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/cCqGy37gQ10" title="【ハイライト】有明アリーナが&quot;お祭り会場&quot;に！" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/YvBybCipjCs" title="【デカすぎる！】有明アリーナでの楽しみ方を紹介！" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
@@ -230,7 +253,7 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
       <tr><th>TUBCの真冬の夏祭りはいつ？</th><td>2027年1月19日（火）・23日（土）・24日（日）の3試合。試合開始は19日が19:05、23日が17:05、24日が16:05。</td></tr>
       <tr><th>会場はどこ？</th><td>有明アリーナ（メイン）（東京都江東区有明1丁目11-1）。ゆりかもめの新豊洲駅・有明テニスの森駅から徒歩約8分。</td></tr>
       <tr><th>3試合パックはいくら？</th><td>2Fスタンド自由席の3試合パックは、説明文で3試合セット3,000円（税込）、リターンの支援額の欄は3,300円。通常は1試合2,500円×3試合＝7,500円。限定1,000。</td></tr>
-      <tr><th>クラウドファンディングはいつまで？</th><td>2026年12月1日（火）19:00から12月31日（木）23:59まで。提灯の協賛は12月1日〜12月15日。</td></tr>
+      <tr><th>クラウドファンディングはいつまで？</th><td>2026年12月1日（火）19:00から2026年12月31日（木）23:59まで。提灯の協賛は2026年12月1日〜12月15日。</td></tr>
     </tbody>
   </table>
 </div>
@@ -240,5 +263,5 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
 豊洲・有明・晴海のほかのニュースは[湾岸ニュースの一覧](/tags/湾岸ニュース/)と[湾岸ライフ](/category/wangan-life/)にまとめているわ。内容は2026年12月1日時点の公式の案内のもの。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">真冬に法被で提灯、バカみたいで最高じゃない。<strong>3試合行くなら3試合パック</strong>、提灯は<strong>12月15日まで</strong>。忘れるんじゃないわよ。</div>
+  <div class="hakkako-quote">真冬に法被で提灯、バカみたいで最高じゃない。<strong>3試合行くなら3試合パック</strong>、提灯は<strong>2026年12月15日まで</strong>。忘れるんじゃないわよ。</div>
 </div>
