@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x565-buzz-posts-1130.sh", "rc": 0, "out": "---  **対象 9 / X が読めた 9**  LLM 不使用。**$0/回**（1 回きり）。"},
+      {"task": "x566-read-rocketnow-2-posted.sh", "rc": 0, "out": " ## ジョブのログ（末尾） ``` [2026-11-30 09:07:05] start [post-via-playwright] attached 2/2 image(s"}
+  ]
