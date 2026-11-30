@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-11-29T21:12:05.928Z**
+生成: **2026-11-30T21:12:06.164Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -17,16 +17,17 @@
 | MyLink一括変換 | https://aff.valuecommerce.ne.jp/tools/mylinkEcList |
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
+| VAIOストア 販売促進プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2169074?tag=cm&spot=d |
 | 遊び予約／レジャーチケット購入サイト「アソビュー！」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2130178?tag=cm&spot=d |
-| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=4933233 |
-| 電子コミックサイト ブッコミ 月額コース契約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2171815?tag=cm&spot=d |
 | 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
+| 電子コミックサイト ブッコミ 月額コース契約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2171815?tag=cm&spot=d |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
-| 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
 | アニメ・ゲーム・キャラクターグッズの通販サイト【eeo Store】 | https://aff.valuecommerce.ne.jp/ad/adDetail/2165665 |
-| きもの365 販売促進プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2130196 |
+| 株式会社オズテック「OZgaming」販売促進プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2171974 |
+| 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
 | 広告主のセール・キャンペーン情報が一覧に。成果につながる投稿ネタがすぐ見つかる！ | https://www.valuecommerce.ne.jp/event/ad_calendar/ |
+| Hyper3D AI 3D生成ツール 有料購入プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176079 |
 | 旅行サイト「Yahoo!トラベル」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2026983 |
 | アフィリエイトサイト運営者利用規約 | http://www.valuecommerce.ne.jp/st_affiliate/terms.html |
 
@@ -35,8 +36,8 @@
 ```text
 ログアウト
 人気ワード：
-Green|
-LOOKIT|
+ミニストップ|
+バイク|
 ダッシュボード
 レポート
 詳細検索
@@ -63,11 +64,11 @@ MyLink一括変換
 ITPタグ
 レポートAPI
 Chrome拡張機能
-メッセージ 6
+メッセージ 8
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/10/29 ～ 2026/11/29
+レポート期間： 2026/10/30 ～ 2026/11/30
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
@@ -75,13 +76,12 @@ LinkSwitch提携候補先
 Softbank 光 124 46 広告プログラムを見る
 ふるさとチョイス 37 37 広告プログラムを見る
 ジャルパック 海外ツアー [提携申請済] 115 30 広告プログラムを見る
-エアトリ 33 22 広告プログラムを見る
 サンワダイレクト 22 22 広告プログラムを見る
+エアトリ 27 18 広告プログラムを見る
 TOWER RECORDS ONLINE 32 16 広告プログラムを見る
 LOHACO by ASKUL 35 12 広告プログラムを見る
-サムスンオンラインショップ 60 10 広告プログラムを見る
+サムスンオンラインショップ 72 12 広告プログラムを見る
 JTB旅物語公式サイト 4 4 広告プログラムを見る
-【J-TRIP】国内旅行・国内ツアーのジェイトリップツアー [提携申請済] 6 4 広告プログラムを見る
 【JTB】国内旅行(宿泊+ツアー)予約サイト [提携申請済] 4 2 広告プログラムを見る
 【公式】ブルーノオンライン [提携申請済] 6 2 広告プログラムを見る
 ハンズ ネットストア [提携申請済] 4 2 広告プログラムを見る

@@ -1,6 +1,6 @@
 # 楽天アフィリエイト（asp-sync）
 
-生成: **2026-11-29T21:12:05.928Z**
+生成: **2026-11-30T21:12:06.164Z**
 
 - ログイン: **できている**
 - 最終 URL: https://affiliate.rakuten.co.jp/report/summary
@@ -14,7 +14,6 @@
 | レポート | https://affiliate.rakuten.co.jp/report/summary?l-id=af_header_mypage_02 |
 | サイト情報の登録 | https://affiliate.rakuten.co.jp/user/sites?l-id=af_header_mypage_03 |
 | 2026年11月2日(月) キャンペーン 楽天ブックスにポケモンがやってきた！エントリ―＆条件達成でオリジナルグッズが当 | https://affiliate.rakuten.co.jp/info/#20261102 |
-| 2026年11月1日(日) キャンペーン 【11月応募開始】SNSリンク別レポートキャンペーン | https://affiliate.rakuten.co.jp/info/#20261101 |
 | レポート | https://affiliate.rakuten.co.jp/report/summary?l-id=af_footer_mypage_02 |
 | サイト情報の登録 | https://affiliate.rakuten.co.jp/user/sites?l-id=af_footer_mypage_03 |
 
@@ -56,12 +55,11 @@ SNSでの紹介方法
 トップページ
 アフィリエイトレポート
 2026年11月2日(月) キャンペーン 楽天ブックスにポケモンがやってきた！エントリ―＆条件達成でオリジナルグッズが当たる！キャンペーン
-2026年11月1日(日) キャンペーン 【11月応募開始】SNSリンク別レポートキャンペーン
 ショップ別
 注文明細
-クリック数 402
+クリック数 417
 売上件数 未確定 1
-CVR 0.25%
+CVR 0.24%
 売上金額
 クリック
 売上件数
