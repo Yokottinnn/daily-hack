@@ -1,17 +1,18 @@
 ---
-title: "有明ガーデンに東京ユナイテッドの選手 2026年12月1日（火）｜德川慎之介選手・東宏輝選手のトークショーは17:30から、じゃんけん大会とサイン色紙の抽選"
-description: "有明ガーデンのモール2F中央吹抜広場で、2026年12月1日（火）にBリーグの東京ユナイテッドバスケットボールクラブのイベント。德川慎之介選手・東宏輝選手のトークショーは17:30から、じゃんけん大会、13:00からグッズ販売。2026年11月29日（日）はhakanaiほかのライブ。"
+title: "有明ガーデンに東京ユナイテッドの選手 2026年12月1日（火）｜川島蓮選手・東宏輝選手のトークショーは17:30から、じゃんけん大会とサイン色紙の抽選"
+description: "有明ガーデンのモール2F中央吹抜広場で、2026年12月1日（火）にBリーグの東京ユナイテッドバスケットボールクラブのイベント。川島蓮選手・東宏輝選手のトークショーは17:30から（入場16:30〜）、じゃんけん大会、13:00からグッズ販売。德川慎之介選手は出演見送り。2026年11月29日（日）はhakanaiほかのライブ。"
 publishDate: 2026-11-26
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "有明", "有明ガーデン", "東京ユナイテッド", "Bリーグ", "バスケットボール", "無料", "2026年"]
 isPR: true
 draft: false
 eyecatchUrl: "/images/ariake-garden-tubc-talk-2026-12/eyecatch.jpg"
-eyecatchAlt: "東京ユナイテッドバスケットボールクラブの德川慎之介選手・東宏輝選手が2026年12月1日に有明ガーデンに来館する告知画像（有明ガーデン公式サイトより）"
+eyecatchAlt: "東京ユナイテッドバスケットボールクラブの川島蓮選手・東宏輝選手が2026年12月1日に有明ガーデンに来館する告知画像（有明ガーデン公式サイトより）"
 author: "hacker-ko"
 references:
   - "https://ariake.shopping-sumitomo-rd.com/event/5781/"
   - "https://ariake.shopping-sumitomo-rd.com/event/5874/"
+  - "https://tubc.tokyo/news/detail/id=61500"
 event:
   name: "Bリーグコラボイベント 東京ユナイテッドバスケットボールクラブ 選手トークショー（有明ガーデン）"
   startDate: "2026-12-01T10:00:00+09:00"
@@ -22,9 +23,14 @@ event:
   organizer: "ソフトバンク有明ガーデン"
 ---
 
-<strong>2026年12月1日（火）</strong>、有明ガーデンのモール2F 中央吹抜広場に、Bリーグの<strong>東京ユナイテッドバスケットボールクラブ（TUBC）</strong>の<strong>德川慎之介選手</strong>と<strong>東宏輝選手</strong>が来る。<strong>17:30からトークショー</strong>、マスコットのユナイトとのじゃんけん大会もあって、13:00からはグッズ販売とファンクラブの入会受付のブースが出るわ。
+<strong>2026年12月1日（火）</strong>、有明ガーデンのモール2F 中央吹抜広場に、Bリーグの<strong>東京ユナイテッドバスケットボールクラブ（TUBC）</strong>の<strong>川島蓮選手</strong>と<strong>東宏輝選手</strong>が来る。<strong>16:30から入場、17:30からトークショー</strong>、マスコットのユナイトとのじゃんけん大会もあって、13:00からはグッズ販売とファンクラブの入会受付のブースが出るわ。
 
 「平日の夕方に何があるの？」「サイン色紙はどうやったらもらえるの？」——告知は画像の中に大事なことが書いてあって、読み飛ばしやすいのよ。だからアタシがまとめた。土台は<strong>有明ガーデン公式サイトのイベント案内</strong>と、そこに載っている<strong>告知画像</strong>よ。
+
+<div class="callout warn">
+<p class="head">2026年11月24日に出る選手が変わった</p>
+<p style="margin:0">TUBC公式サイトによると、出演の予定だった<strong>#11 德川慎之介選手はコンディション調整のため出演見送り</strong>。代わりに<strong>#2 川島蓮選手</strong>が出る。有明ガーデンの告知画像も差し替わっている。</p>
+</div>
 
 <div class="hakkako-says">
   <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>サイン色紙の抽選会は「事前参加フォーム」に答えた人が対象</strong>。当日行くだけじゃ入れないから、先にフォームを済ませておきなさい。</div>
@@ -36,7 +42,7 @@ event:
   <a class="event-pick" href="#トークショーとじゃんけん大会" style="--pick-img:url('/images/ariake-garden-tubc-talk-2026-12/photos/tubc-slide.jpg')">
     <span class="pick-date">2026年12月1日 17:30〜</span>
     <h4>選手トークショー</h4>
-    <p>德川選手・東選手。MCは<strong>竹本タクシーさん</strong>。</p>
+    <p>川島選手・東選手。MCは<strong>竹本タクシーさん</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#サイン色紙の抽選会" style="--pick-img:url('/images/ariake-garden-tubc-talk-2026-12/eyecatch.jpg')">
@@ -54,12 +60,12 @@ event:
 </div>
 <span class="event-picks-credit">カード画像：有明ガーデン公式サイトのイベント案内。</span>
 
-<p class="source-note">この記事の日程・場所は2026年11月25日に有明ガーデン公式サイトで確かめたもの。</p>
+<p class="source-note">この記事の日程・場所は2026年11月25日に有明ガーデン公式サイトで確かめ、出る選手は2026年12月1日にTUBC公式サイトと有明ガーデン公式サイトで確かめ直したもの。</p>
 
 ## 日にちと場所
 
 <figure class="rn-figure">
-  <img src="/images/ariake-garden-tubc-talk-2026-12/photos/tubc-slide.jpg" alt="東京ユナイテッドバスケットボールクラブの德川慎之介選手・東宏輝選手が有明ガーデンに来館する告知。2026年12月1日（火）17:30 Start、有明ガーデン2F中央吹抜広場、トークショー・じゃんけん大会・サイン色紙抽選会" loading="lazy" />
+  <img src="/images/ariake-garden-tubc-talk-2026-12/photos/tubc-slide.jpg" alt="東京ユナイテッドバスケットボールクラブの川島蓮選手・東宏輝選手が有明ガーデンに来館する告知。2026年12月1日（火）17:30 Start、有明ガーデン2F中央吹抜広場、トークショー・じゃんけん大会・サイン色紙抽選会" loading="lazy" />
   <figcaption>告知画像。<cite>画像：<a href="https://ariake.shopping-sumitomo-rd.com/event/5781/" target="_blank" rel="noopener">有明ガーデン公式サイト「Bリーグコラボイベント」</a></cite></figcaption>
 </figure>
 
@@ -84,13 +90,14 @@ event:
 <table class="cmp-table">
 <thead><tr><th>中身</th><th>くわしく</th></tr></thead>
 <tbody>
-<tr><td><strong>トークショー（17:30〜）</strong></td><td>德川慎之介選手と東宏輝選手。MCは竹本タクシーさん</td></tr>
-<tr><td><strong>じゃんけん大会</strong></td><td>マスコットのユナイトと。告知画像には「ユナイトも登場！」</td></tr>
+<tr><td>入場（16:30〜）</td><td>TUBC公式サイトのタイムスケジュール</td></tr>
+<tr><td><strong>トークショー（17:30〜18:30）</strong></td><td>川島蓮選手と東宏輝選手。MCは竹本タクシーさん</td></tr>
+<tr><td><strong>じゃんけん大会（18:20〜18:30）</strong></td><td>マスコットのユナイトと。ユナイトは14:00・15:00・16:00・17:00から各20分も出る</td></tr>
 <tr><td>グッズ販売・ファンクラブ入会受付（13:00〜）</td><td>ブースが出る</td></tr>
 </tbody>
 </table>
 </div>
-<p class="source-note">出典：<a href="https://ariake.shopping-sumitomo-rd.com/event/5781/" target="_blank" rel="noopener">有明ガーデン公式サイト</a>。応募が多いときは先着順。選手の体調などで出る選手が変わる場合がある</p>
+<p class="source-note">出典：<a href="https://ariake.shopping-sumitomo-rd.com/event/5781/" target="_blank" rel="noopener">有明ガーデン公式サイト</a>、<a href="https://tubc.tokyo/news/detail/id=61500" target="_blank" rel="noopener">TUBC公式サイト「12/1(火)ソフトバンク主催イベント @有明ガーデン」</a>（時間）。応募が多いときは先着順。選手の体調などで出る選手が変わる場合がある</p>
 
 <aside class="related-block">
   <div class="related-block-head">
@@ -161,7 +168,7 @@ event:
 ## SNS ではこう言われている
 
 - <strong>有明ガーデンとTUBC</strong>：2026年9月から有明ガーデン2F（国際展示場駅側の入口すぐのエレベーターホール）がTUBCの色に染まっていて、行った人からは「TUBCマッピングかっこいいやん」という声。2026年10月31日のイルミネーションの点灯式にも、マスコットのユナイトが出ている
-- <strong>德川慎之介選手</strong>：2026年4月から、自分のスティールの数に応じて保護犬・保護猫の支援に寄付する取り組みをしている（TUBC公式）
+- <strong>德川慎之介選手</strong>（今回のトークショーは出演見送り）：2026年4月から、自分のスティールの数に応じて保護犬・保護猫の支援に寄付する取り組みをしている（TUBC公式）
 - <strong>ホームの試合</strong>：TUBCの公式YouTubeは、2026年11月13日の熊本戦を「満員の有明で強豪熊本に勝利」としてハイライトを出している
 - <strong>HOBIE BASE TOYOSU</strong>：TUBCと組んだ「BAKUAGEシュートチャレンジ」を、有明に続いて豊洲でも開くと告知している
 
@@ -197,7 +204,7 @@ event:
 <div class="cmp-table-wrap">
   <table class="cmp-table spec-table faq-table">
     <tbody>
-      <tr><th>有明ガーデンのTUBCのイベントはいつ？</th><td>2026年12月1日（火）10:00〜19:00。德川慎之介選手と東宏輝選手のトークショーは17:30から。</td></tr>
+      <tr><th>有明ガーデンのTUBCのイベントはいつ？</th><td>2026年12月1日（火）10:00〜19:00。川島蓮選手と東宏輝選手のトークショーは17:30から（入場16:30〜）。德川慎之介選手は出演見送り。</td></tr>
       <tr><th>どこでやる？</th><td>有明ガーデンのモール2F 中央吹抜広場（東京都江東区有明2-1-8）。</td></tr>
       <tr><th>サイン色紙はどうやったらもらえる？</th><td>告知画像によると、事前参加フォームに答えた人が抽選会の対象。くわしい条件はソフトバンク有明ガーデンのスタッフに問い合わせる。</td></tr>
       <tr><th>11月29日（日）は何がある？</th><td>2026年11月29日（日）にモール3Fのみんなのテラスで、BEE∞SONIC（12:00）・hakanai（14:30）・UK（17:30）のミニライブと特典会。</td></tr>

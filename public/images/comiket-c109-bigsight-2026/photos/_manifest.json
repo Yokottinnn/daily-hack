@@ -1,0 +1,24 @@
+{
+ "bigsight.jpg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_International_Exhibition_Center_20221216.jpg",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_International_Exhibition_Center_20221216.jpg?width=1920",
+  "lic": "CC0",
+  "credit": "ゆりかもめの車窓から見た東京ビッグサイト（2022年12月16日撮影）",
+  "fetched": "2026-12-01",
+  "_note": "コミックマーケット準備会の公式サイトに回のキービジュアルが無いため、表紙は会場の写真（CC0）にした"
+ },
+ "c109-schedule.png": {
+  "page": "https://www.comiket.co.jp/info-a/C109/C109EntryTicket3.html",
+  "src": "https://www.comiket.co.jp/info-a/C109/images/C109TicketSchedule.png",
+  "credit": "コミックマーケット準備会「C109チケット販売について」の入場証券販売スケジュール",
+  "rights": "コミックマーケット準備会",
+  "fetched": "2026-12-01"
+ },
+ "c109-wristband.png": {
+  "page": "https://www.comiket.co.jp/info-a/C109/C109EntryTicket4.html",
+  "src": "https://www.comiket.co.jp/info-a/C109/images/C109chart.png",
+  "credit": "コミックマーケット準備会「C109リストバンド型参加証販売について」の種類の表",
+  "rights": "コミックマーケット準備会",
+  "fetched": "2026-12-01"
+ }
+}
