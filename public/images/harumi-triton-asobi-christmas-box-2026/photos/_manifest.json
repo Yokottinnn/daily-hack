@@ -1,0 +1,24 @@
+{
+ "triton-xmas-poster-web.jpg": {
+  "page": "https://harumi-triton.jp/event_news/event_news-11333/",
+  "src": "https://harumi-triton.jp/wp-content/uploads/2026/10/5a705b1d86b73718bdd99a846a599921-scaled.jpg",
+  "credit": "晴海トリトン「クリスマスフェア 〜Ready for Christmas?〜」のポスター",
+  "rights": "晴海トリトンスクエア",
+  "fetched": "2026-12-01",
+  "note": "元の画像（1810×2560）を縮小"
+ },
+ "triton-photospot.jpg": {
+  "from": "元のポスター画像（https://harumi-triton.jp/wp-content/uploads/2026/10/5a705b1d86b73718bdd99a846a599921-scaled.jpg）",
+  "note": "ポスターのフォトスポット部分を切り出し"
+ },
+ "triton-cakes.jpg": {
+  "from": "元のポスター画像（https://harumi-triton.jp/wp-content/uploads/2026/10/5a705b1d86b73718bdd99a846a599921-scaled.jpg）",
+  "note": "ポスターのケーキ部分を切り出し"
+ },
+ "christmas-box.jpg": {
+  "page": "https://asobinogakko.jp/event/harumi20261220",
+  "credit": "あそびの学校事前申込みサイトの教材画像「魔法の鍵で開く／秘密のクリスマスBOX」",
+  "rights": "あそびの学校",
+  "fetched": "2026-12-01"
+ }
+}
