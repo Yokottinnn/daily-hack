@@ -1,0 +1,56 @@
+{
+ "kv.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "credit": "プレスリリースのキービジュアル（12.4 OPEN）（プレスリリースの画像）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "entrance.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "credit": "店の入り口のイメージ（プレスリリースの画像）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "interior.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "credit": "店内のイメージ（プレスリリースの画像）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "paella.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "credit": "バレンシア風パエリア（プレスリリースの画像）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "pork.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "credit": "低温加熱 ジューシーポークグリル（プレスリリースの画像）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "chicken.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "credit": "パラディソフライドチキン（プレスリリースの画像）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "frenchtoast.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "credit": "フレンチトースト（プレスリリースの画像）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "open.jpg": {
+  "page": "https://www.nilax.jp/store/4",
+  "credit": "ニラックス公式の店舗ページの告知画像（12/4 OPEN）",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ },
+ "eyecatch.jpg": {
+  "note": "表紙は kv.jpg の元画像を gen-news-cover.py で 16:9 にしたもの",
+  "page": "https://prtimes.jp/main/html/rd/p/000001320.000033462.html",
+  "rights": "ニラックス株式会社",
+  "fetched": "2026-12-01"
+ }
+}

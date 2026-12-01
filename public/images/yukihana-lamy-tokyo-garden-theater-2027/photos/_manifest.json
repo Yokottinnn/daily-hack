@@ -1,0 +1,32 @@
+{
+ "kv.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001292.000030268.html",
+  "credit": "1st LIVE のキービジュアル（プレスリリースの画像）",
+  "rights": "カバー株式会社",
+  "fetched": "2026-12-01"
+ },
+ "tickets.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001292.000030268.html",
+  "credit": "チケットの料金表（プレスリリースの画像）",
+  "rights": "カバー株式会社",
+  "fetched": "2026-12-01"
+ },
+ "seatmap.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001292.000030268.html",
+  "credit": "席次表（プレスリリースの画像）",
+  "rights": "カバー株式会社",
+  "fetched": "2026-12-01"
+ },
+ "goods.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001292.000030268.html",
+  "credit": "先行発送グッズ（プレスリリースの画像）",
+  "rights": "カバー株式会社",
+  "fetched": "2026-12-01"
+ },
+ "eyecatch.jpg": {
+  "note": "表紙は kv.jpg の元画像を gen-news-cover.py で 16:9 にしたもの",
+  "page": "https://prtimes.jp/main/html/rd/p/000001292.000030268.html",
+  "rights": "カバー株式会社",
+  "fetched": "2026-12-01"
+ }
+}
