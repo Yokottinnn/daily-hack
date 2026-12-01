@@ -1,6 +1,6 @@
 ---
 title: "S-POP LIVE 2027（加藤シゲアキ）はZepp DiverCity｜2027年2月6日（土）16時開演、8,800円、最速先行は2026年12月6日（日）まで"
-description: "NEWSの加藤シゲアキがファシリテーターを務める音楽ライブ「S-POP LIVE」の3回目が、2027年2月6日（土）にお台場（江東区青海）のZepp DiverCity (TOKYO)で。開場15:00・開演16:00。出演はぜったくん・Lucky Kilimanjaro・Re:name・レトロリロン。1F全自由・2F指定席とも8,800円（別に1ドリンク600円）。"
+description: "加藤シゲアキ（NEWS）がファシリテーターの音楽ライブ「S-POP LIVE」3回目が2027年2月6日（土）16時からお台場（江東区青海）のZepp DiverCity (TOKYO)で。出演はぜったくん・Lucky Kilimanjaro・Re:name・レトロリロン。8,800円（別に1ドリンク600円）。"
 publishDate: 2026-12-02
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "お台場", "青海", "Zepp DiverCity", "加藤シゲアキ", "ライブ", "2027年"]
