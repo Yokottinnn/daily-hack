@@ -1,0 +1,20 @@
+{
+ "kv.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000570.000030888.html",
+  "credit": "S-POP LIVE 2027 の告知画像（プレスリリースの画像）",
+  "rights": "株式会社テレビ朝日",
+  "fetched": "2026-12-01"
+ },
+ "kato.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000570.000030888.html",
+  "credit": "加藤シゲアキのアーティスト写真（プレスリリースの画像）",
+  "rights": "株式会社テレビ朝日",
+  "fetched": "2026-12-01"
+ },
+ "eyecatch.jpg": {
+  "note": "表紙は kv.jpg の元画像を gen-news-cover.py で 16:9 にしたもの",
+  "page": "https://prtimes.jp/main/html/rd/p/000000570.000030888.html",
+  "rights": "株式会社テレビ朝日",
+  "fetched": "2026-12-01"
+ }
+}

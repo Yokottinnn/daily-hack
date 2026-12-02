@@ -1,0 +1,26 @@
+{
+ "kv.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000081.000056735.html",
+  "credit": "11th Birthday Live のキービジュアル（プレスリリースの画像）",
+  "rights": "Kizuna AI株式会社",
+  "fetched": "2026-12-01"
+ },
+ "schedule.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000081.000056735.html",
+  "credit": "チケットの先行のスケジュール（プレスリリースの画像）",
+  "rights": "Kizuna AI株式会社",
+  "fetched": "2026-12-01"
+ },
+ "artist.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000081.000056735.html",
+  "credit": "Kizuna AI のアーティスト写真（プレスリリースの画像）",
+  "rights": "Kizuna AI株式会社",
+  "fetched": "2026-12-01"
+ },
+ "eyecatch.jpg": {
+  "note": "表紙は kv.jpg の元画像を gen-news-cover.py で 16:9 にしたもの",
+  "page": "https://prtimes.jp/main/html/rd/p/000000081.000056735.html",
+  "rights": "Kizuna AI株式会社",
+  "fetched": "2026-12-01"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "flyer.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000354.000096384.html",
+  "credit": "地元割りキャンペーンの告知画像（プレスリリースの画像）",
+  "rights": "株式会社浜友E.F.",
+  "fetched": "2026-12-01"
+ },
+ "sour.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000354.000096384.html",
+  "credit": "サワー各種（プレスリリースの画像）",
+  "rights": "株式会社浜友E.F.",
+  "fetched": "2026-12-01"
+ },
+ "sake.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000354.000096384.html",
+  "credit": "日本酒（プレスリリースの画像）",
+  "rights": "株式会社浜友E.F.",
+  "fetched": "2026-12-01"
+ },
+ "omusubi.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000354.000096384.html",
+  "credit": "こぼれ海鮮おむすび（プレスリリースの画像）",
+  "rights": "株式会社浜友E.F.",
+  "fetched": "2026-12-01"
+ },
+ "eyecatch.jpg": {
+  "note": "表紙は flyer.jpg の元画像を gen-news-cover.py で 16:9 にしたもの",
+  "page": "https://prtimes.jp/main/html/rd/p/000000354.000096384.html",
+  "rights": "株式会社浜友E.F.",
+  "fetched": "2026-12-01"
+ }
+}
