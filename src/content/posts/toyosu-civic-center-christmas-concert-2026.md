@@ -24,12 +24,12 @@ event:
   organizer: "江東区豊洲文化センター"
 ---
 
-豊洲駅前の<strong>豊洲シビックセンター1階ギャラリー</strong>で、12月に<strong>入場無料のコンサートが2つ</strong>ある。<strong>2026年12月13日（日）</strong>はバンド11組が11時から19時まで続けて演奏する「<strong>DOCKSIDE SOUND GALLERY 2026</strong>」、<strong>12月19日（土）</strong>は江東区音楽家協会がクリスマスソングを届ける「<strong>Merry Merry Christmas</strong>」。どちらも<strong>予約なしで、直接会場へ行けばいい</strong>わ。
+豊洲駅前の<strong>豊洲シビックセンター1階ギャラリー</strong>で、12月に<strong>入場無料のコンサートが2つ</strong>ある。<strong>2026年12月13日（日）</strong>はバンド11組が11時から19時まで続けて演奏する「<strong>DOCKSIDE SOUND GALLERY 2026</strong>」、<strong>2026年12月19日（土）</strong>は江東区音楽家協会がクリスマスソングを届ける「<strong>Merry Merry Christmas</strong>」。どちらも<strong>予約なしで、直接会場へ行けばいい</strong>わ。
 
 「豊洲で無料で音楽を聴けるところ、ある？」「子どもと一緒にクリスマスの曲を聴きたい」——そんな人向けに、アタシがまとめた。土台は<strong>江東区豊洲文化センター（江東区文化コミュニティ財団）のイベントページ</strong>2本よ。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>2つとも入場無料・予約なし</strong>。ただし12月19日の「Merry Merry Christmas」は<strong>座れるのが先着50席</strong>で、混むと立ち見になるわ。</div>
+  <div class="hakkako-quote">先に一番大事なことを言っとく。<strong>2つとも入場無料・予約なし</strong>。ただし2026年12月19日の「Merry Merry Christmas」は<strong>座れるのが先着50席</strong>で、混むと立ち見になるわ。</div>
 </div>
 
 ## 30秒で分かる、豊洲シビックセンターの12月の無料コンサート
@@ -151,9 +151,14 @@ event:
 
 ## SNS ではこう言われている
 
-- <strong>地元のバンド</strong>：12月13日に出る「有明庭園」は、江東区の湾岸エリアを歌ったオリジナル曲を演奏すると紹介されている
+- <strong>地元のバンド</strong>：2026年12月13日に出る「有明庭園」は、江東区の湾岸エリアを歌ったオリジナル曲を演奏すると紹介されている
 - <strong>昨年の様子</strong>：「Merry Merry Christmas」のページには、サンタ帽の歌手とヴァイオリン・ピアノの奏者の前に、客席の人たちが聴いている写真が載っている
-- <strong>同じギャラリーのピアノ</strong>：豊洲シビックセンター1階のギャラリー前には、2026年5月から2027年3月まで、誰でも弾ける「豊洲ギャラリーピアノ」も置かれている
+- <strong>同じギャラリーのピアノ</strong>：豊洲シビックセンター1階のギャラリー前には、2026年5月から2027年3月まで、誰でも弾ける「豊洲ギャラリーピアノ」も置かれている。弾いた人が「沢山の拍手ありがとうございました」と投稿している
+- <strong>同じシリーズの春の回</strong>：江東区音楽家協会のシビックギャラリーステージは、2026年5月16日（土）にも「気軽にコンサート」として開かれ、豊洲文化センターの公式アカウントが「プロの演奏家の音色を開放的な空間で」と案内していた
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">江東区音楽家協会がおくるシビックギャラリーステージ 「気軽にコンサート」 5/16（土）14:00開演／13:30開場 会場：豊洲文化センター ギャラリー（1F） 本格的なクラシックから、どこかで聴いた音楽まで、プロの演奏家の音色を開放的な空間でどうぞお楽しみください。</p>&mdash; 江東区豊洲文化センター（シビックセンターホール） (@toyosubunka) <a href="https://twitter.com/toyosubunka/status/2054006200254312463">2026年5月12日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">本日のストピ🎹 豊洲シビックセンター 豊洲ギャラリーピアノに久々に参加🦸✊🔥 街ブラしてた友達が偶然通り掛かって生演奏見て声かけてくれてビックリ🤣‼️ 細かいミス多々あったけど沢山の拍手ありがとうございました🙏👏 #ストリートピアノ #ショパン #英雄ポロネーズ #豊洲ギャラリーピアノ</p>&mdash; アキ (@osfootoh4) <a href="https://twitter.com/osfootoh4/status/2058485462340444620">2026年5月24日</a></blockquote>
 
 <aside class="related-block">
   <div class="related-block-head">
@@ -175,9 +180,9 @@ event:
 <div class="cmp-table-wrap">
   <table class="cmp-table spec-table faq-table">
     <tbody>
-      <tr><th>豊洲シビックセンターの12月の無料コンサートはいつ？</th><td>2026年12月13日（日）11:00〜19:00の「DOCKSIDE SOUND GALLERY 2026」と、12月19日（土）14:00〜14:50の「Merry Merry Christmas」。会場はどちらも豊洲シビックセンター1階ギャラリー。</td></tr>
-      <tr><th>いくら？予約は？</th><td>どちらも入場無料。予約は無く、直接会場へ行く。12月19日は席が先着50席で、混むと立ち見。</td></tr>
-      <tr><th>12月19日の開場は何時？</th><td>13:30。開場より前に並ぶのは控えてほしいと案内されている。</td></tr>
+      <tr><th>豊洲シビックセンターの12月の無料コンサートはいつ？</th><td>2026年12月13日（日）11:00〜19:00の「DOCKSIDE SOUND GALLERY 2026」と、2026年12月19日（土）14:00〜14:50の「Merry Merry Christmas」。会場はどちらも豊洲シビックセンター1階ギャラリー。</td></tr>
+      <tr><th>いくら？予約は？</th><td>どちらも入場無料。予約は無く、直接会場へ行く。2026年12月19日は席が先着50席で、混むと立ち見。</td></tr>
+      <tr><th>2026年12月19日の開場は何時？</th><td>13:30。開場より前に並ぶのは控えてほしいと案内されている。</td></tr>
       <tr><th>最寄り駅は？</th><td>東京メトロ有楽町線の豊洲駅7番出口から徒歩1分。ゆりかもめの豊洲駅は改札フロアに直結。</td></tr>
     </tbody>
   </table>
@@ -188,5 +193,5 @@ event:
 豊洲・有明・晴海のほかのニュースは[湾岸ニュースの一覧](/tags/湾岸ニュース/)と[湾岸ライフ](/category/wangan-life/)にまとめているわ。内容は2026年12月3日時点の案内のもの。
 
 <div class="hakkako-says">
-  <div class="hakkako-quote">お金をかけずに豊洲で音楽を聴けるのは、<strong>12月13日と19日の2回</strong>。19日は<strong>席が50だけ</strong>だから、座りたいなら開場の13時30分に合わせて行きなさい。</div>
+  <div class="hakkako-quote">お金をかけずに豊洲で音楽を聴けるのは、<strong>2026年12月13日と19日の2回</strong>。19日は<strong>席が50だけ</strong>だから、座りたいなら開場の13時30分に合わせて行きなさい。</div>
 </div>

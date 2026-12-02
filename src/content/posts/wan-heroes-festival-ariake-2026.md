@@ -182,6 +182,16 @@ event:
 - <strong>主催者の公式Instagram</strong>（@with_wan_heroes_festival）が、出店者・抽選会の賞品・ステージの情報を順に出している。公式サイトも「最新情報は公式Instagramにて配信中」としている
 - <strong>過去の開催</strong>：公式サイトのギャラリーには、バルーンのフォトスポットに並ぶダックスフンドや、サンタの衣装の犬と子どもの写真が載っている
 - <strong>会場</strong>：livedoor URBAN SPORTS PARKは、ふだんはスケートボードやボルダリングができる有明のスポーツ施設。2026年10月には入場無料の2周年記念フェスも開いていた
+- <strong>犬のお出かけ情報のアカウント</strong>：「愛犬と楽しむクリスマスイベント」「寒さ対策をしてお出かけを」と、2026年12月2日に紹介している
+- <strong>前回</strong>：2025年11月30日（日）は藤沢駅のサンパール広場で「サンタになったヒーローたち」として開かれ、「わんちゃん好きの皆さん集まれ」と呼びかける投稿があった
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">🦮🎄 12/6(日)10〜16時、東京・有明のlivedoor URBAN SPORTS PARKで愛犬と楽しむクリスマスイベント「WAN HEROES FESTIVAL」開催。入場無料・予約不要！寒さ対策をしてお出かけを。 #犬とお出かけ #犬のいる暮らし</p>&mdash; ペトラ 🐾 犬は、今日を生きている。 (@hot_wonder_) <a href="https://twitter.com/hot_wonder_/status/2127921438015606863">2026年12月2日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/gSVupgd1cQc" title="イヌマチ in Tokyo 2026／有明アーバンスポーツパーク（livedoor URBAN SPORTS PARK） フレブル　さくらと" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
+同じ会場で開かれた犬のイベント「イヌマチ in Tokyo 2026」の動画。芝生の広場の広さと、犬を連れた人の多さが分かるわ。
 
 <aside class="related-block">
   <div class="related-block-head">

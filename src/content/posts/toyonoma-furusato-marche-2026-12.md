@@ -107,7 +107,7 @@ TOYONOMAは、これからの暮らし方を試す参加型の施設。スター
 <table class="cmp-table">
 <thead><tr><th>市</th><th>試せるもの</th></tr></thead>
 <tbody>
-<tr><td><strong>小樽市</strong>（北海道）</td><td>おたるワインの試飲。<strong>12月5日（土）だけ</strong></td></tr>
+<tr><td><strong>小樽市</strong>（北海道）</td><td>おたるワインの試飲。<strong>2026年12月5日（土）だけ</strong></td></tr>
 <tr><td><strong>上越市</strong>（新潟県）</td><td>令和8年産の新米「新之助」の試食</td></tr>
 <tr><td><strong>栃木市</strong>（栃木県）</td><td>角ハイボールの試飲・ボンレスハムの試食</td></tr>
 <tr><td><strong>静岡市</strong>（静岡県）</td><td>スープ・ツナ缶の試食</td></tr>
@@ -150,7 +150,7 @@ TOYONOMAは、これからの暮らし方を試す参加型の施設。スター
 
 <div class="callout info">
 <p class="head">気に入った返礼品は、その場で寄付先の候補に</p>
-<p style="margin:0">試して気に入った市は、ふるさと納税のサイトで返礼品を探せる。<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+99ESBE+54OC+5ZMCH" target="_blank" rel="sponsored noopener nofollow">au PAY ふるさと納税</a>（PR）や<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+9CZDY2+5IMU+60WN5" target="_blank" rel="sponsored noopener nofollow">ふるさと本舗</a>（PR）で市の名前を入れて探してみて。2026年分の寄付は12月31日までよ。</p>
+<p style="margin:0">試して気に入った市は、ふるさと納税のサイトで返礼品を探せる。<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+99ESBE+54OC+5ZMCH" target="_blank" rel="sponsored noopener nofollow">au PAY ふるさと納税</a>（PR）や<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+9CZDY2+5IMU+60WN5" target="_blank" rel="sponsored noopener nofollow">ふるさと本舗</a>（PR）で市の名前を入れて探してみて。2026年分の寄付は2026年12月31日までよ。</p>
 </div>
 
 ## 回り方のコツ
@@ -162,7 +162,7 @@ TOYONOMAは、これからの暮らし方を試す参加型の施設。スター
 
 <ul class="checklist">
   <li><div class="checklist-body"><strong>企画1と企画2はチケットが別</strong><p>うなぎやハンバーグも試したいなら、企画2のチケットも取る。どちらも人数分が要る。</p></div></li>
-  <li><div class="checklist-body"><strong>小樽市のワインは12月5日（土）だけ</strong><p>6日（日）は小樽市の出展が無い。おたるワインが目当てなら土曜に行く。</p></div></li>
+  <li><div class="checklist-body"><strong>小樽市のワインは2026年12月5日（土）だけ</strong><p>6日（日）は小樽市の出展が無い。おたるワインが目当てなら土曜に行く。</p></div></li>
   <li><div class="checklist-body"><strong>寄付の上限を先に調べておく</strong><p>試して決めても、上限を超えると自己負担が増える。源泉徴収票を手元に置いて計算しておく。</p></div></li>
   <li><div class="checklist-body"><strong>写真に写ることがある</strong><p>主催者が会場を撮影してSNSなどに出すことがある。気になる人はスタッフに声をかける。</p></div></li>
 </ul>
@@ -171,7 +171,17 @@ TOYONOMAは、これからの暮らし方を試す参加型の施設。スター
 
 - <strong>主催者の告知</strong>：Peatixのページに、前回（第1弾）の会場の写真を載せている。テーブルに試食の皿と説明の札が並ぶ形だった
 - <strong>出展する市の紹介</strong>：告知ページでは、各市が「当日は静岡ならではの『美味しい』と『楽しい』をご用意予定」（静岡市）、「肉厚、やわらかで旨味極まる浜名湖うなぎの新ブランド『でしこ』」（浜松市）と、それぞれ持ってくるものを書いている
+- <strong>出展する堺市</strong>：堺市東京事務所の公式アカウントが「堺が誇る包丁の試し切りやハンバーグ・ハラミ、オリーブオイルなどの試食」と、2026年12月1日に呼びかけている
+- <strong>前のHands-on</strong>：2026年3月15日の「#6 POPUP MARCHE」も参加無料で、事前申込でアタリ付きガチャを回せる形だった
 - <strong>同じ週の豊洲セイルパーク</strong>：2026年12月4日（金）・5日（土）には、同じ豊洲セイルパークでクリスマスフェスティバルもある
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">✨堺のふるさと納税返礼品を体感✨ 堺が誇る包丁🔪の試し切りやハンバーグ•ハラミ🥩、オリーブオイル🫒などの試食ができます🫶🏻 お気に入りの返礼品に出会いませんか？ 📅12/5-6 10-16時 📍LIFESTYLE LAB TOYONOMA(豊洲) 🎫参加無料•事前予約制</p>&mdash; 堺市東京事務所 (@tokyo_sakai) <a href="https://twitter.com/tokyo_sakai/status/2127615742258577686">2026年12月1日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/ANZwsclT6cQ" title="【開店】江東区に新複合施設『豊洲セイルパーク』がオープンしたので初日に見に行って来た！" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
+会場の豊洲セイルパークが2025年に開業した日の様子。豊洲駅からの道のりと建物の中が分かるわ。
 
 <aside class="related-block">
   <div class="related-block-head">
@@ -182,7 +192,7 @@ TOYONOMAは、これからの暮らし方を試す参加型の施設。スター
       <span class="related-block-thumb"><img src="/images/furusato-december-rakuten-2026/eyecatch.jpg" alt="" loading="lazy" /></span>
       <span class="related-block-body">
         <span class="related-block-cat">ふるさと納税</span>
-        <span class="related-block-name">ふるさと納税12月の駆け込み2026｜楽天ふるさと納税は12月31日23:59まで、銀行振込は12月15日から使えない</span>
+        <span class="related-block-name">ふるさと納税12月の駆け込み2026｜楽天ふるさと納税は2026年12月31日23:59まで、銀行振込は2026年12月15日から使えない</span>
       </span>
     </a></li>
   </ul>
@@ -195,7 +205,7 @@ TOYONOMAは、これからの暮らし方を試す参加型の施設。スター
     <tbody>
       <tr><th>TOYONOMAのふるさと納税マルシェはいつ？</th><td>2026年12月5日（土）・6日（日）の10:00〜16:00。場所はLIFESTYLE LAB TOYONOMA（東京都江東区豊洲2-1-9 豊洲セイルパークビル2階）。</td></tr>
       <tr><th>参加費はいくら？</th><td>無料。ただしPeatixでチケットの事前申込が要る（人数分、1回の申込で4枚まで）。</td></tr>
-      <tr><th>どの市が出る？</th><td>小樽市・上越市・栃木市・静岡市・浜松市・堺市・岸和田市・広島市・熊本市の9市。小樽市は12月5日（土）だけ。</td></tr>
+      <tr><th>どの市が出る？</th><td>小樽市・上越市・栃木市・静岡市・浜松市・堺市・岸和田市・広島市・熊本市の9市。小樽市は2026年12月5日（土）だけ。</td></tr>
       <tr><th>うなぎの試食は？</th><td>企画2の豪華返礼品体験コーナーで、浜松市の浜名湖うなぎ「でしこ」の蒲焼を試食できる。11:00・13:00・14:00の3回で各回10名、事前申込。</td></tr>
     </tbody>
   </table>

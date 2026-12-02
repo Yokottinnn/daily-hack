@@ -199,8 +199,15 @@ event:
 ## SNS ではこう言われている
 
 - <strong>晴海トリトンの告知</strong>：「和食・洋食・中華など、どのジャンルで乾杯する？」として、各店の自慢のコースを1枚のメニューにまとめて出している
-- <strong>同じ時期の催し</strong>：晴海トリトンは2026年11月5日（木）〜12月25日（金）に「クリスマスフェア」、12月20日（日）にあそびの学校「秘密のクリスマスBOX」も開く
+- <strong>同じ時期の催し</strong>：晴海トリトンは2026年11月5日（木）〜2026年12月25日（金）に「クリスマスフェア」、2026年12月20日（日）にあそびの学校「秘密のクリスマスBOX」も開く
 - <strong>館内の店</strong>：メニューには「晴海トリトン限定」の札が付いたコースが7店分ある
+- <strong>週末の混み方</strong>：2026年11月29日（日）のお昼に、晴海トリトンの寿司の店で「日曜日だから30分以上待った」という投稿がある。土日に集まるなら予約しておくほうがいい
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">母とランチ🍣 日曜日だから30分以上待った この前の店舗より狭いってのもあるかな。 久しぶりのトリトン←え？ #トリトン</p>&mdash; かなを❄️️🌽 (@mzdao20101225) <a href="https://twitter.com/mzdao20101225/status/2126894700674347146">2026年11月29日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/RnPUCD3NwPc" title="晴海トリトンスクエア内の様子" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
 
 <aside class="related-block">
   <div class="related-block-head">
