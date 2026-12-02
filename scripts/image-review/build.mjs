@@ -25,10 +25,11 @@ const OUT = process.argv[2] || path.join(ROOT, ".image-review.built.html");
 // 画像を足す・差し替えるときはここと page.html の SETS を**両方** 直す
 const FILES = {
   // **予約済み**（2026-11-29）。Rocket Now の紹介
-  "x-rocketnow-invite-2026": ["3-logo-cover.jpg", "4-coupons-logo.jpg"],
   // "cruise-port-ranking-2026" は投稿済み（2026-11-25）。2026-11-28 にページの容量（16MB）のため外した。戻すときは page.html の blog-cruise-ranking も戻す
   // **未投稿**（2026-11-28）。湾岸の週まとめ 第 2 回
   "x-news-wangan-week-1130": ["1-cover.jpg", "2-kimatta.jpg"],
+  "x-news-shintoyosu-xmas-free": ["1-official.jpg", "2-points.jpg"],
+  "tsukiji-outer-market-december-2026": ["1-flyer.jpg", "2-jiki.jpg"],
   // "walk-poikatsu-2026"・"tokyo-discount-supermarket-2026" は投稿済み（2026-09-21）。2026-11-23 にページの容量（16MB）のため外した。戻すときは page.html の walk/super も戻す
   // **1 枚だけ**（2026-09-22 のコメント）。版A（実写あり）が選ばれ、版B は削除した
   "morning-500-2026": ["cover-a.jpg"],
@@ -43,7 +44,6 @@ const FILES = {
   // "follower-300" は投稿済み。2026-10-20 にページの容量（16MB）のため外した
   // **未投稿**（2026-10-04）。1〜3 枚目は利用者が Slack で共有したアプリの画面（本人の画面・切り出しだけ）。
   // 4 枚目はロゴ（App Store のアイコン）と App Store 掲載素材の自作カード。出所の行が要らない
-  "jal-2x-2026-10": ["1-notice.jpg", "2-monthly.jpg", "3-history.jpg", "4-service.jpg"],
   // **未投稿**（2026-10-05）。FUNDS の紹介（利用者の招待リンク）。素材は招待ページと funds.jp の画面だけ（公式の画面・出所の行は要らない）
   "funds-invite-2026-10": ["1-gift.jpg", "2-service.jpg", "3-fund.jpg", "4-story.jpg"],
   // **未投稿**（2026-10-11）。blog3 から依頼の告知 3 本。scripts/gen-x-panels.mjs で ops/data/x-cards/<slug>.panels.json から作る。

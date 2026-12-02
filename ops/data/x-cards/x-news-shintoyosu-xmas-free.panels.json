@@ -1,0 +1,25 @@
+{
+ "_doc": "node scripts/gen-x-panels.mjs ops/data/x-cards/x-news-shintoyosu-xmas-free.panels.json",
+ "_note": "2026-12-01 毎日の候補づくり。公式 X（2126919875247657356）の告知画像を加工せず正方形に（余白はぼかし）。2枚目は PR TIMES の会場写真に要点。出所は画像に出さず ALT に書く",
+ "imageBase": "public/images/x-news-shintoyosu-xmas-free",
+ "out": "public/images/x-news-shintoyosu-xmas-free/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-official.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/official-1.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/official-1.jpg\" alt=\"\"></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.5)}\n.fg{position:absolute;left:28px;top:28px;width:1024px;height:1024px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+   "alt": "東京クリスマスマーケット2026 in 新豊洲の告知。12月1日はくしゅまるの誕生日。11/30（月）〜12/4（金）の5日間限定で入場無料、来場者全員にオリジナルマグカップをプレゼント。対象期間のチケットを持つ人の払い戻しは公式サイトへ。画像：東京クリスマスマーケット公式 X"
+  },
+  {
+   "file": "2-points.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><img class=\"ph\" src=\"photos/shintoyosu-hutte.jpg\" alt=\"\"><div class=\"sh\"></div><div class=\"box\"><div class=\"k\">東京クリスマスマーケット2026 in 新豊洲</div><div class=\"t\">入場無料は<em>12/4（金）まで</em></div><div class=\"rows\"><div><b>いつもは</b>大人 平日1,000円</div><div><b>時間</b>11:00〜21:30（最終入場 20:30）</div><div><b>行き方</b>ゆりかもめ 新豊洲駅から徒歩2分</div><div><b>もらえる</b>来場者全員にオリジナルマグカップ</div></div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;overflow:hidden;background:#1E1219}\n.ph{position:absolute;inset:0;width:1080px;height:1080px;object-fit:cover}\n.sh{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(30,18,25,0) 25%,rgba(30,18,25,.82) 52%,rgba(30,18,25,.96) 100%)}\n.box{position:absolute;left:52px;right:52px;bottom:52px;color:#fff}\n.k{display:inline-block;font-size:30px;font-weight:900;background:#B5202E;border-radius:999px;padding:6px 22px}\n.t{font-size:74px;font-weight:900;line-height:1.15;margin-top:16px}\n.t em{font-style:normal;color:#FFD84D}\n.rows{margin-top:22px;font-size:34px;font-weight:700;line-height:1.6}\n.rows b{display:inline-block;min-width:150px;color:#FFD84D}",
+   "alt": "新豊洲会場の木の小屋（ヒュッテ）の写真。文字：東京クリスマスマーケット2026 in 新豊洲。入場無料は12/4（金）まで。いつもは大人 平日1,000円。時間 11:00〜21:30（最終入場 20:30）。ゆりかもめ新豊洲駅から徒歩2分。来場者全員にオリジナルマグカップ。写真：東京クリスマスマーケット実行委員会のプレスリリース（PR TIMES）"
+  }
+ ]
+}

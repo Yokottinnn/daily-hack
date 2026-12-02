@@ -305,12 +305,21 @@
 
   const SETS = [
     {
-      // **投稿済み**（2026-11-30 9:07・x563）
-      key: "poikatsu-rocketnow-invite-2", posted: ["2127192753780228491"], title: "Rocket Now の紹介クーポン（作り直し・ロゴと名前入り）", slug: "x-rocketnow-invite-2026",
+      // **未投稿**（2026-12-01・目的: news・アナロジー型）
+      key: "news-shintoyosu-xmas-free", title: "新豊洲のクリスマスマーケット 12/4まで入場無料（速報）", slug: "x-news-shintoyosu-xmas-free",
       attach: "単発 1 本（2 枚）",
       images: [
-        { file: "3-logo-cover.jpg", name: "1枚目", cap: "Rocket Now のアイコン（ロゴ）と名前＋最大5,000円" },
-        { file: "4-coupons-logo.jpg", name: "2枚目", cap: "クーポン6枚の中身（アイコンつき）" }
+        { file: "1-official.jpg", name: "1枚目", cap: "公式の告知画像（加工なし・正方形に）" },
+        { file: "2-points.jpg", name: "2枚目", cap: "会場の写真＋要点（期限・いつもの値段・時間・行き方）" }
+      ]
+    },
+    {
+      // **未投稿**（2026-12-01・目的: news）
+      key: "news-tsukiji-december", title: "築地場外市場の12月 いつ行くかで混み方がちがう", slug: "tsukiji-outer-market-december-2026",
+      attach: "単発 1 本（2 枚）",
+      images: [
+        { file: "1-flyer.jpg", name: "1枚目", cap: "公式のチラシ（加工なし・正方形に）" },
+        { file: "2-jiki.jpg", name: "2枚目", cap: "3つの時期の表（自作）" }
       ]
     },
     {
@@ -529,22 +538,6 @@
         { file: "2-atobarai.jpg", name: "2枚目",          cap: "今日買って、支払いは翌月" },
         { file: "3-shops.jpg",    name: "3枚目",          cap: "食品からハンドメイドまで" },
         { file: "4-rating.jpg",   name: "4枚目",          cap: "2,000万アカウント突破" }
-      ]
-    },
-    {
-      // **未投稿**（2026-10-04 に指示）。「1投稿目にキャンペーンの話と共有した画像＋サービスの画像／
-      // 2投稿目に歩いてポイ活ってアツいよねの投稿とブログの記事」。
-      // キャンペーンの数字は**アプリ内のお知らせ（2026/10/3 10:00）だけ**から引いた
-      key: "jal-2x", title: "JAL マイル2倍キャンペーン（10/12〜10/17受取）", slug: "jal-2x-2026-10",
-      // 2026-10-04 19:55 に [1/2]、20:10 に [2/2]（x243 / x248。[2/2] は x247 で比較を直してから出し直した）
-      posted: ["2106699830819258421", "2106703392739610923"],
-      attach: "[1/2]（4枚）",
-      images: [
-        { file: "1-notice.jpg",  name: "1枚目", cap: "アプリ内のお知らせ（マイル2倍）" },
-        // 2026-10-04 のコメントで差し替え（Slack スレッドの返信 IMG_1601）。旧 2-levels.jpg は削除
-        { file: "2-monthly.jpg", name: "2枚目", cap: "6月は217,355歩で224マイル" },
-        { file: "3-history.jpg", name: "3枚目", cap: "受け取り履歴" },
-        { file: "4-service.jpg", name: "4枚目", cap: "JAL Wellness & Travel ってこういうアプリ" }
       ]
     },
     {
