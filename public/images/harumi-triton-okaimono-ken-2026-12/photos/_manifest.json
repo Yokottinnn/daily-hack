@@ -1,0 +1,37 @@
+{
+ "flyer.jpg": {
+  "page": "https://harumi-triton.jp/event_news/event_news-11654/",
+  "src": "https://harumi-triton.jp/wp-content/uploads/2026/11/HT_26_10_okaimono_B1_1106_ol-scaled.jpg",
+  "credit": "お買物＆お食事券 先着販売会の告知画像",
+  "rights": "晴海トリトン",
+  "fetched": "2026-12-03"
+ },
+ "price.jpg": {
+  "page": "https://harumi-triton.jp/event_news/event_news-11654/",
+  "src": "https://harumi-triton.jp/wp-content/uploads/2026/11/HT_26_10_okaimono_B1_1106_ol-scaled.jpg",
+  "credit": "告知画像の一部（6,000円分を5,000円）",
+  "rights": "晴海トリトン",
+  "fetched": "2026-12-03"
+ },
+ "date.jpg": {
+  "page": "https://harumi-triton.jp/event_news/event_news-11654/",
+  "src": "https://harumi-triton.jp/wp-content/uploads/2026/11/HT_26_10_okaimono_B1_1106_ol-scaled.jpg",
+  "credit": "告知画像の一部（日時・販売セット数）",
+  "rights": "晴海トリトン",
+  "fetched": "2026-12-03"
+ },
+ "limit.jpg": {
+  "page": "https://harumi-triton.jp/event_news/event_news-11654/",
+  "src": "https://harumi-triton.jp/wp-content/uploads/2026/11/HT_26_10_okaimono_B1_1106_ol-scaled.jpg",
+  "credit": "告知画像の一部（購入セット数・有効期限）",
+  "rights": "晴海トリトン",
+  "fetched": "2026-12-03"
+ },
+ "eyecatch.jpg": {
+  "page": "https://harumi-triton.jp/event_news/event_news-11654/",
+  "src": "https://harumi-triton.jp/wp-content/uploads/2026/11/HT_26_10_okaimono_B1_1106_ol-scaled.jpg",
+  "credit": "告知画像を gen-news-cover.py --fit で 1600×900 に収めたもの",
+  "rights": "晴海トリトン",
+  "fetched": "2026-12-03"
+ }
+}

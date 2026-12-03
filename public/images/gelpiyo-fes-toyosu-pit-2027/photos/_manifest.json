@@ -1,0 +1,26 @@
+{
+ "key-visual.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000352.000122205.html",
+  "credit": "テレビアニメ「ゲルぴよ」のキービジュアル（プレスリリースの画像）",
+  "rights": "©Taica Corporation 2026 ©TOKYO MX 2026",
+  "fetched": "2026-12-03"
+ },
+ "def-class.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000352.000122205.html",
+  "credit": "出演者 Def Class（プレスリリースの画像）",
+  "rights": "TOKYO MX",
+  "fetched": "2026-12-03"
+ },
+ "never-end-roll.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000352.000122205.html",
+  "credit": "出演者 NEVER END ROLL（プレスリリースの画像）",
+  "rights": "TOKYO MX",
+  "fetched": "2026-12-03"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000352.000122205.html",
+  "credit": "キービジュアルを gen-news-cover.py --fit で 1600×900 に収めたもの",
+  "rights": "©Taica Corporation 2026 ©TOKYO MX 2026",
+  "fetched": "2026-12-03"
+ }
+}
