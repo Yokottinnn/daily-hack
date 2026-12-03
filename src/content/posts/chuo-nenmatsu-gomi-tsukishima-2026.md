@@ -61,7 +61,7 @@ references:
 
 <div class="cmp-table-wrap">
 <table class="cmp-table">
-<thead><tr><th>町</th><th>最後の日 → 始まる日</th></tr></thead>
+<thead><tr><th>町</th><th>最後の日 → 始まる日（<a href="https://www.city.chuo.lg.jp/documents/5383/r8kyoubashitukishima.pdf" target="_blank" rel="noopener">区の予定表</a>）</th></tr></thead>
 <tbody>
 <tr><td><strong>勝どき</strong></td><td><strong>12月28日（月）</strong> → 1月4日（月）</td></tr>
 <tr><td><strong>月島</strong></td><td><strong>12月29日（火）</strong> → 1月5日（火）</td></tr>
@@ -76,7 +76,7 @@ references:
 
 <div class="cmp-table-wrap">
 <table class="cmp-table">
-<thead><tr><th>町</th><th>最後の日 → 始まる日</th></tr></thead>
+<thead><tr><th>町</th><th>最後の日 → 始まる日（<a href="https://www.city.chuo.lg.jp/documents/5383/r8kyoubashitukishima.pdf" target="_blank" rel="noopener">区の予定表</a>）</th></tr></thead>
 <tbody>
 <tr><td><strong>勝どき</strong></td><td><strong>12月29日（火）</strong> → 1月5日（火）</td></tr>
 <tr><td><strong>月島</strong></td><td><strong>12月26日（土）</strong> → 1月9日（土）</td></tr>
@@ -114,7 +114,7 @@ references:
 
 <div class="cmp-table-wrap">
 <table class="cmp-table">
-<thead><tr><th>町</th><th>最後の日 → 始まる日</th></tr></thead>
+<thead><tr><th>町</th><th>最後の日 → 始まる日（<a href="https://www.city.chuo.lg.jp/documents/5383/r8kyoubashitukishima.pdf" target="_blank" rel="noopener">区の予定表</a>）</th></tr></thead>
 <tbody>
 <tr><td><strong>勝どき</strong></td><td><strong>12月26日（土）</strong> → 1月9日（土）</td></tr>
 <tr><td><strong>月島</strong></td><td><strong>12月24日（木）</strong> → 1月7日（木）</td></tr>
@@ -129,7 +129,7 @@ references:
 
 <div class="cmp-table-wrap">
 <table class="cmp-table">
-<thead><tr><th>町</th><th>最後の日 → 始まる日</th></tr></thead>
+<thead><tr><th>町</th><th>最後の日 → 始まる日（<a href="https://www.city.chuo.lg.jp/documents/5383/r8kyoubashitukishima.pdf" target="_blank" rel="noopener">区の予定表</a>）</th></tr></thead>
 <tbody>
 <tr><td><strong>勝どき</strong></td><td><strong>12月25日（金）</strong> → 1月8日（金）</td></tr>
 <tr><td><strong>月島</strong></td><td><strong>12月30日（水）</strong> → 1月6日（水）</td></tr>

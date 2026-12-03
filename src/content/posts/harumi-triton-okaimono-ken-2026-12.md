@@ -141,6 +141,11 @@ event:
 
 ## 回り方
 
+<figure class="rn-figure">
+  <img src="/images/harumi-triton-okaimono-ken-2026-12/photos/date.jpg" alt="日時は12月12日（土）・13日（日）11:00〜17:00、なくなり次第終了。販売セット数は2,500セット（各日1,250セット）、お支払いは現金のみ" loading="lazy" />
+  <figcaption>日時と販売セット数。<cite>画像：<a href="https://harumi-triton.jp/event_news/event_news-11654/" target="_blank" rel="noopener">晴海トリトン公式サイト</a></cite></figcaption>
+</figure>
+
 <ul class="checklist">
   <li><div class="checklist-body"><strong>現金を用意して行く</strong><p>支払いは現金だけ。3セットなら15,000円、5セットなら25,000円。</p></div></li>
   <li><div class="checklist-body"><strong>カードは先に作っておくと早い</strong><p>当日の入会でも買えるけれど、晴海トリトンの各店でその日のうちに作れるので、前に買い物したときに作っておくと会場で待たずに済む。</p></div></li>
