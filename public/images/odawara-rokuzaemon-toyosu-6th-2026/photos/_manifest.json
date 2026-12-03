@@ -1,0 +1,26 @@
+{
+ "6th-anniversary.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000008.000172342.html",
+  "credit": "魚商 小田原六左衛門 六周年 感謝の記念企画（プレスリリースの画像）",
+  "rights": "株式会社鮑屋／株式会社アバロンフーズ",
+  "fetched": "2026-12-03"
+ },
+ "hoshi-bag.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000008.000172342.html",
+  "credit": "六左衛門オリジナル保冷バッグ（プレスリリースの画像）",
+  "rights": "株式会社鮑屋／株式会社アバロンフーズ",
+  "fetched": "2026-12-03"
+ },
+ "awabi-kimo-sansho.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000008.000172342.html",
+  "credit": "うまのせあわび肝山椒（プレスリリースの画像）",
+  "rights": "株式会社鮑屋／株式会社アバロンフーズ",
+  "fetched": "2026-12-03"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000008.000172342.html",
+  "credit": "六周年の画像を gen-news-cover.py で 1600×900 に切り取ったもの",
+  "rights": "株式会社鮑屋／株式会社アバロンフーズ",
+  "fetched": "2026-12-03"
+ }
+}
