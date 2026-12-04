@@ -213,6 +213,30 @@ const yandexVerification = import.meta.env.PUBLIC_YANDEX_VERIFICATION ?? '';
             if (document.readyState === 'complete') later(); else addEventListener('load', later, { once: true });
           })();
         </script>
+        {/* 2026-12-05 利用者「セクションのタイトルの真下に AdSense を出さないで。ブログ全体で」。
+            自動広告が見出し（h1〜h6、または題名と「すべて見る」だけの行）の直後に入ったら、印を付けて隠す（global.css 末尾）。
+            セクションとセクションの間に入る広告はそのまま */}
+        <script is:inline>
+          (function () {
+            var isTitleRow = function (p) {
+              if (!p || !p.tagName) return false;
+              if (/^H[1-6]$/.test(p.tagName)) return true;
+              return !!(p.querySelector && p.querySelector('h1,h2,h3,h4,h5,h6') && (p.textContent || '').trim().length <= 60);
+            };
+            var mark = function (root) {
+              var list = (root.nodeType === 1 && root.matches && root.matches('.google-auto-placed')) ? [root] : [];
+              if (root.querySelectorAll) list = list.concat([].slice.call(root.querySelectorAll('.google-auto-placed')));
+              list.forEach(function (el) { if (isTitleRow(el.previousElementSibling)) el.setAttribute('data-ad-after-heading', '1'); });
+            };
+            var start = function () {
+              mark(document.body);
+              new MutationObserver(function (ms) {
+                ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1) mark(n); }); });
+              }).observe(document.body, { childList: true, subtree: true });
+            };
+            if (document.body) start(); else addEventListener('DOMContentLoaded', start, { once: true });
+          })();
+        </script>
       </>
     )}
   </head>
