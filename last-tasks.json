@@ -1,3 +1,3 @@
 [
-      {"task": "x577-read-follow-balance-cache.sh", "rc": 0, "out": " ## 1. キャッシュとして読んでいるファイル ``` 37://   MODE=collect  一覧だけ取ってキャッシュに書いて終わる（スクロールが重い） 38://   MODE=decide   キ�"}
+      {"task": "x578-fetch-atami-photos.sh", "rc": 0, "out": "### atami-1.jpg - ファイル: File:230127 Atami Onsen Shizuoka pref Japan01s3.jpg - 説明: Atami Onsen in Atami, Shizuoka prefecture, Japan. - ライセンス: CC BY-SA 4.0 - 撮影者: 663hi"}
   ]
