@@ -61,9 +61,7 @@
    - **指摘どおりに直せるものは直し**、何をしたかを `reply` に書く（`update` ＋ `if_version`）
    - 方針を変えるもの・アカウント操作（提携申請・登録）は直さず、`reply` で選択肢を示し、
      `board.html` の `DECISIONS` に項目を足す（最上位ルール 18・20：勝手に決めない）
-5. **タスクの確認待ちを片づける**: `ArtifactData list collection=todos`。`status: "claimed"` は利用者が「終えた」と付けたもの。
-   **実物で確かめて**（ASP は Mac の `ops/tasks` で画面を読む、サイトは本番の HTML を読む）、確かめられたら `verified` と `note`（何で確かめたか）、
-   だめなら `you` に戻して `note` に何が見えなかったかを書く。`claude` のものは進める（アカウント操作は decisions のチェックがあるものだけ）
+5. **タスクの確認待ち**: 「タスク」ページは 2026-12-05 に削除された（利用者の指示）。`todos` の db は消さずに残すが、新しいタスクは足さない。`status: "claimed"` が残っていれば、実物で確かめて `verified` にするだけ（今日は 0 件）
 6. **決定を読む**: `ArtifactData list collection=decisions`。`checked: true` で、まだ実行していないものを実行する
    （アカウント操作は `ops/tasks` で。チェックが付いたものだけ）
 6b. **記事の構想を足す**: `ops/heartbeat` の `reports/board/trend/<日付>.json`（毎日 7:10・t296）を 1 週間分読み、提携中の案件と組み合わせられるワードがあれば `ideas` に足す（`status: idea`）。利用者がチェックした（`picked`）ものは blog3 に依頼表で渡し `requested` に。**芸能・事件など案件と結びつかないワードは足さない**。**`ops/data/board/ideas-dropped.json` にある構想（利用者が「書かなくて良い」と外したもの）は足し直さない**（2026-10-25 に 4 件外した）
