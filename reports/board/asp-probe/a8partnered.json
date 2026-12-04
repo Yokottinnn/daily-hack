@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-03T21:41:37.427Z",
- "total": 399,
+ "generated": "2026-12-04T21:41:25.716Z",
+ "total": 400,
  "from": 0,
- "to": 399,
+ "to": 400,
  "rows": [
+  {
+   "id": "s00000027782001",
+   "name": "仲間ゼロでも毎月ラウンド！1人予約制ゴルフ優待サービス【TEEREX友の会】",
+   "reward": "新規入会7500円 EPC",
+   "self": false,
+   "point": false,
+   "listing": "リスティング一部OK"
+  },
   {
    "id": "s00000012391001",
    "name": "写真・イラスト・動画素材販売サイト【PIXTA（ピクスタ）】",
@@ -3198,5 +3206,5 @@
   }
  ],
  "missing": 0,
- "applyingCount": 67
+ "applyingCount": 65
 }
