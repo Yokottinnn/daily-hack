@@ -1,0 +1,26 @@
+{
+ "a.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000323.000074056.html",
+  "credit": "会場イメージ（プレスリリースの画像）",
+  "rights": "UCC上島珈琲株式会社",
+  "fetched": "2026-12-05"
+ },
+ "b.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000323.000074056.html",
+  "credit": "UCC ゴールドスペシャル リッチブレンド（プレスリリースの画像）",
+  "rights": "UCC上島珈琲株式会社",
+  "fetched": "2026-12-05"
+ },
+ "c.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000323.000074056.html",
+  "credit": "UCC ゴールドスペシャル コクのブレンド（プレスリリースの画像）",
+  "rights": "UCC上島珈琲株式会社",
+  "fetched": "2026-12-05"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000323.000074056.html",
+  "credit": "会場イメージを gen-news-cover.py --y 0.45 で 1600×900 に切り取ったもの",
+  "rights": "UCC上島珈琲株式会社",
+  "fetched": "2026-12-05"
+ }
+}
