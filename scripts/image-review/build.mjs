@@ -100,7 +100,6 @@ const FILES = {
   "x-wangan-map": ["1-map.jpg", "2-xmas.jpg", "3-car.jpg", "4-tb.jpg"],
   "open-ear-earphone-hikaku-2026": ["1-zero.jpg", "2-table.jpg"],
   "tokyo-culture-debut-park-toyosu-2026": ["1-official.jpg", "2-point.jpg"],
-  "tokyo-christmas-market-hikaku-2026": ["1-official.jpg", "2-compare.jpg", "3-mugs.jpg", "4-free.jpg", "5-shiba.jpg", "6-roppongi.jpg", "7-azabudai.jpg", "8-skytree.jpg", "9-ueno.jpg", "10-marunouchi.jpg"],
   "rakuten-marathon-guide-2026": ["1-rule.jpg"],
   "pma-tokyo-vol11-bigsight-2026": ["1-official.jpg", "2-point.jpg"],
   "jal-tour-vs-separate-2026": ["1-compare.jpg", "2-plane.jpg"],
