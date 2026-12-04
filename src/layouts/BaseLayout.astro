@@ -224,7 +224,19 @@ const yandexVerification = import.meta.env.PUBLIC_YANDEX_VERIFICATION ?? '';
             var isTitleRow = function (p) {
               if (!p || !p.tagName) return false;
               if (HEAD.test(p.tagName)) return true;
+              if (/^(SECTION|ARTICLE|ASIDE|MAIN|FOOTER|NAV)$/.test(p.tagName)) return false;
               return !!(p.querySelector && p.querySelector('h1,h2,h3,h4,h5,h6') && (p.textContent || '').trim().length <= 60);
+            };
+            /* 題名のブロックの中（小さな見出し語と大きな見出しのあいだなど）に入ると、題名が泣き別れになる */
+            var inTitleBlock = function (el) {
+              var par = el.parentElement;
+              if (!par) return false;
+              if (par.tagName === 'HEADER') return true;
+              var c = (typeof par.className === 'string' ? par.className : '');
+              if (/(^|[-_\s])(head|header|hd|hero|title|heading)([-_\s]|$)/i.test(c)) return true;
+              var pv = el.previousElementSibling;
+              var pc = pv && typeof pv.className === 'string' ? pv.className : '';
+              return !!(pv && /kicker|eyebrow|label|badge/i.test(pc) && (pv.textContent || '').trim().length <= 40);
             };
             var inLayout = function (el) {
               var par = el.parentElement;
@@ -242,7 +254,7 @@ const yandexVerification = import.meta.env.PUBLIC_YANDEX_VERIFICATION ?? '';
               return !!(c && (c.contains('related-block') || c.contains('sec-head') || c.contains('ad-container') || c.contains('hero') || c.contains('comic-band')));
             };
             var bad = function (el) {
-              return isTitleRow(el.previousElementSibling) || inLayout(el) || !isBoundary(el.nextElementSibling, el.parentElement);
+              return isTitleRow(el.previousElementSibling) || inTitleBlock(el) || inLayout(el) || !isBoundary(el.nextElementSibling, el.parentElement);
             };
             var mark = function (root) {
               var list = (root.matches && root.matches('.google-auto-placed')) ? [root] : [];
