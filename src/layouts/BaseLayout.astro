@@ -213,6 +213,51 @@ const yandexVerification = import.meta.env.PUBLIC_YANDEX_VERIFICATION ?? '';
             if (document.readyState === 'complete') later(); else addEventListener('load', later, { once: true });
           })();
         </script>
+        {/* 2026-12-05 利用者「セクションのタイトルの真下に AdSense を出さないで」「カードの並びのあいだに広告を差し込んで配置を崩すのは絶対にやめて。
+            コンテンツとコンテンツの切れ目、セクションとセクションの切れ目ならわかる」。
+            自動広告は、次の場所に入ったときだけ残し、ほかは隠す（global.css 末尾の data-ad-hide）。
+              出してよい: セクション・見出し・区切り線・関連記事のブロックの手前、または親の末尾（セクションの切れ目）
+              隠す: 見出しの真下／格子・横並び・リスト・表の中（カードの並びを崩す）／段落と段落のあいだ／図や囲みと段落のあいだ */}
+        <script is:inline>
+          (function () {
+            var HEAD = /^H[1-6]$/;
+            var isTitleRow = function (p) {
+              if (!p || !p.tagName) return false;
+              if (HEAD.test(p.tagName)) return true;
+              return !!(p.querySelector && p.querySelector('h1,h2,h3,h4,h5,h6') && (p.textContent || '').trim().length <= 60);
+            };
+            var inLayout = function (el) {
+              var par = el.parentElement;
+              if (!par) return false;
+              if (/^(UL|OL|DL|TABLE|TBODY|TR|DETAILS|FIGURE|BLOCKQUOTE|LI|A|BUTTON)$/.test(par.tagName)) return true;
+              var d = getComputedStyle(par).display;
+              return /grid|flex|table/.test(d);
+            };
+            var isBoundary = function (nx, par) {
+              if (!nx) return true;
+              /* ページの一番外側（body・main の直下）は、並んでいるのがセクションなので、どこに入っても切れ目 */
+              if (par && /^(BODY|MAIN)$/.test(par.tagName)) return true;
+              if (HEAD.test(nx.tagName) || /^(SECTION|FOOTER|ASIDE|NAV|HR|ARTICLE|HEADER)$/.test(nx.tagName)) return true;
+              var c = nx.classList;
+              return !!(c && (c.contains('related-block') || c.contains('sec-head') || c.contains('ad-container') || c.contains('hero') || c.contains('comic-band')));
+            };
+            var bad = function (el) {
+              return isTitleRow(el.previousElementSibling) || inLayout(el) || !isBoundary(el.nextElementSibling, el.parentElement);
+            };
+            var mark = function (root) {
+              var list = (root.matches && root.matches('.google-auto-placed')) ? [root] : [];
+              if (root.querySelectorAll) list = list.concat([].slice.call(root.querySelectorAll('.google-auto-placed')));
+              list.forEach(function (el) { if (bad(el)) el.setAttribute('data-ad-hide', '1'); });
+            };
+            var start = function () {
+              mark(document.body);
+              new MutationObserver(function (ms) {
+                ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1) mark(n); }); });
+              }).observe(document.body, { childList: true, subtree: true });
+            };
+            if (document.body) start(); else addEventListener('DOMContentLoaded', start, { once: true });
+          })();
+        </script>
       </>
     )}
   </head>

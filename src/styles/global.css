@@ -1516,8 +1516,12 @@ blockquote.twitter-tweet a:hover { color: var(--pink-700); }
    「タイトルの左側にあるキャラのアイコンのスペースは消して左に詰めて」。古い記事の Markdown に残っている書き方（hakkako-mascot など）もここで消す。
    残すのはサイトのロゴ（ヘッダーの丸いマーク）・ファビコン・SNS 用の画像だけ。CLAUDE.md 最上位ルール 10 と blog-article スキルに記録 */
 .sec-head h2 .chibi, .hakkako-says .hakkako-mascot, .bubble-row .face, .cat-card .face, .qa-card .face, .duet-card .face,
-.about-card .avatar, .peek-call .peek, .hero-char, .cat-hero-face, .mascot-wrap, .related-block-icon { display: none !important; }
-.hakkako-says, .bubble-row, .about-card, .hero .grid, .cat-hero-grid { grid-template-columns: 1fr; }
+.about-card .avatar, .peek-call .peek, .cat-hero-face, .mascot-wrap, .related-block-icon { display: none !important; }
+.hakkako-says, .bubble-row, .about-card, .cat-hero-grid { grid-template-columns: 1fr; }
+/* 2026-12-05 利用者「表紙のキャラ画像を消してとは一切頼んでない。ブログのアイコンでもあるトップページのキャラ画像を削除しろなんて一言も言っていない」。
+   **トップページの表紙（Hero.astro の .hero-char）は残す。** 消すのは記事の中・一覧・見出しの横などの顔だけ。編集部のページ（author-hero）は 11/21 の決めどおり出さない */
+.author-hero .hero-char { display: none !important; }
+.author-hero .grid { grid-template-columns: 1fr; }
 .peek-call { padding: 48px 56px; }
 @media (max-width: 760px) { .peek-call { padding: 32px 24px; } }
 
@@ -1569,3 +1573,9 @@ main img[src^="/images/expr-"], main img[src^="/images/mascot"], .comic-band .st
   :is(.google-auto-placed, ins.adsbygoogle):not(.ad-container *) {
   display: none !important;
 }
+
+/* 2026-12-05 利用者「セクションのタイトルの真下に AdSense を出すと、そのセクションのコンテンツが何か分からなくなる。ブログ全体でやめて」。
+   見出しの真下に差し込まれた自動広告は出さない（セクションとセクションの間は今までどおり）。
+   BaseLayout.astro の小さな監視が、見出し（h1〜h6・.sec-head のような題名の行）の直後に入った広告に印を付ける */
+:is(h1, h2, h3, h4, h5, h6, .sec-head) + .google-auto-placed,
+.google-auto-placed[data-ad-hide] { display: none !important; }
