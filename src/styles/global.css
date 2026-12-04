@@ -1578,4 +1578,4 @@ main img[src^="/images/expr-"], main img[src^="/images/mascot"], .comic-band .st
    見出しの真下に差し込まれた自動広告は出さない（セクションとセクションの間は今までどおり）。
    BaseLayout.astro の小さな監視が、見出し（h1〜h6・.sec-head のような題名の行）の直後に入った広告に印を付ける */
 :is(h1, h2, h3, h4, h5, h6, .sec-head) + .google-auto-placed,
-.google-auto-placed[data-ad-after-heading] { display: none !important; }
+.google-auto-placed[data-ad-hide] { display: none !important; }
