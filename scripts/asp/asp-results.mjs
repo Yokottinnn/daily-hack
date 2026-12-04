@@ -3,6 +3,7 @@
 //   RESULTS_MODE=collect … 数字を読み、RESULTS_OUT（非公開の置き場）に JSON で書く。**公開ブランチには出さない**
 // ログインは asp-sync.mjs が保っている Chrome（CDP 18810）を使う。URL は asp-sync が読んだメニューにあるものだけ（推測しない）。
 import { createRequire } from 'node:module';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -46,6 +47,31 @@ const readTables = () => p.evaluate(() => [...document.querySelectorAll('table')
 })));
 const result = { generatedAt: new Date().toISOString(), asps: {} };
 
+// 2026-12-05 利用者「また何回もログインするのは辛い。パスワードを保存して、常にログインできるように」。
+// AdSense が Google の本人確認（accounts.google.com）に飛ばされたら、Keychain（dailyhack-asp-adsense・アカウント＝ログイン ID）の値で入り直す。値はどこにも書かない
+async function googleReauth(page, url) {
+  if (!/accounts\.google\.com/.test(page.url())) return 'not-needed';
+  let pass = '', user = '';
+  try {
+    const meta = execFileSync('/usr/bin/security', ['find-generic-password', '-s', 'dailyhack-asp-adsense'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    user = (meta.match(/"acct"<blob>="([^"]*)"/) || [])[1] || '';
+    pass = execFileSync('/usr/bin/security', ['find-generic-password', '-s', 'dailyhack-asp-adsense', '-w'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).replace(/\n$/, '');
+  } catch { return 'no-keychain'; }
+  if (!pass) return 'no-keychain';
+  const idBox = page.locator('input[type=email]:visible').first();
+  if (await idBox.count()) { if (!(await idBox.inputValue().catch(() => '')) && user) await idBox.fill(user).catch(() => {}); await idBox.press('Enter').catch(() => {}); }
+  else { const next = page.getByRole('button', { name: /次へ|Next/ }).first(); if (await next.count()) await next.click().catch(() => {}); }
+  await page.waitForTimeout(4000);
+  const pw = page.locator('input[type=password]:visible').first();
+  if (!(await pw.count())) return 'no-password-field';
+  await pw.click().catch(() => {}); await pw.pressSequentially(pass, { delay: 30 }); await pw.press('Enter').catch(() => {});
+  await page.waitForLoadState('domcontentloaded', { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(6000);
+  if (/accounts\.google\.com/.test(page.url())) return /challenge|signin\/v2\/challenge|totp|ipp/.test(page.url()) ? 'second-factor' : 'still-signin';
+  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {});
+  return 'relogged';
+}
+
 try {
   for (const e of ENTRY.filter((x) => !process.env.RESULTS_ONLY || process.env.RESULTS_ONLY.split(',').includes(x.id))) {
     lines.push(`## ${e.name}`, '');
@@ -61,6 +87,10 @@ try {
     for (let ui = 0; ui < urls.length; ui++) {
       const u = urls[ui];
       await go(u);
+      if (e.id === 'adsense') {
+        const r = await googleReauth(p, u);
+        if (r !== 'not-needed') lines.push(`- Google の再ログイン: ${r}`);
+      }
       if (e.wait) await p.waitForTimeout(e.wait);
       // 2026-11-22 利用者「（AdSense の行を）今月にそろえる」。レポートの既定の期間は「今日」なので、「今月」に切り替えてから読む。
       // 期間の一覧が開いていなければ、いま選ばれている期間（「今日」など）のボタンを押して開く。切り替えられたかは range に残す
