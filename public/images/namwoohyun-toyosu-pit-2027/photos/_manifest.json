@@ -1,0 +1,14 @@
+{
+ "key.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000380.000044784.html",
+  "credit": "コンサートの告知画像（プレスリリースの画像）",
+  "rights": "株式会社 J HARMONY",
+  "fetched": "2026-12-05"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000380.000044784.html",
+  "credit": "告知画像を gen-news-cover.py --y 0.3 で 1600×900 に切り取ったもの",
+  "rights": "株式会社 J HARMONY",
+  "fetched": "2026-12-05"
+ }
+}

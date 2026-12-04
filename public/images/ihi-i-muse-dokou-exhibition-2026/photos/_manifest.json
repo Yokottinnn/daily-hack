@@ -1,0 +1,26 @@
+{
+ "panel.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000345.000089117.html",
+  "credit": "企画展の告知パネル（プレスリリースの画像）",
+  "rights": "株式会社IHI",
+  "fetched": "2026-12-05"
+ },
+ "keyvisual.jpg": {
+  "page": "https://www.ihi.co.jp/i-muse/",
+  "credit": "i-muse公式ページのキービジュアル（展示室）",
+  "rights": "株式会社IHI",
+  "fetched": "2026-12-05"
+ },
+ "ihi-logo.png": {
+  "page": "https://www.ihi.co.jp/i-muse/",
+  "credit": "IHIのロゴ（i-muse公式ページ。識別目的・改変なし）",
+  "rights": "株式会社IHI（商標）",
+  "fetched": "2026-12-05"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000345.000089117.html",
+  "credit": "告知パネルを gen-news-cover.py --fit で 1600×900 に収めたもの",
+  "rights": "株式会社IHI",
+  "fetched": "2026-12-05"
+ }
+}
