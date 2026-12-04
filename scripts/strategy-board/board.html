@@ -334,24 +334,6 @@ tr[data-ccount]::after{top:4px;right:4px}
   <div class="decide" id="decide"></div>
 </section>
 
-<!-- ============ タスク ============ -->
-<section class="page" data-page="tasks" data-title="タスク" hidden>
-  <div class="eyebrow">タスク</div>
-  <h1>誰が、何を、どこまでやったか</h1>
-  <p class="lead">あなたにしかできない操作と、Claude が進める作業を 1 か所に並べます。<strong>あなたが終えたらチェックを付けるだけ</strong>で、Claude が実際に終わっているかを確かめ、確かめられたら「完了（確認済み）」にします。確かめられなかったときは、何が見えなかったかを書いて差し戻します。チャットのダイアログで「やった」と答えたときも同じように扱います。</p>
-  <div class="filters" id="todo-filters"><button type="button" data-f="open" aria-pressed="true">未完了</button><button type="button" data-f="you" aria-pressed="false">あなたの番</button><button type="button" data-f="claude" aria-pressed="false">Claude の番</button><button type="button" data-f="done" aria-pressed="false">完了</button></div>
-  <div id="todos"><p class="empty">読み込み中</p></div>
-  <h2>状態の意味</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>状態</th><th>意味</th><th>次に動く人</th></tr></thead>
-    <tbody>
-    <tr><td><span class="pill warn">あなたの番</span></td><td>あなたの操作が要る（ログイン・画像認証・本人情報・素材の提供など）</td><td>あなた</td></tr>
-    <tr><td><span class="pill info">確認待ち</span></td><td>あなたがチェックを付けた。Claude が実物を見て確かめる</td><td>Claude</td></tr>
-    <tr><td><span class="pill info">Claude の番</span></td><td>あなたの承認は済み。Claude が進める</td><td>Claude</td></tr>
-    <tr><td><span class="pill ok">完了（確認済み）</span></td><td>Claude が実物で確かめた（何で確かめたかを書く）</td><td>—</td></tr>
-    </tbody></table></div>
-</section>
-
 <!-- ============ 記事の構想 ============ -->
 <section class="page" data-page="ideas" data-title="記事の構想と進み具合" hidden>
   <div class="eyebrow">記事の構想と進み具合</div>
@@ -433,21 +415,6 @@ tr[data-ccount]::after{top:4px;right:4px}
     <li>画像に出所の行は出さない。CC BY の写真は ALT に撮影者名を書く。</li>
     <li>フォロー／フォロワー比 0.45〜0.65 を崩す施策は出さない。</li>
   </ul>
-</section>
-
-<!-- ============ 計測 ============ -->
-<section class="page" data-page="afflinks" data-title="成果リンクの一覧" hidden>
-  <div class="eyebrow">成果リンクの一覧</div>
-  <h1>どの記事に、どの ASP の、どの案件のリンクが入っているか</h1>
-  <div class="stamp" id="stamp-aff"><i></i><span>データを読み込み中</span></div>
-  <p class="lead">記事の本文から、A8・楽天・バリューコマースのリンクを数えて並べています。<strong>毎日の更新で入れ替わります。</strong>数は「その記事にそのリンクが何か所あるか」です（バナーと文字のリンクを別々に数える）。</p>
-  <div class="note">バリューコマースは、記事に書いてある一休・じゃらん・Yahoo!トラベルの普通のリンクを、PR 記事に入れたタグ（LinkSwitch）が成果リンクに差し替える仕組みです。10/18 0:35 の時点では、まだ差し替わっていないことを確かめています。</div>
-  <div class="grid" id="aff-tiles"></div>
-  <div class="tabs" id="aff-tabs"></div>
-  <div class="search"><input type="search" id="aff-q" placeholder="記事・案件で探す（例：WiMAX、楽天トラベル、ハピタス）" aria-label="記事・案件で探す"><span class="status" id="aff-n"></span></div>
-  <div class="tbl"><table class="wf"><thead><tr><th>記事</th><th>ASP</th><th>案件・商品</th><th>か所</th></tr></thead><tbody id="tbl-aff"><tr><td colspan="4" class="empty">データ待ち</td></tr></tbody></table></div>
-  <h2>成果リンクが 0 本の記事</h2>
-  <ul class="plain" id="aff-zero"><li class="empty">データ待ち</li></ul>
 </section>
 
 <!-- ============ 現状 ============ -->
@@ -588,91 +555,6 @@ tr[data-ccount]::after{top:4px;right:4px}
     <li><b>個人向けカード</b>：A8 で 5 件審査中。通るまでは、ポイントサイトの紹介制度で組む（競合 The Goal の方法）。</li>
     <li><b>アクセストレード</b>：格安 SIM（LINEMO・UQ）とさとふるで競合が使っている。未登録。</li>
   </ul>
-</section>
-
-<!-- ============ 記事づくりの流れ ============ -->
-<section class="page" data-page="process" data-title="記事づくりの流れ" hidden>
-  <div class="eyebrow">記事づくりの流れ（いま実際に回しているもの）</div>
-  <h1>題材を選んでから更新まで、8 つの工程で 1 本を出している</h1>
-  <p class="lead">工程と道具は、リポジトリの <code>blog-article</code> スキル（1,152 行）に固定してあります。<strong>記事を書く前に必ずこのスキルを読む</strong>のが最上位ルール 6 です。</p>
-  <div class="flow">
-    <div class="st"><div><h3>題材を選ぶ</h3><div class="who">Claude（blog）が案を出し、あなたが選ぶ</div>
-      <p>Google トレンドだけで選ばない（10/4 に「浅すぎる」と差し戻し）。X の実機・Yahoo!リアルタイム・はてブ・YouTube・Threads を横断し、各案に「どこで・どれだけ反応があったか」を数字とリンクで付ける。<b>数字の賞味期限</b>を見る：店舗数・面積・決算は年単位で強い、価格・キャンペーンは月単位で沈む。比較の軸が 1 本しかない題材は避ける。</p>
-      <div class="tools">ops/tasks/t230-sns-trends.sh ／ trends24 ／ b.hatena.ne.jp ／ GSC ダンプ</div></div></div>
-    <div class="st"><div><h3>素材を取る</h3><div class="who">Mac（ops/tasks）が取り、Claude が目で見て選ぶ</div>
-      <p>公式サイト → プレスリリース（PR TIMES）→ Wikimedia Commons の順。<b>og:image を当てにしない</b>（6 施設中 5 枚がロゴやバナーだった）。サイズが揃った画像はバナーと疑う。X の投稿は syndication API、YouTube は oEmbed で実在と題名を照合する。</p>
-      <div class="tools">fetch-commons-photo.py ／ t115（ロゴを名前で探す）／ syndication API</div></div></div>
-    <div class="st"><div><h3>書く</h3><div class="who">Claude（blog）</div>
-      <p>冒頭は「読者の疑問 2 つ → 検索しても出てこない → だから作った → ハッカー子の一番の驚き」。<b>30 秒で分かる写真カード 6 枚</b>、対象が複数なら<b>1 対象 1 節</b>、見出しに検索語、ブランド名の左にロゴ、X の実投稿と YouTube、本文中に関連記事 2 か所。期限のあるものは上に置き、「終了」とは書かない。制作の裏側（取れなかった等）は書かない。</p>
-      <div class="tools">event-pick ／ spec-table ／ cmp-table ／ brand-logo ／ related-block</div></div></div>
-    <div class="st"><div><h3>画像を作る</h3><div class="who">Claude（このセッション内で完結）</div>
-      <p>アイキャッチは 1600×900 の<b>全面タイル＋透過の暗幕＋タイトル</b>。サブタイトルは事実の羅列ではなく「読む理由」。できた画像は必ず開いて見る。紅葉記事のように、題材と合わない写真（夏の庭）は差し替える（10/12）。</p>
-      <div class="tools">gen-mosaic-hero.py ／ IPA ゴシック ／ Pillow</div></div></div>
-    <div class="st"><div><h3>検査する</h3><div class="who">Claude</div>
-      <p><code>npm run build</code> → <code>astro check</code> → 記事 UX 検査 → 太字崩れ検査 → アンカー切れの機械照合 → スマホ幅の描画。build が落ちても検査は古い dist で通るので、Complete! を先に確認する。</p>
-      <div class="tools">check-article-ux.py ／ check-md-bold.py ／ check-logos.mjs</div></div></div>
-    <div class="st"><div><h3>公開する</h3><div class="who">Claude が PR → CI → マージ</div>
-      <p>公開の可否は聞かなくてよい。<b>報告にはプレビュー URL（記事パス付き）を必ず付け、レビューのお願いの形で出す</b>。あなたはプレビューのページに直接指摘を書き込み、Claude が読みに行く。</p>
-      <div class="tools">PR の bot コメント → https://&lt;8 桁&gt;.daily-hack.pages.dev/posts/&lt;slug&gt;/</div></div></div>
-    <div class="st"><div><h3>X で告知する</h3><div class="who">tweet2 が文面と画像、あなたが承認、OpenClaw が投稿</div>
-      <p>blog 側は <code>docs/cross-session-requests.md</code> に記事 URL・要点 3 つ・画像を書いて頼む。<b>画像を見たうえでの 👍 が無ければ投稿しない</b>。既定は 2 投稿のスレッド。</p>
-      <div class="tools">x-post-copy ／ x-post-images ／ 画像レビューページ</div></div></div>
-    <div class="st"><div><h3>更新し続ける</h3><div class="who">Mac の定期ジョブと Claude</div>
-      <p>毎日 5:30 に、期限切れの語を含む記事から順に、出典 URL 付きの更新案 PR を 1 本（約 $2.1/月の推定）。毎月 4 日にアクセス分析（$0）。毎日この作戦室のデータ更新（$0）。</p>
-      <div class="tools">refresh-daily.sh ／ check-stale-wording.py ／ board-weekly</div></div></div>
-  </div>
-  <h2>アフィリエイト記事で、この流れに足すもの</h2>
-  <ul class="plain">
-    <li><b>題材を選ぶ段</b>：「読者の次の行動」と「提携済みの案件」が重なるかを最初に確かめる。重ならない題材はクリック広告で受ける前提で書く。</li>
-    <li><b>素材を取る段</b>：<b>自分の一次データ</b>（マンション別の対応状況・実測・価格調査）を必ず 1 つ作る。競合分析で、個人が上位に出ていたのはこれがあるページだけだった。</li>
-    <li><b>書く段</b>：成果リンクの置き場所を型で決める（戦術のページ）。同じ案件を冒頭・比較表・各項目末・まとめに置く。記事を <code>isPR: true</code> にする。</li>
-    <li><b>公開後</b>：記事別の ASP クリック・発生・承認を週次で見る（計測のページ）。</li>
-  </ul>
-</section>
-
-<!-- ============ アフィ記事の作り方 ============ -->
-<section class="page" data-page="playbook" data-title="アフィ記事の作り方" hidden>
-  <div class="eyebrow">アフィ記事の作り方（2026-10-31 導入）</div>
-  <h1>案件を先に選び、申し込む直前の 1 人に、3 つの判断材料を届けて、週に 1 か所だけ直す</h1>
-  <p class="lead" data-cid="playbook.lead">あなたが渡した運用マニュアル（PDF 50 ページ）を、daily-hack の手順に組み込みました。<strong>以後のアフィリエイト記事はすべてこの順番で作ります。</strong>手順の本体は daily-hack の <code>.claude/skills/affiliate-article/SKILL.md</code>（記事を書くセッションは必ず読む）、方針と案件カードは <code>docs/affiliate-playbook.md</code>、原本の写しは非公開の affiliate のリポジトリにあります。</p>
-  <div class="flow">
-    <div class="st"><div><h3>案件を選ぶ</h3><div class="who">affiliate</div><p>候補は 3 件だけ。<b>点数より先に必須条件</b>（対象者と無料の範囲・成果地点と否認条件・掲載先と表現の条件・提携状態とリンクの条件）。1 件につき 1 枚の<b>案件カード</b>を作り、空欄は「未確認」と書く。承認後は公式の方法でリンクを作り、<b>公開前に遷移先を実物で確かめる</b>。</p></div></div>
-    <div class="st"><div><h3>記事を作る</h3><div class="who">blog3（3 店比較は affiliate が商品データと根拠を先に用意）</div><p>読者は<b>「申し込む・買う直前の 1 人」</b>。困っている場面・試したこと・知りたい 3 つ・対象にしない人を書き、記事の約束を 1 文にする。疑問は 10 個出して<b>最初の記事で答える 3 つ</b>に絞る。<b>根拠台帳</b>で公式の事実・体験・読者の声・仮説・未確認を分ける。未利用なら調査型（架空の体験を作らない）。</p><p>構成は 6 段：① PR 表記 ② 誰の何の迷いに答えるか ③ 合いそうな人／合わなそうな人 ④ 疑問 3 つへの回答（根拠つき）⑤ 流れと事前の注意点 ⑥ 公式の対象条件を確かめる案内（ここに成果リンク・3 店ボタン）。</p></div></div>
-    <div class="st"><div><h3>読者に届ける</h3><div class="who">tweet2</div><p>プロフィールと固定投稿で「何が読めるか」を伝える。<b>1 記事から告知 30 本の候補</b>（悩み・準備・選び方・疑問・調査で分かったこと×6）。130 字前後に判断材料 1 つ・PR 表記。<b>数本ずつ出して反応を見る</b>。LINE で第三者の広告は配信しない（7 回の整理ガイドは公開記事のシリーズとして使う）。</p></div></div>
-    <div class="st"><div><h3>数字で育てる</h3><div class="who">affiliate</div><p>投稿の表示 → 記事 → 広告クリック → 発生 → 承認・否認・未確定 → 入金を分けて記録。<b>来週直すのは 1 か所だけ</b>。少数の成果で断定しない。承認率は同じ発生月で比べる。未確定の報酬を先取りしない。</p></div></div>
-  </div>
-  <h2 data-cid="playbook.cards">案件カード（最初の 3 件）</h2>
-  <p class="src">A8 の提携中から、無料で比較・相談できるサービスで、既存の記事（固定費・光回線・引っ越し）とつながるものを選んだ。報酬は広告側の条件。<b>「未確認」は A8 の案件ページで確かめてから記事に使う</b>（成果地点か媒体条件が不明なものは保留）。</p>
-  <div class="tbl"><table class="wf"><thead><tr><th>欄</th><th>① ガス屋の窓口</th><th>② エネピ（ガス）</th><th>③ auひかり</th></tr></thead><tbody>
-    <tr><td>報酬・成果地点</td><td>新規契約 20,000 円</td><td>切替完了 15,000 円</td><td>新規開通 30,000 円</td></tr>
-    <tr><td>読者・対象条件</td><td><span class="pill warn">未確認</span> 対象エリア・都市ガスかプロパンか</td><td><span class="pill warn">未確認</span> 対象エリア・個人か法人か</td><td><span class="pill warn">未確認</span> 提供エリア・戸建てか集合住宅か</td></tr>
-    <tr><td>読者の負担（無料の範囲）</td><td><span class="pill warn">未確認</span></td><td><span class="pill warn">未確認</span></td><td><span class="pill warn">未確認</span> 工事費の条件・解約金</td></tr>
-    <tr><td>期限・否認条件</td><td><span class="pill warn">未確認</span></td><td><span class="pill warn">未確認</span></td><td><span class="pill warn">未確認</span></td></tr>
-    <tr><td>媒体・表現</td><td><span class="pill warn">未確認</span></td><td><span class="pill warn">未確認</span></td><td><span class="pill warn">未確認</span></td></tr>
-    <tr><td>承認・支払</td><td><span class="pill ok">提携中</span></td><td><span class="pill ok">提携中</span></td><td><span class="pill ok">提携中</span></td></tr>
-    <tr><td>記事の切り口（案）</td><td>ガス代が高い家が、乗り換えの相談の前に調べておくこと</td><td>電気とガスの比較サイトで、切替の前に確かめること</td><td>引っ越し先で光回線を選ぶ前に確認する 3 つ（エリア・工事・解約）</td></tr>
-    <tr><td>次の確認</td><td colspan="3">A8 の案件ページで成果条件・否認条件・媒体条件を読む（affiliate・Mac で読むだけ）→ 埋まったら記事の候補として「記事の構想と進み具合」に足す</td></tr>
-  </tbody></table></div>
-  <h2 data-cid="playbook.check">公開前に、この表で文章を磨く</h2>
-  <div class="tbl"><table><thead><tr><th>そのまま出さない</th><th>確認して書く形</th></tr></thead><tbody>
-    <tr><td>予約するだけで報酬が入る</td><td>成果条件を満たし、承認後に報酬となる</td></tr>
-    <tr><td>絶対に◯◯できる</td><td>対象者・支援内容・確認できた対応範囲を説明する</td></tr>
-    <tr><td>無料だから何も失わない</td><td>無料の範囲・必要な時間・登録情報を説明する</td></tr>
-    <tr><td>誰でも月◯万円</td><td>試算の単価・件数・費用を分けて示す</td></tr>
-    <tr><td>使って人生が変わった</td><td>本人の記録がある事実と感想だけを書く</td></tr>
-    <tr><td>この保険・投資が一番いい</td><td>個別の推奨を避け、公式の相談対象と確認項目を示す</td></tr>
-    <tr><td>今だけ。残り◯名</td><td>根拠と期限を確認できなければ削除する</td></tr>
-  </tbody></table></div>
-  <ul class="plain"><li>広告と分かる表示が、記事・告知の見やすい場所にある</li><li>対象者・無料の範囲・注意点・出典が揃っている</li><li>リンク先が説明した内容と一致し、規約上使える媒体である（遷移先を実物で確かめる）</li></ul>
-  <h2 data-cid="playbook.week">週の運用</h2>
-  <div class="tbl"><table><thead><tr><th>曜日</th><th>作業</th><th>担当</th></tr></thead><tbody>
-    <tr><td>月</td><td>案件条件・終了通知・先週の数字を確認</td><td>affiliate（毎朝の定例）</td></tr>
-    <tr><td>火</td><td>読者の疑問を 1 つ補う記事更新</td><td>blog3</td></tr>
-    <tr><td>水</td><td>告知候補を作り、数本を確認して公開</td><td>tweet2</td></tr>
-    <tr><td>木</td><td>未確認事項・問い合わせ・リンクを整理</td><td>affiliate</td></tr>
-    <tr><td>金</td><td>週次分析と、来週の変更箇所を 1 つ決める</td><td>affiliate → この作戦室</td></tr>
-  </tbody></table></div>
-  <p class="src">2 案件目に進む条件：1 案件目の記事と導線が完成し条件の変更を追える／発生から確定までを記録できる／読者の反応から改善の理由を説明できる／既存記事を更新する時間を残せる。広げる単位は「隣の悩み」。</p>
 </section>
 
 <!-- ============ ルールと教訓 ============ -->
@@ -950,99 +832,6 @@ tr[data-ccount]::after{top:4px;right:4px}
   <p>X では記事の「一番の驚き」を出し、成果リンクは記事側に置く。X に成果リンクを直接貼る場合は、各 ASP に X をメディアとして登録してから（A8・もしも・バリューコマースは可）。</p>
 </section>
 
-<!-- ============ 12 週の予定 ============ -->
-<section class="page" data-page="schedule" data-title="これからの動き" hidden>
-  <div class="eyebrow">これからの動き（2026-10-13 〜 2027-01-03）</div>
-  <h1>前半は既存資産の収益化、後半は一次データの記事と時期の山</h1>
-  <p class="lead">いまの週は色が付きます。各週の終わりに、判断をもらう点（ゲート）を置いています。<strong>毎週の所見と、あなたのコメントで予定は書き換わります</strong>（変わった点は更新履歴に残ります）。セール日程は例年の傾向で、確定したら差し替えます。</p>
-  <div class="phase">第 1 段 既存資産の収益化（1〜4 週）</div>
-  <div class="week" data-week="2026-10-13"><div class="d"><b>1 週</b>10/13〜10/19</div><div><h3>仕掛けを入れる</h3><ul>
-    <li>A8 の提携一覧（名前・報酬・本人可否）を毎週自動で取る仕組みを入れる（10/12 済み）</li>
-    <li>バリューコマースでふるなび・一休・じゃらん・Yahoo!トラベルへ提携申請 → LinkSwitch のタグを導入</li>
-    <li>主題とずれた自動挿入を外す（10/12 済み・3 記事）</li>
-    <li>記事ごとの参照元（X か検索か）の記録を始める</li></ul>
-    <div class="gate">ゲート：LinkSwitch・セルフバック・アクセストレード登録の可否</div></div></div>
-  <div class="week" data-week="2026-10-20"><div class="d"><b>2 週</b>10/20〜10/26</div><div><h3>読まれている記事に導線を置く（型 E）</h3><ul>
-    <li>ふるさと納税・旅行・タワー建設マップ・ポイ活の 6〜8 本に、合う案件を 1〜3 か所</li>
-    <li>4〜10 位でクリック率の低い記事のタイトルと説明文を直す（自動所見の候補から）</li></ul>
-    <div class="gate">ゲート：置いた案件の選び方の確認</div></div></div>
-  <div class="week" data-week="2026-10-27"><div class="d"><b>3 週</b>10/27〜11/2</div><div><h3>新記事 ①：独自の切り口の比較記事</h3><ul>
-    <li>題材は「X で反応が良かった話題 × 提携案件」から候補を 3 つ出し、あなたが選ぶ（候補は 2 週目の終わりまでに作戦室へ）</li></ul>
-    <div class="gate">ゲート：記事のプレビューのレビュー</div></div></div>
-  <div class="week" data-week="2026-11-03"><div class="d"><b>4 週</b>11/3〜11/9</div><div><h3>新記事 ② 型 C：ふるさと納税 年末の駆け込み</h3><ul>
-    <li>サイト別のポイント還元と期限。返礼品を強調しない書き方で</li></ul>
-    <div class="gate">ゲート：1 か月目の振り返り（計測のページ）</div></div></div>
-  <div class="phase">第 2 段 一次データと時期の山（5〜9 週）</div>
-  <div class="week" data-week="2026-11-10"><div class="d"><b>5 週</b>11/10〜11/16</div><div><h3>新記事 ③：1 か月目に効いた切り口をもう 1 本</h3><ul><li>X からの訪問と成果リンクのクリックが多かった型を、別の題材で</li></ul></div></div>
-  <div class="week" data-week="2026-11-17"><div class="d"><b>6 週</b>11/17〜11/23</div><div><h3>ブラックフライデー（例年 11 月下旬）</h3><ul><li>湾岸の商業施設＋ネット（楽天・Yahoo!）の攻略。楽天の商品リンク</li></ul></div></div>
-  <div class="week" data-week="2026-11-24"><div class="d"><b>7 週</b>11/24〜11/30</div><div><h3>年末年始の旅行予約（型 C・型 D）</h3><ul><li>同じ湾岸ホテルを一休・楽天トラベル・じゃらんで比べた価格調査</li></ul></div></div>
-  <div class="week" data-week="2026-12-01"><div class="d"><b>8 週</b>12/1〜12/7</div><div><h3>楽天スーパーSALE（例年 12 月上旬）</h3><ul><li>買い回りの組み立て（ポイント記事からの導線）</li></ul>
-    <div class="gate">ゲート：2 か月目の振り返りと後半の配分</div></div></div>
-  <div class="week" data-week="2026-12-08"><div class="d"><b>9 週</b>12/8〜12/14</div><div><h3>ふるさと納税 締め切り直前</h3><ul><li>既存のふるさと納税の記事を更新し、期限を上に</li></ul></div></div>
-  <div class="phase">第 3 段 振り返りと次の四半期（10〜12 週）</div>
-  <div class="week" data-week="2026-12-15"><div class="d"><b>10 週</b>12/15〜12/21</div><div><h3>効いた型をもう 1 本</h3><ul><li>1〜9 週で ASP クリックが多かった型を、別の地域・別のサービスで</li></ul></div></div>
-  <div class="week" data-week="2026-12-22"><div class="d"><b>11 週</b>12/22〜12/28</div><div><h3>初売り・福袋（湾岸の施設）</h3><ul><li>施設ごとの初売り日程と、ネットの福袋（楽天）</li></ul></div></div>
-  <div class="week" data-week="2026-12-29"><div class="d"><b>12 週</b>12/29〜1/3</div><div><h3>3 か月の振り返り</h3><ul><li>記事別の成果、効いた型、次の四半期の計画をこのサイトに</li></ul>
-    <div class="gate">ゲート：次の四半期の方針</div></div></div>
-  <h2>決まった動き（2026-10-18 から毎日）</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>いつ</th><th>何が起きるか</th><th>費用（1 回／1 日／1 か月）</th></tr></thead>
-    <tbody>
-    <tr><td>毎日 6:12</td><td>Mac：4 社に自動ログインして提携状況を読む</td><td>$0 ／ $0 ／ $0</td></tr>
-    <tr><td>毎日 6:40</td><td>Mac：検索データ（直近 28 日）と A8 の提携一覧を取る</td><td>$0 ／ $0 ／ $0</td></tr>
-    <tr><td>毎日 8:47</td><td>Claude：数字と所見を入れ替え、コメントに返信し、必要なら戦略と予定を書き換えて更新履歴に残す</td><td>Console 課金 $0（サブスクリプション枠のセッション）</td></tr>
-    <tr><td>毎日 5:30</td><td>記事の更新案 PR を 1 本</td><td>約 $0.07 ／ $0.07 ／ $2.1（推定）</td></tr>
-    <tr><td>毎月 4 日</td><td>アクセス分析ページの更新</td><td>$0 ／ $0 ／ $0</td></tr>
-    </tbody></table></div>
-</section>
-
-<!-- ============ X ============ -->
-<section class="page" data-page="measure" data-title="計測と振り返り" hidden>
-  <div class="eyebrow">計測と振り返り</div>
-  <h1>毎週、データが集まり、所見が出て、サイトと計画が書き換わる</h1>
-  <p class="lead">この作戦室は断面の資料ではなく、<strong>毎日自動で更新される作戦の台帳</strong>です。どこから何が来て、何を見て、誰が何を直すかを固定しておきます。</p>
-  <h2>毎週の更新の流れ</h2>
-  <div class="flow">
-    <div class="st"><div><h3>Mac が一次データを取る（毎日 6:12・6:40）</h3><div class="who">launchd：com.dailyhack.asp-sync／com.dailyhack.board-weekly</div>
-      <p>4 社の提携状況、検索データ（直近 28 日・前の 28 日・90 日）、A8 の提携一覧（名前・広告側の報酬・本人可否）。公開ブランチ <code>ops/heartbeat</code> の <code>reports/board/</code> に置く。自分の報酬額・会社名・口座は出さない。</p></div></div>
-    <div class="st"><div><h3>読者データが毎日積まれる</h3><div class="who">GitHub Actions</div>
-      <p>Cloudflare の訪問（ボット除外の数）を <code>ops/pv-archive</code> に日ごとに積む。</p></div></div>
-    <div class="st"><div><h3>スナップショットを作る（毎日 8:47）</h3><div class="who">Claude の毎日のルーティン：scripts/strategy-board/build-snapshot.mjs</div>
-      <p>上のデータと記事の中身（成果リンクの有無）から、数字・表・所見を作り、このサイトの保存先に書く。履歴も週ごとに残す。LLM は使わず、所見は決まった条件だけで出す。</p></div></div>
-    <div class="st"><div><h3>コメントと決定を読み、サイトと計画を直す</h3><div class="who">同じルーティン</div>
-      <p>あなたのコメントに返信し、指摘どおりに本文を直す。所見が計画とずれていれば（例：表示が落ちた、ある型だけ伸びた）、戦略・予定を書き換え、何をなぜ変えたかを更新履歴に残す。方針を変えるものは「決めてほしいこと」に出して、あなたの判断を待つ。</p></div></div>
-  </div>
-  <h2>自動所見の条件</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>所見</th><th>出る条件</th></tr></thead>
-    <tbody>
-    <tr><td>検索の推移</td><td>毎週必ず。表示が前の期間より 15% 以上落ちたら警告</td></tr>
-    <tr><td>タイトル直しの候補</td><td>4〜10 位・表示 20 回以上・クリック率 3% 未満の記事（上位 5 本）</td></tr>
-    <tr><td>成果リンクの空白</td><td>直近 28 日に読まれた上位 20 本のうち、成果リンクが 0 の記事</td></tr>
-    <tr><td>使わない案件</td><td>A8 の提携中で、読者層と合わない案件（チャットレディ等）</td></tr>
-    <tr><td>データの古さ</td><td>検索・A8・読者データのどれかが 10 日以上更新されていない</td></tr>
-    <tr><td>審査の長期化</td><td>手続きの待ちが申請から 21 日を超えた</td></tr>
-    <tr><td>検索以外から来ている記事</td><td>直近 28 日の訪問が 30 以上で、検索クリックが訪問の 2 割未満（X・直接・一斉アクセスのどれかを詳細で見る）</td></tr>
-    </tbody></table></div>
-  <h2>見る数字</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>段</th><th>数字</th><th>出どころ</th><th>いま</th></tr></thead>
-    <tbody>
-    <tr><td>見つけられる</td><td>検索表示・平均順位</td><td>Search Console</td><td><span class="pill ok">自動</span></td></tr>
-    <tr><td>選ばれる</td><td>検索クリック・CTR</td><td>同上</td><td><span class="pill ok">自動</span></td></tr>
-    <tr><td>読まれる</td><td>実ブラウザの訪問（ボット除外）</td><td>Cloudflare</td><td><span class="pill ok">自動</span></td></tr>
-    <tr><td>押される</td><td>ASP のクリック（記事別）</td><td>各 ASP のレポート</td><td><span class="pill warn">未</span></td></tr>
-    <tr><td>申し込まれる・確定する</td><td>発生・承認の件数と額</td><td>同上</td><td><span class="pill warn">未</span></td></tr>
-    </tbody></table></div>
-  <div class="note">ASP のクリック・発生・承認は自分の報酬に関わるので、公開ブランチには出せません。Mac から非公開のままこのサイトへ届ける経路を作るまでは、月 1 回、あなたが管理画面の数字をコメントで貼る形にします。経路の作り方は「決めてほしいこと」に出しています。</div>
-  <h2>振り返りのしかた</h2>
-  <ul class="plain">
-    <li>報告する件数は一次情報（ASP の管理画面・Search Console）だけ。ログの再集計で言わない。</li>
-    <li>「0 件」は、いつ時点の 0 かを必ず添える。</li>
-    <li>4 週ごとに、型別（A〜E）に成果を並べ、効いた型に次の 4 週を寄せる。</li>
-  </ul>
-</section>
-
 <!-- ============ 更新履歴 ============ -->
 <section class="page" data-page="changelog" data-title="更新履歴" hidden>
   <div class="eyebrow">更新履歴</div>
@@ -1244,7 +1033,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     db.collection('feedback').orderBy('createdAt','desc').onSnapshot(snap=>{
       ALL=snap.docs.map(d=>{const v=d.data(); return Object.assign({id:d.id,scope:v.scope||(v.cid?'block':'page'),cid:v.cid||v.anchor||'',quote:v.quote||'',reply:v.reply||''},v);});
       applyCounts(); window.__ALL=ALL; openPendingC();
-      $$('a[data-page]',toc).forEach(a=>{ if(a.dataset.page==='tasks') return; const n=ALL.filter(c=>c.page===a.dataset.page&&!c.reply).length; const b=a.querySelector('.badge'); b.hidden=!n; b.textContent=n; });
+      $$('a[data-page]',toc).forEach(a=>{ const n=ALL.filter(c=>c.page===a.dataset.page&&!c.reply).length; const b=a.querySelector('.badge'); b.hidden=!n; b.textContent=n; });
       const open=ALL.filter(c=>!c.reply).length, fb=$('a[data-page="feedback"] .badge',toc); fb.hidden=!open; fb.textContent=open;
       renderList(); renderThread();
     },()=>{});
@@ -1255,7 +1044,6 @@ tr[data-ccount]::after{top:4px;right:4px}
     db.collection('ideas').onSnapshot(snap=>{ IDEAS=snap.docs.map(d=>Object.assign({id:d.id},d.data())); ideaFilters(); renderIdeas(); renderHome(); const n=IDEAS.filter(t=>t.status==='idea').length, b=$('a[data-page="ideas"] .badge',toc); if(b){ b.hidden=!n; b.textContent=n; } },()=>{ $('#ideas').innerHTML='<p class="empty">読み込めませんでした。</p>'; });
     db.doc('xdrafts/current').onSnapshot(s=>{ const d=s.exists?s.data():null; renderXDrafts(d); XCAL=(d&&d.calendar)||[]; renderXCal(); renderHome(); },()=>{ $('#xdrafts-meta').textContent='読み込めませんでした。'; });
     db.collection('linkplan').onSnapshot(snap=>{ LINKS=snap.docs.map(d=>Object.assign({id:d.id},d.data())); renderLinkplan(); },()=>{});
-    db.collection('todos').onSnapshot(snap=>{ TODOS=snap.docs.map(d=>Object.assign({id:d.id},d.data())); renderTodos(); renderHome(); const n=TODOS.filter(t=>t.status==='you').length, b=$('a[data-page="tasks"] .badge',toc); if(b){ b.hidden=!n; b.textContent=n; } },()=>{ $('#todos').innerHTML='<p class="empty">読み込めませんでした。</p>'; });
     db.doc('results/latest').onSnapshot(s=>{ RESULTS=s.exists?s.data():null; renderResults(); if(SNAP) renderCalc(); renderHome(); },()=>{});
     // 全体像の「前週・前月との差」用の日ごとの記録（毎朝のルーティンが build-snapshot.mjs --hist で 1 行足す・2026-11-19）
     db.doc('snapshot/hist').onSnapshot(s=>{ HIST=s.exists?s.data():null; renderHome(); },()=>{});
@@ -1270,7 +1058,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     ['snapshot/arts','snapshot/aff','snapshot/aff2','snapshot/affitem','snapshot/affitem2'].forEach(path=>db.doc(path).onSnapshot(s=>{ if(!s.exists) return; ARTS=Object.assign({},ARTS||{},s.data()); if(SNAP){ SNAP=withA8(SNAP); try{ renderSnapshot(SNAP); }catch(e){ console.error(e); } } },()=>{}));
     // 2026-11-07: 「データ：読み込み中」のまま数字が出ない（利用者の画面）。読めなかった理由を画面に出す
     // 理由は左の「データ：」と、各ページの上の緑の丸（stamp）の両方に出す（利用者が見る場所）
-    const snapFail=(why)=>{ const t='毎日の数字を読めない（'+why+'）'; const m=$('#meta-data'); if(m) m.textContent=t; ['stamp-home','stamp-now','stamp-asp','stamp-aff'].forEach(id=>{ const el=$('#'+id); if(el){ el.classList.add('stale'); const sp=el.querySelector('span'); if(sp) sp.textContent=t; } }); };
+    const snapFail=(why)=>{ const t='毎日の数字を読めない（'+why+'）'; const m=$('#meta-data'); if(m) m.textContent=t; ['stamp-home','stamp-now','stamp-asp'].forEach(id=>{ const el=$('#'+id); if(el){ el.classList.add('stale'); const sp=el.querySelector('span'); if(sp) sp.textContent=t; } }); };
     // 購読が 8 秒たっても届かなければ、get で直接読む（購読だけが止まっている場合の逃げ道・2026-11-07）
     setTimeout(async()=>{ if(SNAP) return;
       try{ const [l,a8,ar,af,ai,af2,ai2]=await Promise.all(['snapshot/latest','snapshot/a8','snapshot/arts','snapshot/aff','snapshot/affitem','snapshot/aff2','snapshot/affitem2'].map(pth=>db.doc(pth).get().catch(e=>({__err:e}))));
@@ -1358,7 +1146,7 @@ tr[data-ccount]::after{top:4px;right:4px}
   // 部分ごとに分けて描き、落ちた部分は名前と理由を左の「データ：」の行に出す（ほかの部分は描き続ける）
   function renderSnapshot(S){
     const errs=[]; const safe=(name,fn)=>{ try{ fn(); }catch(e){ console.error(name,e); errs.push(name+'（'+String(e&&e.message||e).slice(0,80)+'）'); } };
-    safe('全体像',()=>renderSnapshotTop(S)); safe('全体像の先頭',renderHome); safe('ASP と案件',renderA8); safe('成果リンクの一覧',renderAff); safe('現状の数字',()=>renderNowHub(S)); safe('付箋',applyCounts);
+    safe('全体像',()=>renderSnapshotTop(S)); safe('全体像の先頭',renderHome); safe('ASP と案件',renderA8); safe('現状の数字',()=>renderNowHub(S)); safe('付箋',applyCounts);
     if(errs.length){ const m=$('#meta-data'); if(m) m.textContent=(jst(S.generatedAt)||'—')+' 更新・表示に失敗した部分: '+errs.join('、'); }
   }
 
@@ -1639,11 +1427,9 @@ tr[data-ccount]::after{top:4px;right:4px}
     const card=(cid,head,pill,body)=>'<div class="c" data-cid="'+cid+'"><div class="h">'+head+(pill||'')+'</div>'+body+'</div>';
     // 判断待ち
     const undec=DECISIONS.filter(d=>{ const b=$('#d-'+d.id); return b&&!b.checked; });
-    const you=(TODOS||[]).filter(t=>t.status==='you');
     const prs=H&&H.openPRs, recent=prs?prs.filter(p=>p.age!=null&&p.age<=14):[];
     cards.push(card('home.know.decide','あなたの判断待ち','',
-      '<ul>'+(db?'<li><a href="#home" data-hm-jump="decide">決めてほしいこと</a>：チェックの付いていないもの '+undec.length+' 件</li>'
-      +'<li><a href="#tasks">タスク</a>：あなたの番 '+you.length+' 件'+(you.length?'（'+you.slice(0,3).map(t=>esc(String(t.title||'').slice(0,24))).join('、')+(you.length>3?' ほか':'')+'）':'')+'</li>':'<li>決めてほしいこと・タスク：データ待ち（保存先につながっていない）</li>')
+      '<ul>'+(db?'<li><a href="#home" data-hm-jump="decide">決めてほしいこと</a>：チェックの付いていないもの '+undec.length+' 件</li>':'<li>決めてほしいこと：データ待ち（保存先につながっていない）</li>')
       +(prs?'<li>マージ待ちの PR '+prs.length+' 本（うち 14 日以内 '+recent.length+' 本）'+(recent.length?'<ul>'+recent.slice(0,5).map(p=>'<li><a href="https://github.com/Yokottinnn/daily-hack/pull/'+p.n+'" target="_blank" rel="noopener">#'+p.n+'</a> '+esc(p.t)+'</li>').join('')+'</ul>':'')+'</li>':'<li>マージ待ちの PR：データ待ち（毎朝のスナップショットで読む）</li>')+'</ul>'));
     // 止まっているデータ
     if(H){ const st=(H.stale||[]).filter(x=>x.days==null||x.days>=x.lim);
@@ -1677,24 +1463,6 @@ tr[data-ccount]::after{top:4px;right:4px}
   function renderHome(){ const S=SNAP; const parts=[['止まっているもの',()=>renderHomeBlocked(S)],['X',()=>renderHomeX(S)],['ブログ',()=>renderHomeBlog(S)],['アフィリエイト',renderHomeAff],['14 日',()=>renderHomeCal(S)],['知っておくこと',()=>renderHomeKnow(S)]];
     for(const [n,fn] of parts){ try{ fn(); }catch(e){ console.error('全体像 '+n,e); } } try{ applyCounts(); }catch(e){} }
 
-  // ---- 成果リンクの一覧 ----
-  let affF='all';
-  function renderAff(){ const S=SNAP||{}; const inv=S.affInventory||[]; const tb=$('#tbl-aff'); if(!tb) return;
-    if(!inv.length){ tb.innerHTML='<tr><td colspan="4" class="empty">データ待ち（次の更新で入ります）</td></tr>'; return; }
-    const tot={}; inv.forEach(a=>a.items.forEach(i=>{ tot[i.asp]=(tot[i.asp]||0)+i.n; }));
-    const arts={}; inv.forEach(a=>{ new Set(a.items.map(i=>i.asp)).forEach(x=>{ arts[x]=(arts[x]||0)+1; }); });
-    $('#aff-tiles').innerHTML=Object.keys(tot).sort((a,b)=>tot[b]-tot[a]).map(k=>'<div class="tile" data-cid="aff.tile.'+hash(k)+'"><div class="k">'+esc(k)+'</div><div class="v">'+fmtN(tot[k])+'</div><div class="s">'+fmtN(arts[k])+' 記事</div></div>').join('')+'<div class="tile" data-cid="aff.tile.zero"><div class="k">成果リンクが 0 本の記事</div><div class="v">'+fmtN(inv.filter(a=>!a.total).length)+'</div><div class="s">全 '+fmtN(inv.length)+' 本</div></div>';
-    const keys=['all',...Object.keys(tot).sort((a,b)=>tot[b]-tot[a])];
-    $('#aff-tabs').innerHTML=keys.map(k=>'<button type="button" data-a="'+esc(k)+'" aria-pressed="'+(k===affF)+'">'+esc(k==='all'?'すべて':k)+'</button>').join('');
-    $$('#aff-tabs button').forEach(b=>b.addEventListener('click',()=>{ affF=b.dataset.a; renderAff(); }));
-    const q=($('#aff-q').value||'').trim().toLowerCase();
-    const rows=[]; inv.forEach(a=>{ const its=a.items.filter(i=>affF==='all'||i.asp===affF); its.forEach((i,ix)=>rows.push({a,i,first:ix===0,span:its.length})); });
-    const vis=rows.filter(r=>!q||(r.a.title||'').toLowerCase().includes(q)||r.a.slug.includes(q)||r.i.item.toLowerCase().includes(q)||r.i.asp.toLowerCase().includes(q));
-    $('#aff-n').textContent=vis.length+' 行';
-    tb.innerHTML=vis.map(r=>'<tr data-cid="aff.'+esc(r.a.slug)+'.'+hash(r.i.asp+r.i.item)+'"><td><a href="https://daily-hack.fieldbeside.com/posts/'+esc(r.a.slug)+'/" target="_blank" rel="noopener">'+esc(r.a.title||r.a.slug)+'</a>'+(r.a.isPR?'':' <span class="pill warn">PR 表記なし</span>')+'</td><td>'+esc(r.i.asp)+'</td><td>'+esc(r.i.item)+'</td><td class="num">'+fmtN(r.i.n)+'</td></tr>').join('')||'<tr><td colspan="4" class="empty">該当なし</td></tr>';
-    $('#aff-zero').innerHTML=inv.filter(a=>!a.total).map(a=>'<li data-cid="aff.zero.'+esc(a.slug)+'"><a href="https://daily-hack.fieldbeside.com/posts/'+esc(a.slug)+'/" target="_blank" rel="noopener">'+esc(a.title||a.slug)+'</a></li>').join('')||'<li>ありません。</li>';
-    stamp('stamp-aff',S); applyCounts(); }
-  $('#aff-q').addEventListener('input',renderAff);
   // ---- 記事を調べる ----
   let ART=[];
   function whyShort(a,M){
@@ -1814,9 +1582,6 @@ tr[data-ccount]::after{top:4px;right:4px}
     $('#c-out').innerHTML='この前提だと、<b>1 本あたり月 '+fmtN(Math.round(perArt))+' 円</b>。いまの成果リンク入り '+fmtN(n)+' 本で月 約 '+fmtN(now)+' 円。目標の月 '+fmtN(v('#c-goal'))+' 円には '
       +(need==null?'計算できない（どれかが 0）':'<b>'+fmtN(need)+' 本</b>（あと '+fmtN(Math.max(0,need-n))+' 本）')+' が要る。'
       +'<br><span class="status">本数より効くのは「1 本の読者」：読者が 2 倍になれば必要な本数は半分になる。記事を増やすのと同時に、X の告知と検索の順位で 1 本の読者を増やす。</span>'; }
-  // ---- タスク ----
-  let TODOS=[], todoF='open';
-  const ST={you:['warn','あなたの番'],claimed:['info','確認待ち'],claude:['info','Claude の番'],verified:['ok','完了（確認済み）']};
   let IDEAS=[], LINKS=[], ideaF='active';
   // 記事の工程（2026-10-25 利用者の指示「今後の記事候補と作成状況はすべて作戦室で確認できるように」）。順番が進み具合の棒になる
   const FLOW=['idea','picked','prep','writing','review','published'];
@@ -1900,20 +1665,6 @@ tr[data-ccount]::after{top:4px;right:4px}
     const rows=LINKS.slice().sort((a,b)=>(a.order||99)-(b.order||99));
     tb.innerHTML=rows.map(r=>{ const st=LST[r.status]||LST.plan; return '<tr data-cid="ideas.l.'+esc(r.id)+'"><td><a href="https://daily-hack.fieldbeside.com/posts/'+esc(r.slug||r.id)+'/" target="_blank" rel="noopener">'+esc(r.title||r.id)+'</a></td><td>'+esc(r.readers28||'')+'</td><td>'+esc(r.programs||'')+'</td><td>'+esc(r.note||'')+'</td><td><span class="pill '+st[0]+'">'+st[1]+'</span></td></tr>'; }).join('')||'<tr><td colspan="5" class="empty">データなし</td></tr>';
     applyCounts(); }
-  function renderTodos(){
-    const box=$('#todos'); if(!box) return;
-    const rows=TODOS.filter(t=>todoF==='open'?t.status!=='verified':todoF==='you'?t.status==='you':todoF==='claude'?(t.status==='claude'||t.status==='claimed'):t.status==='verified')
-      .sort((a,b)=>(a.order||99)-(b.order||99));
-    if(!rows.length){ box.innerHTML='<p class="empty">該当するタスクはありません。</p>'; return; }
-    box.replaceChildren(...rows.map(t=>{ const el=document.createElement('div'); el.className='todo'+(t.status==='verified'?' done':''); el.dataset.cid='tasks.'+t.id;
-      const st=ST[t.status]||ST.you, canCheck=t.status==='you'||t.status==='claimed';
-      el.innerHTML='<input type="checkbox" '+(t.status==='claimed'||t.status==='verified'?'checked ':'')+(canCheck?'':'disabled ')+'aria-label="終えた"><div><b>'+esc(t.title)+'</b><div class="meta"><span class="pill '+st[0]+'">'+st[1]+'</span><span>担当：'+(t.owner==='claude'?'Claude':'あなた')+'</span>'+(t.since?'<span>'+esc(t.since)+' から</span>':'')+'</div>'
-        +(t.why?'<div class="how"><b>なぜ</b>：'+esc(t.why)+'</div>':'')+(t.how?'<div class="how"><b>やること</b>：'+esc(t.how)+'</div>':'')+(t.verify?'<div class="how"><b>Claude の確かめ方</b>：'+esc(t.verify)+'</div>':'')+(t.note?'<div class="note">'+esc(t.note)+'</div>':'')+'</div>';
-      const cb=el.querySelector('input'); cb.addEventListener('change',()=>{ if(!db) return; db.doc('todos/'+t.id).update(cb.checked?{status:'claimed',claimedAt:new Date().toISOString()}:{status:'you'}).catch(()=>{cb.checked=!cb.checked;}); });
-      return el; }));
-    applyCounts();
-  }
-  $$('#todo-filters button').forEach(b=>b.addEventListener('click',()=>{ todoF=b.dataset.f; $$('#todo-filters button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false')); renderTodos(); }));
 
   let a8F='all', aspF='all', a8Q='';
   const normQ=(t)=>String(t||'').normalize('NFKC').toLowerCase();
