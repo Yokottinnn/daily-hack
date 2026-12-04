@@ -113,7 +113,7 @@ const FILES = {
   "npb-attendance-ranking-2026": ["1-rank.jpg", "2-league.jpg"],
   "furusato-donation-ranking-2026": ["1-rank.jpg", "2-change.jpg"],
   "electronics-retailer-sales-ranking-2026": ["1-rank.jpg", "2-merge.jpg"],
-  "onsen-ranking-2026": ["1-source.jpg", "2-stay.jpg"],
+  "onsen-ranking-2026": ["1-source.jpg", "2-stay.jpg", "3-others.jpg"],
   "jleague-attendance-ranking-2026": ["1-rank.jpg", "2-hiroshima.jpg"],
   "black-friday-2026-matome": ["0-cover.jpg", "1-now.jpg", "2-week.jpg", "3-later.jpg", "4-pay5.jpg"],
   // **未投稿**（2026-11-20）。湾岸ニュース
