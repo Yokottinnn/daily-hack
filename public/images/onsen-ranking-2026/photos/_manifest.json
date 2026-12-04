@@ -33,7 +33,8 @@
   "lic": "CC BY 4.0",
   "artist": "Suikotei",
   "fetched": "2026-11-14",
-  "via": "t664"
+  "via": "t664",
+  "note": "**福島の磐梯熱海温泉の写真（Commons のファイル名 Bandai Atami Onsen Motoyu）。静岡の熱海ではない。使わない（2026-12-05）**"
  },
  "kusatsu.jpg": {
   "file": "File:251130 Yubatake, Kusatsu 10.jpg",
@@ -97,5 +98,32 @@
   "artist": "Japanexperterna.se",
   "fetched": "2026-11-14",
   "via": "t664"
+ },
+ "atami-sz-1.jpg": {
+  "file": "File:230127 Atami Onsen Shizuoka pref Japan01s3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A230127_Atami_Onsen_Shizuoka_pref_Japan01s3.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "663highland",
+  "fetched": "2026-12-05",
+  "via": "x578",
+  "note": "静岡県熱海市の熱海温泉（Commons の説明: Atami Onsen in Atami, Shizuoka prefecture）"
+ },
+ "atami-sz-2.jpg": {
+  "file": "File:181122 Atami Onsen Shizuoka pref Japan03s.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A181122_Atami_Onsen_Shizuoka_pref_Japan03s.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "663highland",
+  "fetched": "2026-12-05",
+  "via": "x578",
+  "note": "静岡県熱海市の熱海温泉（Commons の説明: Atami Onsen in Atami, Shizuoka prefecture）"
+ },
+ "atami-sz-3.jpg": {
+  "file": "File:181122 Atami Onsen Shizuoka pref Japan01s.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File%3A181122_Atami_Onsen_Shizuoka_pref_Japan01s.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "663highland",
+  "fetched": "2026-12-05",
+  "via": "x578",
+  "note": "静岡県熱海市の熱海温泉（Commons の説明: Atami Onsen in Atami, Shizuoka prefecture）"
  }
 }
