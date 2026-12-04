@@ -27,9 +27,10 @@ const hit = (name, must = [], exclude = []) => {
 };
 
 async function getJson(url, headers = {}) {
-  for (let i = 0; i < 3; i++) {
+  // 2026-12-04 affiliate: 429 は Retry-After を読み、無ければ 10・20・40 秒と待つ（以前は 3・6・9 秒で、1 シリーズ分が続けて外れた）
+  for (let i = 0; i < 4; i++) {
     const res = await fetch(url, { headers: { 'User-Agent': 'daily-hack-shop/1.0', ...headers } });
-    if (res.status === 429) { await sleep(3000 * (i + 1)); continue; }
+    if (res.status === 429) { const ra = Number(res.headers.get('retry-after')); await sleep(Math.min(60000, ra > 0 ? ra * 1000 : 10000 * 2 ** i)); continue; }
     const text = await res.text();
     if (!res.ok) throw new Error(`HTTP ${res.status} ${text.slice(0, 160).replace(/[A-Za-z0-9_-]{24,}/g, '［伏せた］')}`);
     return JSON.parse(text);
@@ -78,7 +79,8 @@ for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.json') && x !== '
       try { row[store] = await fn(q); } catch (e) { row[store] = { error: String(e.message || e).slice(0, 200) }; out.errors.push(`${sid}/${it.id}/${store}: ${row[store].error}`); }
       // 2026-11-23 affiliate: 鍵が無くて問い合わせなかった店（いまは楽天）は待たない。商品が 283 件に増え、
       // 待ち時間だけで 10 分を超えて Mac の上限（mac-weekly の 300 秒）で止められ、11/23 の朝の価格が出なかった
-      if (!(row[store] && row[store].skipped)) await sleep(1100);
+      // 2026-12-04 affiliate: Yahoo! は 2 秒空ける。11/23 に楽天の待ちを消して Yahoo! の間隔が 2.2 秒→1.1 秒に縮み、翌 11/24 から毎日 27 件が 429 になった
+      if (!(row[store] && row[store].skipped)) await sleep(store === 'yahoo' ? 2000 : 1100);
     }
     out.series[sid][it.id] = row;
   }
