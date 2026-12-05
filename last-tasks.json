@@ -1,3 +1,3 @@
 [
-      {"task": "x590-read-following-mismatch.sh", "rc": 0, "out": "生成: **2026-12-05T22:47:14+0900**  終了コード **0**  ## 一覧で「フォロー中」と出ていて、フォローしていないと覚えている欄: 9 件を、プロフィールで開き直す（15 秒まで待つ・ハンド�"}
+      {"task": "t1572-rewrite-official-facts-5.sh", "rc": 0, "out": "  取得できず HTTPError HTTP Error 429: Too Many Requests ## https://hagoogi.com/products/hand-warmer-ot-96h   取得できず HTTPError HTTP Error 429: Too Many Requests ## https://francfranc.com/products/1109100032795   取得できず URLError <urlopen error [Errno 8] nodename nor servname pr"}
   ]
