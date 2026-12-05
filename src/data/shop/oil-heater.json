@@ -1,0 +1,319 @@
+{
+  "id": "oil-heater",
+  "title": "オイルヒーター（デロンギ4機種とアイリスオーヤマ1機種）",
+  "_note": "仕様はデロンギ公式の商品ページ（2026-12-05 確認）の記載だけ。広さの目安は公式の画像・注記の表記（デロンギの試験による目安で、日本電機工業会の基準ではもっと狭い）。1時間の電気代は公式FAQの31円/kWh（税込・2022年7月22日改定）換算。価格は自動取得に任せる",
+  "columns": [
+    {
+      "key": "watt",
+      "label": "消費電力（3段階）"
+    },
+    {
+      "key": "area",
+      "label": "広さの目安（公式）"
+    },
+    {
+      "key": "surface",
+      "label": "平均表面温度"
+    },
+    {
+      "key": "timer",
+      "label": "タイマー"
+    },
+    {
+      "key": "size",
+      "label": "大きさ"
+    },
+    {
+      "key": "official",
+      "label": "公式価格（税込・12/5）"
+    }
+  ],
+  "pricesCheckedAt": null,
+  "items": [
+    {
+      "id": "delonghi-rhj10f0812",
+      "brand": "デロンギ",
+      "name": "オイルヒーター RHJ10F0812-SG",
+      "badge": "いちばん安い・1200W",
+      "summary": "1200Wでいい8〜10畳までの部屋に。切り替えは500・700・1200Wの3段階",
+      "recommended": false,
+      "specs": {
+        "watt": "500W／700W／1200W",
+        "area": "8〜10畳（公式の画像）",
+        "surface": "約80℃",
+        "timer": "24時間入／切（30分刻み）",
+        "size": "幅24.5×奥行42×高さ64cm",
+        "official": "19,800円（公式は在庫切れ表示）"
+      },
+      "source": "https://www.delonghi.com/ja-jp/p/hor-rhj10f0812-sg-oiruhi%E3%83%BCta%E3%83%BC-suto%E3%83%BCngure%E3%83%BC/RHJ10F0812-SG.html?pid=0108776316",
+      "rakuten": {
+        "keyword": "デロンギ オイルヒーター RHJ10F0812",
+        "must": [
+          "RHJ10F0812"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "yahoo": {
+        "keyword": "デロンギ オイルヒーター RHJ10F0812",
+        "must": [
+          "RHJ10F0812"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "amazon": {
+        "keyword": "デロンギ オイルヒーター RHJ10F0812",
+        "asin": null
+      }
+    },
+    {
+      "id": "delonghi-rhj21f1015",
+      "brand": "デロンギ",
+      "name": "ヴェルティカルド RHJ21F1015-LG",
+      "badge": "1500W・薄型",
+      "summary": "1500Wで10〜13畳まで。ほかより奥行が浅いタイプ",
+      "recommended": false,
+      "specs": {
+        "watt": "600W／900W／1500W",
+        "area": "10〜13畳（公式の画像）",
+        "surface": "約80℃",
+        "timer": "24時間入／切（30分刻み）",
+        "size": "幅26×奥行52×高さ65cm",
+        "official": "32,800円"
+      },
+      "source": "https://www.delonghi.com/ja-jp/p/oiruhi%E3%83%BCta%E3%83%BC-rhj21f1015-lg-vueruteikarudo-oiruhi%E3%83%BCta%E3%83%BC-raitogure%E3%83%BC/RHJ21F1015-LG.html?pid=0108156302",
+      "rakuten": {
+        "keyword": "デロンギ ヴェルティカルド RHJ21F1015",
+        "must": [
+          "RHJ21F1015"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "yahoo": {
+        "keyword": "デロンギ ヴェルティカルド RHJ21F1015",
+        "must": [
+          "RHJ21F1015"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "amazon": {
+        "keyword": "デロンギ ヴェルティカルド RHJ21F1015",
+        "asin": null
+      }
+    },
+    {
+      "id": "delonghi-rhj35m0812",
+      "brand": "デロンギ",
+      "name": "アミカルド RHJ35M0812-DG",
+      "badge": "ECO運転・70℃",
+      "summary": "1200Wで表面を約70℃に抑え、ECO運転ボタンがある",
+      "recommended": true,
+      "specs": {
+        "watt": "1200W（1500WはRHJ35M1015）",
+        "area": "〜10畳（公式の試験）／日本電機工業会の基準では約8畳",
+        "surface": "約70℃",
+        "timer": "ノブで設定",
+        "size": "幅26×奥行43×高さ65cm",
+        "official": "37,800円"
+      },
+      "source": "https://www.delonghi.com/ja-jp/p/oiruhi%E3%83%BCta%E3%83%BC-rhj35m0812-dg-amikarudo-oiruhi%E3%83%BCta%E3%83%BC-da%E3%83%BCkugure%E3%83%BC/RHJ35M0812-DG.html?pid=0185398313",
+      "rakuten": {
+        "keyword": "デロンギ アミカルド RHJ35M0812",
+        "must": [
+          "RHJ35M0812"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "yahoo": {
+        "keyword": "デロンギ アミカルド RHJ35M0812",
+        "must": [
+          "RHJ35M0812"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "amazon": {
+        "keyword": "デロンギ アミカルド RHJ35M0812",
+        "asin": null
+      }
+    },
+    {
+      "id": "delonghi-rhj65l0915",
+      "brand": "デロンギ",
+      "name": "ユニカルド RHJ65L0915",
+      "badge": "表面約60℃・広い部屋",
+      "summary": "表面をいちばん低い約60℃に抑え、1500Wで〜13畳。子どもやペットのいる家に",
+      "recommended": false,
+      "specs": {
+        "watt": "1500W（1200WはRHJ65L0712）",
+        "area": "〜13畳（公式の試験）／日本電機工業会の基準では約10畳",
+        "surface": "約60℃",
+        "timer": "24時間デジタルタイマー",
+        "size": "幅30×奥行56×高さ68cm",
+        "official": "50,800円"
+      },
+      "source": "https://www.delonghi.com/ja-jp/p/oiruhi%E3%83%BCta%E3%83%BC-rhj65l0915-yunikarudo-oiruhi%E3%83%BCta%E3%83%BC-buratsuku/RHJ65L0915.html?pid=0110858300",
+      "rakuten": {
+        "keyword": "デロンギ ユニカルド RHJ65L0915",
+        "must": [
+          "RHJ65L0915"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "yahoo": {
+        "keyword": "デロンギ ユニカルド RHJ65L0915",
+        "must": [
+          "RHJ65L0915"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "amazon": {
+        "keyword": "デロンギ ユニカルド RHJ65L0915",
+        "asin": null
+      }
+    },
+    {
+      "id": "iris-ioh1208ks",
+      "brand": "アイリスオーヤマ",
+      "name": "オイルヒーター ストレートフィン IOH-1208KS-W",
+      "badge": "傾きセンサー・8畳",
+      "summary": "1200Wで8畳（13㎡）まで。強・中・弱の3段階で、傾くと止まる安全装置つき",
+      "recommended": false,
+      "specs": {
+        "watt": "500W／700W／1200W",
+        "area": "13㎡（8畳）（説明書）",
+        "surface": "公式に記載なし",
+        "timer": "公式に記載なし",
+        "size": "幅25×奥行39.5×高さ65cm・8.6kg",
+        "official": "公式に記載なし"
+      },
+      "source": "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/oil-heater/straight-fin/oil-heater-straight-bets-fin",
+      "rakuten": {
+        "keyword": "アイリスオーヤマ オイルヒーター IOH-1208KS",
+        "must": [
+          "IOH-1208KS"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "yahoo": {
+        "keyword": "アイリスオーヤマ オイルヒーター IOH-1208KS",
+        "must": [
+          "IOH-1208KS"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "フィルター",
+          "カバー",
+          "ハンガー",
+          "キャスター",
+          "リモコン"
+        ]
+      },
+      "amazon": {
+        "keyword": "アイリスオーヤマ オイルヒーター IOH-1208KS",
+        "asin": null
+      }
+    }
+  ]
+}
