@@ -68,6 +68,12 @@
 
 <!-- 新しい記録がこの下に追加される（新しいものが上） -->
 
+### 2026-12-06 — 作戦室 2026-12-06: Mac の実行役が 12/6 01:45 JST から停止中のため、検索・A8・X・3 店ボタン価格・asp-sync は 12/5 朝のまま。止まっているものに mac-executor-stopped を追加（manual.json）。db 更新・changelog 済み。popular-posts 再生成
+
+次のアクション:
+
+- [ ] Mac の復旧確認後に board-weekly / asp-sync の新しい数字で作戦室を更新。3 店ボタン確認 t1610〜t1678 の再開
+
 ### 2026-12-06 — 湾岸ニュース 2026-12-06: 3 本（NERD ODYSSEY・有明ガーデン新春もちつき・Startup JAPAN EXPO）
 
 次のアクション:

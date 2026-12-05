@@ -100,6 +100,16 @@
       "since": "2026-11-27",
       "status": "Mac は毎朝 ASP の成果を非公開の置き場に送れている（12/4 朝 7:01 の分まで届いている）。止まっているのは、それを作戦室の db（results/latest）へ載せる段（affiliate の担当）。12/3 18:32 に利用者の指示で affiliate のセッションへ直接届けた（PR #2108）。12/4 朝の時点ではまだ 11/27 のまま",
       "until": "2026-12-04"
+    },
+    "mac-executor-stopped": {
+      "kind": "job",
+      "since": "2026-12-06",
+      "what": "Mac の実行役が止まったまま（ops/heartbeat の最後の記録は 2026-12-06 01:45 JST の「running t1650-verify-shop-b-01.sh」。ハートビートは 01:28 JST が最後）",
+      "impact": "今朝 6:12・6:40 の asp-sync・board-weekly の結果が届いていない（検索・A8・X・3 店ボタンの価格・ASP の成果は 12/5 朝のまま）。3 店ボタンの確認（t1610〜t1678）は 37 ボタン分で中断。新しい ops/tasks も実行されない",
+      "fix": null,
+      "status": "原因はまだ分かっていない（推測しない）。利用者に Mac の状態の確認をお願いする",
+      "src": "origin/ops/heartbeat の最新コミット（2026-12-06 01:45 JST）と reports/board/mac-weekly-status.json（12/5 06:57 JST のまま）",
+      "until": "2026-12-09"
     }
   }
 }
