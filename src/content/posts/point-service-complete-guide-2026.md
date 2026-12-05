@@ -1,8 +1,8 @@
 ---
-title: "ポイントサービス徹底分析 2026 — 全部使い倒した私が4象限マップで整理した完全ガイド"
+title: "ポイントサービスの種類を比較【2026年版】共通ポイント・ポイントサイト・移動ポイ活を4象限マップで整理した完全ガイド"
 description: "楽天・PayPay・dポイント・Vポイント(旧T)・Pontaの共通ポイント、WAON・JRE POINT・nanaco等の流通/交通系、モッピー・ハピタスのポイントサイト、移動ポイ活まで。2026年のポイントサービスを全部使い倒した視点で4象限マップに整理し、損しない組み合わせを解説する保存版。"
 publishDate: 2026-06-06
-updatedDate: 2026-10-11
+updatedDate: 2026-12-05
 category: ["comparisons", "howto", "roundups"]
 tags: ["ポイ活", "ポイントサービス", "共通ポイント", "ポイントサイト", "楽天ポイント", "PayPayポイント", "dポイント", "Vポイント", "Pontaポイント", "JRE POINT", "WAON", "nanaco", "モッピー", "ハピタス", "2026年最新版"]
 isPR: true
@@ -22,6 +22,23 @@ references: ["https://kakakumag.com/money/?id=20897", "https://www.warau.jp/", "
 <div class="hakkako-says">
 <p>先に結論。<strong>①「軸」になる共通ポイントを1つ決める（楽天/PayPay/d/V/Ponta）②生活圏に合う“第二の軸”を足す（イオン民ならWAON、電車通勤ならJRE…）③ポイントサイト経由で二重取り ④移動・歩数で取りこぼし回収</strong>。全部やらなくていい。この順で“自分の地図”を作れば、もう迷わない。</p>
 </div>
+
+## ポイントサービスの種類は5つ｜役割と代表サービスの早見表
+
+<div class="cmp-table-wrap">
+<table class="cmp-table prose-table">
+<thead><tr><th>種類</th><th>役割</th><th>代表的なサービス</th></tr></thead>
+<tbody>
+<tr class="recommended"><td><strong>A 共通ポイント</strong></td><td>支払いで自動で貯まる土台。<strong>まず1つ決める</strong></td><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/rakuten.png" alt="楽天ポイントのロゴ" loading="lazy" /><a href="https://point.rakuten.co.jp/" target="_blank" rel="noopener">楽天ポイント</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/paypay.png" alt="PayPayのロゴ" loading="lazy" /><a href="https://paypay.ne.jp/" target="_blank" rel="noopener">PayPay</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/dpoint.png" alt="dポイントのロゴ" loading="lazy" /><a href="https://dpoint.docomo.ne.jp/" target="_blank" rel="noopener">dポイント</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/vpoint.png" alt="Vポイントのロゴ" loading="lazy" /><a href="https://web.tsite.jp/vpoint/" target="_blank" rel="noopener">Vポイント</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/ponta.png" alt="Pontaのロゴ" loading="lazy" /><a href="https://www.ponta.jp/" target="_blank" rel="noopener">Ponta</a></span></td></tr>
+<tr><td><strong>B 流通・交通・電子マネー</strong></td><td><strong>生活圏の人にだけ濃く刺さる</strong>第二の軸</td><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/waon.png" alt="WAONのロゴ" loading="lazy" /><a href="https://www.waon.net/" target="_blank" rel="noopener">WAON</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/nanaco.png" alt="nanacoのロゴ" loading="lazy" /><a href="https://www.nanaco-net.jp/" target="_blank" rel="noopener">nanaco</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/jrepoint.png" alt="JRE POINTのロゴ" loading="lazy" /><a href="https://www.jrepoint.jp/" target="_blank" rel="noopener">JRE POINT</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/mitsuisp.png" alt="三井ショッピングパークのロゴ" loading="lazy" /><a href="https://mitsui-shopping-park.com/msppoint/" target="_blank" rel="noopener">三井ショッピングパーク</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/marunouchi.png" alt="丸の内のロゴ" loading="lazy" /><a href="https://www.marucard.jp/" target="_blank" rel="noopener">丸の内</a></span></td></tr>
+<tr><td><strong>C ポイントサイト</strong></td><td>クレカ・口座・サービス登録の経由で<strong>ドカッと稼ぐ</strong>増幅役</td><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/moppy.png" alt="モッピーのロゴ" loading="lazy" /><a href="https://pc.moppy.jp/entry/invite.php?invite=kMwuA18a" target="_blank" rel="sponsored noopener nofollow">モッピー</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/hapitas.png" alt="ハピタスのロゴ" loading="lazy" /><a href="https://px.a8.net/svt/ejp?a8mat=4B3Y38+33XJA2+1LP8+BWVTE" target="_blank" rel="sponsored noopener nofollow">ハピタス</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/chobirich.png" alt="ちょびリッチのロゴ" loading="lazy" /><a href="https://px.a8.net/svt/ejp?a8mat=4B43JB+C507KQ+389A+6BU5U" target="_blank" rel="sponsored noopener nofollow">ちょびリッチ</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/pointincome.png" alt="ポイントインカムのロゴ" loading="lazy" /><a href="https://pointi.jp/" target="_blank" rel="noopener">ポイントインカム</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/warau.png" alt="ワラウのロゴ" loading="lazy" /><a href="https://px.a8.net/svt/ejp?a8mat=4B3Y38+N7Y56+3ZZC+HV7V6" target="_blank" rel="sponsored noopener nofollow">ワラウ</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/ecnavi.png" alt="ECナビのロゴ" loading="lazy" /><a href="https://ecnavi.jp/" target="_blank" rel="noopener">ECナビ</a></span></td></tr>
+<tr><td><strong>D 移動・歩数</strong></td><td>歩く・移動の<strong>ついでに</strong>小銭を拾う</td><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/torima.png" alt="トリマのロゴ" loading="lazy" /><a href="https://trima.jp/" target="_blank" rel="noopener">トリマ</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/jalwellness.png" alt="JAL Wellness &amp; Travelのロゴ" loading="lazy" /><a href="https://www.jal.co.jp/jp/ja/jmb/wellness/" target="_blank" rel="noopener">JAL Wellness &amp; Travel</a></span><span class="cell-brand"><img class="brand-logo-sm" src="/images/point-service-complete-guide-2026/logos/anapocket.png" alt="ANA Pocketのロゴ" loading="lazy" /><a href="https://www.anapocket.com/" target="_blank" rel="noopener">ANA Pocket</a></span></td></tr>
+<tr><td><strong>E アンケート</strong></td><td>空き時間に答えて貯める回収役</td><td>ポイントサイトのアンケート・モニター（選び方は「ポイントサイトの選び方」で比べている）</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="source-note">分類はこの記事の整理。ポイントの還元率・キャンペーンは頻繁に変わるので、申し込む前に各サービスの公式で確かめること（この記事の本文の数字は2026年10月11日までに確かめた内容）。</p>
 
 ## 💡 ポイ活は「広告を見て稼ぐ」だけじゃない — ポイントは“使えるお金”を増やす道具
 
