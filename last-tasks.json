@@ -1,3 +1,8 @@
 [
-      {"task": "x596-read-rakuten-supersale-official.sh", "rc": 0, "out": "- https://event.rakuten.co.jp/supersale/  - タイトル: 指定されたページが見つかりません ／ 本文の長さ 2084  ```tex"}
+      {"task": "t1590-verify-buttons-oil-heater-rakuten.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印） - 買えるか: 検索結果 47 件のうち、型番「IOH-1208KS」の商品が 44 件（[PR] オイルヒーター ヒーター 8畳 ストレート 8枚フィン ムラなくあたため�"},
+      {"task": "t1591-verify-buttons-oil-heater-yahoo.sh", "rc": 0, "out": "- アフィリエイト: バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった） - 買えるか: 検索結果 30 件（広告・別枠 36 件は数えない）のうち、型番「IOH-1208KS」の商品が 23 件（オイルヒーター 8畳 暖房器具"},
+      {"task": "t1592-verify-buttons-oil-heater-amazon.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（アイリスオーヤマ オイルヒーター ストレート メカ式 IOH-1208KS-W） - 商品: 検索結果 30 件�"},
+      {"task": "t1593-verify-buttons-panel-heater-rakuten.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印） - 買えるか: 検索結果 45 件のうち、型番「DMF-D022」の商品が 4 件（【P10倍 12/11 9:59迄】 ヒーター 小型 卓上 手元ヒーター 送風 温風 切替 DMF-D022("},
+      {"task": "t1594-verify-buttons-panel-heater-yahoo.sh", "rc": 0, "out": "- アフィリエイト: バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった） - 買えるか: 検索結果 30 件（広告・別枠 20 件は数えない）のうち、型番「DMF-D022」の商品が 2 件（ヒーター 小型 卓上 手元ヒータ"},
+      {"task": "t1595-verify-buttons-panel-heater-amazon.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（[山善] セラミックファンヒーター 手元 温風 送風 130W 転倒OFFスイッチ 風向き調節 スタン"}
   ]
