@@ -1,0 +1,57 @@
+{
+  "_doc": "X 告知の画像。CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/x-news-wangan-yearend-1205.panels.json",
+  "_note": "湾岸の年末年始 5 つ（12/5 の候補づくり・アナロジー型）。12/5 にバズった「東京のクリスマスマーケット 8 会場」と同じ角度（広域の季節もの×日付つき一覧×1 項目 1 枚）を、湾岸の年末年始に写した。素材は blog3 が各記事で取った公式の画像。有明アリーナは左上の『2022 SUMMER』の文字が入らないよう建物だけを切り出している。コミケの写真は CC0（キービジュアルが公式に無いため会場の写真）",
+  "imageBase": "public/images",
+  "out": "public/images/x-news-wangan-yearend-1205/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-ichiran.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"hd\"><div class=\"k\">2026〜2027</div><div class=\"t\">湾岸の年末年始、<br><em>もう決まってる5つ</em></div></div><div class=\"r\"><div class=\"d\">12/29〜31</div><div><div class=\"h\">コミックマーケット109</div><div class=\"s\">東京ビッグサイト</div></div></div><div class=\"r\"><div class=\"d\">12/30</div><div><div class=\"h\">DAIBAKUSHOW 2026</div><div class=\"s\">東京ガーデンシアター（有明）</div></div></div><div class=\"r\"><div class=\"d\">12/31</div><div><div class=\"h\">第10回 ももいろ歌合戦</div><div class=\"s\">有明アリーナ・14:00開演</div></div></div><div class=\"r\"><div class=\"d\">12/31</div><div><div class=\"h\">築地本願寺の除夜会</div><div class=\"s\">16:30から</div></div></div><div class=\"r\"><div class=\"d\">1/1</div><div><div class=\"h\">ワシントンホテルのお正月</div><div class=\"s\">東京ベイ有明・宿泊者だけ</div></div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;padding:48px 52px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px}\n.hd .k{display:inline-block;font-size:26px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:5px 20px}\n.hd .t{font-size:66px;font-weight:900;margin-top:12px;line-height:1.15}\n.hd .t em{font-style:normal;color:#EC5C90}\n.r{flex:1;display:flex;gap:20px;align-items:center;background:rgba(255,255,255,.07);border-radius:16px;padding:10px 22px}\n.d{font-size:36px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:10px;padding:2px 12px;min-width:210px;text-align:center}\n.h{font-size:36px;font-weight:900}\n.s{font-size:25px;font-weight:700;opacity:.9;margin-top:2px}",
+      "alt": "湾岸の年末年始、決まっている5つ。12/29〜31 コミックマーケット109（東京ビッグサイト）、12/30 DAIBAKUSHOW 2026（東京ガーデンシアター）、12/31 第10回ももいろ歌合戦（有明アリーナ・14:00開演）、12/31 築地本願寺の除夜会（16:30から）、1/1 東京ベイ有明ワシントンホテルのお正月イベント（宿泊者だけ）。自作の図"
+    },
+    {
+      "file": "2-comiket.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><img src=\"comiket-c109-bigsight-2026/photos/bigsight.jpg\" alt=\"\" style=\"object-position:50% 40%;\"><div class=\"sc\"></div><div class=\"tg\">湾岸の年末年始</div><div class=\"bd\"><span class=\"dt\">12/29〜31</span><div class=\"nm\">コミックマーケット109</div><div class=\"ln\">東京ビッグサイト・<b>東4〜6ホールは使えない</b></div><div class=\"ln\">リストバンドは午前<b>1,210円</b>・午後<b>440円〜</b></div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.w img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n.sc{position:absolute;left:0;right:0;bottom:0;height:56%;background:linear-gradient(180deg,rgba(30,18,25,0),rgba(30,18,25,.93) 55%)}\n.bd{position:absolute;left:54px;right:54px;bottom:50px}\n.dt{display:inline-block;font-size:44px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 20px}\n.nm{font-size:60px;font-weight:900;line-height:1.2;margin-top:16px}\n.ln{font-size:35px;font-weight:700;line-height:1.5;margin-top:10px;opacity:.96}\n.ln b{color:#F5C518}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}",
+      "alt": "コミックマーケット109（12/29〜31・東京ビッグサイト）。会場の東京ビッグサイトの写真。リストバンドは午前1,210円、午後は店で440円・当日会場で1,000円。写真：ゆりかもめの車窓から見た東京ビッグサイト（2022年12月16日撮影・Wikimedia Commons・CC0）"
+    },
+    {
+      "file": "3-daibaku.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><img src=\"tokyo-garden-theater-owarai-2026-12/photos/kv1.jpg\" alt=\"\" style=\"object-position:50% 30%;\"><div class=\"sc\"></div><div class=\"tg\">湾岸の年末年始</div><div class=\"bd\"><span class=\"dt\">12/30</span><div class=\"nm\">DAIBAKUSHOW 2026</div><div class=\"ln\">東京ガーデンシアター・<b>2部制・総勢60組超</b></div><div class=\"ln\">各回の指定券<b>10,000円</b>（11/21から一般発売）</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.w img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n.sc{position:absolute;left:0;right:0;bottom:0;height:56%;background:linear-gradient(180deg,rgba(30,18,25,0),rgba(30,18,25,.93) 55%)}\n.bd{position:absolute;left:54px;right:54px;bottom:50px}\n.dt{display:inline-block;font-size:44px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 20px}\n.nm{font-size:60px;font-weight:900;line-height:1.2;margin-top:16px}\n.ln{font-size:35px;font-weight:700;line-height:1.5;margin-top:10px;opacity:.96}\n.ln b{color:#F5C518}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}",
+      "alt": "DAIBAKUSHOW 2026（12/30・東京ガーデンシアター）のキービジュアル。2部制で総勢60組超、各回の指定券は10,000円、11/21から一般発売。画像：吉本興業のプレスリリース（PR TIMES・2026年11月20日）© 吉本興業"
+    },
+    {
+      "file": "4-momoiro.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div style=\"position:absolute;left:0;right:0;top:110px;height:470px;overflow:hidden\"><img src=\"momoiro-utagassen-ariake-arena-2026/photos/arena.jpg\" alt=\"\" style=\"position:absolute;inset:auto;width:2100px;height:auto;left:-1000px;top:-368px;object-fit:fill\"></div><div class=\"sc\"></div><div class=\"tg\">湾岸の年末年始</div><div class=\"bd\"><span class=\"dt\">12/31</span><div class=\"nm\">第10回 ももいろ歌合戦</div><div class=\"ln\">有明アリーナ・<b>14:00開演</b>（20:30終演予定）</div><div class=\"ln\">S席<b>16,000円</b>・A席11,000円</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.w img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n.sc{position:absolute;left:0;right:0;bottom:0;height:56%;background:linear-gradient(180deg,rgba(30,18,25,0),rgba(30,18,25,.93) 55%)}\n.bd{position:absolute;left:54px;right:54px;bottom:50px}\n.dt{display:inline-block;font-size:44px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 20px}\n.nm{font-size:60px;font-weight:900;line-height:1.2;margin-top:16px}\n.ln{font-size:35px;font-weight:700;line-height:1.5;margin-top:10px;opacity:.96}\n.ln b{color:#F5C518}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.w{background:#1B2A8B}",
+      "alt": "第10回ももいろ歌合戦（12/31・有明アリーナ）。14:00開演、20:30終演予定。S席16,000円・A席11,000円。画像：有明アリーナ 公式サイト（© TOKYO ARIAKE ARENA）の建物部分を切り出し"
+    },
+    {
+      "file": "5-tsukiji.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><img src=\"tsukiji-hongwanji-december-2026/photos/hondo.jpg\" alt=\"\" style=\"object-position:50% 50%;\"><div class=\"sc\"></div><div class=\"tg\">湾岸の年末年始</div><div class=\"bd\"><span class=\"dt\">12/31</span><div class=\"nm\">築地本願寺の除夜会</div><div class=\"ln\"><b>16:30から</b>・除夜会と除夜のつどい</div><div class=\"ln\">カフェTsumugiは<b>22時から</b>夜の部</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.w img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n.sc{position:absolute;left:0;right:0;bottom:0;height:56%;background:linear-gradient(180deg,rgba(30,18,25,0),rgba(30,18,25,.93) 55%)}\n.bd{position:absolute;left:54px;right:54px;bottom:50px}\n.dt{display:inline-block;font-size:44px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 20px}\n.nm{font-size:60px;font-weight:900;line-height:1.2;margin-top:16px}\n.ln{font-size:35px;font-weight:700;line-height:1.5;margin-top:10px;opacity:.96}\n.ln b{color:#F5C518}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}",
+      "alt": "築地本願寺の除夜会（12/31の16:30から）。カフェTsumugiは大晦日22時から夜の部。画像：築地本願寺 公式サイト"
+    },
+    {
+      "file": "6-washington.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><img src=\"washington-hotel-ariake-newyear-2027/photos/costumes.jpg\" alt=\"\" style=\"object-position:50% 25%;\"><div class=\"sc\"></div><div class=\"tg\">湾岸の年末年始</div><div class=\"bd\"><span class=\"dt\">1/1（金・祝）</span><div class=\"nm\">ワシントンホテルのお正月</div><div class=\"ln\">東京ベイ有明・<b>10:00〜12:00</b></div><div class=\"ln\">振る舞い酒と昔遊び6種・<b>対象は宿泊者だけ</b>（無料）</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.w img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n.sc{position:absolute;left:0;right:0;bottom:0;height:56%;background:linear-gradient(180deg,rgba(30,18,25,0),rgba(30,18,25,.93) 55%)}\n.bd{position:absolute;left:54px;right:54px;bottom:50px}\n.dt{display:inline-block;font-size:44px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 20px}\n.nm{font-size:60px;font-weight:900;line-height:1.2;margin-top:16px}\n.ln{font-size:35px;font-weight:700;line-height:1.5;margin-top:10px;opacity:.96}\n.ln b{color:#F5C518}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}",
+      "alt": "東京ベイ有明ワシントンホテルの元日限定「2027お正月イベント」（1/1の10:00〜12:00）。4か国の伝統衣装のスタッフが振る舞い酒、昔遊び6種のスタンプラリー。対象は宿泊者、参加無料。画像：藤田観光のプレスリリース（PR TIMES）"
+    }
+  ]
+}
