@@ -443,6 +443,19 @@ tr[data-ccount]::after{top:4px;right:4px}
 
   <div class="secbar" id="now-blog" data-cid="now.sec.blog" data-toc="ブログ">ブログ（daily-hack.fieldbeside.com）<small>検索（Search Console）・訪問（Cloudflare）・記事ごとの数字</small></div>
   <div class="grid" id="now-kpi"><p class="empty">データ待ち</p></div>
+  <h3 data-cid="now.blog.h.compare">成果報酬つき比較記事の観察</h3>
+  <div id="cmp-banner"></div>
+  <p class="src" data-cid="now.cmp.src" id="cmp-src">比較記事（isPR かつ category に comparisons）の公開のペースと、公開後の検索の動き。毎朝の集計（AI 不使用）。データ待ち。</p>
+  <div class="grid" id="cmp-tiles"><p class="empty">データ待ち</p></div>
+  <h3 data-cid="now.cmp.h.pace">公開のペース（直近 8 週）</h3>
+  <div class="tbl"><table class="wf"><thead><tr><th>週（月曜始まり）</th><th>公開した比較記事</th></tr></thead><tbody id="cmp-weeks"><tr><td colspan="2" class="empty">データ待ち</td></tr></tbody></table></div>
+  <h3 data-cid="now.cmp.h.zero">公開から 14 日以上たつのに、検索表示が 0 の記事（直近 28 日）</h3>
+  <div class="tbl"><table class="wf"><thead><tr><th>記事</th><th>公開日</th><th>経過</th><th>公開後の更新</th><th>検索表示（90 日）</th><th>読者（28 日）</th></tr></thead><tbody id="cmp-zero"><tr><td colspan="6" class="empty">データ待ち</td></tr></tbody></table></div>
+  <h3 data-cid="now.cmp.h.cand">次のリライト候補（平均順位 10〜30 位で表示がある記事）</h3>
+  <div class="tbl"><table class="wf"><thead><tr><th>記事</th><th>表示（28 日）</th><th>クリック</th><th>平均順位</th><th>リライト</th></tr></thead><tbody id="cmp-cand"><tr><td colspan="5" class="empty">データ待ち</td></tr></tbody></table></div>
+  <h3 data-cid="now.cmp.h.rw">リライトの前後（docs/rewrite-log.md の記事）</h3>
+  <p class="src" id="cmp-rw-src"></p>
+  <div class="tbl"><table class="wf"><thead><tr><th>記事</th><th>直した日</th><th>直す前（表示・順位）</th><th>いま（表示・順位）</th><th>差</th><th>見る日</th></tr></thead><tbody id="cmp-rw"><tr><td colspan="6" class="empty">データ待ち</td></tr></tbody></table></div>
   <h3 data-cid="now.blog.h.gsc">検索の推移</h3>
   <div class="tabs" data-gsc-tabs><button type="button" data-gv="w" aria-pressed="true">週ごと</button><button type="button" data-gv="m" aria-pressed="false">月ごと</button></div>
   <div class="chart" id="now-chart-gsc"><p class="empty">データ待ち</p></div>
@@ -1146,7 +1159,7 @@ tr[data-ccount]::after{top:4px;right:4px}
   // 部分ごとに分けて描き、落ちた部分は名前と理由を左の「データ：」の行に出す（ほかの部分は描き続ける）
   function renderSnapshot(S){
     const errs=[]; const safe=(name,fn)=>{ try{ fn(); }catch(e){ console.error(name,e); errs.push(name+'（'+String(e&&e.message||e).slice(0,80)+'）'); } };
-    safe('全体像',()=>renderSnapshotTop(S)); safe('全体像の先頭',renderHome); safe('ASP と案件',renderA8); safe('現状の数字',()=>renderNowHub(S)); safe('付箋',applyCounts);
+    safe('全体像',()=>renderSnapshotTop(S)); safe('全体像の先頭',renderHome); safe('ASP と案件',renderA8); safe('現状の数字',()=>renderNowHub(S)); safe('比較記事の観察',()=>renderCompare(S)); safe('付箋',applyCounts);
     if(errs.length){ const m=$('#meta-data'); if(m) m.textContent=(jst(S.generatedAt)||'—')+' 更新・表示に失敗した部分: '+errs.join('、'); }
   }
 
@@ -1170,6 +1183,36 @@ tr[data-ccount]::after{top:4px;right:4px}
   function mirror(src,dst){ const a=$(src), b=$(dst); if(!a||!b) return; b.innerHTML=a.innerHTML; b.querySelectorAll('[data-cid]').forEach(e=>{ if(e.dataset.cid) e.dataset.cid='now.'+e.dataset.cid; }); if(a.dataset&&a.dataset.cid) b.dataset.cid='now.'+a.dataset.cid; }
   // 値の後ろの（…）は小さい行へ回す（タイルの数字が折り返して読めなくなるため）
   const tile=(t,v,sub,cid)=>{ const m=String(v).match(/^(.*?)（(.*)）$/); if(m){ v=m[1]; sub=m[2]+(sub?'・'+sub:''); } return '<div class="tile" data-cid="'+cid+'"><div class="k">'+esc(t)+'</div><div class="v">'+v+'</div><div class="s">'+esc(sub||'')+'</div></div>'; };
+  // 成果報酬つき比較記事の観察（2026-12-05・snapshot/latest の compare。作り方は scripts/strategy-board/compare-watch.mjs）
+  function renderCompare(S){ const C=S&&S.compare; const set=(id,h)=>{ const e=$('#'+id); if(e) e.innerHTML=h; };
+    if(!C||C.error){ set('cmp-banner',''); set('cmp-tiles','<p class="empty">データ待ち'+(C&&C.error?'（集計に失敗: '+esc(C.error)+'）':'（毎朝のスナップショットに compare が無い）')+'</p>'); return; }
+    const P=C.pace||{}, U=C.updated||{}, T=C.totals||{}, Z=C.zero14||{}, K=C.candidates||{}, pv=T.prev28||null;
+    const alink=(r)=>'<a href="https://daily-hack.fieldbeside.com/posts/'+esc(r.slug)+'/" target="_blank" rel="noopener">'+esc(r.title)+'</a>';
+    const lastAny=P.lastAny;
+    set('cmp-banner',P.stopped?'<div class="ask" data-cid="now.cmp.stopped"><b>比較記事の公開が止まっています。</b>最後に公開したのは '+esc(P.last.date)+'（いま '+P.gapDays+' 日空いている）：'+alink(P.last)+'。'+(lastAny&&lastAny.gapDays<P.gapDays?'ブログ全体の最後の公開は '+esc(lastAny.date)+'（比較記事ではない記事）。':'')+(P.scheduled&&P.scheduled.length?' 公開予約は '+P.scheduled.length+' 本（次は '+esc(P.scheduled[0].date)+'）。':' 公開予約はありません。')+'</div>':'');
+    $('#cmp-src').textContent='比較記事 '+fmtN(C.n)+' 本（'+(C.definition||'')+'）。検索は Search Console の直近 28 日'+(S.kpi&&S.kpi.gsc28&&S.kpi.gsc28.to?'（〜'+S.kpi.gsc28.to+'・反映に数日遅れる）':'')+'。毎朝の集計（AI 不使用）。';
+    const d=(cur,prev)=>prev==null?'':(cur>=prev?'<span class="delta up">+':'<span class="delta down">')+fmtN(cur-prev)+'</span>';
+    const tile=(k,v,s)=>'<div class="tile"><div class="k">'+k+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>';
+    const wa=T.weekAgo;
+    set('cmp-tiles',[
+      tile('最後に公開した日',P.last?esc(P.last.date):'—','いま '+(P.gapDays==null?'—':P.gapDays+' 日空いている')+(P.stopped?'（7 日以上）':'')),
+      tile('直近 28 日の公開',fmtN(P.published28)+'<small> 本</small>','直近 8 週の合計 '+fmtN((P.weeks||[]).reduce((a,w)=>a+w.n,0))+' 本'),
+      tile('公開後に更新した本数',fmtN(U.total)+'<small> / '+fmtN(U.of)+' 本</small>','うち直近 28 日に更新 '+fmtN(U.last28)+' 本・一度も更新していない '+fmtN(U.never)+' 本'),
+      tile('14 日たっても表示 0',fmtN(Z.n)+'<small> 本</small>','公開済みの比較記事 '+fmtN(Z.of)+' 本のうち（直近 28 日に検索表示が無い）'),
+      tile('リライト候補（10〜30 位）',fmtN(K.n)+'<small> 本</small>','うち未リライト '+fmtN(K.notYet)+' 本'),
+      tile('比較記事の検索クリック（28 日）',fmtN(T.clicks28),(pv?'前の 28 日 '+fmtN(pv.clicks28)+' '+d(T.clicks28,pv.clicks28):'前の 28 日：取れていない')+'<br>'+(wa&&wa.clicks28!=null?'1 週前 '+fmtN(wa.clicks28)+' '+d(T.clicks28,wa.clicks28):'1 週前：記録なし')),
+      tile('比較記事の検索表示（28 日）',fmtN(T.imp28),(pv?'前の 28 日 '+fmtN(pv.imp28)+' '+d(T.imp28,pv.imp28):'前の 28 日：取れていない')+'<br>'+(wa&&wa.imp28!=null?'1 週前 '+fmtN(wa.imp28)+' '+d(T.imp28,wa.imp28):'1 週前：記録なし')),
+      tile('比較記事の読者（28 日・ボット除外）',T.readers28!=null?fmtN(T.readers28):'取れていない',(pv&&pv.readers28!=null?'前の 28 日 '+fmtN(pv.readers28)+'（記録のある '+fmtN(pv.readersDays)+' 日分だけ・比べられない可能性）':'前の 28 日：取れていない')+'<br>'+(wa&&wa.readers28!=null?'1 週前 '+fmtN(wa.readers28)+' '+d(T.readers28,wa.readers28):'1 週前：記録なし'))
+    ].join(''));
+    set('cmp-weeks',(P.weeks||[]).map(w=>'<tr><td>'+esc(w.week)+'〜'+(w.partial?'（今週・途中）':'')+'</td><td class="num"><b>'+fmtN(w.n)+'</b> 本'+(w.n===0&&!w.partial?' <span class="pill bad">0 本</span>':'')+'</td></tr>').join('')||'<tr><td colspan="2" class="empty">データなし</td></tr>');
+    set('cmp-zero',(Z.rows||[]).map(r=>'<tr data-cid="now.cmp.zero.'+esc(r.slug)+'"><td>'+alink(r)+'</td><td>'+esc(r.pub)+'</td><td class="num">'+r.days+' 日</td><td>'+(r.updated?esc(r.updated)+' に更新':'<span class="pill warn">未更新</span>')+'</td><td class="num">'+fmtN(r.i90)+'</td><td class="num">'+(r.h28!=null?fmtN(r.h28):'—')+'</td></tr>').join('')||'<tr><td colspan="6" class="empty">該当なし</td></tr>');
+    set('cmp-cand',(K.rows||[]).map(r=>'<tr data-cid="now.cmp.cand.'+esc(r.slug)+'"><td>'+alink(r)+'</td><td class="num">'+fmtN(r.i28)+'</td><td class="num">'+fmtN(r.c28)+'</td><td class="num">'+r.p28.toFixed(1)+' 位</td><td>'+(r.rewritten?'<span class="pill info">'+esc(r.rewritten)+' に直した</span>':'<span class="pill warn">未</span>')+'</td></tr>').join('')||'<tr><td colspan="5" class="empty">該当なし</td></tr>');
+    const RW=C.rewrites||{}, w=RW.window;
+    $('#cmp-rw-src').textContent='「直す前」は docs/rewrite-log.md に書いた当時の 28 日の数字、「いま」は今朝の直近 28 日'+(w&&w.from?'（'+w.from+'〜'+w.to+'）':'')+'。見る日より前は、窓に直す前の日が混ざるので比べる日ではない（表示だけ並べる）。';
+    const dp=(a,b)=>a==null||b==null?'—':(b-a>0?'+':'')+(b-a).toFixed(1);
+    set('cmp-rw',(RW.rows||[]).map(r=>{ const diffI=r.beforeI!=null&&r.nowI!=null?(r.nowI-r.beforeI>0?'+':'')+(r.nowI-r.beforeI):'—';
+      return '<tr data-cid="now.cmp.rw.'+esc(r.slug)+'"><td>'+alink(r)+'</td><td>'+esc(r.date)+'</td><td class="num">'+(r.beforeI!=null?fmtN(r.beforeI):'—')+' ・ '+(r.beforeP!=null?r.beforeP.toFixed(1)+' 位':'—')+'</td><td class="num">'+(r.nowI!=null?fmtN(r.nowI):'—')+' ・ '+(r.nowP!=null?r.nowP.toFixed(1)+' 位':'表示なし')+'</td><td class="num">'+(r.ready?'表示 '+diffI+'・順位 '+dp(r.beforeP,r.nowP)+'（マイナスが上がった）':'<span class="pill info">まだ比べる日ではない</span>')+'</td><td>'+esc(r.watchFrom)+' 以降'+(r.ready?'':'（あと '+Math.max(0,Math.round((new Date(r.watchFrom)-new Date(S.home&&S.home.today||r.watchFrom))/864e5))+' 日）')+'</td></tr>'; }).join('')||'<tr><td colspan="6" class="empty">記録なし</td></tr>'); }
+
   function renderNowHub(S){
     // X
     const X=S.xShared||[], xr=(k)=>X.find(r=>r.k===k)||{}, xv=(k)=>xr(k).v||'—';
@@ -1444,6 +1487,8 @@ tr[data-ccount]::after{top:4px;right:4px}
       const R=H.requests||{}, o=R.open||{}, n7=R.new7||{};
       cards.push(card('home.know.requests','セッションどうしの未対応の依頼','','<ul>'+[['blog3','ブログ（blog3）'],['tweet2','X（tweet2）'],['affiliate','アフィリエイト（affiliate）']].map(([k,l])=>'<li>'+l+'：'+fmtN(o[k])+' 件'+(n7[k]?'（うち直近 7 日 '+n7[k]+' 件）':'')+'</li>').join('')+'</ul><p class="src" style="margin:4px 0 0">docs/cross-session-requests.md の「未対応」「対応中」を宛先ごとに数えた（1 行に宛先が 2 つあれば両方に数える）。</p>'));
     } else cards.push(card('home.know.wait','止まっているデータ・期限・依頼','','<p class="status">データ待ち（毎朝のスナップショットが届いていない）</p>'));
+    // 比較記事の公開が 7 日を超えて空いたときだけ（2026-12-05）
+    { const P=S&&S.compare&&S.compare.pace; if(P&&P.gapDays>7) cards.push(card('home.know.compare','比較記事の公開が止まっている',' <span class="pill bad">'+P.gapDays+' 日</span>','<p class="status" style="margin:4px 0 0">最後の公開は '+esc(P.last.date)+'。14 日たっても検索表示 0 の記事 '+fmtN(S.compare.zero14&&S.compare.zero14.n)+' 本・リライト候補 '+fmtN(S.compare.candidates&&S.compare.candidates.n)+' 本。<a href="#now">現状の数字の「比較記事の観察」</a></p>')); }
     box.innerHTML=cards.join(''); }
   document.addEventListener('click',e=>{ const a=e.target.closest&&e.target.closest('[data-hm-jump]'); if(!a) return; e.preventDefault(); const t=$('#'+a.dataset.hmJump); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); });
 

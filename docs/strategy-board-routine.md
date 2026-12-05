@@ -39,6 +39,7 @@
    - `--hist` を付けると、今日の数字を 1 行足した `/tmp/snap.hist.json` もできる（全体像の「前週・前月との差」に使う・2026-11-19）。**付け忘れると前週との差が「記録なし」のまま止まる**
    - snapshot の `home` に、全体像の「これからの 14 日」（公開予定の記事・記事のフロントマターの `event`・X の予約 `reports/board/x-schedule.json`）と「知っておくこと」（マージ待ちの PR・止まっているデータ・`manual.json` の `deadlines`・依頼表の未対応の数）が入る。PR は `gh api` で読む（読めなければ null で、作戦室は「データ待ち」）
    - snapshot の `home.blocked` に、全体像の先頭の「止まっているもの」が入る（2026-11-23 決定ログ）。3 店ボタンの価格（`reports/board/shop-prices.json` の skipped・errors・1 日以上古い）、`mac-weekly-status.json` の false、asp-sync の `status.json`（loggedIn=false・needsHuman・1 日以上古い）、`--results` の results/latest の note（ログイン・認証の失敗）と古さから作る。**`--results` を付け忘れると ASP の成果の行が見えない**。各行の「利用者にしてほしいこと」「いまの対応」は `ops/data/board/manual.json` の `blocked[<key>]`（`fix`・`status`・`since`・`until`）に、分かったセッションが書く。**分からないものは書かない**（作戦室は「まだ分かっていない」と出す）。**新しく止まっているものが出たら、その日のうちにダイアログで利用者に伝える**（同じものを毎日聞き直さない）
+   - **比較記事の観察（2026-12-05）**: snapshot の `compare`（`scripts/strategy-board/compare-watch.mjs`・AI 不使用）を、作戦室の「現状の数字」→ブログ →「成果報酬つき比較記事の観察」で読む。**毎朝、「公開が止まっている」の帯（比較記事の最後の公開から 7 日以上）と「14 日たっても検索表示 0」の一覧を見て、更新履歴に 1 行書く**（空いた日数・0 の本数・リライト候補の本数）。`docs/rewrite-log.md` の表に記事を足したら、見る日以降に前後の差が出る。compare は snapshot/latest に入る（足りなくなったら `snapshot/compare` に分け、この手順の書く文書の一覧も直す）
    - 末尾の行に `gsc=… pv=… a8=… findings=…` が出る。**`gsc=false` や `a8=0` なら、その事実を更新履歴に書く**（隠さない）
    - **`sources` の日付を必ず見る。** 所見に `stale`（古いデータ）が出ていたら、**その日は「数字を更新した」と報告しない。**
      先に Mac の `com.dailyhack.board-weekly`（6:40）が動いたかを `ops/heartbeat` の `reports/board/mac-weekly-status.json` で確かめ、
