@@ -144,6 +144,22 @@ i-museは、IHIの造船・陸上機械・プラントから航空・宇宙ま�
 <p style="margin:0">平日の日中に行くなら、そのまま豊洲でお昼にするのが楽よ。<a href="https://px.a8.net/svt/ejp?a8mat=4BGAV3+ERO4RE+4EI4+BZVU9" target="_blank" rel="sponsored noopener nofollow">Retty（レストラン予約）</a>（PR）で豊洲のお店を探して、席を押さえておくと待たずに済むわ。</p>
 </div>
 
+## SNS ではこう言われている｜開幕直前の声
+
+開幕を控えた2026年12月4日ごろの X では、次のような投稿が出ている（開幕前なので、行ってきた人の感想はまだ無い）。
+
+- **地元の声**：江東区の門前仲町で相談業をしている人が、「12月7日から豊洲の i-muse で企画展が始まる」「会期は2027年4月23日まで」と紹介し、日本の産業史に触れる機会だと書いている
+- **展覧会情報**：展覧会情報のアカウントも、12月7日〜4月23日の開催として取り上げている
+- **館のようす**：IHI の公式 YouTube に、i-muse を案内する動画がある（企画展の動画ではなく、館そのものの紹介）
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">12/7から豊洲のIHI i-museで企画展「未来を創る人 土光敏夫」が始まります。会期は2027年4/23まで。日本の産業史に触れる機会です。#江東区 #豊洲 #企画展 #土光敏夫</p>&mdash; 【オグラカナモノ】暮らしの安心アドバイザー@門前仲町 (@ograrchhardware) <a href="https://twitter.com/ograrchhardware/status/2128998865257082884">2026年12月5日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">W’UP★12月7日～4月23日 未来を創る人 土光敏夫 IHI HISTORY MUSEUM i-muse（江東区豊洲） | Tokyo Live &amp; Exhibits #アート #土光敏夫 #美術館 #ギャラリー #歴史 #展覧会</p>&mdash; アートWEBメディア Tokyo LIve＆Exhibits (@ExhibitsLive) <a href="https://twitter.com/ExhibitsLive/status/2128695146560843793">2026年12月4日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/FwOADL2epjk" title="【Vlog by IHI】i-muse IHI History Museum 〜私たちの博物館にご案内〜（IHI Corporation）" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
 ## 回り方
 
 <ul class="checklist">
