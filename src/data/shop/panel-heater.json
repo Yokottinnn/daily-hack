@@ -1,0 +1,330 @@
+{
+  "id": "panel-heater",
+  "title": "足元・デスク下のヒーター（6機種）",
+  "_note": "仕様は山善・パナソニックの公式の商品ページ（2026-12-05 確認）の記載だけ。1時間の電気代は公式に書いてあるものは公式の値（31円/kWh）、書いていないものは「消費電力÷1000×31円」の計算（計算と明記）。価格は自動取得に任せる",
+  "columns": [
+    {
+      "key": "watt",
+      "label": "消費電力"
+    },
+    {
+      "key": "hour",
+      "label": "1時間の電気代"
+    },
+    {
+      "key": "temp",
+      "label": "表面温度"
+    },
+    {
+      "key": "safe",
+      "label": "安全装置・機能"
+    },
+    {
+      "key": "size",
+      "label": "大きさ"
+    }
+  ],
+  "pricesCheckedAt": null,
+  "items": [
+    {
+      "id": "yamazen-ypp182hk",
+      "brand": "山善",
+      "name": "ひざ掛け付きパネルヒーター YPP-182HK",
+      "badge": "いちばん低電力",
+      "summary": "130Wで1時間 約3.8円。ひざ掛けで包んで足元を温める",
+      "recommended": true,
+      "specs": {
+        "watt": "130W",
+        "hour": "約3.8円（公式）",
+        "temp": "強 約48℃／中 約40℃",
+        "safe": "公式の仕様欄に記載なし",
+        "size": "幅50×奥行30×高さ50cm・1.6kg"
+      },
+      "source": "https://book.yamazen.co.jp/product/detail/I00008536",
+      "rakuten": {
+        "keyword": "山善 ひざ掛け付きパネルヒーター YPP-182HK",
+        "must": [
+          "YPP-182HK"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "yahoo": {
+        "keyword": "山善 ひざ掛け付きパネルヒーター YPP-182HK",
+        "must": [
+          "YPP-182HK"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "amazon": {
+        "keyword": "山善 ひざ掛け付きパネルヒーター YPP-182HK",
+        "asin": null
+      }
+    },
+    {
+      "id": "panasonic-dc-pkd4",
+      "brand": "パナソニック",
+      "name": "デスクヒーター DC-PKD4",
+      "badge": "机の下に立てる折りたたみ式",
+      "summary": "165Wで1時間 約5.2円。机の下に立てて、足を囲って温める",
+      "recommended": false,
+      "specs": {
+        "watt": "165W",
+        "hour": "約5.2円（公式・室温15℃）",
+        "temp": "標準表面温度 強55℃／弱37℃（室温20℃）",
+        "safe": "サーモスタット（強・弱・切のスイッチ）",
+        "size": "48×45×30cm・2.2kg"
+      },
+      "source": "https://panasonic.jp/danbo/products/DC-PKD4/spec.html",
+      "rakuten": {
+        "keyword": "パナソニック デスクヒーター DC-PKD4",
+        "must": [
+          "DC-PKD4"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "yahoo": {
+        "keyword": "パナソニック デスクヒーター DC-PKD4",
+        "must": [
+          "DC-PKD4"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "amazon": {
+        "keyword": "パナソニック デスクヒーター DC-PKD4",
+        "asin": null
+      }
+    },
+    {
+      "id": "yamazen-yphs160",
+      "brand": "山善",
+      "name": "パネルヒーター YPHS-160",
+      "badge": "転倒センサー・切り忘れタイマー",
+      "summary": "160Wで1時間 約4.8円。4面に発熱面があり、転倒センサーと切り忘れ防止タイマー付き",
+      "recommended": false,
+      "specs": {
+        "watt": "160W",
+        "hour": "約4.8円（公式）",
+        "temp": "最大 約45℃",
+        "safe": "転倒防止センサー・切り忘れ防止タイマー",
+        "size": "幅45×奥行30×高さ58cm・1.6kg"
+      },
+      "source": "https://book.yamazen.co.jp/product/detail/I00008518",
+      "rakuten": {
+        "keyword": "山善 パネルヒーター YPHS-160",
+        "must": [
+          "YPHS-160"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "yahoo": {
+        "keyword": "山善 パネルヒーター YPHS-160",
+        "must": [
+          "YPHS-160"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "amazon": {
+        "keyword": "山善 パネルヒーター YPHS-160",
+        "asin": null
+      }
+    },
+    {
+      "id": "yamazen-asm2",
+      "brand": "山善",
+      "name": "足もと ホット＆クール YA-ASM2",
+      "badge": "フットレスト兼用",
+      "summary": "足を載せるフットレスト型。温風と送風を切り替え、夏はクールにも使える",
+      "recommended": false,
+      "specs": {
+        "watt": "210W",
+        "hour": "約6.5円（計算）",
+        "temp": "温風は約60℃を上限に設計（公式）",
+        "safe": "電流ヒューズ・温度ヒューズ・サーモスタット",
+        "size": "幅28×奥行40.5×高さ8.5cm（角度0度）・1.7kg"
+      },
+      "source": "https://book.yamazen.co.jp/product/detail/I00009450",
+      "rakuten": {
+        "keyword": "山善 足もと ホット＆クール YA-ASM2",
+        "must": [
+          "YA-ASM2"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "yahoo": {
+        "keyword": "山善 足もと ホット＆クール YA-ASM2",
+        "must": [
+          "YA-ASM2"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "amazon": {
+        "keyword": "山善 足もと ホット＆クール YA-ASM2",
+        "asin": null
+      }
+    },
+    {
+      "id": "yamazen-edpsj031",
+      "brand": "山善",
+      "name": "2WAYミニパネルヒーター EDP-SJ031",
+      "badge": "床置き＋壁掛け",
+      "summary": "300Wで温度調節ダイヤル付き。床置きにも壁掛けにも使える薄型",
+      "recommended": false,
+      "specs": {
+        "watt": "300W",
+        "hour": "約9.3円（計算）",
+        "temp": "公式の仕様欄に記載なし",
+        "safe": "転倒OFFスイッチ・温度ヒューズ・サーモスタット",
+        "size": "床置き 幅42×奥行11.5×高さ34.5cm・2.1kg"
+      },
+      "source": "https://book.yamazen.co.jp/product/detail/I00009245",
+      "rakuten": {
+        "keyword": "山善 2WAYミニパネルヒーター EDP-SJ031",
+        "must": [
+          "EDP-SJ031"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "yahoo": {
+        "keyword": "山善 2WAYミニパネルヒーター EDP-SJ031",
+        "must": [
+          "EDP-SJ031"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "amazon": {
+        "keyword": "山善 2WAYミニパネルヒーター EDP-SJ031",
+        "asin": null
+      }
+    },
+    {
+      "id": "yamazen-dmfd022",
+      "brand": "山善",
+      "name": "手元あったかヒーター DMF-D022",
+      "badge": "デスクの上の手元用",
+      "summary": "デスクの上で手元を温める小型。温風と送風の2WAYで夏は小型ファン",
+      "recommended": false,
+      "specs": {
+        "watt": "130W（温風）／1W（送風）",
+        "hour": "約4.0円（計算）",
+        "temp": "公式の仕様欄に記載なし",
+        "safe": "転倒OFFスイッチ・温度ヒューズ・電流ヒューズ・サーモスタット",
+        "size": "幅11.5×奥行14×高さ6.5cm"
+      },
+      "source": "https://book.yamazen.co.jp/product/detail/I00008560",
+      "rakuten": {
+        "keyword": "山善 手元あったかヒーター DMF-D022",
+        "must": [
+          "DMF-D022"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "yahoo": {
+        "keyword": "山善 手元あったかヒーター DMF-D022",
+        "must": [
+          "DMF-D022"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "カバー",
+          "替え"
+        ]
+      },
+      "amazon": {
+        "keyword": "山善 手元あったかヒーター DMF-D022",
+        "asin": null
+      }
+    }
+  ]
+}
