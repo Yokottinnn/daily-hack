@@ -1,3 +1,3 @@
 [
-      {"task": "x589-read-following-cells.sh", "rc": 0, "out": " followersAll: null } ```  ## 2. /followi"}
+      {"task": "t1566-trima-retry.sh", "rc": 0, "out": " ## http://trima.jp/ status: 200 final: http://trima.jp/ title: このドメインはお名前.comで取得されています。"}
   ]
