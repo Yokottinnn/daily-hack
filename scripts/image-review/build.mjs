@@ -128,6 +128,7 @@ const FILES = {
   "furusato-december-rakuten-2026": ["x1-deadline.jpg"],
   // **未投稿**（2026-11-23）。湾岸の週まとめ・ランキング以外の候補
   "x-news-wangan-week-1123": ["1-cover.jpg", "2-kimatta.jpg"],
+  "x-news-wangan-week-1206": ["1-cover.jpg", "2-yotei.jpg"],
   "tokyo-garden-theater-owarai-2026-12": ["x1-official.jpg", "x2-point.jpg"],
   "ariake-garden-christmas-workshops-2026-12": ["x1-official.jpg", "x2-steps.jpg", "x3-cookie.jpg"],
   "kani-tsuhan-kaitougo-tanka-2026": ["xv1-shoumi-calc.jpg", "xv2-shoumi-4.jpg"],
