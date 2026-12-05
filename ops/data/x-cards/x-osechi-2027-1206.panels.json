@@ -1,0 +1,81 @@
+{
+  "_doc": "X 告知の画像。CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/x-osechi-2027-1206.panels.json",
+  "_note": "おせち2027 売れ筋 8 品（12/6 の候補・アナロジー型）。12/5 にバズった『東京のクリスマスマーケット 8 会場』と同じ作り（広域の季節もの×日付つき一覧×1 項目 1 枚）。素材は blog3 が記事 osechi-2027-reizou-reitou で取った各ショップの商品画像（Yahoo!ショッピングの商品ページ）。商品画像の下にある「早割・ポイント〇%」の帯は今の価格と合わないので、写真の上側だけを切り出している。価格・届く日・在庫は記事が 12/5 に読み直した値",
+  "imageBase": "public/images",
+  "out": "public/images/x-osechi-2027-1206/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-ichiran.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">おせち2027</div><div class=\"t\">売れ筋8品、<em>締め切りと届く日</em></div><div class=\"r\"><div class=\"d\">12/10まで</div><div><div class=\"h\">板前魂「飛翔」</div><div class=\"s\">冷凍・14,980円・12/28〜1/2</div></div></div><div class=\"r\"><div class=\"d\">12/24 15時まで</div><div><div class=\"h\">ベルーナ「希」</div><div class=\"s\">冷凍・14,990円・12/29固定</div></div></div><div class=\"r\"><div class=\"d\">記載なし</div><div><div class=\"h\">博多久松「博多」</div><div class=\"s\">冷凍・16,500円・12/28〜31</div></div></div><div class=\"r\"><div class=\"d\">記載なし</div><div><div class=\"h\">田中屋監修「彩幸」</div><div class=\"s\">冷蔵・8,888円・12/29〜31</div></div></div><div class=\"r\"><div class=\"d\">記載なし</div><div><div class=\"h\">中村孝明監修「煌賀」</div><div class=\"s\">冷蔵・27,800円・12/31</div></div></div><div class=\"r\"><div class=\"d cl\">11/30で終了</div><div><div class=\"h\">千賀屋「おもいやり」</div><div class=\"s\">冷蔵・10,600円・12/30・31</div></div></div><div class=\"r\"><div class=\"d cl\">11/30で終了</div><div><div class=\"h\">千賀屋「おもてなし」</div><div class=\"s\">冷蔵・16,980円・12/30・31</div></div></div><div class=\"r\"><div class=\"d cl\">変更不可</div><div><div class=\"h\">甲羅組「角鹿」</div><div class=\"s\">冷凍・9,980円・12/29〜31</div></div></div><div class=\"f\">変更・キャンセルの締め切り順。価格と届く日は12/5に商品ページで確認</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;padding:46px 52px;box-sizing:border-box;display:flex;flex-direction:column;gap:11px}\n.k{align-self:flex-start;font-size:26px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:5px 20px}\n.t{font-size:58px;font-weight:900;line-height:1.15}\n.t em{font-style:normal;color:#EC5C90}\n.r{flex:1;display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.07);border-radius:14px;padding:6px 18px}\n.d{font-size:25px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:8px;padding:2px 8px;min-width:200px;text-align:center}\n.d.cl{background:#EC5C90;color:#fff}\n.h{font-size:31px;font-weight:900}\n.s{font-size:23px;font-weight:700;opacity:.9}\n.f{font-size:22px;font-weight:700;opacity:.8}",
+      "alt": "おせち2027、売れ筋8品の変更・キャンセルの締め切りと届く日。板前魂「飛翔」冷凍14,980円は12月10日まで（届く日12/28〜1/2）、ベルーナ「希」冷凍14,990円は最終12月24日15時まで（12/29固定）、博多久松「博多」冷凍16,500円は記載なし（12/28〜31）、田中屋監修「彩幸」冷蔵8,888円は記載なし（12/29〜31）、中村孝明監修「煌賀」冷蔵27,800円は記載なし（12/31）、千賀屋「おもいやり」冷蔵10,600円と「おもてなし」冷蔵16,980円は11月30日正午で終了（12/30・31）、甲羅組「角鹿」冷凍9,980円は注文後の変更・キャンセル不可（12/29〜31）。2026年12月5日に Yahoo!ショッピングの商品ページで確かめた。自作の図"
+    },
+    {
+      "file": "2-hishou.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img src=\"osechi-2027-reizou-reitou/photos/itamae-hishou.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt\">変更・キャンセル 12/10まで</span><div class=\"nm\">板前魂「飛翔」</div><div class=\"ln\"><b>冷凍・5人前・14,980円</b></div><div class=\"ln\">届く日は12/28〜1/2から選ぶ</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "板前魂「飛翔」（冷凍・5人前・14,980円）。変更・キャンセルは2026年12月10日まで。届く日は12月28日〜1月2日から選ぶ。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    },
+    {
+      "file": "3-nozomi.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img src=\"osechi-2027-reizou-reitou/photos/belluna-nozomi.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt\">最終受付 12/24 15時まで</span><div class=\"nm\">ベルーナ「希」</div><div class=\"ln\"><b>冷凍・約2〜3人前・14,990円</b></div><div class=\"ln\">届く日は12/29（指定できない）／12/5は在庫なし表示</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "ベルーナ「希」（冷凍・約2〜3人前・14,990円）。最終受付は12月24日15時まで。届く日は12月29日で日付の指定はできない。12月5日の商品ページは在庫なしの表示。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    },
+    {
+      "file": "4-hakata.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img style=\"width:1350px;height:1350px;left:-300px;top:-420px;object-fit:fill\" src=\"osechi-2027-reizou-reitou/photos/hisamatsu-hakata.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt\">締め切りの記載なし</span><div class=\"nm\">博多久松「博多」</div><div class=\"ln\"><b>冷凍・4〜5人前・16,500円</b></div><div class=\"ln\">届く日は12/28〜31から選ぶ</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "博多久松「博多」（冷凍・4〜5人前・16,500円）。締め切りの記載なし。届く日は12月28日〜31日から選ぶ。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    },
+    {
+      "file": "5-saiko.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img style=\"width:1500px;height:1500px;left:-400px;top:-330px;object-fit:fill\" src=\"osechi-2027-reizou-reitou/photos/irodori-saiko.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt\">締め切りの記載なし</span><div class=\"nm\">田中屋監修「彩幸」</div><div class=\"ln\"><b>冷蔵・約3人前・8,888円</b></div><div class=\"ln\">届く日は12/29〜31のどれか（指定できない）</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "田中屋監修「彩幸」（冷蔵・約3人前・8,888円）。締め切りの記載なし。届く日は12月29日〜31日のどれかで指定はできない。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    },
+    {
+      "file": "6-kouga.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img style=\"width:1350px;height:1350px;left:-290px;top:-300px;object-fit:fill\" src=\"osechi-2027-reizou-reitou/photos/takumi-kouga.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt\">締め切りの記載なし</span><div class=\"nm\">中村孝明監修「煌賀」</div><div class=\"ln\"><b>冷蔵・約5人前・27,800円</b></div><div class=\"ln\">12/31に届く手配／12/5は在庫なし表示</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "中村孝明監修「煌賀」（冷蔵・約5人前・27,800円）。締め切りの記載なし。12月31日に届く手配で、指定はできない。12月5日の商品ページは在庫なしの表示。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    },
+    {
+      "file": "7-omoiyari.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img style=\"width:1250px;height:1250px;left:-110px;top:-250px;object-fit:fill\" src=\"osechi-2027-reizou-reitou/photos/senga-omoiyari.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt cl\">変更・キャンセル 11/30正午で終了</span><div class=\"nm\">千賀屋「おもいやり」</div><div class=\"ln\"><b>冷蔵・3人前・10,600円</b></div><div class=\"ln\">届く日は12/30・31から選ぶ</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "千賀屋「おもいやり」（冷蔵・3人前・10,600円）。変更・キャンセルは2026年11月30日正午で終了。届く日は12月30日・31日から選ぶ。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    },
+    {
+      "file": "8-omotenashi.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img style=\"width:1250px;height:1250px;left:-110px;top:-250px;object-fit:fill\" src=\"osechi-2027-reizou-reitou/photos/senga-omotenashi.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt cl\">変更・キャンセル 11/30正午で終了</span><div class=\"nm\">千賀屋「おもてなし」</div><div class=\"ln\"><b>冷蔵・4〜5人前・16,980円</b></div><div class=\"ln\">届く日は12/30・31から選ぶ／12/5は在庫なし表示</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "千賀屋「おもてなし」（冷蔵・4〜5人前・16,980円）。変更・キャンセルは2026年11月30日正午で終了。届く日は12月30日・31日から選ぶ。12月5日の商品ページは在庫なしの表示。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    },
+    {
+      "file": "9-tsunuga.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"ph\"><img src=\"osechi-2027-reizou-reitou/photos/kouragumi-tsunuga.jpg\" alt=\"\"></div><div class=\"sc\"></div><div class=\"bd\"><span class=\"dt cl\">注文後の変更・キャンセルは不可</span><div class=\"nm\">甲羅組「角鹿」</div><div class=\"ln\"><b>冷凍・3〜4人前・9,980円</b></div><div class=\"ln\">届く日は12/29〜31から選ぶ</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;overflow:hidden;color:#fff}\n.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}\n.ph img{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover;object-position:50% 0}\n.sc{position:absolute;left:0;right:0;top:490px;height:270px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219)}\n.tg{position:absolute;left:44px;top:40px;font-size:26px;font-weight:900;color:#2A1923;background:#fff;border-radius:999px;padding:5px 20px}\n.bd{position:absolute;left:54px;right:54px;top:705px}\n.dt{display:inline-block;font-size:38px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:12px;padding:4px 18px}\n.dt.cl{background:#EC5C90;color:#fff}\n.nm{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.ln{font-size:36px;font-weight:700;line-height:1.5;margin-top:8px;opacity:.97}\n.ln b{color:#F5C518}",
+      "alt": "甲羅組「角鹿」（冷凍・3〜4人前・9,980円）。注文後の変更・キャンセルは不可。届く日は12月29日〜31日から選ぶ。画像：各ショップの Yahoo!ショッピングの商品ページ。価格・届く日は2026年12月5日に同じページで確かめたもの（税込・送料無料）"
+    }
+  ]
+}
