@@ -1,7 +1,8 @@
 ---
-title: "コードレス掃除機おすすめ8選｜重さと運転時間どっちを取る？ゴミ捨てで手が汚れない自動収集ドックまで公式の数字で比較【2026年ブラックフライデー】"
-description: "8機種（ダイソン・シャーク・パナソニック・日立・マキタ・アイリスオーヤマ）を公式の数字で比較。重さは1.28〜2.2kg、床用ヘッドでの運転時間を重さで割ると日立PV-BG1000Rが1kgあたり約28.6分で最長。自動収集ドックならゴミ捨ては約30日〜3.5か月に1回。2026年の大掃除とブラックフライデーの前に。"
+title: "コードレス掃除機おすすめ8選｜重さと運転時間どっち？自動ゴミ捨て（ゴミ収集ドック）付き4機種まで公式の数字で比較【2026年版】"
+description: "8機種（ダイソン・シャーク・パナソニック・日立・マキタ・アイリスオーヤマ）を公式の数字で比較。重さは1.28〜2.2kg、床用ヘッドでの運転時間を重さで割ると日立PV-BG1000Rが1kgあたり約28.6分で最長。自動収集ドックならゴミ捨ては約30日〜3.5か月に1回。2026年の大掃除の前に。"
 publishDate: 2026-11-22
+updatedDate: 2026-12-05
 category: ["comparisons"]
 tags: ["コードレス掃除機", "スティッククリーナー", "自動ゴミ収集", "大掃除", "ブラックフライデー", "ダイソン", "シャーク", "パナソニック", "日立", "マキタ", "アイリスオーヤマ", "2026年"]
 isPR: true
@@ -50,7 +51,7 @@ references:
     <p>日立 PV-BG1000R は<strong>1.4kgで標準約40分</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
-  <a class="event-pick" href="#ゴミ捨てで手が汚れないのは自動収集ドック5機種と手で捨てる3機種" style="--pick-img:url('/images/cordless-stick-cleaner-comparison-2026/photos/panasonic-mc-nx600km.jpg')">
+  <a class="event-pick" href="#dock" style="--pick-img:url('/images/cordless-stick-cleaner-comparison-2026/photos/panasonic-mc-nx600km.jpg')">
     <span class="pick-date">ゴミ捨て</span>
     <h4>年3〜12回で済む</h4>
     <p>自動収集ドックなら<strong>約30日〜3.5か月に1回</strong>。</p>
@@ -62,10 +63,10 @@ references:
     <p>ダイソン PencilVac は<strong>圧縮したゴミを押し出して</strong>捨てる。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
-  <a class="event-pick" href="#2026年のブラックフライデーと大掃除買う前に確かめること" style="--pick-img:url('/images/cordless-stick-cleaner-comparison-2026/photos/dyson-pencilvac-use.jpg')">
-    <span class="pick-date">2026年11月</span>
-    <h4>直販の値下げは11月30日まで</h4>
-    <p>シャーク公式の10%オフクーポンは<strong>2026年11月30日23:59まで</strong>。</p>
+  <a class="event-pick" href="#osouji" style="--pick-img:url('/images/cordless-stick-cleaner-comparison-2026/photos/dyson-pencilvac-use.jpg')">
+    <span class="pick-date">直販の値段</span>
+    <h4>ダイソン直販は61,290円</h4>
+    <p>PencilVac Fluffycones は<strong>予備バッテリー付き</strong>（2026年11月22日・税込）。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
   <a class="event-pick" href="#8機種をひとつずつ仕様と3店の値段" style="--pick-img:url('/images/cordless-stick-cleaner-comparison-2026/photos/makita-cl287fd-use.jpg')">
@@ -145,7 +146,7 @@ references:
   </ul>
 </aside>
 
-## ゴミ捨てで手が汚れないのは？｜自動収集ドック5機種と手で捨てる3機種
+<h2 id="dock">自動ゴミ捨て（ゴミ収集ドック）はどれ？｜手が汚れないドック付き4機種と、手で捨てる4機種</h2>
 
 **手が汚れる・ホコリが舞うのは、本体のダストカップを開けてゴミを落とすとき。** 自動収集ドック付きなら、本体をドックに戻すたびにゴミがドックへ吸い出される。自分で捨てるのはドックがいっぱいになったときだけ。
 
@@ -168,11 +169,11 @@ references:
 
 **ドック付きでも「手が汚れない」の中身は3通りある。** パナソニックは**紙パックごと捨てる**ので、ゴミに触れずに済む。日立は紙パックを使わず、ドックのボタンを押すと**圧縮されたゴミが固まりで押し出される**（「ごみダッシュ」）。ティッシュを敷いておけばフィルターも汚れにくい。シャーク LC900J はドックに約60日分ためられ、HEPAフィルターが排気のホコリやアレルゲンを99.99%閉じ込める（0.3〜3μmの粒子・公式）。
 
-**ドックが無い3機種は、毎回か数日おきに自分で捨てる。** そのなかでダイソン PencilVac は、ゴミを集めながら圧縮し、注射器のように押し出して捨てる作りで、ホコリが舞い上がりにくいと公式は書いている。アイリスオーヤマ SCD-186P は取扱説明書で「ごみはためずに、掃除のたびに捨ててください」としている。
+**ドックが無い4機種は、毎回か数日おきに自分で捨てる。** そのなかでダイソン PencilVac は、ゴミを集めながら圧縮し、注射器のように押し出して捨てる作りで、ホコリが舞い上がりにくいと公式は書いている。アイリスオーヤマ SCD-186P は取扱説明書で「ごみはためずに、掃除のたびに捨ててください」としている。
 
-## 2026年のブラックフライデーと大掃除｜買う前に確かめること
+<h2 id="osouji">大掃除の前に買うなら｜公式ストアの値段と置き場所</h2>
 
-**年末の大掃除の前に買うなら、2026年11月30日までの各社の公式ストアの値下げを見ておく。** 公式ページで確かめられたのは次の2つ。
+**年末の大掃除の前に買うなら、公式ストアの値段と置き場所を先に見ておく。** 2026年11月22日に公式ページで確かめられたのは次の2つ。
 
 <div class="cmp-table-wrap">
   <table class="cmp-table prose-table">

@@ -1,8 +1,8 @@
 ---
-title: "大人の学割は月450円｜放送大学は最長10年。何がいくら安くなるかサブスクと都度に分けて全部 出した2026年版"
+title: "放送大学の学割は月450円｜社会人・大人でも最長10年。何がいくら安くなるかサブスクと都度に分けて全部 出した2026年版"
 description: "大人が学割を使うには学生になるしかない。放送大学の全科履修生は最長10年、休学を足して14年 在籍できる。除籍にならない最小構成なら10年で54,000円＝月450円。サブスクで毎月浮く額と、都度で効く額を分けて一覧にした。"
 publishDate: 2026-09-19
-updatedDate: 2026-09-20
+updatedDate: 2026-12-05
 category: ["howto", "comparisons"]
 tags: ["放送大学", "学割", "学生証", "節約", "2026年版"]
 isPR: true
@@ -28,13 +28,15 @@ references:
   <div class="hakkako-quote">先に一番の驚きを言っとく。<strong>1年で見るから高く見えるだけ</strong>よ。全科履修生は<strong>最長10年 在学できて、休学を足せば14年</strong>。除籍にならない最小構成なら<strong>10年で54,000円＝月450円</strong>。缶コーヒー4本ぶんで、10年ぶんの学生証が買えるのよ。</div>
 </div>
 
-## 30秒で分かる、大人の学割
+<p class="source-note">学費は2026年12月5日に放送大学の公式（学費のページ）で確かめたもの：放送授業1科目12,000円、面接授業1科目6,000円、入学料24,000円（全科履修生）。1科目だけ半年なら入学料7,000円＋12,000円の19,000円。在学中に授業料が改定されると、改定時から新しい額が適用される。</p>
+
+## 30秒で分かる、社会人の学割（放送大学）
 
 <div class="cmp-table-wrap">
 <table class="cmp-table prose-table">
 <thead><tr><th>疑問</th><th>答え</th></tr></thead>
 <tbody>
-<tr class="recommended"><td>大人でも学割は使えるか</td><td><strong>使える。</strong>年齢の上限は無い。放送大学は1科目から入学でき、<strong>正規の大学生として学生証が出る</strong></td></tr>
+<tr class="recommended"><td>社会人・大人でも学割は使えるか</td><td><strong>使える。</strong>年齢の上限は無い。放送大学は1科目から入学でき、<strong>正規の大学生として学生証が出る</strong></td></tr>
 <tr><td>学割はいつまで効くか</td><td><strong>最長10年。</strong>全科履修生の在学年限が10年で、<strong>休学8学期を足すと通算14年</strong></td></tr>
 <tr><td>いくらかかるか</td><td>除籍にならない最小構成で<strong>10年54,000円＝月450円</strong>。放送授業でそろえても月700円</td></tr>
 <tr><td>一番 効くのは何か</td><td><span class="cell-brand">毎月なら<img class="brand-logo-sm" src="/images/hoso-daigaku-gakuwari-2026/logos/adobe.png" alt="" loading="lazy" /><a href="https://www.adobe.com/jp/creativecloud/plans.html" target="_blank" rel="noopener">Adobe</a>。都度なら<strong><a href="https://www.campusmembers.jp/" target="_blank" rel="noopener">国立美術館の所蔵作品展が無料</a></strong>（全学生種OK）</span></td></tr>
@@ -85,7 +87,7 @@ references:
 </div>
 <span class="event-picks-credit">カード画像と表紙は Wikimedia Commons より引用：<a href="https://commons.wikimedia.org/wiki/File%3AHeadphones_1.jpg" target="_blank" rel="noopener">Headphones 1</a>（PJ / CC BY-SA 3.0）／<a href="https://commons.wikimedia.org/wiki/File%3AEslite_Bookstore_Dunnan_Interior_201507.jpg" target="_blank" rel="noopener">Eslite Bookstore Dunnan Interior 201507</a>（Wpcpey / CC BY 3.0）／<a href="https://commons.wikimedia.org/wiki/File%3AKelvingrove_Art_Gallery_and_Museum_Central_Hall.jpg" target="_blank" rel="noopener">Kelvingrove Art Gallery and Museum Central Hall</a>（Michael D Beckwith / CC BY 3.0）／<a href="https://commons.wikimedia.org/wiki/File%3AApple-camera-desk-office_%2824031346580%29.jpg" target="_blank" rel="noopener">Apple-camera-desk-office (24031346580)</a>（www.Pixel.la Free Stock Photos / CC0）／<a href="https://commons.wikimedia.org/wiki/File%3ALuxury_Movie_Theater_Seats.jpg" target="_blank" rel="noopener">Luxury Movie Theater Seats</a>（Author0612 / CC BY-SA 4.0）／<a href="https://commons.wikimedia.org/wiki/File%3AHamamatsu_Station_Tokaido_Shinkansen_platform_-_2.jpg" target="_blank" rel="noopener">Hamamatsu Station Tokaido Shinkansen platform - 2</a>（Indiana jo / CC BY-SA 4.0）。</span>
 
-<h2 id="span">学割はいつまで効くか｜「1年」で見るのが間違い。最長10年、休学を足して14年</h2>
+<h2 id="span">放送大学の学割はいつまで効くか｜「1年」で見るのが間違い。最長10年、休学を足して14年</h2>
 
 **ここが他所と一番 違うところ。** 多くの記事は「選科履修生なら1年で21,000円」と、**1年だけを切り取って**計算している。だが放送大学の公式は、はっきりこう書いている。
 
@@ -448,7 +450,7 @@ references:
 
 ### いくらがいくらになるのか｜2026年10月から所蔵作品展は一律1,000円になる
 
-**ここは今年、金額そのものが動く。** 国立美術館は2026年9月18日に観覧料の改定を発表していて、**所蔵作品展の一般料金が6館とも1,000円に揃う。** つまり**学生証で浮く額が、来月から増える。**
+**ここは今年、金額そのものが動く。** 国立美術館は2026年9月18日に観覧料の改定を発表していて、**所蔵作品展の一般料金が6館とも1,000円に揃う。** つまり**学生証で浮く額が、改定後は増える。**
 
 <div class="cmp-table-wrap">
 <table class="cmp-table">
@@ -617,6 +619,7 @@ references:
 <div class="cmp-table-wrap">
 <table class="cmp-table spec-table">
 <tbody>
+<tr><th>放送大学の学割は廃止されたのか</th><td>放送大学が学割そのものを出しているわけではなく、<strong>学生証を見せると、各社・各館が決めた学生向けの料金が使える</strong>仕組み。使える・使えないは、サービスごとの条件で決まる。国立美術館のキャンパスメンバーズは、放送大学の公式ページに2026年12月5日時点で利用方法（券売窓口か入口で利用の旨を伝え、有効期限内の学生証を出す）が載っている。使う前に、各サービスの条件を確かめること</td></tr>
 <tr><th>年齢の上限はあるか</th><td><span class="cell-brand">無い。<img class="brand-logo-sm" src="/images/hoso-daigaku-gakuwari-2026/logos/ouj.png" alt="" loading="lazy" /><a href="https://www.ouj.ac.jp/admission/gakubu/requirement/" target="_blank" rel="noopener">放送大学の入学資格</a>に年齢の条件は無い。<strong>ただし学割の側に年齢条件があるもの</strong>（携帯キャリア・<a href="https://www.jal.co.jp/jp/ja/dom/fare/skymate/" target="_blank" rel="noopener">航空のスカイメイト</a>）は使えない</span></td></tr>
 <tr><th>10年ずっと学生でいられるのか</th><td><span class="cell-brand"><strong>いられる。</strong><img class="brand-logo-sm" src="/images/hoso-daigaku-gakuwari-2026/logos/ouj.png" alt="" loading="lazy" /><a href="https://www.ouj.ac.jp/help/faq/01/" target="_blank" rel="noopener">全科履修生の在学年限</a>が10年。ただし<strong>4学期 続けて学費を納めないと除籍</strong>になるので、3学期に1回は科目を登録する</span></td></tr>
 <tr><th>休学しても学割は続くか</th><td>休学期間は在学年限に算入されず、<strong>通算14年 在籍できる</strong>。学生証の扱いは学習センターに確認すること</td></tr>
