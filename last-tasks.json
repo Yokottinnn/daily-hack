@@ -1,3 +1,3 @@
 [
-      {"task": "x594-set-unfollow-pace.sh", "rc": 0, "out": "``` バックアップ: Library/LaunchAgents/ai.openclaw.follow-balance.plist.bak-x594     MIN_UNFOLLOW = 2     MAX_UNFOLLOW = 6     BIG_FOLLOWERS = 9999"}
+      {"task": "x595-schedule-wangan-yearend.sh", "rc": 0, "out": "湾岸の年末年始を 12/7 12:07 に予約した / x595-schedule-wangan-yearend.md"}
   ]
