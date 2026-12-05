@@ -49,16 +49,12 @@ const FILES = {
   // **未投稿**（2026-10-11）。blog3 から依頼の告知 3 本。scripts/gen-x-panels.mjs で ops/data/x-cards/<slug>.panels.json から作る。
   // 写真は Commons の CC0 / パブリックドメイン（x/src/_manifest.json）とロゴだけなので、出所の行が要らない
   "momiji-2026-kanto": ["1-calendar.jpg", "1b-spots.jpg", "2-takao.jpg", "4-nikko.jpg"],
-  "takanawa-gateway-city-guide-2026": ["1-morning.jpg", "2-luftbaum.jpg", "3-mon.jpg", "4-access.jpg"],
-  "furusato-portal-comparison-2026": ["1-ban.jpg", "2-points.jpg", "3-anapay.jpg", "4-steps.jpg"],
   // "prime-sale-vs-rakuten-autumn-2026" は 2026-10-18 12:27 に投稿済み。同日、ページの容量（16MB）のため外した
   "point-economy-real-results-2026": ["1-calc.jpg", "2-rules.jpg", "3-real.jpg", "4-how.jpg"],
-  "follower-500": ["1-card.gif"],
   // **未投稿**（2026-10-20）。東京湾大華火祭の直前・引用ポスト。素材は自作の図だけなので出所の行は要らない
   "tokyo-bay-hanabi-2026-weekend": ["1-checklist.jpg", "2-alcohol.jpg", "3-roads.jpg", "4-no-ticket.jpg"],
   // **未投稿**（2026-10-26）。チームラボ 浜離宮。作品の写真はプレスリリース（出典は ALT）
   // **未投稿**（2026-10-29）。ローソン・ユナイテッドシネマ 豊洲。素材はプレスリリース（出典は ALT）
-  "lawson-united-cinema-toyosu-2026": ["0-keyvisual.jpg", "1-cover.jpg", "2-flexound.jpg"],
   "teamlab-hamarikyu-2026": ["1-cover.jpg", "2-access.jpg", "3-vs-toyosu.jpg", "4-yoru-300.jpg"],
   // **未投稿**（2026-10-31）。大掃除のハウスクリーニング比較。素材はロゴと記事の数字だけ
   "house-cleaning-oosouji-2026": ["1-3kasho.jpg", "2-mizumawari.jpg"],
@@ -86,7 +82,6 @@ const FILES = {
   "x-poikatsu-5-0": ["1-entry.jpg"],
   // **未投稿**（2026-11-01）。湾岸ニュースの候補。素材はブログの記事で blog3 が取った公式・プレスリリースの画像（利用者「公式から画像を持ってきてうまく成形してアイキャッチ画像を作る」）
   "tim-burton-labyrinth-toyosu-2026": ["1-official.jpg", "2-point.jpg"],
-  "lalaport-toyosu-black-friday-2026": ["1-official.jpg", "4-prizes.jpg", "2-point.jpg", "3-flyer-top.jpg"],
   "tokyo-christmas-market-shintoyosu-2026": ["1-official.jpg", "2-point.jpg"],
   "ariake-garden-flying-car-2026": ["2-point.jpg"],
   "kidzania-tokyo-adult-christmas-2026": ["2-point.jpg", "1-official.jpg", "3-price.jpg"],
