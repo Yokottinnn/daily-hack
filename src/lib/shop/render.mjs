@@ -108,7 +108,7 @@ export function renderCard(series, item, cfg) {
     + `<p class="shop-brand">${esc(item.brand || '')}</p><p class="shop-name">${esc(item.name)}</p>`
     + (item.summary ? `<p class="shop-summary">${esc(item.summary)}</p>` : '')
     + (specs ? `<dl class="shop-specs">${specs}</dl>` : '')
-    + `<ul class="shop-offers">${offers(item, cfg).map(offerRow).join('')}</ul>`
+    + (offers(item, cfg).length ? `<ul class="shop-offers">${offers(item, cfg).map(offerRow).join('')}</ul>` : '')
     + (item.source ? `<p class="shop-src">仕様の出典: <a href="${esc(item.source)}" target="_blank" rel="noopener">メーカー公式</a></p>` : '')
     + `</div>`;
 }
@@ -121,7 +121,7 @@ export function renderTable(series, cfg) {
     const best = os.find((o) => o.cheapest) || os.filter((o) => o.price != null).sort((a, b) => a.net - b.net)[0];
     return `<tr${it.recommended ? ' class="recommended"' : ''}><td class="shop-cell-name"><a href="#shop-${esc(it.id)}">${esc(it.name)}</a>${it.badge ? `<span class="shop-badge shop-badge--sm">${esc(it.badge)}</span>` : ''}</td>`
       + cols.map((c) => `<td>${esc((it.specs || {})[c.key] ?? '—')}</td>`).join('')
-      + `<td>${best ? `${yen(best.price)}<br><span class="shop-muted">${esc(best.label)}</span>` : '<span class="shop-muted">リンク先で</span>'}</td>`
+      + `<td>${best ? `${yen(best.price)}<br><span class="shop-muted">${esc(best.label)}</span>` : os.length ? '<span class="shop-muted">リンク先で</span>' : '—'}</td>`
       + `<td class="shop-cell-btns">${os.map((o) => btn(o, true, true)).join('')}</td></tr>`;
   }).join('');
   return `<div class="cmp-table-wrap shop-table-wrap"><table class="cmp-table shop-table"><thead>${head}</thead><tbody>${rows}</tbody></table></div>${checkedNote(series)}`;
