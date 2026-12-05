@@ -17,6 +17,7 @@
 // **数字に無いことは書かない。** 所見は下の RULES の条件に当たったものだけ。推測で埋めない（最上位ルール 11・20）。
 import { buildInventory } from './aff-inventory.mjs';
 import { entryOf, addDay, jstDate } from './home-hist.mjs';
+import { buildCompare } from './compare-watch.mjs';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -520,6 +521,25 @@ if (resultsDoc) {
 for (const k of Object.keys(manual.blocked || {})) { const m = blockedNote(k); if (m && m.what && !blocked.some((b) => b.key === k)) blocked.push({ key: k, kind: m.kind || 'manual', what: m.what, impact: m.impact || null, fix: m.fix || null, status: m.status || null, since: m.since || null, src: m.src || 'ops/data/board/manual.json の blocked' }); }
 const home = { today: jstToday, end: homeEnd, blogPlan, events, xSchedule, requests: { open: reqOpen, new7: reqNew }, openPRs, stale: staleList, macFail, deadlines: manual.deadlines || [], blocked, blockedChecked: new Date().toISOString() };
 
+// ---------- 成果報酬つき比較記事の観察（2026-12-05・利用者「直近あまり記事が上がっていない／リライトと状況観察ができていない」） ----------
+// 公開のペース・14 日たっても検索表示が 0 の記事・リライト候補・docs/rewrite-log.md の前後の差・比較記事全体の合計。AI 不使用。作り方は compare-watch.mjs
+let compare = null;
+try {
+  const rdJ = (f) => { try { const j = JSON.parse(fs.readFileSync(f, 'utf8')); return j.data || j; } catch { return null; } };
+  const cmpSlugs = new Set(postList.filter((p) => p.isPR && p.cats.includes('comparisons')).map((p) => p.slug));
+  let readersPrev = null, readersPrevDays = 0;
+  { const prevDays = inPrev28.filter((d) => daily[d]?.posts); if (prevDays.length) { readersPrev = 0; readersPrevDays = prevDays.length; for (const d of prevDays) for (const [pth, x] of Object.entries(daily[d].posts || {})) { const s = slugOf('https://x' + pth); if (s && cmpSlugs.has(s)) readersPrev += x.human || 0; } } }
+  compare = buildCompare({
+    posts: postList, articles,
+    gscCur: Object.entries(pagesCur).map(([slug, r]) => ({ slug, c: r.c, i: r.i, p: r.p })),
+    gscPrev: (gsc?.data?.pages_prev || []).map((r) => ({ slug: slugOf(r.keys[0]), c: r.c, i: r.i, p: r.p })).filter((r) => r.slug),
+    gscWindow: gsc ? { from: gscCur.from, to: gscCur.to } : null,
+    jstToday, rewriteLog: fs.readFileSync(path.join(ROOT, 'docs/rewrite-log.md'), 'utf8'),
+    hist: args.hist ? rdJ(args.hist) : null, readersPrev, readersPrevDays,
+  });
+  if (!gsc) compare.gscMissing = true;
+} catch (e) { console.error('compare を作れなかった: ' + e.message); compare = { error: String(e.message).slice(0, 160) }; }
+
 const snapshot = {
   generatedAt: new Date().toISOString(),
   sources: {
@@ -545,6 +565,7 @@ const snapshot = {
   manual,
   findings,
   home,
+  compare,
 };
 // 2026-11-03: A8 の提携中の一覧は別の文書（snapshot/a8）に分けて持つ。1 文書 256KB の上限を超えたため。
 // 作戦室（board.html）は snapshot/latest と snapshot/a8 の両方を読み、a8.rows を戻してから描く
