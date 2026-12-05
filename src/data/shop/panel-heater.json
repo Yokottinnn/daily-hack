@@ -40,41 +40,7 @@
         "safe": "公式の仕様欄に記載なし",
         "size": "幅50×奥行30×高さ50cm・1.6kg"
       },
-      "source": "https://book.yamazen.co.jp/product/detail/I00008536",
-      "rakuten": {
-        "keyword": "山善 ひざ掛け付きパネルヒーター YPP-182HK",
-        "must": [
-          "YPP-182HK"
-        ],
-        "exclude": [
-          "中古",
-          "◆",
-          "並行輸入",
-          "交換",
-          "部品",
-          "カバー",
-          "替え"
-        ]
-      },
-      "yahoo": {
-        "keyword": "山善 ひざ掛け付きパネルヒーター YPP-182HK",
-        "must": [
-          "YPP-182HK"
-        ],
-        "exclude": [
-          "中古",
-          "◆",
-          "並行輸入",
-          "交換",
-          "部品",
-          "カバー",
-          "替え"
-        ]
-      },
-      "amazon": {
-        "keyword": "山善 ひざ掛け付きパネルヒーター YPP-182HK",
-        "asin": null
-      }
+      "source": "https://book.yamazen.co.jp/product/detail/I00008536"
     },
     {
       "id": "panasonic-dc-pkd4",
