@@ -39,5 +39,8 @@ run https://kadenfan.hitachi.co.jp/clean/lineup/pv-bg1000r/ "発売"
 run https://www.artmuseums.go.jp/2026/09/13310.html "円|改定|開始|から"
 run https://www.ouj.ac.jp/about/campusmembers/ "無料|所蔵|団体"
 run https://www.evenrealities.com/ja-JP/smart-glasses "12月26日|セール"
+run https://www.makita.co.jp/product/detail/?&model=CL287FD "個人|モータユニット|円"
+sleep 20
+run https://www.sharkninja.jp/products/lc050j "円|クーポン|終了|まで"
 rm -f "$PYF"
 cat "$OUT"
