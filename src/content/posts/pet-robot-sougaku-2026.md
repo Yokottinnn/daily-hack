@@ -1,7 +1,8 @@
 ---
-title: "ペットロボットは月いくらかかる？｜モフリン・LOVOT・ニコボ・Qooboを「本体＋1年の月額」の総額で比べた【2026】"
+title: "ペットロボットは月いくらかかる？買い切り（月額なし）はモフリンとQooboだけ｜LOVOT・ニコボと「本体＋1年の月額」の総額で比べた【2026】"
 description: "1年の総額はQoobo 17,600円、モフリン 64,900円、ニコボ 73,700円、LOVOT 3.0 718,300円。月額が要らないのはモフリンとQooboの2体だけ。保証の日数と修理の費用、aiboの販売終了まで公式の数字で並べた。"
 publishDate: 2026-11-08
+updatedDate: 2026-12-05
 category: ["comparisons"]
 tags: ["ペットロボット", "モフリン", "LOVOT", "ニコボ", "Qoobo", "ポケとも", "2026年"]
 isPR: true
@@ -26,7 +27,7 @@ references:
 
 だからアタシが作った。土台は **カシオ・GROOVE X・パナソニック・ユカイ工学・シャープの公式ストアとプレスリリース、取扱説明書**。本体の値段に1年分の必須の月額を足して、保証の日数と修理の費用まで並べたわよ。
 
-<p class="source-note">価格・条件は2026年11月7日に各社の公式で確かめたもの（税込）。この記事は使ったレビューではなく、公式の数字を並べた調査です。生き物のペットとの費用の比較はしていません。</p>
+<p class="source-note">価格・条件は2026年11月7日に各社の公式で確かめたもの（税込）。2026年12月5日に LOVOT の購入ページ・CASIO のモフリンのページ・ソニーの aibo のストアを開き直し、LOVOT の購入キャンペーンの期限（2026年12月25日まで）とモフリンのクーポンの期限（2026年12月17日まで）を書き換えた。ニコボの公式ページは12月5日には開けず、ポケともと Qoobo は開き直せていない（11月7日の確認のまま）。この記事は使ったレビューではなく、公式の数字を並べた調査です。生き物のペットとの費用の比較はしていません。</p>
 
 <div class="hakkako-says">
   <div class="hakkako-quote">先に結論。<strong>月額が要らないのはモフリンと Qoobo の2体だけ</strong>。LOVOT は本体59万9,500円に<strong>毎月9,900円から</strong>が必ずかかって、1年で71万8,300円になるわ。</div>
@@ -41,7 +42,7 @@ references:
     <p>しっぽを振るクッション。<strong>月額なし</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
-  <a class="event-pick" href="#月額のかからないペットロボットはどれか" style="--pick-img:url('/images/pet-robot-sougaku-2026/photos/moflin-blanket.jpg')">
+  <a class="event-pick" href="#買い切り月額なしのペットロボットはどれモフリンとqoobo" style="--pick-img:url('/images/pet-robot-sougaku-2026/photos/moflin-blanket.jpg')">
     <span class="pick-date">月額なし</span>
     <h4>モフリン 64,900円</h4>
     <p>会員は任意で<strong>年6,600円</strong>。</p>
@@ -88,7 +89,7 @@ references:
   </table>
 </div>
 
-<p class="source-note">計算：本体の公式価格＋必須の月額×12。LOVOT のフルカバーケアは購入キャンペーン（2026年10月26日〜11月30日）で最初の6か月が月12,980円、7か月目から19,800円で、1年なら796,180円。2年目からは、LOVOT は約2年に1回の「LOVOT ドック」がミニマムケアで59,400円かかる（<a href="https://lovot.life/pricing" target="_blank" rel="noopener">LOVOT の料金ページ</a>）。</p>
+<p class="source-note">計算：本体の公式価格＋必須の月額×12。LOVOT のフルカバーケアは購入キャンペーン（2026年12月25日まで・LOVOT 公式ウェブストア）で最初の6か月が月12,980円、7か月目から19,800円で、1年なら796,180円。2年目からは、LOVOT は約2年に1回の「LOVOT ドック」がミニマムケアで59,400円かかる（<a href="https://lovot.life/pricing" target="_blank" rel="noopener">LOVOT の料金ページ</a>）。</p>
 
 <aside class="related-block">
   <div class="related-block-head">
@@ -105,7 +106,7 @@ references:
   </ul>
 </aside>
 
-## 月額のかからないペットロボットはどれか
+## 買い切り（月額なし）のペットロボットはどれ？｜モフリンとQoobo
 
 **モフリンと Qoobo は、公式に必須の月額の記載がない。** LOVOT・ニコボ・ポケともは、月額に入らないと暮らせない（または機能が使えない）と公式に書いてある。
 
@@ -119,7 +120,7 @@ references:
 <div class="cmp-table-wrap">
   <table class="cmp-table spec-table">
     <tbody>
-      <tr><th>本体</th><td>64,900円（さくら色 PE-M11PK・2026年9月4日発売）。ゴールド・シルバーの今の価格は公式で確かめられなかった</td></tr>
+      <tr><th>本体</th><td>64,900円（さくら色 PE-M11PK・2026年9月4日発売）。ゴールド・シルバー（PE-M10GD・PE-M10SR）の価格は公式で確かめられなかった。2026年12月5日の CASIO の告知では、この2色に2026年12月17日まで使える5,500円のクーポンが出ている</td></tr>
       <tr><th>月額</th><td>必須なし。会員の Club Moflin は任意で年6,600円（修理・シャンプー＆ブロウ・ファーの張り替えが半額、ふれあいの記録の復元が無料）</td></tr>
       <tr><th>保証</th><td>購入日から100日</td></tr>
       <tr><th>大きさ・電池</th><td>約130×90×180mm・約260g。稼働 約5時間、充電 約3時間30分（付属の Moflin ハウス）。防水ではない</td></tr>
@@ -284,7 +285,7 @@ references:
       <tr><th>月額がかからないペットロボットは？</th><td>モフリン（64,900円）と Qoobo（17,600円）。どちらも公式に必須の月額の記載がない。モフリンの会員 Club Moflin（年6,600円）は任意。</td></tr>
       <tr><th>LOVOT は1年でいくら？</th><td>本体599,500円＋ミニマムケア月9,900円×12で718,300円。ベーシックケアなら755,260円（2026年11月7日の公式の価格）。</td></tr>
       <tr><th>ニコボの月額は？</th><td>ベーシックプランの月1,100円が必須。本体60,500円と合わせて1年で73,700円。</td></tr>
-      <tr><th>aibo はもう買えない？</th><td>ソニーの公式ストアで ERS-1000 は販売終了と表示されている。</td></tr>
+      <tr><th>aibo はもう買えない？</th><td>ソニーの公式ストアに「ERS-1000シリーズは販売を終了しました」と表示されている（2026年12月5日に確認）。</td></tr>
     </tbody>
   </table>
 </div>
