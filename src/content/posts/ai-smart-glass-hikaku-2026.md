@@ -2,6 +2,7 @@
 title: "AIスマートグラスは何ができて、いくら？｜レイバンMeta・Even G2・Rokidなど5機種を「度付き」の総額で比べた【2026】"
 description: "日本で買えるAIスマートグラスを公式の数字で比較。視界に字が出ないRay-Ban Meta（78,980円〜）と、字が出るEven G2（99,800円）・Rokid（109,890円）は別物。度付きにするとEven G2は126,600円〜、Rokidは126,880円〜。度数の範囲と販売店まで。"
 publishDate: 2026-11-08
+updatedDate: 2026-12-05
 category: ["comparisons"]
 tags: ["AIスマートグラス", "スマートグラス", "Ray-Ban Meta", "Even G2", "Rokid", "度付き", "翻訳", "2026年"]
 isPR: true
@@ -23,7 +24,7 @@ references:
 
 だからアタシが作った。土台は **Meta 日本のニュースルーム（Ray-Ban Meta・Oakley Meta の日本発売の発表）、Even Realities と Rokid Japan の公式ストア**。5機種を「視界に字が出るか」「度付きにできるか」「全部でいくらか」で並べたわよ。
 
-<p class="source-note">この記事の価格・仕様は2026年11月7日に各社の公式サイト・公式の発表で確かめたもの。この記事は商品を使ったレビューではなく、公式の数字を並べた調査です。</p>
+<p class="source-note">この記事の価格・仕様は2026年11月7日に各社の公式サイト・公式の発表で確かめたもの（Even G2 の本体価格・度付き料金・度数は2026年12月5日に公式ストアで再確認した）。この記事は商品を使ったレビューではなく、公式の数字を並べた調査です。</p>
 
 <div class="hakkako-says">
   <div class="hakkako-quote">先に一番大事なことを言っとく。AIスマートグラスは<strong>「視界に字が出ない型」と「出る型」でまったく別物</strong>。Ray-Ban Meta は字が出ずに<strong>声で答える</strong>メガネ、Even G2 と Rokid は<strong>レンズに字が出る</strong>メガネ。度付きの総額は Even G2 と Rokid がどちらも<strong>12万6千円台から</strong>よ。</div>
@@ -38,7 +39,7 @@ references:
     <p>Ray-Ban Meta は<strong>78,980円から</strong>。視界に字は出ない。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
-  <a class="event-pick" href="#度付きにできるか度数の範囲と追加料金" style="--pick-img:url('/images/ai-smart-glass-hikaku-2026/photos/even-g2.jpg')">
+  <a class="event-pick" href="#スマートグラスは度付きにできる度数の範囲と追加料金" style="--pick-img:url('/images/ai-smart-glass-hikaku-2026/photos/even-g2.jpg')">
     <span class="pick-date">度付き</span>
     <h4>-12.00〜+12.00</h4>
     <p>Even G2 は度数の範囲がいちばん広い。<strong>単焦点26,800円〜</strong>。</p>
@@ -103,7 +104,7 @@ references:
   </ul>
 </aside>
 
-## 度付きにできるか｜度数の範囲と追加料金
+## スマートグラスは度付きにできる？｜度数の範囲と追加料金
 
 <div class="cmp-table-wrap">
   <table class="cmp-table prose-table">
@@ -117,7 +118,7 @@ references:
   </table>
 </div>
 
-## 全部でいくらか｜度なしと度付きの総額
+## スマートグラスの費用はいくら？｜度なしと度付きの総額
 
 **公式の最安の表示と、公式の最安の度付きレンズを足した。** キャンペーンの特典・ポイントは入れていない。
 
@@ -135,6 +136,7 @@ references:
 </div>
 
 - **月額がかかるのは Rokid の一部の機能だけ。** オンライン翻訳（89言語）・AI文字起こし・Google ナビはポイントを使い、毎月100ポイントは無料。足りない分は月額かポイントの購入（価格は公式ページで確かめられなかった）
+- **Even G2 は公式ストアでセール中**。2026年12月5日の公式の表示では、G2 を買うと操作用の Even R1 が31,800円（通常41,800円）、Clip & Pouch セットが8,800円になる。期限は公式の表示で12月26日まで。本体99,800円と単焦点26,800円は変わらない
 - Ray-Ban Meta・Oakley Meta・Even G2 は、機能を使うための月額料金の記載が公式に見当たらない（2026年11月7日時点）
 
 ## 日本で正規に買えるのはどれか
@@ -210,7 +212,7 @@ Ray-Ban Meta と同じ「声で答える」型のオークリー版。77,220円�
   </figure>
 </div>
 
-36gで、電池は1回の充電で最大2日（ケースで最大7回分）、IP65。カメラは載せず、会話の記録・文字起こし・AI要約、35言語の翻訳、テレプロンプター、通知、ナビを視界に出す。本体99,800円から、度なしは無料、単焦点は26,800円から。度なしは受け取ってから14日以内なら返品できる。
+36gで、電池は1回の充電で最大2日（ケースで最大7回分）、IP65。カメラは載せず、会話の記録・文字起こし・AI要約、35言語の翻訳、テレプロンプター、通知、ナビを視界に出す。本体99,800円から、度なしは無料、単焦点は26,800円から。度なしは受け取ってから14日以内なら返品できる。2026年12月5日の公式の表示では、G2 の購入で Even R1 が31,800円、Clip & Pouch セットが8,800円になるセールが12月26日まで。
 
 <p class="source-note">Even G2 は公式ストアで購入（<a href="https://www.evenrealities.com/ja-JP/products/g2-a" target="_blank" rel="noopener">Even G2 の商品ページ</a>）。通販モールの正規店は確かめられなかった。</p>
 
