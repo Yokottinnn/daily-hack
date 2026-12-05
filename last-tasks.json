@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x591-fix-notfollowing-memory.sh", "rc": 0, "out": "```  ## 2. 『無い』と決める前にもう一度待つ ``` OK 置き換え�"},
+      {"task": "x592-read-follower-snapshot-code.sh", "rc": 0, "out": "	<key>ProgramArguments</key> 	<array> 		<string>/bin/bash</string> 		<string>-lc</string> 		<string>cd ~/.openclaw/worksp"}
+  ]
