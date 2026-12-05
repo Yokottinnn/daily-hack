@@ -124,6 +124,8 @@ const FILES = {
   // **未投稿**（2026-11-23）。湾岸の週まとめ・ランキング以外の候補
   "x-news-wangan-week-1123": ["1-cover.jpg", "2-kimatta.jpg"],
   "x-news-wangan-week-1206": ["1-cover.jpg", "2-yotei.jpg"],
+  "x-poikatsu-tax-1206": ["1-san.jpg", "2-line.jpg"],
+  "x-social-points-1206": ["1-which.jpg"],
   "x-news-wangan-yearend-1205": ["1-ichiran.jpg", "2-comiket.jpg", "3-daibaku.jpg", "4-momoiro.jpg", "5-tsukiji.jpg", "6-washington.jpg"],
   "tokyo-garden-theater-owarai-2026-12": ["x1-official.jpg", "x2-point.jpg"],
   "ariake-garden-christmas-workshops-2026-12": ["x1-official.jpg", "x2-steps.jpg", "x3-cookie.jpg"],
