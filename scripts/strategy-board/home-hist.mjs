@@ -32,6 +32,8 @@ export function entryOf(S, results) {
     readers28: k.pv28?.human ?? null, clicks28: k.gsc28?.clicks ?? null, imp28: k.gsc28?.impressions ?? null,
     withAff: k.posts?.withAff ?? null, posts: k.posts?.total ?? null,
   };
+  // 2026-12-05: 比較記事の観察の合計（1 週前との差に使う）
+  if (S.compare?.totals) { const t = S.compare.totals; e.cmp = { clicks28: t.clicks28, imp28: t.imp28, readers28: t.readers28, n: t.n }; }
   if (results?.rows?.length) {
     e.aff = { at: results.generatedAt || null, rows: results.rows.map((r) => ({ asp: r.asp, period: r.period || '', clicks: r.clicks ?? null, occurred: r.occurred ?? null })) };
   }
