@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "t1573-rewrite-official-facts-6.sh", "rc": 0, "out": "## 読む: https://www.mhlw.go.jp/topics/2026/04/xls/tp20260401-01_04.xlsx  ## 読む: https://www.mhlw.go.jp/topics/2026/04/xls/tp20260401-01_05.xlsx  ## 読む: https://www.mhlw.go.jp/topics/2026/04/xls/tp20260401-01_06.xlsx"}
+  ]
