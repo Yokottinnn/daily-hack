@@ -1,0 +1,17 @@
+{
+  "_doc": "X 告知の画像。CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/x-social-points-1206.panels.json",
+  "_note": "ポイ活の本音（12/6 の候補・目的 social）。事実を足さない問いかけの短文。各社のロゴ（商標・識別目的）は blog3 が記事 point-economy-real-results-2026 で取ったもの",
+  "imageBase": "public/images",
+  "out": "public/images/x-social-points-1206/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-which.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">ポイ活の本音</div><div class=\"t\">いちばん貯まってる<br>ポイントは<em>どれ？</em></div><div class=\"g\"><div class=\"c\"><img src=\"point-economy-real-results-2026/logos/rakuten.png\" alt=\"\"><b>楽天ポイント</b></div><div class=\"c\"><img src=\"point-economy-real-results-2026/logos/paypay.png\" alt=\"\"><b>PayPayポイント</b></div><div class=\"c\"><img src=\"point-economy-real-results-2026/logos/dpoint.png\" alt=\"\"><b>dポイント</b></div><div class=\"c\"><img src=\"point-economy-real-results-2026/logos/vpoint.png\" alt=\"\"><b>Vポイント</b></div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF1C8;color:#2A1923;padding:60px 60px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px}\n.k{align-self:flex-start;font-size:28px;font-weight:900;color:#fff;background:#D63E76;border-radius:999px;padding:6px 22px}\n.t{font-size:78px;font-weight:900;line-height:1.2}\n.t em{font-style:normal;color:#D63E76}\n.g{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px}\n.c{background:#fff;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;box-shadow:0 4px 0 rgba(42,25,35,.12)}\n.c img{height:130px;max-width:70%;object-fit:contain}\n.c b{font-size:40px;font-weight:900}",
+      "alt": "いちばん貯まってるポイントはどれ？ 楽天ポイント、PayPayポイント、dポイント、Vポイントの各ロゴを並べた問いかけの画像。画像：各社のロゴ（商標・識別目的）。自作の図"
+    }
+  ]
+}

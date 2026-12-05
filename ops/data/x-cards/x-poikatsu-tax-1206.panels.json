@@ -1,0 +1,25 @@
+{
+  "_doc": "X 告知の画像。CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/x-poikatsu-tax-1206.panels.json",
+  "_note": "ポイ活の税金（12/6 の候補・目的 poikatsu）。事実は記事 poikatsu-tax-guide-2026（国税庁 No.1907・1490・1500・1900 を一次情報に作ったもの）から。公式の写真素材は無い題材なので、自作の表の画像（出所は ALT に書く）",
+  "imageBase": "public/images",
+  "out": "public/images/x-poikatsu-tax-1206/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-san.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">ポイ活の税金</div><div class=\"t\">課税されうるのは、<br><em>この3つだけ</em></div><div class=\"r\"><div class=\"m ng\">懸賞</div><div><div class=\"h\">懸賞・抽選に当たったポイント</div><div class=\"s\">一時所得。年50万円の特別控除がある</div></div></div><div class=\"r\"><div class=\"m ng\">紹介</div><div><div class=\"h\">友達紹介・アンケートの報酬</div><div class=\"s\">雑所得になりうる。特別控除は無い</div></div></div><div class=\"r\"><div class=\"m ng\">セルフ</div><div><div class=\"h\">セルフバック（自己アフィリ）</div><div class=\"s\">雑所得になりうる。見解が分かれる点</div></div></div><div class=\"r\"><div class=\"m ok\">非課税</div><div><div class=\"h\">普段の買い物の還元ポイント</div><div class=\"s\">値引き扱い。どれだけ貯めても申告は要らない</div></div></div><div class=\"f\">課税のタイミングは「使った・交換した時点」。国税庁 タックスアンサー No.1907 など</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;padding:54px 56px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px}\n.k{align-self:flex-start;font-size:26px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:5px 20px}\n.t{font-size:64px;font-weight:900;line-height:1.2;margin-top:6px}\n.t em{font-style:normal;color:#EC5C90}\n.r{flex:1;display:flex;gap:20px;align-items:center;background:rgba(255,255,255,.07);border-radius:16px;padding:12px 24px}\n.m{font-size:40px;font-weight:900;border-radius:12px;padding:2px 14px;min-width:200px;text-align:center}\n.ok{background:#3DBE7A;color:#0f2a1c}.ng{background:#EC5C90;color:#fff}\n.h{font-size:36px;font-weight:900}\n.s{font-size:26px;font-weight:700;opacity:.92;margin-top:4px}\n.f{font-size:23px;font-weight:700;opacity:.8}",
+      "alt": "ポイ活の税金、課税されうるのは3つだけ。懸賞・抽選に当たったポイント（一時所得・年50万円の特別控除あり）、友達紹介・アンケートの報酬（雑所得になりうる・特別控除なし）、セルフバック（自己アフィリ・雑所得になりうる）。普段の買い物の還元ポイントは値引き扱いで非課税。課税のタイミングは使った・交換した時点。出典：国税庁 タックスアンサー No.1907・1490・1500。自作の図"
+    },
+    {
+      "file": "2-line.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">ポイ活の税金</div><div class=\"t\">いくらから<em>申告</em>が要る？</div><div class=\"r\"><div class=\"m ng\">20万円</div><div><div class=\"h\">会社員（1か所・年末調整済み）</div><div class=\"s\">給与以外の所得が年20万円を超えたら申告が要る</div></div></div><div class=\"r\"><div class=\"m ng\">50万円</div><div><div class=\"h\">一時所得の特別控除</div><div class=\"s\">(収入−経費−50万円)×1/2。懸賞の当選などが対象</div></div></div><div class=\"r\"><div class=\"m ok\">なし</div><div><div class=\"h\">雑所得（特別控除なし）</div><div class=\"s\">紹介・アンケート・セルフバックは、利益が出たら対象になりうる</div></div></div><div class=\"f\">専業・被扶養者は合計所得が基礎控除額超で申告。国税庁 No.1900・1490・1500</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;padding:54px 56px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px}\n.k{align-self:flex-start;font-size:26px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:5px 20px}\n.t{font-size:64px;font-weight:900;line-height:1.2;margin-top:6px}\n.t em{font-style:normal;color:#EC5C90}\n.r{flex:1;display:flex;gap:20px;align-items:center;background:rgba(255,255,255,.07);border-radius:16px;padding:12px 24px}\n.m{font-size:40px;font-weight:900;border-radius:12px;padding:2px 14px;min-width:200px;text-align:center}\n.ok{background:#3DBE7A;color:#0f2a1c}.ng{background:#EC5C90;color:#fff}\n.h{font-size:36px;font-weight:900}\n.s{font-size:26px;font-weight:700;opacity:.92;margin-top:4px}\n.f{font-size:23px;font-weight:700;opacity:.8}",
+      "alt": "ポイ活の税金、いくらから申告が要るか。会社員（1か所・年末調整済み）は給与以外の所得が年20万円を超えたら申告が必要。一時所得は特別控除50万円で、(収入−経費−50万円)×1/2。雑所得は特別控除なし。専業・被扶養者は合計所得が基礎控除額を超えると申告が必要。出典：国税庁 タックスアンサー No.1900・1490・1500。自作の図"
+    }
+  ]
+}
