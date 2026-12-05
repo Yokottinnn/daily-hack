@@ -440,7 +440,10 @@ const bodyOf = (t) => { const lines = t.split("\n"); const at = lines.findIndex(
 
 const out = { _doc: "投稿スタイルを変えたときの下書き。style-variants.src.mjs から作る（手で書き換えない）。中身はいまの下書きにある事実だけで組み直したもの", none: NONE, sets: {} };
 const errs = [];
+// 2026-12-05: レビューページの容量のため page.html から退避した組（set-styles.json の _archived）は、型の下書きを作らない
+const ARCH = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(HERE, "set-styles.json"), "utf8"))._archived || {}));
 for (const [key, byStyle] of Object.entries(V)) {
+  if (ARCH.has(key)) continue;
   const base = posts[key];
   if (!base) { errs.push(`${key}: posts.json に無い`); continue; }
   out.sets[key] = {};
