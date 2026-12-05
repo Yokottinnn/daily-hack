@@ -1,4 +1,3 @@
 [
-      {"task": "x591-fix-notfollowing-memory.sh", "rc": 0, "out": "```  ## 2. 『無い』と決める前にもう一度待つ ``` OK 置き換え�"},
-      {"task": "x592-read-follower-snapshot-code.sh", "rc": 0, "out": "	<key>ProgramArguments</key> 	<array> 		<string>/bin/bash</string> 		<string>-lc</string> 		<string>cd ~/.openclaw/worksp"}
+      {"task": "x593-read-unfollow-settings.sh", "rc": 0, "out": "{   EnvironmentVariables => {     DECIDE_BUDGET_S => 300     FOLLOW_RATIO_GLIDE => 500:0.62,700:0.60,1000:0.55,1500:0.50     GRACE_DAYS => "}
   ]
