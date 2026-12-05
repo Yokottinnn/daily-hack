@@ -97,6 +97,17 @@ references:
 
 ただ、ドラム式は**本体が65〜97kg**と重く、置き場所と搬入経路の条件が縦型より厳しい。値段を見る前に、洗面所と玄関から洗面所までの道を測っておくのが先。
 
+<div class="cmp-table-wrap">
+  <table class="cmp-table prose-table">
+    <thead><tr><th>測る場所</th><th>この記事の8機種の数字</th></tr></thead>
+    <tbody>
+      <tr><td><strong>置き場所の奥行</strong></td><td><strong>59.5〜73.2cm</strong><span class="cell-sub">給水・排水ホースを含む外形</span></td></tr>
+      <tr><td><strong>置き場所の高さ（上の棚まで）</strong></td><td><strong>94.3〜112.0cm</strong><span class="cell-sub">シャープは給水ホースを含む</span></td></tr>
+      <tr><td><strong>運び込む道</strong></td><td><strong>本体 65〜97kg</strong><span class="cell-sub">玄関から洗面所までの幅・曲がり角</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
 ## 洗面所に置ける？｜奥行59.5cmから73.2cm
 
 <div class="cmp-table-wrap">
