@@ -1,0 +1,86 @@
+{
+ "yphs-item.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00008518",
+  "credit": "山善 公式",
+  "src_file": "photo/item/I00008518",
+  "fetched": "2026-12-05"
+ },
+ "yphs-desk.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00008518",
+  "credit": "山善 公式",
+  "src_file": "editor/img/E0CI00008518M25093010300927",
+  "fetched": "2026-12-05"
+ },
+ "ypp-item.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00008536",
+  "credit": "山善 公式",
+  "src_file": "photo/item/I00008536",
+  "fetched": "2026-12-05"
+ },
+ "ypp-desk.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00008536",
+  "credit": "山善 公式",
+  "src_file": "editor/img/E0CI00009063M24101814101053",
+  "fetched": "2026-12-05"
+ },
+ "sj031-item.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00009245",
+  "credit": "山善 公式",
+  "src_file": "photo/item/I00009245",
+  "fetched": "2026-12-05"
+ },
+ "sj031-floor.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00009245",
+  "credit": "山善 公式",
+  "src_file": "editor/img/E0CI00009245M25101711191011",
+  "fetched": "2026-12-05"
+ },
+ "sj031-wall.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00009245",
+  "credit": "山善 公式",
+  "src_file": "editor/img/E0CI00009245M25101711191019",
+  "fetched": "2026-12-05"
+ },
+ "asm2-item.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00009450",
+  "credit": "山善 公式",
+  "src_file": "photo/item/I00009450",
+  "fetched": "2026-12-05"
+ },
+ "asm2-scene.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00009450",
+  "credit": "山善 公式",
+  "src_file": "editor/img/E0CI00009450M26090811170914",
+  "fetched": "2026-12-05"
+ },
+ "asm2-angle.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00009450",
+  "credit": "山善 公式",
+  "src_file": "editor/img/E0CI00009450M26090418580984",
+  "fetched": "2026-12-05"
+ },
+ "dmf-item.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00008560",
+  "credit": "山善 公式",
+  "src_file": "photo/item/I00008560",
+  "fetched": "2026-12-05"
+ },
+ "dmf-desk.jpg": {
+  "page": "https://book.yamazen.co.jp/product/detail/I00008560",
+  "credit": "山善 公式",
+  "src_file": "editor/img/E0CI00008560M24110713071176",
+  "fetched": "2026-12-05"
+ },
+ "pkd4-desk.jpg": {
+  "page": "https://panasonic.jp/danbo/p-db/DC-PKD4.html",
+  "credit": "パナソニック 公式",
+  "src_file": "og.jpg（中央を切り出し）",
+  "fetched": "2026-12-05"
+ },
+ "pkd4-item.jpg": {
+  "page": "https://panasonic.jp/danbo/p-db/DC-PKD4.html",
+  "credit": "パナソニック 公式",
+  "src_file": "scene7 DC-PKD4-H",
+  "fetched": "2026-12-05"
+ }
+}
