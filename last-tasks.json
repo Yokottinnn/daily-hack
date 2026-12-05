@@ -1,3 +1,3 @@
 [
-      {"task": "t1566-trima-retry.sh", "rc": 0, "out": " ## http://trima.jp/ status: 200 final: http://trima.jp/ title: このドメインはお名前.comで取得されています。"}
+      {"task": "x590-read-following-mismatch.sh", "rc": 0, "out": "生成: **2026-12-05T22:47:14+0900**  終了コード **0**  ## 一覧で「フォロー中」と出ていて、フォローしていないと覚えている欄: 9 件を、プロフィールで開き直す（15 秒まで待つ・ハンド�"}
   ]
