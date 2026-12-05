@@ -58,7 +58,7 @@ async function googleReauth(page, url) {
     pass = execFileSync('/usr/bin/security', ['find-generic-password', '-s', 'dailyhack-asp-adsense', '-w'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).replace(/\n$/, '');
   } catch { return 'no-keychain'; }
   if (!pass) return 'no-keychain';
-  const idBox = page.locator('input[type=email]:visible').first();
+  const idBox = page.locator('input[name=identifier]:visible, input[type=email]:visible').first();
   if (await idBox.count()) { if (!(await idBox.inputValue().catch(() => '')) && user) await idBox.fill(user).catch(() => {}); await idBox.press('Enter').catch(() => {}); }
   else { const next = page.getByRole('button', { name: /次へ|Next/ }).first(); if (await next.count()) await next.click().catch(() => {}); }
   await page.waitForTimeout(4000);
