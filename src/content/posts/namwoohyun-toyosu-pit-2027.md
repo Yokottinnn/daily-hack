@@ -139,6 +139,18 @@ event:
 <p style="margin:0">開演は<strong>金曜の18時30分</strong>。終演後に遠くまで帰るのがきついなら、<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+BNQN16+AD2+3B4MFL" target="_blank" rel="sponsored noopener nofollow">エアトリの国内ホテル予約</a>（PR）で豊洲・有明のホテルの空きと値段を先に見ておくと安心よ。</p>
 </div>
 
+## SNS ではこう言われている｜発表から2日の声
+
+豊洲PITでの開催が伝わった2026年12月3日ごろの X では、ファンの次のような声が出ている。
+
+- **会場への思い入れ**：豊洲PITは「ウヒョン初の日本ソロコンの思い出の地」「懐かしい」と、会場の名前そのものを喜ぶ声がある
+- **開催の受け止め**：「来年早々に日本に来てくれる」と、年明けの日本公演を歓迎する声が出ている
+- **注意**：同じ話題でチケット代行・譲渡をうたう投稿が多く出ているが、公式の販売ではない。買うのは上の表の公式の先行・一般発売だけにしてね
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">ウヒョン初の日本ソロコン思い出の地。。。豊洲PITで✨とっても嬉しいです😊 どうもありがとう!</p>&mdash; Taeko (@TaeLoveWooHyun) <a href="https://twitter.com/TaeLoveWooHyun/status/2128373822185484408">2026年12月3日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">ウヒョン来年早々に日本来てくれるのかー！ 懐かしい豊洲PIT✨</p>&mdash; れれ (@rereryon) <a href="https://twitter.com/rereryon/status/2128360308737736748">2026年12月3日</a></blockquote>
+
 ## 回り方
 
 <ul class="checklist">

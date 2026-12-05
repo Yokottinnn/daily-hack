@@ -130,6 +130,22 @@ UCC上島珈琲が、ハンドドリップの淹れ方を教えてくれるワ�
 <p style="margin:0">体験で好みが分かったら、焙煎にこだわったコーヒーを試すのも手よ。<a href="https://px.a8.net/svt/ejp?a8mat=4BGAV3+EZERMI+5Y5G+65ME9" target="_blank" rel="sponsored noopener nofollow">ラボカフェ（コーヒー）</a>（PR）でいろいろな豆を見てみて。</p>
 </div>
 
+## SNS ではこう言われている｜開催前の声
+
+開催の告知が出た2026年12月4日ごろの X では、次のような投稿が出ている（開催前なので、体験した人の感想はまだ無い）。
+
+- **イベントまとめ**：ポップアップ情報を載せている人が、12月11〜13日の有明ガーデンと12月18〜21日の六本木ヒルズの2会場で、無料・混雑時は整理券、アンケートでスターターセットがもらえると整理している
+- **行きたい人**：ワークショップとコーヒーの飲み比べ、アンケート回答のスターターセットを挙げて「行きたい」と書く人がいる
+- **学べること**：UCC 公式の YouTube に、ペーパードリップで淹れるコツの動画がある（ワークショップ本体の動画ではなく、行く前の予習用）
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">UCC おうちでハンドドリップしよう ワークショップ 🏷️ 12/11〜13 📌 有明ガーデン モール2F 中央吹抜広場 🏷️ 12/18〜21 📌 六本木ヒルズアリーナ 無料 / 混雑時は整理券配布 ワークショップ参加後、アンケート回答でUCCハンドドリップスターターセット #POPUPイベントマップ🧸</p>&mdash; あやぴょん🕊️💛 (@____pyonmelody) <a href="https://twitter.com/____pyonmelody/status/2128808995809050840">2026年12月4日</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">【UCC おうちでハンドドリップしようワークショップ】 ☕️ハンドドリップ抽出によるおいしいコーヒーの淹れ方ワークショップとコーヒー飲み比べ ☕️参加後アンケート回答「UCCハンドドリップスターターセット」を🎁LINE登録「UCC上島珈琲 めじるしガチャマスコット」も🎁 コーヒー大好き❣️行きたい🥰</p>&mdash; めいぷる (@wisteria0909) <a href="https://twitter.com/wisteria0909/status/2128661982517846050">2026年12月4日</a></blockquote>
+
+<div class="yt-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/lNJJIiA1RwA" title="ペーパードリップでのおいしいコーヒーの淹れ方【UCC】（UCC上島珈琲 公式チャンネル）" loading="lazy" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+</div>
+
 ## 回り方
 
 <ul class="checklist">
