@@ -135,6 +135,17 @@ event:
 <p style="margin:0">朝の10:00から始まるので、遠方の人は前日に泊まるのが楽。有明・豊洲のホテルは <a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+BNQN16+AD2+3B4MFL" target="_blank" rel="sponsored noopener nofollow">エアトリ国内ホテル予約</a>（PR）で、2026年12月15日〜17日の日付を入れて探せる。年末は出張と忘年会で埋まりやすいから、早めに候補を見ておくといいわ。</p>
 </div>
 
+## SNS ではこう言われている｜開催前の声
+
+開催を控えた2026年11月末〜12月初めの X では、主催側と出展企業の投稿が目立つ（開催前なので、行ってきた人の感想はまだ無い）。
+
+- **主催の Startup JAPAN**：2026年11月30日に、前回の会場の様子を写真 20 枚にまとめて「出会いの密度」と紹介している
+- **出展企業**：日本弁理士会が「Startup JAPAN EXPO 2026【冬】に出展します」（12月1日）と投稿。PR TIMES には、DAIJOBU が2つのブースで出展する（12月4日）といった配信が出ている。会場は「有明 GYM-EX（ジメックス）」と書かれている
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/startup_japan8/status/2127342624558187006"></a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/jpaa_official/status/2127674062038335824"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

@@ -151,6 +151,12 @@ event:
 <p style="margin:0">お正月の3日間は、もちつきのあとに予定を足したくなる。遊びや体験のチケットは <a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+DODIU2+1EQO+1NMZO1" target="_blank" rel="sponsored noopener nofollow">たびらい</a>（PR）で、日付とエリアを入れて探せる。有明から離れた家族が前泊するなら、有明・豊洲のホテルを <a href="https://px.a8.net/svt/ejp?a8mat=4B3Y38+35PU3E+4XZI+BWVTE" target="_blank" rel="sponsored noopener nofollow">トラベリスト</a>（PR）で、2026年12月31日〜2027年1月3日の日付を入れて見られる。</p>
 </div>
 
+## SNS ではこう言われている｜発表直後の声
+
+2026年12月5日ごろの X では、PR TIMES が「1月2日（土）有明ガーデンの『新春餅つき体験』に鮫太朗が参戦」と投稿している。開催は年明けなので、体験した人の感想はまだ無い。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/PRTIMES_LIFE/status/2129012390310359103"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
