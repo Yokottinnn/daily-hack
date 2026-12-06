@@ -130,7 +130,7 @@ const FILES = {
   "x-analogy-oil-heater-1206": ["1-num.jpg", "2-hikaku.jpg"],
   "x-social-points-1206": ["1-which.jpg"],
   "x-news-wangan-yearend-1205": ["1-ichiran.jpg", "2-comiket.jpg", "3-daibaku.jpg", "4-momoiro.jpg", "5-tsukiji.jpg", "6-washington.jpg"],
-  "tokyo-garden-theater-owarai-2026-12": ["x1-official.jpg", "x2-point.jpg"],
+  "tokyo-garden-theater-owarai-2026-12": ["x1-official.jpg", "x2-point.jpg", "x3-first.jpg", "x4-second.jpg", "x5-added.jpg"],
   "ariake-garden-christmas-workshops-2026-12": ["x1-official.jpg", "x2-steps.jpg", "x3-cookie.jpg"],
   "kani-tsuhan-kaitougo-tanka-2026": ["xv1-shoumi-calc.jpg", "xv2-shoumi-4.jpg"],
   "humidifying-air-purifier-comparison-2026": ["xv1-31to19.jpg", "xv2-5models.jpg"],
