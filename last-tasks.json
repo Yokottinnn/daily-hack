@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x610-read-comment-warmup-after.sh", "rc": 0, "out": "## ログの末尾 30 行（最終更新 12-06 16:21） ``` [2026-12-06T16:16:06] === comment orchestrator start (max_picks=5, reply_follow_cap=30) === [2026-12-06T16:19:08] picked 5 / max 5 (from 17 candidates) [2026-12-06T16:19"}
+  ]
