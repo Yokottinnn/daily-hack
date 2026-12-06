@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T05:44:00.769Z",
+  "generated": "2026-12-06T21:58:58.532Z",
   "posts": [
     {
       "id": "x-poikatsu-20261130-rocketnow-invite-2",
@@ -42,12 +42,108 @@
       "status": "posted"
     },
     {
+      "id": "comment-20261206-1619-0",
+      "scheduled_at": "2026-12-06T16:19:23+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-1619-0",
+      "text": "キヨサキが仮想通貨全売却か。アタシも一時期は暗号資産に目がいってたけど、結局のと",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-1620-1",
+      "scheduled_at": "2026-12-06T16:21:08+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-1620-1",
+      "text": "ワンバンクからのチャージ、そっか。Vポイント Pay は直結できないのね。で、ふ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-1621-2",
+      "scheduled_at": "2026-12-06T16:21:23+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-1621-2",
+      "text": "360万きっちり埋めきるって、手取りの配分がしっかり決まってるんだ。アタシも毎月",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-1621-3",
+      "scheduled_at": "2026-12-06T16:21:37+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-1621-3",
+      "text": "ふん、半額祭りで『ガスト』か。で、dポイントって株主優待でも選べるんだ。支払いま",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-1621-4",
+      "scheduled_at": "2026-12-06T16:21:51+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-1621-4",
+      "text": "400人おめでとう！X始めたばかりなら、これからどんどん増えるわよ。で、お祝いに",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-1907-0",
+      "scheduled_at": "2026-12-06T19:08:05+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-1907-0",
+      "text": "志布志市志布志町志布志、その名前だけで何度も噛みそうね😤 で、返礼品って何狙っ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-1908-1",
+      "scheduled_at": "2026-12-06T19:08:19+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-1908-1",
+      "text": "ふるさと納税で宿泊券、いいわね。開業当初から気になってたって、リサーチ力あるじゃ",
+      "status": "posted"
+    },
+    {
       "id": "x-news-20261206-wangan-week-1206",
       "scheduled_at": "2026-12-06T20:12:00+09:00",
       "kind": "thread",
       "slug": "20261206-wangan-week-1206",
       "text": "【今週の湾岸ニュース 11/30〜12/6】 先に来る締め切りは、ナム・ウヒョン",
-      "status": "reserved"
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-2205-0",
+      "scheduled_at": "2026-12-06T22:05:43+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-2205-0",
+      "text": "富野由悠季展覧会、ふるさと納税で応援するって粋じゃない。で、返礼品は展覧会グッズ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-2205-2",
+      "scheduled_at": "2026-12-06T22:06:00+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-2205-2",
+      "text": "海外で日本より繋がるって逆転現象ね。で、その8GBカウントなしって期間限定なの？",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261206-2206-4",
+      "scheduled_at": "2026-12-06T22:06:17+09:00",
+      "kind": "comment",
+      "slug": "comment-20261206-2206-4",
+      "text": "ダブルセール同時開催って、楽天の仕掛けやばいわね。で、アタシが気になるのは、5日",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-0505-0",
+      "scheduled_at": "2026-12-07T05:06:11+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-0505-0",
+      "text": "あら、3枚の役割分けね。で、実際に海外で不正利用されたことあるの？アタシは赴任経",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-0506-4",
+      "scheduled_at": "2026-12-07T05:06:35+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-0506-4",
+      "text": "浜頓別の天然ホタテ、肉厚ってアタシもふるさと納税で狙ってるわ。で、バター焼きと鍋",
+      "status": "posted"
     },
     {
       "id": "x-news-20261207-wangan-yearend-1205",
@@ -63,6 +159,54 @@
       "kind": "thread",
       "slug": "20261208-osechi-2027",
       "text": "おせち2027、売れ筋は8品よ。 ・板前魂「飛翔」 ・ベルーナ「希」 ・博多久松",
+      "status": "reserved"
+    },
+    {
+      "id": "x-news-20261209-tsukiji-december",
+      "scheduled_at": "2026-12-09T12:11:00+09:00",
+      "kind": "thread",
+      "slug": "20261209-tsukiji-december",
+      "text": "築地場外市場の年末の買い出し、空いてるうちに行くなら12/11（金）ごろまでよ。",
+      "status": "reserved"
+    },
+    {
+      "id": "x-news-20261209-daibakushow",
+      "scheduled_at": "2026-12-09T18:23:00+09:00",
+      "kind": "thread",
+      "slug": "20261209-daibakushow",
+      "text": "『DAIBAKUSHOW 2026』、一般発売で買えるのは各回10,000円の指",
+      "status": "reserved"
+    },
+    {
+      "id": "x-news-20261210-ariake-xmas-ws",
+      "scheduled_at": "2026-12-10T11:57:00+09:00",
+      "kind": "thread",
+      "slug": "20261210-ariake-xmas-ws",
+      "text": "有明ガーデンの12月の手作りイベント、3つが全部そろう土日は12/19（土）・2",
+      "status": "reserved"
+    },
+    {
+      "id": "x-blog-20261211-subway-station-ranking",
+      "scheduled_at": "2026-12-11T12:14:00+09:00",
+      "kind": "thread",
+      "slug": "20261211-subway-station-ranking",
+      "text": "「新宿駅でいちばん利用されてる路線」って知ってる？ 都営新宿線の新宿は1日30万",
+      "status": "reserved"
+    },
+    {
+      "id": "x-blog-20261212-jleague-attendance",
+      "scheduled_at": "2026-12-12T12:08:00+09:00",
+      "kind": "thread",
+      "slug": "20261212-jleague-attendance",
+      "text": "Jリーグの浦和の観客員数は1試合平均37,350人よ。プロ野球12球団の平均（3",
+      "status": "reserved"
+    },
+    {
+      "id": "x-blog-20261213-conbini-count",
+      "scheduled_at": "2026-12-13T11:53:00+09:00",
+      "kind": "thread",
+      "slug": "20261213-conbini-count",
+      "text": "コンビニの店の数を都道府県で並べたら、1位は東京の7,028店。いちばん少ないの",
       "status": "reserved"
     }
   ]
