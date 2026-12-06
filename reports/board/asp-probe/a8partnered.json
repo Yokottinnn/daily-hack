@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T21:41:25.716Z",
- "total": 400,
+ "generated": "2026-12-06T04:07:49.231Z",
+ "total": 399,
  "from": 0,
- "to": 400,
+ "to": 399,
  "rows": [
   {
    "id": "s00000027782001",
@@ -1922,14 +1922,6 @@
    "reward": "新規契約30000円 EPC",
    "self": true,
    "point": true,
-   "listing": "リスティング一部OK"
-  },
-  {
-   "id": "s00000027697001",
-   "name": "1,000社比較で海外ドライブを最安値に！日本語サポート付き【QEEQ】",
-   "reward": "予約金額5％ EPC",
-   "self": false,
-   "point": false,
    "listing": "リスティング一部OK"
   },
   {
