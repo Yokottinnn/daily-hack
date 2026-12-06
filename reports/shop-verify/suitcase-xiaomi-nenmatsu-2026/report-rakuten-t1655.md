@@ -1,0 +1,56 @@
+# 3 店ボタンの確認: suitcase-xiaomi-nenmatsu-2026（scripts/shop/verify-buttons.mjs・**$0**）
+
+生成: **2026-12-06T04:53:21.159Z**
+
+- 記事のボタン（同じリンクは 1 回だけ・rakuten だけ）: 5 個
+- LinkSwitch のスクリプト: 読み込まれている（vc_pid=892728470）
+
+## 01 rakuten｜Xiaomi Xiaomi スーツケース Classic Pro 20インチ
+- 押したリンク: https://hb.afl.rakuten.co.jp/hgc/587f2635.77bb335f.587f2636.e34c8733/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FXiaomi%2520%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%2584%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2520Classic%2520Pro%252020%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FXiaomi%2520%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%2584%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2520Classic%2520Pro%252020%2F
+- 途中: https://grp15.ias.rakuten.co.jp/gw.js?v=2&scid=af_pc_etc&sc2id=af_101_0_0 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=8b7bb8c7-0061-4ed2-8238-da66df18bc4d → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=d23d9add-f432-445c-b55c-6792c186908b → https://10275646.fls.doubleclick.net/activityi;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=4;ord=9857448355531;npa=0;uaa=arm;uab=64;uafvl=Not%25 → https://10275646.fls.doubleclick.net/activityi;dc_pre=CNn5157-vZgDFRdcAAYdInQoWA;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=4;ord=9857448355531 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=4e420bee-852b-4694-a893-921d929e85ef → https://apps.rokt-api.com/wsdk/controller/index.2.30346.0.html → https://apps.rokt.com/wsdk/session-transfer/index.2.30346.0.html → https://apps.rokt-api.com/wsdk/plugins/dcui/index.html → https://ct.pinterest.com/ct.html
+- 着いた先: https://search.rakuten.co.jp/search/mall/Xiaomi+%E3%82%B9%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%B9+Classic+Pro+20/?scid=af_pc_etc&sc2id=af_101_0_0
+- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印）
+- 買えるか: 検索結果 45 件のうち、型番「Classic 20」の商品が 5 件（【20/24インチ】Xiaomi スーツケース Classic Pro キャリーバッグ 旅行バッグ 軽量 静音 大容量 TSAロック 1日-7日 360度回転 伸縮式ハンドル 多収）
+- 商品: 検索結果 45 件・型番「Xiaomi スーツケース Classic Pro 20」の表示: あり
+- 題名: 【楽天市場】Xiaomi スーツケース Classic Pro 20の通販
+- 写真: Mac の手元のみ（private-shots/shop-verify/suitcase-xiaomi-nenmatsu-2026/t1655-01-rakuten.jpg・公開しない）
+
+## 02 rakuten｜Xiaomi Xiaomi フロントポケットスーツケース 20インチ
+- 押したリンク: https://hb.afl.rakuten.co.jp/hgc/587f2635.77bb335f.587f2636.e34c8733/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FXiaomi%2520%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25B3%25E3%2583%2588%25E3%2583%259D%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%2584%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%252020%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FXiaomi%2520%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25B3%25E3%2583%2588%25E3%2583%259D%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%2584%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%252020%2F
+- 途中: https://grp15.ias.rakuten.co.jp/gw.js?v=2&scid=af_pc_etc&sc2id=af_101_0_0 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=ab592b22-737e-4565-92a9-151aa79e7a2a → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=c31066ff-5e3a-4346-a7e4-4a73b4b84208 → https://10275646.fls.doubleclick.net/activityi;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=2;ord=9934953735379;npa=0;uaa=arm;uab=64;uafvl=Not%25 → https://10275646.fls.doubleclick.net/activityi;dc_pre=CPzI2KH-vZgDFYW-qAgdKdMrGQ;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=2;ord=9934953735379 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=53dc13c3-3b36-4d39-abe7-ed858a1a3ed0 → https://apps.rokt-api.com/wsdk/controller/index.2.30346.0.html → https://apps.rokt.com/wsdk/session-transfer/index.2.30346.0.html → https://apps.rokt-api.com/wsdk/plugins/dcui/index.html → https://ct.pinterest.com/ct.html
+- 着いた先: https://search.rakuten.co.jp/search/mall/Xiaomi+%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88+%E3%82%B9%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%B9+20/?scid=af_pc_etc&sc2id
+- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印）
+- 買えるか: 検索結果 45 件のうち、型番「フロントポケット」の商品が 1 件（Xiaomi フロントポケットスーツケース 20" 防水ポケット TSAロック 静音キャスター 軽量 耐衝撃性 大容量 高さ調節）
+- 商品: 検索結果 45 件・型番「Xiaomi フロントポケット スーツケース 20」の表示: あり
+- 題名: 【楽天市場】Xiaomi フロントポケット スーツケース 20の通販
+- 写真: Mac の手元のみ（private-shots/shop-verify/suitcase-xiaomi-nenmatsu-2026/t1655-02-rakuten.jpg・公開しない）
+
+## 03 rakuten｜サムソナイト サムソナイト ミンター スピナー55
+- 押したリンク: https://hb.afl.rakuten.co.jp/hgc/587f2635.77bb335f.587f2636.e34c8733/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B5%25E3%2583%25A0%25E3%2582%25BD%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2582%25B9%25E3%2583%2594%25E3%2583%258A%25E3%2583%25BC55%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B5%25E3%2583%25A0%25E3%2582%25BD%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC%2520%25E3%2582%25B9%25E3%2583%2594%25E3%2583%258A%25E3%2583%25BC55%2F
+- 途中: https://grp15.ias.rakuten.co.jp/gw.js?v=2&scid=af_pc_etc&sc2id=af_101_0_0 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=0fbcc475-16a1-4c97-8b37-814c696c2b03 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=b833bc1b-fe60-4783-9885-cacd2ef88c98 → https://10275646.fls.doubleclick.net/activityi;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=11;ord=5256474962190;npa=0;uaa=arm;uab=64;uafvl=Not%2 → https://10275646.fls.doubleclick.net/activityi;dc_pre=CKLs1qT-vZgDFWJHwwYd4yICEg;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=11;ord=525647496219 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=7d32eb49-db65-42de-a949-ac33252a943a → https://apps.rokt-api.com/wsdk/controller/index.2.30346.0.html → https://apps.rokt.com/wsdk/session-transfer/index.2.30346.0.html → https://apps.rokt-api.com/wsdk/plugins/dcui/index.html → https://ct.pinterest.com/ct.html
+- 着いた先: https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%8A%E3%82%A4%E3%83%88+%E3%83%9F%E3%83%B3%E3%82%BF%E3%83%BC+%E3%82%B9%E3%83%94%E3%83%8A%E3%83%BC55/?scid=af_pc_etc&sc2id=af_101
+- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印）
+- 買えるか: 検索結果 50 件のうち、型番「ミンター 55」の商品が 18 件（[PR] 【12/4-11 ほぼ10倍+5日限定抽選100%PB】≪公式店≫サムソナイト スーツケース キャリーケース キャリーバッグ 機内持ち込み Samsonite [ミンター）
+- 商品: 検索結果 50 件・型番「サムソナイト ミンター スピナー55」の表示: あり
+- 題名: 【楽天市場】サムソナイト ミンター スピナー55の通販
+- 写真: Mac の手元のみ（private-shots/shop-verify/suitcase-xiaomi-nenmatsu-2026/t1655-03-rakuten.jpg・公開しない）
+
+## 04 rakuten｜サムソナイト サムソナイト シーライト スピナー55 エキスパンダブル
+- 押したリンク: https://hb.afl.rakuten.co.jp/hgc/587f2635.77bb335f.587f2636.e34c8733/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B5%25E3%2583%25A0%25E3%2582%25BD%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2582%25B9%25E3%2583%2594%25E3%2583%258A%25E3%2583%25BC55%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B5%25E3%2583%25A0%25E3%2582%25BD%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2582%25B9%25E3%2583%2594%25E3%2583%258A%25E3%2583%25BC55%2F
+- 途中: https://grp15.ias.rakuten.co.jp/gw.js?v=2&scid=af_pc_etc&sc2id=af_101_0_0 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=feeab68e-6f93-4c85-b1ff-12420e32b307 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=699094aa-efcf-44a4-a4f3-fb43c440c7cf → https://10275646.fls.doubleclick.net/activityi;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=15;ord=9284938734856;npa=0;uaa=arm;uab=64;uafvl=Not%2 → https://10275646.fls.doubleclick.net/activityi;dc_pre=CMuH0Kf-vZgDFQZcAAYdhvgpCA;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=15;ord=928493873485 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=bc87d30a-c61d-4b77-b259-26c6c5edab69 → https://apps.rokt-api.com/wsdk/controller/index.2.30346.0.html → https://apps.rokt.com/wsdk/session-transfer/index.2.30346.0.html → https://apps.rokt-api.com/wsdk/plugins/dcui/index.html → https://ct.pinterest.com/ct.html
+- 着いた先: https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%A0%E3%82%BD%E3%83%8A%E3%82%A4%E3%83%88+%E3%82%B7%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88+%E3%82%B9%E3%83%94%E3%83%8A%E3%83%BC55/?scid=af_pc_etc&sc2
+- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印）
+- 買えるか: 検索結果 50 件のうち、型番「シーライト 55」の商品が 21 件（[PR] 【12/4-11 ほぼ10倍+5日限定抽選100%PB】≪公式店≫サムソナイト スーツケース キャリーケース キャリーバッグ 機内持ち込み Samsonite [シーライ）
+- 商品: 検索結果 50 件・型番「サムソナイト シーライト スピナー55」の表示: あり
+- 題名: 【楽天市場】サムソナイト シーライト スピナー55の通販
+- 写真: Mac の手元のみ（private-shots/shop-verify/suitcase-xiaomi-nenmatsu-2026/t1655-04-rakuten.jpg・公開しない）
+
+## 05 rakuten｜TUMI TUMI 19 DEGREE フロント・アクセス・エクスパンダブル・キャリーオン
+- 押したリンク: https://hb.afl.rakuten.co.jp/hgc/587f2635.77bb335f.587f2636.e34c8733/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FTUMI%252019%2520DEGREE%2520%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25B3%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25AF%25E3%2582%25BB%25E3%2582%25B9%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25AA%25E3%2583%25B3%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FTUMI%252019%2520DEGREE%2520%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25B3%25E3%2583%2588%2520%25E3%2582%25A2%25E3%2582%25AF%25E3%2582%25BB%25E3%2582%25B9%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25AA%25E3%2583%25B3%2F
+- 途中: https://grp15.ias.rakuten.co.jp/gw.js?v=2&scid=af_pc_etc&sc2id=af_101_0_0 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=21d6ed92-a05f-481f-af27-b04c040d9b67 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=02bb8bec-e104-4083-ad11-d35bdc16e340 → https://10275646.fls.doubleclick.net/activityi;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=5;ord=6993216543567;npa=0;uaa=arm;uab=64;uafvl=Not%25 → https://10275646.fls.doubleclick.net/activityi;dc_pre=CJ-51ar-vZgDFSluwwYdESUYgw;src=10275646;type=cvwyb0;cat=y3i7d0;rcb=5;ord=6993216543567 → https://gum.criteo.com/syncframe?topUrl=grp15.ias.rakuten.co.jp&origin=onetag&ceid=3f2b98f0-3665-4295-b0fc-4a30d0ecabdf → https://apps.rokt-api.com/wsdk/controller/index.2.30346.0.html → https://apps.rokt.com/wsdk/session-transfer/index.2.30346.0.html → https://apps.rokt-api.com/wsdk/plugins/dcui/index.html → https://ct.pinterest.com/ct.html
+- 着いた先: https://search.rakuten.co.jp/search/mall/TUMI+19+DEGREE+%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88+%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9+%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%BC%E3%82%AA%E3%83%B3/?scid=af_pc_etc
+- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印）
+- 買えるか: 検索結果 45 件のうち、型番「19 フロント」の商品が 15 件（【SALE／20%OFF】【公式店】19 DEGREE フロント・アクセス・キャリーオン 機内持ち込み TUMI トゥミ バッグ スーツケース・キャリーバッグ【RBA_E】【送料無）
+- 商品: 検索結果 45 件・型番「TUMI 19 DEGREE フロント アクセス キャリーオン」の表示: あり
+- 題名: 【楽天市場】TUMI 19 DEGREE フロント アクセス キャリーオンの通販
+- 写真: Mac の手元のみ（private-shots/shop-verify/suitcase-xiaomi-nenmatsu-2026/t1655-05-rakuten.jpg・公開しない）
