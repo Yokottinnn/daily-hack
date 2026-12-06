@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x625-read-daily-actions.sh", "rc": 0, "out": "## ① こちらから押したフォロー（followed.json・日別・直近 14 日） ```   2026-11-23  7 件  {badge-followback:7}   2026-11-24  6 件  {badge-followback:6}   2026-11-25 "}
+  ]
