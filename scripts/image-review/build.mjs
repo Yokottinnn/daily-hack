@@ -126,6 +126,8 @@ const FILES = {
   "x-news-wangan-week-1206": ["1-cover.jpg", "2-yotei.jpg"],
   "x-osechi-2027-1206": ["1-ichiran.jpg", "2-hishou.jpg", "3-nozomi.jpg", "4-hakata.jpg", "5-saiko.jpg", "6-kouga.jpg", "7-omoiyari.jpg", "8-omotenashi.jpg", "9-tsunuga.jpg"],
   "x-poikatsu-tax-1206": ["1-san.jpg", "2-line.jpg"],
+  "x-ariake-mochitsuki-1206": ["1-flyer.jpg", "2-oya.jpg"],
+  "x-analogy-oil-heater-1206": ["1-num.jpg", "2-hikaku.jpg"],
   "x-social-points-1206": ["1-which.jpg"],
   "x-news-wangan-yearend-1205": ["1-ichiran.jpg", "2-comiket.jpg", "3-daibaku.jpg", "4-momoiro.jpg", "5-tsukiji.jpg", "6-washington.jpg"],
   "tokyo-garden-theater-owarai-2026-12": ["x1-official.jpg", "x2-point.jpg"],
