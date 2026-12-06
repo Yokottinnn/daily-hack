@@ -1,0 +1,25 @@
+{
+ "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/x-news-ariake-mochitsuki-1206.panels.json",
+ "_note": "2026-12-06 毎日の候補づくり（目的 news）。1枚目は有明ガーデン公式の告知画像を加工せず正方形に（余白はぼかし）。2枚目は公式の条件を自作の表に（色の縦帯は使わない・2026-12-06 の指示）。出所は ALT",
+ "imageBase": "public/images/ariake-garden-mochitsuki-2027",
+ "out": "public/images/x-ariake-mochitsuki-1206/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-flyer.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/mochi.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/mochi.jpg\" alt=\"\"></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.55)}\n.fg{position:absolute;left:0;top:50%;transform:translateY(-50%);width:1080px;height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+   "alt": "有明ガーデン「新春もちつき体験」の告知画像。2027年1月1日（金）〜3日（日）11:15〜16:00、モール2F 中央吹抜広場、参加費無料、対象12歳以下、各日300名、WEB整理券制（12月26日（土）受付開始）。体験でついたお餅の持ち帰りはできない。1月2日（土）はTUBCのユナイトとブルーシャークスの鮫太朗も登場。画像：有明ガーデン公式サイト（© TOKYO UNITED BC © Bluesharks）"
+  },
+  {
+   "file": "2-oya.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">有明ガーデン 新春もちつき体験</div><div class=\"t\">親が先に<em>知っとくこと</em></div><div class=\"r\"><div class=\"h\">予約</div><div class=\"m\"><b>12/26（土）15:00から</b>WEB予約。1/1・1/2・1/3の各日に予約ページがある</div></div><div class=\"r\"><div class=\"h\">対象</div><div class=\"m\"><b>12歳以下・各日300名</b>1人につきWEB予約チケット1枚。参加無料</div></div><div class=\"r\"><div class=\"h\">お餅</div><div class=\"m\"><b>ついたお餅は持ち帰れない</b>代わりに、個包装のおもちがもらえる</div></div><div class=\"r\"><div class=\"h\">1/2（土）</div><div class=\"m\"><b>鮫太朗とユナイトが登場</b>もちつき会場に13:30〜14:00（2体そろって）</div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;padding:56px 52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#fff;background:#B5202E;border-radius:999px;padding:6px 24px}\n.t{font-size:66px;font-weight:900;line-height:1.2;margin-top:18px}\n.t em{font-style:normal;color:#B5202E}\n.r{display:flex;align-items:center;gap:24px;margin-top:28px;border-radius:24px;padding:30px 28px;background:#fff}\n.h{font-size:34px;font-weight:900;width:170px;flex:none;color:#B5202E}\n.m{font-size:27px;font-weight:700;line-height:1.45}\n.m b{display:block;font-size:38px;font-weight:900;margin-bottom:4px}",
+   "alt": "有明ガーデン「新春もちつき体験」の条件。予約は2026年12月26日（土）15:00から、WEB予約。対象は12歳以下で各日300名、1人につきWEB予約チケット1枚、参加無料。ついたお餅の持ち帰りはできず、代わりに個包装のおもちがもらえる。1月2日（土）は鮫太朗とユナイトが13:30〜14:00にもちつき会場へ。出典：有明ガーデン公式サイト「新春！もちつき体験」"
+  }
+ ]
+}
