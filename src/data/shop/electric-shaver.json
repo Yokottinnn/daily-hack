@@ -124,10 +124,8 @@
         ]
       },
       "yahoo": {
-        "keyword": "ブラウン 70-N1200s",
-        "must": [
-          "70-N1200s"
-        ],
+        "keyword": "",
+        "must": [],
         "exclude": [
           "替刃",
           "交換",
@@ -139,15 +137,7 @@
           "中古",
           "◆",
           "並行輸入"
-        ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
-        "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        ]
       },
       "amazon": {
         "keyword": "ブラウン 密着シリーズ7 70-N1200s",

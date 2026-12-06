@@ -64,14 +64,14 @@
           "カバー",
           "中古"
         ],
-        "url": null,
-        "price": null,
+        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028573.html",
+        "price": 72711,
         "shippingFree": null,
         "point": null,
         "reviewAverage": null,
         "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "愛グループヤフー店",
+        "checkedAt": "2026-12-06T10:33:41Z"
       },
       "amazon": {
         "keyword": "カシオ モフリン PE-M11",
@@ -129,7 +129,7 @@
       },
       "amazon": {
         "keyword": "ユカイ工学 Qoobo",
-        "asin": null
+        "asin": "B07H96X7PT"
       }
     }
   ]
