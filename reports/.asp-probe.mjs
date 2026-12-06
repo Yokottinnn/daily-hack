@@ -15,7 +15,7 @@ const OUT = path.join(process.env.OPS_REPORT_DIR || path.join(os.homedir(), '.op
 fs.mkdirSync(OUT, { recursive: true });
 const WHICH = process.env.ASP_PROBE || '';
 // **会員名の行（Welcome, ○○ / ようこそ○○さん）も出さない**（2026-10-11 に楽天ウェブサービスで出してしまった）
-const NG = /契約者|振込|口座|氏名|合同会社|有限会社|（\d{6,}）|\(\d{6,}\)|あなたの報酬|確定報酬|未確定|様$|さん$|Welcome|ようこそ|こんにちは/i;
+const NG = /契約者|振込|口座|氏名|合同会社|有限会社|（\d{6,}）|\(\d{6,}\)|あなたの報酬|確定報酬|未確定|様$|さん$|Welcome|ようこそ|こんにちは|平素より|ご利用いただき|アカウントを選択|Google アカウント/i;
 // **A8 の「ログイン再認証」**（2026-10-31）: asp-sync で入ったあとでも、検索・広告リンクの画面を開くと
 // パスワードを聞き直されることがある。そのときは Keychain（dailyhack-asp-a8）の値で入り直して、元の画面を開き直す。値はどこにも書かない
 import { execFileSync as __ex } from 'node:child_process';
@@ -555,18 +555,28 @@ try {
         await go(u); await a8Reauth(p, u);
         const got = await p.evaluate(() => [...new Set([...document.querySelectorAll('a[href*="programId="]')].map((a) => (a.href.match(/programId=(s\d+)/) || [])[1]).filter(Boolean))]);
         const fresh = got.filter((x) => !out.includes(x)); out.push(...fresh);
+        pageLog.push(`${kind}${sorted ? '（並べ替え）' : ''} ${pg} ページ目: ${got.length} 件・新しい ${fresh.length} 件`);
         if (got.length < 100 || !fresh.length) break;
       }
       return out; };
-    if (!ids.length) { ids.push(...await listIds('partnered', true)); if (!ids.length) ids.push(...await listIds('partnered', false)); }
+    // 2026-11-14 affiliate: 11/14 の朝、並べ替え付きの一覧が 1 ページ目（100 件）で止まり、394 件が 100 件になった（blog3 の依頼）。
+    // 並べ替え付き・無しの両方を読んで合わせる。それでも前の回より 1 割以上減ったら、読み損ねとみなして前の結果を残す
+    const pageLog = [];
+    if (!ids.length) { const seen = new Set();
+      for (const sorted of [true, false]) for (const x of await listIds('partnered', sorted).catch(() => [])) if (!seen.has(x)) { seen.add(x); ids.push(x); } }
+    let prevTotal = 0; try { prevTotal = JSON.parse(fs.readFileSync(path.join(OUT, `${WHICH}.json`), 'utf8')).total || 0; } catch {}
+    const shrunk = !process.env.A8_IDS && prevTotal && ids.length < prevTotal * 0.9;
     const applying = process.env.A8_IDS ? null : await listIds('applying', false).catch(() => null);
     const cache = new Map();
     for (const dir of [path.join(OUT), path.join(process.env.OPS_REPORT_DIR || '/tmp', '..', 'asp-probe')]) {
       let files = []; try { files = fs.readdirSync(dir).filter((f) => /^a8partnered.*\.json$/.test(f)); } catch {}
       for (const f of files) { try { for (const r of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).rows || []) if (r.id && r.name && r.name !== '（読めない）') cache.set(r.id, r); } catch {} }
     }
+    lines.push(...pageLog.map((x) => `- 一覧 ${x}`));
     if (!ids.length) {
       lines.push('- ⚠️ 提携中の一覧が 0 件で読めなかった。前の結果を残す（上書きしない）', '');
+    } else if (shrunk) {
+      lines.push(`- ⚠️ 提携中の一覧が ${ids.length} 件で、前の回（${prevTotal} 件）より 1 割以上少ない。読み損ねとみなして前の結果を残す（上書きしない）`, '');
     }
     const from = Number(process.env.A8_FROM || 0), to = Number(process.env.A8_TO || ids.length);
     const NEW_MAX = Number(process.env.A8_NEW_MAX || 80);   // 1 回に開く詳細の上限（残りは次の回）
@@ -595,7 +605,16 @@ try {
     lines.push('');
     // 収益化作戦室が読む JSON（2026-10-12）。名前と広告側の報酬だけ。自分の報酬額は出さない
     lines.push(`- 新しく詳細を開いた ${opened} 件・控えから ${ROWS.length - opened} 件${ids.length - from > ROWS.length ? `・残り ${ids.length - from - ROWS.length} 件は次の回` : ''}`);
-    if (ids.length) fs.writeFileSync(path.join(OUT, `${WHICH}.json`), JSON.stringify({ generated: new Date().toISOString(), total: ids.length, from, to, rows: ROWS, applyingCount: applying ? applying.length : null }, null, 1));
+    // 2026-11-16 affiliate: 11/14 に 100 件の結果で上書きしたため、控え（前の回の rows）が失われ、詳細を 1 日 80 件ずつ開き直していた。
+    // rows が total に届かない日（11/15 は 396 件中 180、11/16 は 260）でも上書きしていた（blog3 の依頼）。
+    // ① 読んだ案件は消えない控え a8partnered-cache.json に足していく ② rows が前の回より少なく、かつ total の 9 割に届かないときは上書きしない
+    const realRows = ROWS.filter((r) => r.id && r.name && r.name !== '（読めない）');
+    for (const r of realRows) cache.set(r.id, r);
+    try { fs.writeFileSync(path.join(OUT, `${WHICH}-cache.json`), JSON.stringify({ generated: new Date().toISOString(), note: '読んだ案件の控え（消さない・提携が切れた案件も残る）', rows: [...cache.values()] }, null, 1)); } catch {}
+    let prevRows = 0; try { prevRows = (JSON.parse(fs.readFileSync(path.join(OUT, `${WHICH}.json`), 'utf8')).rows || []).length; } catch {}
+    const partial = !process.env.A8_IDS && ROWS.length < (to - from) * 0.9 && ROWS.length < prevRows;
+    if (ROWS.length < to - from) lines.push(`- ⚠️ 提携中 ${to - from} 件のうち ${ROWS.length} 件しか名前・報酬が無い（残りは次の回）。${partial ? '前の回（' + prevRows + ' 件）より少ないので上書きしない' : '前の回より多いので書く'}`);
+    if (ids.length && !shrunk && !partial) fs.writeFileSync(path.join(OUT, `${WHICH}.json`), JSON.stringify({ generated: new Date().toISOString(), total: ids.length, from, to, rows: ROWS, missing: Math.max(0, to - from - ROWS.length), applyingCount: applying ? applying.length : null }, null, 1));
   }
 
   if (WHICH === 'a8detail') {
