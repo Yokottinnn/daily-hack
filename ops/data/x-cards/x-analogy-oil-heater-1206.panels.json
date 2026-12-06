@@ -1,0 +1,25 @@
+{
+ "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/x-analogy-oil-heater-1206.panels.json",
+ "_note": "2026-12-06 毎日の候補づくり（アナロジー型・目的 blog）。1枚目はデロンギ公式の写真を背景に敷いた数字カード、2枚目は自作の比較（色の縦帯は使わない）。出所は ALT。数字は blog3 の記事 oil-heater-denkidai-2026（31円/kWh＝全国家庭電気製品公正取引協議会の目安単価、エアコンはパナソニック CS-227DJR 定格430W）",
+ "imageBase": "public/images/oil-heater-denkidai-2026",
+ "out": "public/images/x-analogy-oil-heater-1206/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-num.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><img class=\"bg\" src=\"photos/rhj65-room.jpg\" alt=\"\"><div class=\"sc\"></div><div class=\"in\"><div class=\"k\">オイルヒーター 1200W の電気代</div><div class=\"n\">8,928円</div><div class=\"s\">毎日8時間・30日・<em>ずっと最大</em>で動かした上限</div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;overflow:hidden;background:#111}\n.bg{position:absolute;left:0;top:0;width:1080px;height:1080px;object-fit:cover}\n.sc{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,16,.15) 0%,rgba(20,10,16,.55) 45%,rgba(20,10,16,.92) 100%)}\n.in{position:absolute;left:56px;right:56px;bottom:64px;color:#fff}\n.k{display:inline-block;font-size:34px;font-weight:900;background:#B5202E;border-radius:999px;padding:8px 28px}\n.n{font-size:190px;font-weight:900;line-height:1.05;margin-top:16px;letter-spacing:-2px}\n.s{font-size:40px;font-weight:800;line-height:1.4}\n.s em{font-style:normal;color:#FFD66B}",
+   "alt": "デロンギのオイルヒーターが置かれたリビングの写真に、「オイルヒーター1200Wの電気代 8,928円（毎日8時間・30日・ずっと最大で動かした上限）」と重ねた画像。電気代は31円/kWh（全国家庭電気製品公正取引協議会の目安単価）で計算。写真：デロンギ公式"
+  },
+  {
+   "file": "2-hikaku.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">1時間つけたときの電気代（上限の目安）</div><div class=\"t\">エアコンの<em>約2.8倍</em></div><div class=\"b\"><div class=\"l\">オイルヒーター 1200W</div><div class=\"bar\"><div class=\"f full\"></div><div class=\"v\">約37円</div></div></div><div class=\"b\"><div class=\"l\">6畳エアコンの暖房 430W（定格）</div><div class=\"bar\"><div class=\"f small\"></div><div class=\"v\">約13円</div></div></div><div class=\"note\"><b>設定温度に届くとヒーターは切れる。</b><br>切れている間は電気代がかからない（デロンギ公式）</div><div class=\"src\">31円/kWh（全国家庭電気製品公正取引協議会の目安単価）で計算。エアコンはパナソニック CS-227DJR の定格</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;padding:56px 52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#fff;background:#B5202E;border-radius:999px;padding:6px 24px}\n.t{font-size:78px;font-weight:900;line-height:1.2;margin-top:18px}\n.t em{font-style:normal;color:#B5202E}\n.b{margin-top:44px}\n.l{font-size:36px;font-weight:900}\n.bar{position:relative;margin-top:12px;height:96px;background:#EADFCB;border-radius:18px;overflow:hidden}\n.f{position:absolute;left:0;top:0;bottom:0;border-radius:18px}\n.full{width:100%;background:#B5202E}\n.small{width:36%;background:#6b5560}\n.v{position:absolute;right:28px;top:0;bottom:0;display:flex;align-items:center;font-size:50px;font-weight:900;color:#fff}\n.small+.v{left:calc(36% + 24px);right:auto;color:#2A1923}\n.note{margin-top:46px;font-size:34px;font-weight:700;line-height:1.5;background:#fff;border-radius:24px;padding:26px 30px}\n.note b{font-size:40px}\n.src{margin-top:auto;font-size:25px;font-weight:700;color:#6b5560;line-height:1.5}",
+   "alt": "オイルヒーター1200Wとエアコン暖房の電気代の比較。1時間つけたときの上限の目安は、オイルヒーター1200Wが約37円、6畳エアコンの暖房（定格430W）が約13円で、約2.8倍。ただしオイルヒーターは設定温度に届くと切れて、その間は電気代がかからない（デロンギ公式）。31円/kWh（全国家庭電気製品公正取引協議会の目安単価）で計算、エアコンはパナソニック CS-227DJR の定格。"
+  }
+ ]
+}
