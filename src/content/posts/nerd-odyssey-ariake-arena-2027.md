@@ -177,6 +177,18 @@ NERDはアーティストのマネジメントや音楽・映像のプロデュ�
   </ul>
 </aside>
 
+## SNS ではこう言われている｜発表直後の声
+
+発表から 1〜2 日（2026年12月5日〜6日ごろ）の X の投稿をまとめた。開催は5か月先なので、行ってきた人の感想はまだ無い。
+
+- **主催の NERD**：2026年12月5日に「2027年5月15日〜16日、有明アリーナで音楽フェス『NERD ODYSSEY』開催」「オフィシャル最速先行は12月5日（土）20:00〜12月20日（日）23:59」と告知している
+- **出演者のほう**：星街すいせいさん（Day2・5月16日のヘッドライナー）のアカウントが、Day1 の Midnight Grand Orchestra とあわせて出演を発表。NOMELON NOLEMON のアカウントも「Day1 ODYSSEY STAGE」への出演決定を投稿している
+- **まとめ・情報系**：ホロライブ非公式DBが12月5日の話題として取り上げ、PR TIMES のエンタメ枠も配信している
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/NERDinc_info/status/2129161609432219965"></a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/suisei_hosimati/status/2129174254348308638"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
