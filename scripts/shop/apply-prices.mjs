@@ -33,6 +33,8 @@ for (const [sid, rows] of Object.entries(P.series || {})) {
     for (const [store, keys] of [['rakuten', R_KEYS], ['yahoo', Y_KEYS]]) {
       const got = row[store];
       if (!got || got.skipped || got.error || !it[store]) continue;
+      // LOHACO（lohaco.yahoo.co.jp）は提携が無く成果リンクにならない。最安がそこでも書かず、前回の値を残す（2026-12-06）
+      if (store === 'yahoo' && /lohaco\.(yahoo\.co\.)?jp/.test(String(got.url || ''))) continue;
       for (const k of keys) it[store][k] = got.found ? (got[k] ?? null) : null;
       it[store].checkedAt = P.generatedAt;
       changed++;
