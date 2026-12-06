@@ -1,1 +1,5 @@
-[]
+[
+      {"task": "t1710-yahoo-dead-api-lookup-1206.sh", "rc": 0, "out": " ```json [{i:0,err:HTTP 500 <!DOCTYPE HTML PUBLIC -//W3C//DTD HTML 4.01 Transitional//EN https://www.w3.org/TR/html4/loose.dtd>rn<html lang=ja>rn<head>rn<meta http-equiv=Content-Type content=text/html; charset=utf-8>rn},{i:1,err:HTTP 500 <!DOCTYPE HTML PUBLIC -//W3C//DTD HTML 4.01 Transitional//EN h"},
+      {"task": "t1711-yahoo-dead-api-search-1206.sh", "rc": 0, "out": " ```json [{i:0,total:1,must:1,sameUrlInHits:true,sameInStock:true,bestUrl:https://store.shopping.yahoo.co.jp/shark/fn100j.html,bestPrice:19800},{i:1,total:6,must:3,sameUrlInHits:true,sameInStock:false,bestUrl:https://store.shopping.yahoo.co.jp/ymobileselection/3700546708602.html,bestPrice:15950},{i:"},
+      {"task": "t1712-yahoo-dead-screen-1206.sh", "rc": 0, "out": "## control air-fryer-comparison-2026 ｜ 対照（01 は「カートに入れる」ありと出た） - URL: https://store.shopping.yahoo.co.jp/smart-kitchen/s10012433.html - HTTP: 200 - {final:https://store.shopping.yahoo.co.jp/smart-kitchen/s10012433.html,title:COSORI（コソリ） COSORI TurboBl"}
+  ]
