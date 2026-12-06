@@ -1,6 +1,6 @@
 # 3 店ボタンの確認: oven-toaster-comparison-2026（scripts/shop/verify-buttons.mjs・**$0**）
 
-生成: **2026-12-06T05:16:57.733Z**
+生成: **2026-12-06T05:17:09.321Z**
 
 - 記事のボタン（同じリンクは 1 回だけ・amazon だけ）: 8 個
 - LinkSwitch のスクリプト: 読み込まれている（vc_pid=892728470）
@@ -31,7 +31,7 @@
 - 着いた先: https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%A9%E3%82%B8%E3%83%B3+AET-GP14C&tag=dailyhack-22
 - アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印）
 - 買えるか: その商品のページ（カートに入れるボタンあり）
-- 商品: 検索結果 11 件・型番「アラジン AET-GP14C」の表示: あり・カートに入れるボタンあり
+- 商品: 検索結果 12 件・型番「アラジン AET-GP14C」の表示: あり・カートに入れるボタンあり
 - 題名: Amazon.co.jp : アラジン AET-GP14C
 - 写真: Mac の手元のみ（private-shots/shop-verify/oven-toaster-comparison-2026/t1666-03-amazon.jpg・公開しない）
 
@@ -77,7 +77,7 @@
 
 ## 08 amazon｜シロカ すばやきトースター ST-2D451
 - 押したリンク: https://www.amazon.co.jp/dp/B0BKZH5W7B?tag=dailyhack-22
-- 途中: （転送なし）
+- 途中: https://m.media-amazon.com/images/S/sash/9XwBXtpYaSXsvH5.html
 - 着いた先: https://www.amazon.co.jp/dp/B0BKZH5W7B?tag=dailyhack-22&th=1
 - アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印）
 - 買えるか: その商品のページ（カートに入れるボタンあり）（ST-2D451）
