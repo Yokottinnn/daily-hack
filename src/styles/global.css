@@ -1579,3 +1579,8 @@ main img[src^="/images/expr-"], main img[src^="/images/mascot"], .comic-band .st
    BaseLayout.astro の小さな監視が、見出し（h1〜h6・.sec-head のような題名の行）の直後に入った広告に印を付ける */
 :is(h1, h2, h3, h4, h5, h6, .sec-head) + .google-auto-placed,
 .google-auto-placed[data-ad-hide] { display: none !important; }
+
+/* AdSense の広告インテントのチップ（段落末の「手帳を選ぶ」のような青いボタン）を出さない（2026-12-07・利用者「広告が文章のメインコンテンツの中に入り込んでいて、記事自体を阻害している」）。
+   正体は Mac の Chrome で実ページを読んで確かめた（t1741）: 親が div.google-anno-skip.google-anno-sc で、1 記事に 8 個。
+   本文を巻き込まないよう、段落・見出し・表・リストを中に含む箱は隠さない */
+div.google-anno-skip.google-anno-sc:not(:has(p, h1, h2, h3, h4, table, ul, ol, figure, img)) { display: none !important; }
