@@ -140,7 +140,7 @@ const FILES = {
   "marunouchi-workers-invite-2026": ["1-official.jpg", "2-code.jpg"],
   "shukuhaku-ranking-2026": ["1-rank.jpg", "2-per.jpg"],
   "national-park-ranking-2026": ["1-rank.jpg", "2-foreign.jpg"],
-  "subway-station-ranking-2026": ["1-metro.jpg", "2-shinjuku.jpg"],
+  "subway-station-ranking-2026": ["1-metro.jpg", "2-shinjuku.jpg", "x3-marunouchi.jpg", "x4-oedo.jpg", "x5-lines.jpg"],
   "furusato-tax-beginner-guide-2026": ["a1-question.jpg"],
   "poikatsu-hourly-wage-2026": ["a1-compare.jpg"],
 };
