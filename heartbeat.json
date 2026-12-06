@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T16:11:37Z",
+  "generated_at": "2026-12-06T16:41:50Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 8, "expected": 8, "ai_total": 63, "halted": false, "missing": []},
   "last_reply": {"at": "2026-12-06T13:06:17.599Z", "age_hours": 3, "stale": false},
   "supervisor": {"at":"2026-12-06T08:00:01Z","date_jst":"2026-12-06","ran":9,"total":9,"not_run":[],"fixed":[]},
-  "followback_bands": {"with_count":724,"total_rows":1108,"bands":{"1000-4999":{"n":246,"back":39,"mature":242,"mature_back":38,"rate":15.7},"300-999":{"n":187,"back":28,"mature":185,"mature_back":27,"rate":14.6},"0-99":{"n":127,"back":17,"mature":125,"mature_back":17,"rate":13.6},"5000-49999":{"n":120,"back":8,"mature":120,"mature_back":8,"rate":6.7},"100-299":{"n":41,"back":8,"mature":41,"mature_back":8,"rate":19.5},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":848,"revenge_ghost_already_unfollowed":90,"yes_late":24,"yes":132,"no":9,"pending":5},"note":"mature の率で見る"},
+  "followback_bands": {"with_count":724,"total_rows":1108,"bands":{"1000-4999":{"n":246,"back":40,"mature":242,"mature_back":38,"rate":15.7},"300-999":{"n":187,"back":28,"mature":185,"mature_back":27,"rate":14.6},"0-99":{"n":127,"back":17,"mature":125,"mature_back":17,"rate":13.6},"5000-49999":{"n":120,"back":8,"mature":120,"mature_back":8,"rate":6.7},"100-299":{"n":41,"back":8,"mature":41,"mature_back":8,"rate":19.5},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":848,"revenge_ghost_already_unfollowed":90,"yes_late":24,"yes":133,"no":10,"pending":3},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
   "job_count": 102,
   "jobs": [
@@ -113,7 +113,10 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [],
+  "tasks": [
+      {"task": "x634-read-dept-definition-hei.sh", "rc": 0, "out": "  HTTP 200 2042875 bytes pages=18 『百貨店』を含む行: 11 行 --- 定義の行（前後 6 行） 21-百貨店・スーパーとは、従業者 50 人以上の小売事業所であって�"},
+      {"task": "x635-geocode-dept-stores.sh", "rc": 0, "out": " ``` 対象 160 件 / 位置が取れた 158 件 / 取れない 2 件   取れない: 近畿-19 京都市下京区四条通高倉西入立売西町７９番地   取れない: 近畿-20 京都市下京"}
+  ],
   "running": null,
   "auth": {
     "ok": true,
