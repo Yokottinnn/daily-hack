@@ -1,0 +1,83 @@
+{
+ "slug": "wrap-1m-tanka-2026",
+ "generated": "2026-12-06T05:01:03.654Z",
+ "total": 2,
+ "rows": [
+  {
+   "n": "01",
+   "store": "yahoo",
+   "name": "クレハ NEWクレラップ レギュラー 30cm×50m",
+   "model": "",
+   "href": "https://dalr.valuecommerce.com/dck/ee4550c18a?pid=892728470&sid=3776384&aid=2826703&mid=2201292&ub=axQsFQAD1hVt7AdGCooCsQqKBtj2xA%3D%3D&rid=axTsAAAJfMRt7AdGCooERAqKCJRYQA&isec=6b14ec00&vcurl=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frusion-jp%2Frus-4901422153502.html&ckref=https%3A%2F%2Fdaily-hack.fieldbeside.com%2Fposts%2Fwrap-1m-tanka-2026%2F&ih=WWFob28h44K344On44OD44OU44Oz44Kw44Gn6KaL44KL&vo__ih=WWFob28h44K344On44OD44OU44Oz44Kw44Gn6KaL44KL&vo__uri=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frusion-jp%2Frus-4901422153502.html",
+   "chain": [
+    "https://shopping.yahoo.co.jp/aiagent/preload",
+    "https://gum.criteo.com/syncframe?topUrl=store.shopping.yahoo.co.jp&origin=onetag&ceid=17dfcdde-54b4-4d3c-85ab-be7db71d55ae",
+    "https://cdn.d2-apps.net/html/frame.html",
+    "https://store.shopping.yahoo.co.jp/rusion-jp/rus-4901422153502.html?sc_e=afvc_shp_3776384"
+   ],
+   "fin": "https://store.shopping.yahoo.co.jp/rusion-jp/rus-4901422153502.html?sc_e=afvc_shp_3776384",
+   "aff": "バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった）",
+   "found": "商品ページ（カートに入れるボタンあり）",
+   "buy": "その商品のページ（カートに入れるボタンあり）",
+   "title": "1個 クレハ NEWクレラップ お徳用レギュラー 30cm×50m 食品包装用ラップ : RUSIONヤフー店 - 通販 - Yahoo!ショッピング",
+   "robot": false,
+   "cart": true,
+   "amazonResults": 0,
+   "rakutenResults": 0,
+   "yahooResults": 0,
+   "noHit": false,
+   "modelOnPage": null,
+   "keys": [
+    "クレラップ",
+    "50m",
+    "30cm"
+   ],
+   "ads": 0,
+   "items": 0,
+   "hits": 0,
+   "hitTitles": [],
+   "top": [],
+   "titleHit": true,
+   "h1": "",
+   "shot": "t1658-01-yahoo.jpg"
+  },
+  {
+   "n": "02",
+   "store": "yahoo",
+   "name": "旭化成ホームプロダクツ サランラップ 30cm×50m",
+   "model": "",
+   "href": "https://dalr.valuecommerce.com/dck/ee4550c18a?pid=892728470&sid=3776384&aid=2826703&mid=2201292&ub=axQsFQAD1hVt7AdGCooCsQqKBtj2xA%3D%3D&rid=axTsAAAJfMRt7AdGCooERAqKCJRYQA&isec=6b14ec00&vcurl=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F4901670110180.html&ckref=https%3A%2F%2Fdaily-hack.fieldbeside.com%2Fposts%2Fwrap-1m-tanka-2026%2F&ih=WWFob28h&vo__ih=WWFob28h&vo__uri=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkohnan-eshop%2F4901670110180.html",
+   "chain": [
+    "https://shopping.yahoo.co.jp/aiagent/preload",
+    "https://gum.criteo.com/syncframe?topUrl=store.shopping.yahoo.co.jp&origin=onetag&ceid=3fc90600-5d32-485e-8dbb-d1ca1e4b7c3e",
+    "https://cdn.d2-apps.net/html/frame.html",
+    "https://store.shopping.yahoo.co.jp/kohnan-eshop/4901670110180.html?sc_e=afvc_shp_3776384"
+   ],
+   "fin": "https://store.shopping.yahoo.co.jp/kohnan-eshop/4901670110180.html?sc_e=afvc_shp_3776384",
+   "aff": "バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった）",
+   "found": "商品ページ（カートに入れるボタンあり）",
+   "buy": "その商品のページ（カートに入れるボタンあり）",
+   "title": "旭化成（Asahi KASEI） サランラップ 30cm×50m : コーナンeショップ Yahoo!ショッピング店 - 通販 - Yahoo!ショッピング",
+   "robot": false,
+   "cart": true,
+   "amazonResults": 0,
+   "rakutenResults": 2,
+   "yahooResults": 0,
+   "noHit": false,
+   "modelOnPage": null,
+   "keys": [
+    "サランラップ",
+    "50m",
+    "30cm"
+   ],
+   "ads": 0,
+   "items": 0,
+   "hits": 0,
+   "hitTitles": [],
+   "top": [],
+   "titleHit": true,
+   "h1": "",
+   "shot": "t1658-02-yahoo.jpg"
+  }
+ ]
+}
