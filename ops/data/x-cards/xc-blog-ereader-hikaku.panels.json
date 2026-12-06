@@ -1,0 +1,33 @@
+{
+ "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-blog-ereader-hikaku.panels.json",
+ "_note": "記事 ereader-comparison-2026。写真は Amazon・楽天Kobo・SKT の公式の案内画像、ロゴはアプリのアイコン（商標・識別目的）。出所は ALT",
+ "imageBase": "public/images/ereader-comparison-2026",
+ "out": "public/images/xc-blog-ereader-hikaku/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-store.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">電子書籍リーダーの選び方</div><div class=\"t\">買った本は、同じ<em>ストアの端末</em>でしか読めない</div><div class=\"row\"><div class=\"cd\"><img class=\"lg\" src=\"logos/kindle.png\" alt=\"\"><img class=\"ph\" src=\"photos/kindle-paperwhite.jpg\" alt=\"\" style=\"clip-path:inset(0 0 4% 0)\"><b>Kindle の端末</b><span>読めるのは Kindle ストアで買った本</span></div><div class=\"x\">≠</div><div class=\"cd\"><img class=\"lg\" src=\"logos/kobo.png\" alt=\"\"><img class=\"ph\" src=\"photos/kobo-clara-bw.jpg\" alt=\"\"><b>Kobo の端末</b><span>読めるのは楽天Koboで買った本</span></div></div><div class=\"ft\">片方の本を、もう片方の端末に<b>移して読むことはできない</b></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;color:#fff;overflow:hidden;box-sizing:border-box;padding:52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:28px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{font-size:62px;font-weight:900;line-height:1.2;margin:16px 0 22px}\n.t em{font-style:normal;color:#EC5C90}\n.ft{margin-top:auto;font-size:30px;font-weight:800;color:#f3dbe5;line-height:1.4}\n.ft b{color:#F5C518}\n.row{display:flex;gap:24px;flex:1;min-height:0}\n.cd{flex:1;background:#fff;border-radius:26px;display:flex;flex-direction:column;align-items:center;padding:26px 18px 20px;color:#2A1923;min-height:0}\n.cd .lg{width:120px;height:120px;object-fit:contain;border-radius:26px}\n.cd .ph{flex:1;min-height:0;width:100%;object-fit:contain;margin:14px 0}\n.cd b{font-size:38px;font-weight:900;line-height:1.25;text-align:center}\n.cd span{font-size:27px;font-weight:800;color:#8a5a70;margin-top:6px;text-align:center}\n.x{align-self:center;font-size:56px;font-weight:900;color:#EC5C90}\n.ft{margin-top:22px}",
+   "alt": "Kindle の端末で読めるのは Kindle ストアで買った本、Kobo の端末で読めるのは楽天Koboで買った本で、片方の本をもう片方の端末に移して読むことはできない、という図。画像：Kindle Paperwhite は Amazon.co.jp の商品ページ（公式の案内画像）、Kobo Clara BW は楽天Kobo 公式サイト（公式の案内画像）。アイコン：各社のアプリのアイコン（商標・識別目的）。自作の図"
+  },
+  {
+   "file": "2-numbers.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">記事で比べた電子書籍リーダー8機種</div><div class=\"t\">カラー・防水・ペンは<em>何機種？</em></div><div class=\"r\"><div class=\"n\"><small>カラー表示</small><strong>8機種中3機種</strong></div><div class=\"m\">Kindle Colorsoft<br>Kobo Clara Colour<br>Kobo Libra Colour</div></div><div class=\"r\"><div class=\"n\"><small>防水（IPX8）</small><strong>8機種中5機種</strong></div><div class=\"m\">Kobo の3機種（Clara BW・Clara Colour・Libra Colour）<br>Kindle Paperwhite・Kindle Colorsoft<br>無印 Kindle（16GB）は防水なし</div></div><div class=\"r\"><div class=\"n\"><small>ペンが使える</small><strong>8機種中3機種</strong></div><div class=\"m\">Kindle Scribe（ペン付き）<br>Kobo Libra Colour（別売り）<br>BOOX Go7（別売り）</div></div><div class=\"ft\">カラーは150ppi、白黒は300ppi。公式の仕様で数えた</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;color:#fff;overflow:hidden;box-sizing:border-box;padding:52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:28px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{font-size:62px;font-weight:900;line-height:1.2;margin:16px 0 22px}\n.t em{font-style:normal;color:#EC5C90}\n.ft{margin-top:auto;font-size:30px;font-weight:800;color:#f3dbe5;line-height:1.4}\n.ft b{color:#F5C518}\n.r{display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.09);border-radius:22px;padding:18px 28px;margin-bottom:16px;flex:1}\n.r .n{width:360px;flex:none}\n.r .n small{display:block;font-size:30px;font-weight:800;color:#F5C518}\n.r .n strong{display:block;font-size:54px;font-weight:900;line-height:1.15}\n.r .m{font-size:29px;font-weight:800;line-height:1.4;color:#f3dbe5}\n.ft{margin-top:0;font-size:28px;color:#cdbcc6}",
+   "alt": "記事で比べた電子書籍リーダー8機種のうち、カラー表示は3機種（Kindle Colorsoft・Kobo Clara Colour・Kobo Libra Colour）、IPX8の防水は5機種（Kobo の3機種と Kindle Paperwhite・Kindle Colorsoft）、ペンが使えるのは3機種（Kindle Scribe・Kobo Libra Colour・BOOX Go7）。カラーは150ppi、白黒は300ppi。出典：Amazon・楽天Kobo・SKT の公式の仕様。自作の図"
+  },
+  {
+   "file": "3-boox.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">Kindle と Kobo、両方に本がある人は</div><div class=\"t\">1台にまとめるなら<em>BOOX Go7</em></div><div class=\"bx\"><img class=\"ph\" src=\"photos/boox-go7.jpg\" alt=\"\"><div class=\"q\"><img class=\"lg\" src=\"logos/boox.png\" alt=\"\"><p><b>Google Play</b> からアプリを入れる Android 端末。Kindle アプリで読める</p><p>ただし Kobo のアプリは、国内代理店の SKT が「Go7 と相性が悪く使えない」と案内（2025年6月時点）</p></div></div><div class=\"ft\">どちらの本も読みたいなら、アプリの対応を先に確かめる</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#1E1219;color:#fff;overflow:hidden;box-sizing:border-box;padding:52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:28px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{font-size:62px;font-weight:900;line-height:1.2;margin:16px 0 22px}\n.t em{font-style:normal;color:#EC5C90}\n.ft{margin-top:auto;font-size:30px;font-weight:800;color:#f3dbe5;line-height:1.4}\n.ft b{color:#F5C518}\n.bx{display:flex;gap:30px;flex:1;min-height:0;align-items:center}\n.bx img.ph{width:470px;height:620px;object-fit:contain;background:#fff;border-radius:26px;flex:none}\n.q{flex:1}\n.q .lg{height:84px;width:auto;background:#fff;border-radius:16px;padding:6px 14px;margin-bottom:22px}\n.q p{font-size:36px;font-weight:800;line-height:1.5;margin:0 0 20px;color:#f3dbe5}\n.q p b{color:#F5C518}",
+   "alt": "BOOX Go7 は Google Play からアプリを入れる Android 端末で、Kindle アプリで読める。Kobo のアプリは国内代理店 SKT が「2025年6月現在 Go7 と相性が悪く使えない」と案内している。画像：BOOX Go7 は SKT 株式会社の公式サイト（公式の案内画像）。アイコン：BOOX（商標・識別目的）。自作の図"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-social-year-end-question.panels.json",
+ "_note": "年末の問いかけ（social）。事実を足さない。自作の文字だけのカード",
+ "imageBase": "public/images",
+ "out": "public/images/xc-social-year-end-question/x",
+ "theme": "berry",
+ "panels": [
+  {
+   "file": "1-question.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">年末の本音</div><div class=\"t\">毎年<br>いちばん<br><em>後回し</em>にしてるの、<br>何？</div><div class=\"s\">大掃除・年賀状・<br>ふるさと納税・おせち</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:linear-gradient(160deg,#A82959,#D63E76);color:#fff;padding:70px 70px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:40px}\n.k{align-self:flex-start;font-size:32px;font-weight:900;color:#A82959;background:#FFF1C8;border-radius:999px;padding:8px 28px}\n.t{font-size:100px;font-weight:900;line-height:1.25}\n.t em{font-style:normal;color:#F5C518;border-bottom:8px solid #F5C518}\n.s{font-size:46px;font-weight:800;line-height:1.5;color:#FFF1C8}",
+   "alt": "年末の本音。毎年いちばん後回しにしているのは何？ 大掃除・年賀状・ふるさと納税・おせち。問いかけの文字だけの自作のカード"
+  }
+ ]
+}

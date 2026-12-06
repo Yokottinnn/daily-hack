@@ -1,0 +1,24 @@
+{
+ "_note": "2026-12-06 候補づくり。1枚目は晴海トリトン公式の告知画像を加工せず正方形に（blog3 取得・harumi-triton-okaimono-ken-2026-12/photos）。2枚目は自作の計算表。出所は ALT。",
+ "imageBase": "public/images/harumi-triton-okaimono-ken-2026-12",
+ "out": "public/images/xc-poikatsu-harumi-triton-okaimono/x",
+ "theme": "berry",
+ "panels": [
+  {
+   "file": "1-flyer.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/flyer.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/flyer.jpg\" alt=\"\"></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.6)}\n.fg{position:absolute;left:28px;top:28px;width:1024px;height:1024px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+   "alt": "晴海トリトン「トリトンポイントカード会員様限定 お買物＆お食事券 先着販売会」の公式の案内画像。6,000円分のお買物＆お食事券を1セット5,000円で販売。12月12日（土）・13日（日）11:00〜17:00、各日1,250セット、お支払いは現金のみ。お一人さま3セットまで（ロイヤル会員は5セットまで）。券の有効期限は2027年2月28日（日）。画像：晴海トリトン公式サイト"
+  },
+  {
+   "file": "2-calc.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">晴海トリトン お買物＆お食事券</div><div class=\"t\">6,000円分が<em>5,000円</em>。<br>セット数ごとの<em>おトクの額</em></div><div class=\"r\"><div class=\"n\">1セット</div><div class=\"p\"><small>払う</small>5,000円</div><div class=\"ar\">→</div><div class=\"g\"><small>使える券</small>6,000円分</div><div class=\"o\"><small>おトク</small>1,000円</div></div><div class=\"r on\"><div class=\"n\">3セット</div><div class=\"p\"><small>払う</small>15,000円</div><div class=\"ar\">→</div><div class=\"g\"><small>使える券</small>18,000円分</div><div class=\"o\"><small>おトク</small>3,000円</div></div><div class=\"r\"><div class=\"n\">5セット<small>ロイヤル会員だけ</small></div><div class=\"p\"><small>払う</small>25,000円</div><div class=\"ar\">→</div><div class=\"g\"><small>使える券</small>30,000円分</div><div class=\"o\"><small>おトク</small>5,000円</div></div><div class=\"f\"><b>12/12（土）・13（日）11:00〜17:00</b><span>支払いは現金のみ ／ 券は2027年2月28日（日）まで</span></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;padding:54px 50px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:32px;font-weight:900;color:#fff;background:#D63E76;border-radius:999px;padding:6px 26px}\n.t{font-size:54px;font-weight:900;line-height:1.25;margin-top:20px}\n.t em{font-style:normal;color:#A82959;background:linear-gradient(transparent 62%,#F5C518 62%)}\n.r{display:flex;align-items:center;gap:14px;margin-top:36px;background:#fff;border:3px solid #F1DCE5;border-radius:26px;padding:34px 26px}\n.r.on{border-color:#D63E76}\n.n{flex:0 0 190px;font-size:40px;font-weight:900;line-height:1.2}\n.n small{display:block;font-size:20px;font-weight:700;color:#A82959}\nsmall{display:block;font-size:20px;font-weight:700;color:#5A4651}\n.p,.g{font-size:35px;font-weight:900;line-height:1.3}\n.p{flex:0 0 200px}.g{flex:0 0 235px}\n.ar{font-size:40px;font-weight:900;color:#D63E76}\n.o{flex:1;font-size:42px;font-weight:900;color:#A82959;text-align:right;line-height:1.3}\n.o small{color:#A82959}\n.f{margin-top:auto;background:#2A1923;color:#fff;border-radius:24px;padding:22px 30px}\n.f b{display:block;font-size:36px;font-weight:900;color:#F5C518}\n.f span{display:block;font-size:28px;font-weight:700;margin-top:6px}",
+   "alt": "晴海トリトン お買物＆お食事券のセット数ごとのおトクの額。1セットは5,000円を払って6,000円分の券で1,000円おトク。3セットは15,000円で18,000円分、3,000円おトク。5セット（ロイヤル会員だけ）は25,000円で30,000円分、5,000円おトク。12月12日（土）・13日（日）11:00〜17:00、支払いは現金のみ、券は2027年2月28日（日）まで。数字は晴海トリトン公式サイトの案内から計算"
+  }
+ ]
+}
