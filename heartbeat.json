@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T03:49:33Z",
+  "generated_at": "2026-12-06T04:40:11Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 8, "expected": 8, "ai_total": 63, "halted": false, "missing": []},
-  "last_reply": {"at": "2026-11-18T01:17:05.594Z", "age_hours": 434, "stale": true},
+  "last_reply": {"at": "2026-11-18T01:17:05.594Z", "age_hours": 435, "stale": true},
   "supervisor": {"at":"2026-12-06T03:40:00Z","date_jst":"2026-12-06","ran":4,"total":9,"not_run":["comment-warmup","competitor-follower-follow","hashtag-follow","badge-followback","mutual-prune"],"fixed":["cdp"]},
-  "followback_bands": {"with_count":723,"total_rows":1107,"bands":{"1000-4999":{"n":246,"back":39,"mature":242,"mature_back":39,"rate":16.1},"300-999":{"n":187,"back":27,"mature":185,"mature_back":27,"rate":14.6},"0-99":{"n":126,"back":19,"mature":125,"mature_back":19,"rate":15.2},"5000-49999":{"n":120,"back":8,"mature":120,"mature_back":8,"rate":6.7},"100-299":{"n":41,"back":8,"mature":41,"mature_back":8,"rate":19.5},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":848,"revenge_ghost_already_unfollowed":84,"yes_late":26,"yes":134,"no":8,"pending":7},"note":"mature の率で見る"},
+  "followback_bands": {"with_count":723,"total_rows":1107,"bands":{"1000-4999":{"n":246,"back":39,"mature":242,"mature_back":38,"rate":15.7},"300-999":{"n":187,"back":28,"mature":185,"mature_back":27,"rate":14.6},"0-99":{"n":126,"back":17,"mature":125,"mature_back":17,"rate":13.6},"5000-49999":{"n":120,"back":8,"mature":120,"mature_back":8,"rate":6.7},"100-299":{"n":41,"back":8,"mature":41,"mature_back":8,"rate":19.5},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":848,"revenge_ghost_already_unfollowed":90,"yes_late":24,"yes":132,"no":9,"pending":4},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
   "job_count": 96,
   "jobs": [
@@ -106,18 +106,17 @@
     "com.dailyhack.weekly-blog-report",
     "com.dailyhack.x-impressions"
   ],
-  "reconnect": "起動して /remote-control を送った",
+  "reconnect": "既に起動している",
   "tasks": [
-      {"task": "t1612-verify-shop-a-03.sh", "rc": 0, "out": ""},
-      {"task": "t1613-verify-shop-a-04.sh", "rc": 0, "out": ""},
-      {"task": "t1614-verify-shop-a-05.sh", "rc": 0, "out": "- アフィリエイト: バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった） - 買えるか: **検索結果 0 件に型番「EXAM44055B」の商品が無い** - 商品: 検索結果 0 件・型番「」の表示: — - 題名: ★DeLonghi / デロン"},
-      {"task": "t1615-verify-shop-a-06.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印） - 買えるか: 検索結果 50 件のうち、型番「186P」の商品が 44 件（[PR] 【最大14％OFF★SALE】アイリスオーヤマ 充電式サイクロンスティッククリー�"},
-      {"task": "t1616-verify-shop-a-07.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり） - 商品: 検索結果 31 件・型番「アイリスオーヤマ SCD-186P」の表示: あり・カートに入れるボ"},
-      {"task": "t1617-verify-shop-a-08.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり） - 商品: 検索結果 5 件・型番「アクア 食器洗い乾燥機 ADW-M28B」の表示: あり・カートに入れ"},
-      {"task": "t1618-verify-shop-a-09.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（DVR-DM1200A2-IC） - 商品: 検索結果 0 件・型番「」の表示: —・カートに入れるボタンあり - �"},
-      {"task": "t1619-verify-shop-a-10.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり） - 商品: 検索結果 53 件・型番「コロナ 衣類乾燥除湿機 CD-WH1826」の表示: あり・カートに入�"},
-      {"task": "t1620-verify-shop-a-11.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（パナソニック セラミックファンヒーター 小型 防滴仕様 ホワイト DS-FN1200-W） - 商品: 検�"},
-      {"task": "t1621-verify-shop-a-12.sh", "rc": 0, "out": "- アフィリエイト: バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった） - 買えるか: 検索結果 30 件（広告・別枠 34 件は数えない）のうち、型番「NA-SD10HC」の商品が 13 件（【無料長期保証】パナソニッ�"}
+      {"task": "t1636-verify-shop-a-27.sh", "rc": 0, "out": ""},
+      {"task": "t1637-verify-shop-a-28.sh", "rc": 0, "out": ""},
+      {"task": "t1638-verify-shop-a-29.sh", "rc": 0, "out": ""},
+      {"task": "t1639-verify-shop-a-30.sh", "rc": 0, "out": ""},
+      {"task": "t1640-verify-shop-a-31.sh", "rc": 0, "out": ""},
+      {"task": "t1641-verify-shop-a-32.sh", "rc": 0, "out": ""},
+      {"task": "t1642-verify-shop-a-33.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（【第2類医薬品】ピアソンHPローション 50g ×5） - 商品: 検索結果 48 件・型番「ピアソンHP�"},
+      {"task": "t1643-verify-shop-a-34.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（YHP-TX130） - 商品: 検索結果 0 件・型番「」の表示: —・カートに入れるボタンあり - 題名:"},
+      {"task": "t1644-verify-shop-a-35.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（パナソニック 加湿 空気清浄機 ナノイーX 48兆 エコナビ搭載 手ごわい花粉を抑制し、パ�"}
   ],
   "running": null,
   "auth": {
@@ -155,7 +154,7 @@
   ],
   "clone": {
     "branch": "main",
-    "behind": 0,
+    "behind": 11,
     "dirty": 0
   },
   "followers": {
