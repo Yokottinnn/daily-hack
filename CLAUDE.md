@@ -295,6 +295,7 @@ Claude が X に直接投稿することはない。確立している経路は�
 | 「投稿して」をもらったら | Claude | その日時の予約タスクを作る（`x414` の作り）。**ジョブの名前は `com.dailyhack.publish-<slug>-oneshot`**（`ai.openclaw.*` にすると tab-guard の全停止で黙って外れる・2026-11-04 に 1 本 出なかった）。`scheduledAt` を書き、カレンダーを「予約済み」にする |
 | 出たら | Claude | キューの `x_tweet_id` を見て `posted` にし、カレンダーを「投稿済み」にする |
 
+- **予約が決まった時点で、その場で作戦室のカレンダーに反映する**（2026-12-06 に指示・例外なし）。「投稿して」をもらい予約タスクを書いたら、同じターンのうちに `set-status.json`（`status: scheduled`・`planDate`・`planTime`・`scheduledAt`）を書き、`node scripts/image-review/board-drafts.mjs /tmp/board-drafts.json` を作って `xdrafts/current` に `set` する。Mac で載るのを待たない・あとでまとめない。通知は Slack ではなくカレンダー（利用者「Slackに共有するんじゃなくて、作戦室のカレンダーに反映して」）。2026-12-06 に `board-drafts.mjs` が `status: scheduled` の組を外していて予約 7 件が出ていなかった不具合を直した
 - **カレンダーは作戦室の「X での告知」にある**（db の `xdrafts/current` の `calendar`。`board-drafts.mjs` が作る）。予約・予定・投稿のたびに書き換える
 - **いつ出すかは利用者が決める。Claude は日付を決めない・`planDate` を自分で書かない**（2026-10-31「いつ投稿するのかは私が決めるので、君にやって欲しいのは候補をひたすら出してもらうことね／いつ投稿するか決まったものに関してはちゃんとカレンダーに表示して」）
 - **予約するのは「投稿して」をもらった組だけ。** 予定日（`planDate`）を書いただけでは出さない（最上位ルール 4）
