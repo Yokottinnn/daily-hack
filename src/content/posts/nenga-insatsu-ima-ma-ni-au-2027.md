@@ -81,7 +81,7 @@ references: ["https://nenga.print-netsquare.com/info/price/", "https://nenga.pri
 
 ## 年賀状スクエア｜価格・送料・宛名印刷が全部そろった「手間がいちばん少ない」型
 
-<h3 class="brand-h" id="年賀状スクエア"><span>① 年賀状スクエア｜送料も宛名印刷料金も無料で、翌日出荷</span></h3>
+<h3 class="brand-h" id="年賀状スクエア"><img class="brand-logo" src="/images/nenga-insatsu-ima-ma-ni-au-2027/logos/netsquare.svg" alt="年賀状スクエアのロゴ" loading="lazy" /><span>① 年賀状スクエア｜送料も宛名印刷料金も無料で、翌日出荷</span></h3>
 
 <table class="cmp-table spec-table">
   <tbody>
@@ -104,7 +104,7 @@ references: ["https://nenga.print-netsquare.com/info/price/", "https://nenga.pri
 
 ## 挨拶状ドットコム｜宛名印刷と「投函代行」で、年内ぎりぎりでも間に合わせたい人向け
 
-<h3 class="brand-h" id="挨拶状ドットコム"><span>② 挨拶状ドットコム｜投函代行があるので、12月20日以降の投函を任せられる</span></h3>
+<h3 class="brand-h" id="挨拶状ドットコム"><img class="brand-logo" src="/images/nenga-insatsu-ima-ma-ni-au-2027/logos/aisatsujo.svg" alt="挨拶状ドットコム年賀状のロゴ" loading="lazy" /><span>② 挨拶状ドットコム｜投函代行があるので、12月20日以降の投函を任せられる</span></h3>
 
 <table class="cmp-table spec-table">
   <tbody>
