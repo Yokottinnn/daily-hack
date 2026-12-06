@@ -1,0 +1,28 @@
+{
+ "rakpo": {
+  "brand": "Rakpo（ラクポ）",
+  "file": "rakpo.png",
+  "source": "https://rakpo.com/images/hlogo.png",
+  "page": "https://rakpo.com/",
+  "license_note": "公式サイトのヘッダーのロゴ（商標・識別目的・改変なし）",
+  "width": 328,
+  "height": 130,
+  "fetched": "2026-12-07"
+ },
+ "aisatsujo": {
+  "brand": "挨拶状ドットコム 年賀状",
+  "file": "aisatsujo.svg",
+  "source": "https://nenga.aisatsujo.jp/group_common/images/group_logo/logo_nenga.svg",
+  "page": "https://nenga.aisatsujo.jp/",
+  "license_note": "公式サイトのヘッダーのロゴ（商標・識別目的・改変なし。SVG のまま）",
+  "fetched": "2026-12-07"
+ },
+ "netsquare": {
+  "brand": "年賀状スクエア",
+  "file": "netsquare.svg",
+  "source": "https://cdnenga.print-netsquare.com/img/ns.svg",
+  "page": "https://nenga.print-netsquare.com/",
+  "license_note": "公式サイトのヘッダーのロゴ（商標・識別目的・改変なし。SVG のまま）",
+  "fetched": "2026-12-07"
+ }
+}
