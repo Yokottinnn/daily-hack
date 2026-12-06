@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T07:03:03Z",
+  "generated_at": "2026-12-06T07:34:15Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 8, "expected": 8, "ai_total": 63, "halted": false, "missing": []},
-  "last_reply": {"at": "2026-11-18T01:17:05.594Z", "age_hours": 437, "stale": true},
+  "last_reply": {"at": "2026-12-06T07:21:51.605Z", "age_hours": 0, "stale": false},
   "supervisor": {"at":"2026-12-06T03:40:00Z","date_jst":"2026-12-06","ran":4,"total":9,"not_run":["comment-warmup","competitor-follower-follow","hashtag-follow","badge-followback","mutual-prune"],"fixed":["cdp"]},
   "followback_bands": {"with_count":723,"total_rows":1107,"bands":{"1000-4999":{"n":246,"back":39,"mature":242,"mature_back":38,"rate":15.7},"300-999":{"n":187,"back":28,"mature":185,"mature_back":27,"rate":14.6},"0-99":{"n":126,"back":17,"mature":125,"mature_back":17,"rate":13.6},"5000-49999":{"n":120,"back":8,"mature":120,"mature_back":8,"rate":6.7},"100-299":{"n":41,"back":8,"mature":41,"mature_back":8,"rate":19.5},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":848,"revenge_ghost_already_unfollowed":90,"yes_late":24,"yes":132,"no":9,"pending":4},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
@@ -109,9 +109,7 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [
-      {"task": "x608-kick-comment-warmup.sh", "rc": 0, "out": " ## 生成の失敗が残っているか（新しい行の中） ``` 0 ```"}
-  ],
+  "tasks": [],
   "running": null,
   "auth": {
     "ok": true,
@@ -120,9 +118,12 @@
   },
   "activity": {
     "date": "2026-12-06",
-    "posted_today": 0,
+    "posted_today": 15,
     "detail": "ログを走査した",
-    "sources": []
+    "sources": [
+      {"file": "comment-orchestrator.log", "count": 5},
+      {"file": "comment-warmup.log", "count": 10}
+    ]
   },
   "autoload": {
     "target": 16,
