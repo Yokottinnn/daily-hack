@@ -1,0 +1,65 @@
+{
+ "kashima.svg": {
+  "page": "https://www.jleague.jp/club/kashima/",
+  "src": "https://www.jleague.jp/image/clubs/kashima.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（鹿島アントラーズ）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "urawa.svg": {
+  "page": "https://www.jleague.jp/club/urawa/",
+  "src": "https://www.jleague.jp/image/clubs/urawa.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（浦和レッズ）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "nagoya.svg": {
+  "page": "https://www.jleague.jp/club/nagoya/",
+  "src": "https://www.jleague.jp/image/clubs/nagoya.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（名古屋グランパス）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "kyoto.svg": {
+  "page": "https://www.jleague.jp/club/kyoto/",
+  "src": "https://www.jleague.jp/image/clubs/kyoto.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（京都サンガF.C.）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "machida.svg": {
+  "page": "https://www.jleague.jp/club/machida/",
+  "src": "https://www.jleague.jp/image/clubs/machida.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（FC町田ゼルビア）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "hiroshima.svg": {
+  "page": "https://www.jleague.jp/club/hiroshima/",
+  "src": "https://www.jleague.jp/image/clubs/hiroshima.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（サンフレッチェ広島）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "okayama.svg": {
+  "page": "https://www.jleague.jp/club/okayama/",
+  "src": "https://www.jleague.jp/image/clubs/okayama.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（ファジアーノ岡山）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "ftokyo.svg": {
+  "page": "https://www.jleague.jp/club/ftokyo/",
+  "src": "https://www.jleague.jp/image/clubs/ftokyo.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（FC東京）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ },
+ "gosaka.svg": {
+  "page": "https://www.jleague.jp/club/gosaka/",
+  "src": "https://www.jleague.jp/image/clubs/gosaka.svg",
+  "credit": "Jリーグ公式のクラブページのエンブレム（ガンバ大阪）",
+  "rights": "各クラブ／公益社団法人日本プロサッカーリーグ（商標・識別目的）",
+  "fetched": "2026-12-06"
+ }
+}
