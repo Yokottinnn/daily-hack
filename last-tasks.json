@@ -1,11 +1,1 @@
-[
-      {"task": "t1612-verify-shop-a-03.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印） - 買えるか: 検索結果 49 件のうち、型番「S400 体組成計」の商品が 3 件（Xiaomi 体組成計 S400 詳細なヘルスチェックを可能にする二周波精度 身�"},
-      {"task": "t1613-verify-shop-a-04.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（シャオミ(Xiaomi) 体組成計 体重計 S400 アプリ対応 25項目測定可能 体脂肪率/BMI/基礎代謝量/"},
-      {"task": "t1614-verify-shop-a-05.sh", "rc": 0, "out": ""},
-      {"task": "t1615-verify-shop-a-06.sh", "rc": 0, "out": ""},
-      {"task": "t1616-verify-shop-a-07.sh", "rc": 0, "out": ""},
-      {"task": "t1617-verify-shop-a-08.sh", "rc": 0, "out": ""},
-      {"task": "t1618-verify-shop-a-09.sh", "rc": 0, "out": ""},
-      {"task": "t1619-verify-shop-a-10.sh", "rc": 0, "out": ""},
-      {"task": "t1620-verify-shop-a-11.sh", "rc": 0, "out": ""}
-  ]
+[]
