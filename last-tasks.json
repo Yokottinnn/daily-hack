@@ -1,10 +1,3 @@
 [
-      {"task": "t1700-wangan-voices-1206.sh", "rc": 0, "out": "---  **対象 6 / X が読めた 6**  LLM 不使用。**$0/回**（1 回きり）。"},
-      {"task": "t1701-asp-search-nenga.sh", "rc": 0, "out": "- `2161145` 株式会社ドワンゴ BOOK☆WALKER （広告主ID: 3024140） マンガ・雑誌読み放題サービス 審査あり （プログラムID: 2161145） スマホ広告対応 リスティング不可 ITP対応（期間制限あり） BOOK☆WALKERはKADOKAWA直営の総合電子書籍�"},
-      {"task": "x598-read-oneway-sources.sh", "rc": 0, "out": " ## 1. 一覧（2026-12-05T13:34:20.472Z） ``` フォロー中の一覧 689 件 ／ そのうち片思い（フォロワーに居ない）118 件 followed.json の記録 608 件 ／ 値の形（1 件・ハ"},
-      {"task": "x599-follow-exclude-nonfollowback.sh", "rc": 0, "out": "# フォローの除外を足す（2026-12-06 14:43 JST・$0） ``` バックアップ: .openclaw/workspace/scripts/follow-handle.js.bak-x599 OK 既定値: process.env.FOLLOW_MIN_RATIO || 0 → process.env.FOLLOW_MIN_RATIO || 0.7 OK 既定値: process.env.FOLLOW_MAX_FOLLOWERS || 50000 → proces"},
-      {"task": "x600-read-follow-week.sh", "rc": 0, "out": "  2026-06-05  56 --- フォロワー   2026-11-27  623   2026-11-28  622   2"},
-      {"task": "x601-x-schedule-now.sh", "rc": 0, "out": "```json {   generated: 2026-12-06T05:44:00.769Z,   posts: [     {"},
-      {"task": "x602-read-follow-routes-stalled.sh", "rc": 0, "out": "## competitor-follower-follow ### launchd ``` plist: Library/LaunchAgents/ai.openclaw.competitor-follower-follow.plist（Label ai.openclaw.competitor-follower-follow） 	path = /"},
-      {"task": "x603-schedule-tsukiji-december.sh", "rc": 0, "out": "築地の12月を 12/9 12:11 に予約した / x603-schedule-tsukiji-december.md"}
+      {"task": "x604-read-follow-exec-err.sh", "rc": 0, "out": "2026-11-24 ✅0 ❌60 2026-11-25 ✅1 ❌37 2026-11-26 ✅3 ❌8 2026-11-27 ✅3 ❌13 2026-11-28 ✅0 ❌33"}
   ]
