@@ -1,3 +1,3 @@
 [
-      {"task": "x616-fetch-jleague-emblems.sh", "rc": 0, "out": "# Jリーグ公式のエンブレムを取る（2026-12-06 21:30 JST・$0）  J1 クラブページのリンク 20 件 - kashima「鹿島アントラーズ」 保存 45293 bytes https://www.jleague.jp/image/clubs/kashima.svg - mito「水戸ホーリーホック」 保存 39228 bytes https://www.jlea"}
+      {"task": "x617-fetch-jleague-emblems-rest.sh", "rc": 0, "out": "  ### ftokyo - [{s:https://www.jleague.jp/image/clubs/fc-tokyo.svg,a:ＦＣ東京 エンブレム}] - 保存 ftokyo.svg 20021 bytes "}
   ]
