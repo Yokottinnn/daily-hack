@@ -80,10 +80,10 @@ for (const [key, m] of meta) {
   if (ids.length && (st.status === "posted" || m.posted || !st.status)) {
     const t = jst(fromId(ids[0]));
     calendar.push({ ...base, state: "posted", date: t.slice(0, 10), time: t.slice(11, 16), url: "https://x.com/heng_ji31590/status/" + ids[0] });
-  } else if (st.scheduledAt && (st.status || "draft") === "draft") {
+  } else if (st.scheduledAt && ["draft", "scheduled"].includes(st.status || "draft")) {
     const t = jst(Date.parse(st.scheduledAt));
     calendar.push({ ...base, state: "scheduled", date: t.slice(0, 10), time: t.slice(11, 16) });
-  } else if (st.planDate && (st.status || "draft") === "draft") {
+  } else if (st.planDate && ["draft", "scheduled"].includes(st.status || "draft")) {
     calendar.push({ ...base, state: "planned", date: st.planDate, time: st.planTime || "" });
   }
 }
