@@ -178,7 +178,7 @@ for (const [slug, files] of Object.entries(FILES)) {
     // 利用者が「レビューページを軽くする」を選んだ）。別ファイルで出す方式は 2026-09-20 に公開後 画像が出なかったので使わない。
     // 投稿に使う元のファイルは触らない。コメントの位置は割合なので縮めてもずれない
     else if (!f.endsWith(".gif")) {
-      buf = await sharp(buf).resize(760, 760, { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 78, mozjpeg: true }).toBuffer();
+      buf = await sharp(buf).resize(680, 680, { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 70, mozjpeg: true }).toBuffer();
     }
     raw += buf.length;
     // **拡張子で型を変える。** GIF を image/jpeg で埋めると動かないことがある
