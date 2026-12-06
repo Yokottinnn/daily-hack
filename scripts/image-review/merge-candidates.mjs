@@ -31,7 +31,7 @@ const problems = [];
 for (const f of files) {
   const b = readJ(path.join(DIR, f));
   if (want.length && !want.includes(b.key)) continue;
-  if (!b.key || b.drop) { if (b.drop) console.log(`見送り ${b.key}: ${b.drop}`); continue; }
+  if (!b.key || (typeof b.drop === "string" && b.drop)) { if (b.drop) console.log(`見送り ${b.key}: ${b.drop}`); continue; }
   if (posts[b.key]) { console.log(`もう在る ${b.key}`); continue; }
   const bad = [];
   if (!Array.isArray(b.texts) || !b.texts.length) bad.push("texts が無い");
