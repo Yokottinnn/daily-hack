@@ -1,0 +1,246 @@
+{
+ "generated": "2026-12-06T16:37:25.728Z",
+ "programs": [
+  {
+   "id": "s00000014454007",
+   "name": "広告リンク作成｜A8.netメディア管理画面",
+   "banners": [
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15R4NL\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www22.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007013000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15R4NL\" alt=\"\">"
+    },
+    {
+     "w": 468,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15P77L\" rel=\"nofollow\"> <img border=\"0\" width=\"468\" height=\"60\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007004000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15P77L\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15QWXT\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www25.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007012000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15QWXT\" alt=\"\">"
+    },
+    {
+     "w": 468,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15PMN5\" rel=\"nofollow\"> <img border=\"0\" width=\"468\" height=\"60\" alt=\"\" src=\"https://www27.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007006000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15PMN5\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15RCDD\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www24.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007014000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15RCDD\" alt=\"\">"
+    },
+    {
+     "w": 234,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15RRSX\" rel=\"nofollow\"> <img border=\"0\" width=\"234\" height=\"60\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007016000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15RRSX\" alt=\"\">"
+    },
+    {
+     "w": 320,
+     "h": 50,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15Q22P\" rel=\"nofollow\"> <img border=\"0\" width=\"320\" height=\"50\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007008000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15Q22P\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15SMO1\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"60\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007020000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15SMO1\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15T23L\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"60\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007022000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15T23L\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15RK35\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www22.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007015000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15RK35\" alt=\"\">"
+    },
+    {
+     "w": 468,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15PEXD\" rel=\"nofollow\"> <img border=\"0\" width=\"468\" height=\"60\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007005000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15PEXD\" alt=\"\">"
+    },
+    {
+     "w": 160,
+     "h": 600,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15V79D\" rel=\"nofollow\"> <img border=\"0\" width=\"160\" height=\"600\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007032000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15V79D\" alt=\"\">"
+    },
+    {
+     "w": 468,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15PUCX\" rel=\"nofollow\"> <img border=\"0\" width=\"468\" height=\"60\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007007000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15PUCX\" alt=\"\">"
+    },
+    {
+     "w": 320,
+     "h": 50,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15Q9SH\" rel=\"nofollow\"> <img border=\"0\" width=\"320\" height=\"50\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007009000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15Q9SH\" alt=\"\">"
+    },
+    {
+     "w": 320,
+     "h": 50,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15QHI9\" rel=\"nofollow\"> <img border=\"0\" width=\"320\" height=\"50\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007010000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIL0B+42GOD6+33J0+15QHI9\" alt=\"\">"
+    }
+   ],
+   "ui": []
+  },
+  {
+   "id": "s00000007052003",
+   "name": "広告リンク作成｜A8.netメディア管理画面",
+   "banners": [
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+JPVK1\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003312000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+JPVK1\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+JMVJ5\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www27.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003298000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+JMVJ5\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 90,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+HZAGX\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"90\" alt=\"\" src=\"https://www20.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003020000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+HZAGX\" alt=\"\">"
+    },
+    {
+     "w": 728,
+     "h": 90,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+JYNWX\" rel=\"nofollow\"> <img border=\"0\" width=\"728\" height=\"90\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003353000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+JYNWX\" alt=\"\">"
+    },
+    {
+     "w": 336,
+     "h": 280,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+JO5TT\" rel=\"nofollow\"> <img border=\"0\" width=\"336\" height=\"280\" alt=\"\" src=\"https://www24.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003304000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+JO5TT\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+K5B41\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www24.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003384000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+K5B41\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+I2AHT\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"60\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003034000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+I2AHT\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+IUL0H\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"60\" alt=\"\" src=\"https://www25.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003166000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+IUL0H\" alt=\"\">"
+    },
+    {
+     "w": 100,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+HZPWH\" rel=\"nofollow\"> <img border=\"0\" width=\"100\" height=\"60\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003022000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+HZPWH\" alt=\"\">"
+    },
+    {
+     "w": 728,
+     "h": 90,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+K8YA9\" rel=\"nofollow\"> <img border=\"0\" width=\"728\" height=\"90\" alt=\"\" src=\"https://www26.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003401000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+K8YA9\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+JMNTD\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www24.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003297000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+JMNTD\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+JBY0H\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www27.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003247000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+JBY0H\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+46MPLM+1IEW+J35NL\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www22.a8.net/svt/bgt?aid=261207515253&wid=002&eno=01&mid=s00000007052003206000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIL0B+46MPLM+1IEW+J35NL\" alt=\"\">"
+    }
+   ],
+   "ui": []
+  },
+  {
+   "id": "s00000013309002",
+   "name": "広告リンク作成｜A8.netメディア管理画面",
+   "banners": [
+    {
+     "w": 250,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BZO4H\" rel=\"nofollow\"> <img border=\"0\" width=\"250\" height=\"250\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002014000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BZO4H\" alt=\"\">"
+    },
+    {
+     "w": 125,
+     "h": 125,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BYDTT\" rel=\"nofollow\"> <img border=\"0\" width=\"125\" height=\"125\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002008000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BYDTT\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BXYE9\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"60\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002006000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BXYE9\" alt=\"\">"
+    },
+    {
+     "w": 300,
+     "h": 250,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+C2O5D\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002028000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+C2O5D\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+C4LLD\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"60\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002037000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+C4LLD\" alt=\"\">"
+    },
+    {
+     "w": 468,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BYT9D\" rel=\"nofollow\"> <img border=\"0\" width=\"468\" height=\"60\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002010000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BYT9D\" alt=\"\">"
+    },
+    {
+     "w": 234,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BYLJL\" rel=\"nofollow\"> <img border=\"0\" width=\"234\" height=\"60\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002009000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www11.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BYLJL\" alt=\"\">"
+    },
+    {
+     "w": 728,
+     "h": 90,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+C0QPD\" rel=\"nofollow\"> <img border=\"0\" width=\"728\" height=\"90\" alt=\"\" src=\"https://www27.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002019000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+C0QPD\" alt=\"\">"
+    },
+    {
+     "w": 88,
+     "h": 31,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BXQOH\" rel=\"nofollow\"> <img border=\"0\" width=\"88\" height=\"31\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002005000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BXQOH\" alt=\"\">"
+    },
+    {
+     "w": 120,
+     "h": 90,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BY641\" rel=\"nofollow\"> <img border=\"0\" width=\"120\" height=\"90\" alt=\"\" src=\"https://www27.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002007000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BY641\" alt=\"\">"
+    },
+    {
+     "w": 224,
+     "h": 40,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BZ0Z5\" rel=\"nofollow\"> <img border=\"0\" width=\"224\" height=\"40\" alt=\"\" src=\"https://www25.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002011000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BZ0Z5\" alt=\"\">"
+    },
+    {
+     "w": 125,
+     "h": 125,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BZ8OX\" rel=\"nofollow\"> <img border=\"0\" width=\"125\" height=\"125\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002012000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BZ8OX\" alt=\"\">"
+    },
+    {
+     "w": 100,
+     "h": 100,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BZGEP\" rel=\"nofollow\"> <img border=\"0\" width=\"100\" height=\"100\" alt=\"\" src=\"https://www22.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002013000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BZGEP\" alt=\"\">"
+    },
+    {
+     "w": 100,
+     "h": 60,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+BZVU9\" rel=\"nofollow\"> <img border=\"0\" width=\"100\" height=\"60\" alt=\"\" src=\"https://www21.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002015000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+BZVU9\" alt=\"\">"
+    },
+    {
+     "w": 320,
+     "h": 50,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+C03K1\" rel=\"nofollow\"> <img border=\"0\" width=\"320\" height=\"50\" alt=\"\" src=\"https://www22.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002016000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+C03K1\" alt=\"\">"
+    },
+    {
+     "w": 160,
+     "h": 600,
+     "code": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIL0B+47857E+2UOY+C0B9T\" rel=\"nofollow\"> <img border=\"0\" width=\"160\" height=\"600\" alt=\"\" src=\"https://www25.a8.net/svt/bgt?aid=261207515254&wid=002&eno=01&mid=s00000013309002017000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BIL0B+47857E+2UOY+C0B9T\" alt=\"\">"
+    }
+   ],
+   "ui": []
+  }
+ ]
+}
