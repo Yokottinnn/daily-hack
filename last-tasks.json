@@ -1,3 +1,4 @@
 [
-      {"task": "t1760-nenga-a8-links.sh", "rc": 0, "out": "```html <a href=https://px.a8.net/svt/ejp?a8mat=4BIL0B+42GOD6+33J0+15R4NL rel=nofollow> <img border=0 width=300 height=250 alt= src=https://www26.a8.net/svt/bgt?aid=261207515246&wid=002&eno=01&mid=s00000014454007013000&mc=1></a> <img border=0 width=1 height=1 src=https://www15.a8.net/0.gif?a8mat=4BI"}
+      {"task": "x634-read-dept-definition-hei.sh", "rc": 0, "out": "  HTTP 200 2042875 bytes pages=18 『百貨店』を含む行: 11 行 --- 定義の行（前後 6 行） 21-百貨店・スーパーとは、従業者 50 人以上の小売事業所であって�"},
+      {"task": "x635-geocode-dept-stores.sh", "rc": 0, "out": " ``` 対象 160 件 / 位置が取れた 158 件 / 取れない 2 件   取れない: 近畿-19 京都市下京区四条通高倉西入立売西町７９番地   取れない: 近畿-20 京都市下京"}
   ]
