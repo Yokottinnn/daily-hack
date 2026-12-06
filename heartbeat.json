@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:13:07Z",
+  "generated_at": "2026-12-06T17:43:18Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 8, "expected": 8, "ai_total": 63, "halted": false, "missing": []},
@@ -113,9 +113,7 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [
-      {"task": "t1772-nenga-assets-1207.sh", "rc": 0, "out": "- netsquare-cand3.svg｜HTTP 200｜906 bytes｜https://cdnenga.print-netsquare.com/img/menu_icon02.svg - netsquare-cand4.svg｜HTTP 200｜690 bytes｜https://cdnenga.print-netsquare.com/img/menu_icon03.svg - netsquare-cand5.svg｜HTTP 200｜614 bytes｜https://cdnenga.print-netsquare.com/img/menu_ic"}
-  ],
+  "tasks": [],
   "running": null,
   "auth": {
     "ok": true,
