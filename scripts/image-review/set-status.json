@@ -747,14 +747,17 @@
     ]
   },
   "blog-conbini-ranking": {
-    "status": "draft",
+    "status": "scheduled",
     "date": "2026-11-14",
     "purpose": "blog",
     "why": "【ブログ記事の紹介・ランキング】blog3 の依頼（11/14・PR #1680）。3社の公式の都道府県別店舗数",
     "check": [
       "文面（ローソンだけ2026年2月末の数字）",
       "画像 2 枚（写真は CC BY / CC BY-SA。撮影者は ALT に）"
-    ]
+    ],
+    "planDate": "2026-12-13",
+    "planTime": "11:53",
+    "scheduledAt": "2026-12-13T11:53:00+09:00"
   },
   "blog-npb-ranking": {
     "status": "draft",
