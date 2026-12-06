@@ -20,5 +20,5 @@ printf '# ASP の成果（数字入り・非公開）\n\nMac の scripts/asp/asp
 git -C "$WT" add -A
 if git -C "$WT" diff --cached --quiet; then echo "push: 変化なし"; exit 0; fi
 git -C "$WT" -c user.name="dailyhack-mac" -c user.email="noreply@fieldbeside.com" commit -q -m "asp-results $D"
-for i in 1 2 3; do git -C "$WT" push -q origin "HEAD:$BR" 2>/dev/null && { echo "push: 送った（$BR）"; exit 0; }; sleep 5; done
+for i in 1 2 3; do git -C "$WT" push -q origin "HEAD:$BR" 2>/dev/null && { echo "push: 送った（${BR}）"; exit 0; }; sleep 5; done
 echo "push: 送れなかった"; exit 1
