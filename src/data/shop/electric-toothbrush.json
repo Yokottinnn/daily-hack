@@ -116,10 +116,8 @@
         ]
       },
       "yahoo": {
-        "keyword": "ソニッケアー HX7421/11",
-        "must": [
-          "HX7421"
-        ],
+        "keyword": "",
+        "must": [],
         "exclude": [
           "替えブラシ",
           "ブラシヘッド",
@@ -127,15 +125,7 @@
           "対応",
           "専用",
           "交換"
-        ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
-        "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        ]
       },
       "amazon": {
         "keyword": "フィリップス ソニッケアー 7100 HX7421/11",

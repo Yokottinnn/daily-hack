@@ -102,22 +102,12 @@
         ]
       },
       "yahoo": {
-        "keyword": "Beelicious ノンフライヤー 窓",
-        "must": [
-          "Beelicious"
-        ],
+        "keyword": "",
+        "must": [],
         "exclude": [
           "中古",
           "パーツ"
-        ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
-        "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        ]
       },
       "amazon": {
         "keyword": "Beelicious ノンフライヤー 見える窓付き",
@@ -168,14 +158,14 @@
           "交換",
           "専用"
         ],
-        "url": null,
-        "price": null,
+        "url": "https://store.shopping.yahoo.co.jp/ebest/4573502855660.html",
+        "price": 19860,
         "shippingFree": null,
         "point": null,
         "reviewAverage": null,
         "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "イーベスト",
+        "checkedAt": "2026-12-06T10:33:41Z"
       },
       "amazon": {
         "keyword": "EPEIOS ガラスボウルエアフライヤー EPAO248",
