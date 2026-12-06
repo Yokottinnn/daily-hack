@@ -68,6 +68,17 @@
 
 <!-- 新しい記録がこの下に追加される（新しいものが上） -->
 
+### 2026-12-06 — LOHACO の 5 件を Yahoo! 本体へ 2026-12-06: 山善 YMM-W402・オーラルB EB50RB-8・山善 DSF-VE122/DSF-S123/DMSF-J063 の yahoo.url を store.shopping.yahoo.co.jp の型番一致ページに差し替え（t1702 で Mac が検索）。check-aff-links に LOHACO 直リンクの検出を追加
+
+次のアクション:
+
+- [ ] 本番に反映後 verify-buttons で 5 ボタンを押して dalr.valuecommerce.com を通ることを確かめる
+### 2026-12-06 — 作戦室の投稿予定カレンダー 2026-12-06: x-schedule の 8 件を snapshot/latest に入れ、X 告知カレンダーにも描画。温泉ランキングの投稿記録は set-status.json から補う
+
+次のアクション:
+
+- [ ] 毎朝のルーティンで snapshot を作り直せば x-schedule が入る。画面の目視は未確認
+
 ### 2026-12-06 — 湾岸ニュース 12/6 の 3 本に SNS の声（X）を足した。3 店ボタン 54 本・1,082 個の確認結果を集計して結果ページを公開（YouTube は該当なし）
 
 次のアクション:
