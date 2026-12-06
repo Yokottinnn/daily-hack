@@ -265,6 +265,9 @@ const reviewSets = [];
     const ids = pm ? [...pm[1].matchAll(/"(\d+)"/g)].map((x) => x[1]) : [];
     reviewSets.push({ key, title, slug, ids, at: ids[0] ? new Date(Number((BigInt(ids[0]) >> 22n) + 1288834974657n)).toISOString() : null });
   } }
+// page.html の posted: が空でも、set-status.json（キューの x_tweet_id で確かめて書く一次情報）に tweetId があれば投稿の記録として使う（2026-12-06・温泉ランキングの記録が抜けていた）
+{ let ss = {}; try { ss = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/image-review/set-status.json'), 'utf8')); } catch {}
+  for (const r of reviewSets) { const st = ss[r.key]; if (!r.ids.length && st && st.status === 'posted' && /^\d+$/.test(String(st.tweetId || ''))) { r.ids = [String(st.tweetId)]; r.at = st.postedAt ? new Date(st.postedAt).toISOString() : new Date(Number((BigInt(st.tweetId) >> 22n) + 1288834974657n)).toISOString(); } } }
 reviewSets.sort((a, b) => (b.at || '').localeCompare(a.at || ''));
 // ---------- X とブログをつなぐ：投稿ごとに「告知の日と翌日の記事の読者」と「前後のフォロワーの増減」 ----------
 // フォロワーの読み取りの失敗（2026-11-02 に 626 → 3 と記録された）を外す。前後の値の半分未満に落ちて戻る点は読み違い
