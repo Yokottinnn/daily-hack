@@ -1,3 +1,3 @@
 [
-      {"task": "x605-read-follow-code.sh", "rc": 0, "out": "# フォローのコードを読む（2026-12-06 15:04 JST・読むだけ・$0）  ## 1. follow-handle.js の 2 行目（全文） ``` /* x352: X のアクションの間隔待ち（x-action-pacer）。空かなければ押さずに終わる */ { const _r=require(child_process).spawnSync(process.e"}
+      {"task": "t1702-find-yahoo-pages-lohaco-1206.sh", "rc": 0, "out": "## dmsf-j063（検索語: 山善 DMSF-J063） 結果 2 件 - 型番一致 | https://store.shopping.yahoo.co.jp/e-kurashi/op-67413.html | 山善 セラミックヒーター ヒーター 山善 小型 人感センサー セラミックファンヒーターDMSF-J063(W) ミニセラミックヒーター"}
   ]
