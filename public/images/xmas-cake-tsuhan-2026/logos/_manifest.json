@@ -1,0 +1,33 @@
+{
+ "henri.png": {
+  "src": "https://www.henri-charpentier.com/wp-content/themes/henri-charpentier/resources/images/base/logo_b-pc.png",
+  "via": "アンリ・シャルパンティエ公式ブランドサイトのヘッダーのロゴ",
+  "fetched": "2026-12-06"
+ },
+ "letao.png": {
+  "src": "https://www.letao.jp/client_info/LETAO/view/userweb/images/new_top/letao_top_logo_black.svg",
+  "via": "ルタオ公式サイトのロゴ（SVG を Chromium で PNG にし、余白だけ切った）",
+  "fetched": "2026-12-06"
+ },
+ "cozycorner.png": {
+  "src": "https://www.cozycorner.co.jp/front2020/common/img/logo.svg",
+  "via": "銀座コージーコーナー公式サイトのロゴ（SVG を Chromium で PNG に）",
+  "fetched": "2026-12-06"
+ },
+ "theobroma.png": {
+  "src": "https://asset.theobroma.co.jp/images/makeshop/logo.svg",
+  "via": "テオブロマ公式サイトのロゴ（SVG を Chromium で PNG に）",
+  "fetched": "2026-12-06"
+ },
+ "rakuten.png": {
+  "src": "public/images/osechi-2027-reizou-reitou/logos/rakuten.png",
+  "via": "おせち比較記事で取得済みのもの",
+  "fetched": "2026-11-21"
+ },
+ "yahooshop.png": {
+  "src": "public/images/osechi-2027-reizou-reitou/logos/yahooshop.png",
+  "via": "おせち比較記事で取得済みのもの",
+  "fetched": "2026-11-21"
+ },
+ "_note": "銀座千疋屋・morin は公式サイトのロゴを取れなかった（ginza-senbikiya.com・morin のブランドサイトはクラウドから開けず、別会社の千疋屋・モーリン化学のロゴは使えない）ので文字のみ"
+}
