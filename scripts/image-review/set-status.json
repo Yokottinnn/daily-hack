@@ -821,14 +821,17 @@
     "tweetId": "2129050307472818568"
   },
   "blog-jleague-ranking": {
-    "status": "draft",
+    "status": "scheduled",
     "date": "2026-11-15",
     "purpose": "blog",
     "why": "【ブログ記事の紹介・ランキング】blog3 の依頼（11/15）。Jリーグ公式データサイト。浦和の1試合平均がプロ野球12球団の平均より多い、という比べ方で入る。2枚目は広島の新スタジアムで+84%",
     "check": [
       "文面（プロ野球との比べ方）",
       "画像 2 枚（埼玉スタジアムは CC BY-SA。撮影者は ALT に）"
-    ]
+    ],
+    "planDate": "2026-12-12",
+    "planTime": "12:08",
+    "scheduledAt": "2026-12-12T12:08:00+09:00"
   },
   "analogy-bf-matome": {
     "status": "posted",
