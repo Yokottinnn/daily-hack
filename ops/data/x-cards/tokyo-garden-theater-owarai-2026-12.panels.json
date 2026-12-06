@@ -1,25 +1,49 @@
 {
-  "_doc": "X 告知の画像。CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/tokyo-garden-theater-owarai-2026-12.panels.json",
-  "_note": "2026-11-23 の候補づくり（湾岸ニュース・単発）。素材は blog3 が記事 tokyo-garden-theater-owarai-2026-12 で取った吉本興業のプレスリリースのメインビジュアル（photos/_manifest.json・© 吉本興業）。1 枚目は第一部、2 枚目は第二部のビジュアルで別の画像。弁論2026 のステッカーの公式画像は記事に無いので使っていない。出所は画像に出さず ALT に書く",
-  "imageBase": "public/images/tokyo-garden-theater-owarai-2026-12",
-  "out": "public/images/tokyo-garden-theater-owarai-2026-12/x",
-  "theme": "ink",
-  "panels": [
-    {
-      "file": "x1-official.jpg",
-      "kind": "html",
-      "noHeader": true,
-      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/kv1.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/kv1.jpg\" alt=\"\"></div>",
-      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.5)}\n.fg{position:absolute;left:28px;top:28px;width:1024px;height:1024px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
-      "alt": "『YOSHIMOTO presents DAIBAKUSHOW 2026』第一部のメインビジュアル。2026年12月30日、東京ガーデンシアター。芸人の写真をラベルにした薬瓶が棚に並ぶ。画像：吉本興業株式会社のプレスリリース（PR TIMES・2026年11月20日）© 吉本興業"
-    },
-    {
-      "file": "x2-point.jpg",
-      "kind": "html",
-      "noHeader": true,
-      "html": "<div class=\"w\"><img class=\"ph\" src=\"photos/kv2.jpg\" alt=\"\"><div class=\"shade\"></div><div class=\"tx\"><div class=\"k\">12/30（水）東京ガーデンシアター</div><div class=\"t\">一般発売で買えるのは<br><em>各回10,000円</em>の券だけ</div><ul class=\"pts\"><li><b>第一部</b>10:00開演・<b>第二部</b>16:30開演</li><li><b>出る芸人</b>総勢60組超・部ごとに違う</li><li><b>両方見る</b>各回券2枚で20,000円</li></ul></div></div>",
-      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;color:#fff;background:#1E1219;overflow:hidden}\n.ph{position:absolute;left:0;top:0;width:100%;height:540px;object-fit:cover;object-position:center 20%}\n.shade{position:absolute;left:0;right:0;top:330px;height:212px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219 92%)}\n.tx{position:absolute;left:56px;right:56px;top:440px;bottom:52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px;text-shadow:0 2px 12px rgba(0,0,0,.4)}\n.t em{font-style:normal;color:#EC5C90}\n.pts{list-style:none;margin-top:22px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px}\n.pts li{font-size:34px;font-weight:700;line-height:1.35;background:rgba(255,255,255,.08);border-radius:14px;padding:14px 24px}\n.pts b{color:#F5C518;margin-right:12px}",
-      "alt": "『DAIBAKUSHOW 2026』第二部のメインビジュアル。文字：12月30日（水）東京ガーデンシアター。一般発売で買えるのは各回10,000円の券だけ。第一部10:00開演・第二部16:30開演。総勢60組超で部ごとに出る芸人が違う。両方見るなら各回券2枚で20,000円。画像：吉本興業株式会社のプレスリリース（PR TIMES・2026年11月20日）© 吉本興業"
-    }
-  ]
+ "_doc": "X 告知の画像。CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/tokyo-garden-theater-owarai-2026-12.panels.json",
+ "_note": "2026-11-23 の候補づくり（湾岸ニュース・単発）。素材は blog3 が記事 tokyo-garden-theater-owarai-2026-12 で取った吉本興業のプレスリリースのメインビジュアル（photos/_manifest.json・© 吉本興業）。1 枚目は第一部、2 枚目は第二部のビジュアルで別の画像。弁論2026 のステッカーの公式画像は記事に無いので使っていない。出所は画像に出さず ALT に書く 2026-12-06 レビューのコメント「出演する芸人を何組か配列して。3〜5枚目と、各部で12組ぐらい」に対応: 3枚目＝第一部12組・4枚目＝第二部12組・5枚目＝11/20の追加7組。名前は吉本興業のプレスリリースの表記順の先頭12組（誰を選ぶかの主観を入れない）。出演者の顔写真は権利のため使わない（公式のメインビジュアルの上部のみ）",
+ "imageBase": "public/images/tokyo-garden-theater-owarai-2026-12",
+ "out": "public/images/tokyo-garden-theater-owarai-2026-12/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "x1-official.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/kv1.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/kv1.jpg\" alt=\"\"></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.5)}\n.fg{position:absolute;left:28px;top:28px;width:1024px;height:1024px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+   "alt": "『YOSHIMOTO presents DAIBAKUSHOW 2026』第一部のメインビジュアル。2026年12月30日、東京ガーデンシアター。芸人の写真をラベルにした薬瓶が棚に並ぶ。画像：吉本興業株式会社のプレスリリース（PR TIMES・2026年11月20日）© 吉本興業"
+  },
+  {
+   "file": "x2-point.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><img class=\"ph\" src=\"photos/kv2.jpg\" alt=\"\"><div class=\"shade\"></div><div class=\"tx\"><div class=\"k\">12/30（水）東京ガーデンシアター</div><div class=\"t\">一般発売で買えるのは<br><em>各回10,000円</em>の券だけ</div><ul class=\"pts\"><li><b>第一部</b>10:00開演・<b>第二部</b>16:30開演</li><li><b>出る芸人</b>総勢60組超・部ごとに違う</li><li><b>両方見る</b>各回券2枚で20,000円</li></ul></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;color:#fff;background:#1E1219;overflow:hidden}\n.ph{position:absolute;left:0;top:0;width:100%;height:540px;object-fit:cover;object-position:center 20%}\n.shade{position:absolute;left:0;right:0;top:330px;height:212px;background:linear-gradient(180deg,rgba(30,18,25,0),#1E1219 92%)}\n.tx{position:absolute;left:56px;right:56px;top:440px;bottom:52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px;text-shadow:0 2px 12px rgba(0,0,0,.4)}\n.t em{font-style:normal;color:#EC5C90}\n.pts{list-style:none;margin-top:22px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px}\n.pts li{font-size:34px;font-weight:700;line-height:1.35;background:rgba(255,255,255,.08);border-radius:14px;padding:14px 24px}\n.pts b{color:#F5C518;margin-right:12px}",
+   "alt": "『DAIBAKUSHOW 2026』第二部のメインビジュアル。文字：12月30日（水）東京ガーデンシアター。一般発売で買えるのは各回10,000円の券だけ。第一部10:00開演・第二部16:30開演。総勢60組超で部ごとに出る芸人が違う。両方見るなら各回券2枚で20,000円。画像：吉本興業株式会社のプレスリリース（PR TIMES・2026年11月20日）© 吉本興業"
+  },
+  {
+   "file": "x3-first.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"top\"><img src=\"photos/kv1.jpg\" alt=\"\" style=\"object-position:50% 8%\"></div><div class=\"in\"><div class=\"k\">第一部・10:00開演</div><div class=\"t\">第一部の出演者から<em>12組</em></div><div class=\"g\"><div>海原やすよ ともこ</div><div>アインシュタイン</div><div>囲碁将棋</div><div>今井らいぱち</div><div>蛙亭</div><div>ガクテンソク</div><div>かまいたち</div><div>金魚番長</div><div>空気階段</div><div>豪快キャプテン</div><div>さや香</div><div>ジャルジャル</div></div><div class=\"n\">ほか16組。吉本興業のプレスリリース（2026/11/20）の表記順の先頭から。出演者は変わることがある</div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;display:flex;flex-direction:column}\n.top{height:300px;overflow:hidden;position:relative}\n.top img{width:100%;height:100%;object-fit:cover}\n.top::after{content:'';position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#1E1219)}\n.in{padding:6px 52px 40px;display:flex;flex-direction:column;flex:1}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 24px}\n.t{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.t em{font-style:normal;color:#EC5C90}\n.g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:26px}\n.g div{background:rgba(255,255,255,.09);border-radius:16px;padding:20px 16px;font-size:30px;font-weight:800;text-align:center;line-height:1.25;display:flex;align-items:center;justify-content:center;min-height:84px}\n.n{margin-top:auto;font-size:26px;font-weight:700;color:#cdbcc6;line-height:1.5}\n.row{display:flex;gap:20px;align-items:center;margin-top:30px;background:rgba(255,255,255,.09);border-radius:20px;padding:34px 30px}\n.row .h{font-size:40px;font-weight:900;color:#F5C518;width:250px;flex:none}\n.row .m{font-size:46px;font-weight:800;line-height:1.4}",
+   "alt": "DAIBAKUSHOW 2026 第一部（12月30日10:00開演・東京ガーデンシアター）の出演者から12組。海原やすよ ともこ、アインシュタイン、囲碁将棋、今井らいぱち、蛙亭、ガクテンソク、かまいたち、金魚番長、空気階段、豪快キャプテン、さや香、ジャルジャル（吉本興業のプレスリリースの表記順の先頭から。ほか16組）。画像：吉本興業のプレスリリース（PR TIMES・2026年11月20日）© 吉本興業"
+  },
+  {
+   "file": "x4-second.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"top\"><img src=\"photos/kv2.jpg\" alt=\"\" style=\"object-position:50% 8%\"></div><div class=\"in\"><div class=\"k\">第二部 ・16:30開演</div><div class=\"t\">第二部の出演者から<em>12組</em></div><div class=\"g\"><div>中川家</div><div>エバース</div><div>オズワルド</div><div>ギャロップ</div><div>銀シャリ</div><div>金属バット</div><div>ぐろう</div><div>コットン</div><div>佐久間一行</div><div>サルゴリラ</div><div>ジェラードン</div><div>霜降り明星</div></div><div class=\"n\">ほか16組。吉本興業のプレスリリース（2026/11/20）の表記順の先頭から。出演者は変わることがある</div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;display:flex;flex-direction:column}\n.top{height:300px;overflow:hidden;position:relative}\n.top img{width:100%;height:100%;object-fit:cover}\n.top::after{content:'';position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#1E1219)}\n.in{padding:6px 52px 40px;display:flex;flex-direction:column;flex:1}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 24px}\n.t{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.t em{font-style:normal;color:#EC5C90}\n.g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:26px}\n.g div{background:rgba(255,255,255,.09);border-radius:16px;padding:20px 16px;font-size:30px;font-weight:800;text-align:center;line-height:1.25;display:flex;align-items:center;justify-content:center;min-height:84px}\n.n{margin-top:auto;font-size:26px;font-weight:700;color:#cdbcc6;line-height:1.5}\n.row{display:flex;gap:20px;align-items:center;margin-top:30px;background:rgba(255,255,255,.09);border-radius:20px;padding:34px 30px}\n.row .h{font-size:40px;font-weight:900;color:#F5C518;width:250px;flex:none}\n.row .m{font-size:46px;font-weight:800;line-height:1.4}",
+   "alt": "DAIBAKUSHOW 2026 第二部（12月30日16:30開演・東京ガーデンシアター）の出演者から12組。中川家、エバース、オズワルド、ギャロップ、銀シャリ、金属バット、ぐろう、コットン、佐久間一行、サルゴリラ、ジェラードン、霜降り明星（吉本興業のプレスリリースの表記順の先頭から。ほか16組）。画像：吉本興業のプレスリリース（PR TIMES・2026年11月20日）© 吉本興業"
+  },
+  {
+   "file": "x5-added.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"in\" style=\"padding-top:56px\"><div class=\"k\">11/20 に追加で発表された7組</div><div class=\"t\">どの部に出るか、<em>先に見なさい</em></div><div class=\"row\"><div class=\"h\">第一部<br>10:00開演</div><div class=\"m\">ダイタク<br>バッテリィズ<br>レイザーラモン</div></div><div class=\"row\"><div class=\"h\">第二部<br>16:30開演</div><div class=\"m\">ダブルヒガシ<br>男性ブランコ<br>ツートライブ<br>フースーヤ</div></div><div class=\"n\">一般発売は各回指定券（1公演1人1枚・10,000円）だけ。<br>吉本興業のプレスリリース（2026/11/20）より。出演者は変わることがある</div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#1E1219;color:#fff;display:flex;flex-direction:column}\n.top{height:300px;overflow:hidden;position:relative}\n.top img{width:100%;height:100%;object-fit:cover}\n.top::after{content:'';position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#1E1219)}\n.in{padding:6px 52px 40px;display:flex;flex-direction:column;flex:1}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 24px}\n.t{font-size:58px;font-weight:900;line-height:1.2;margin-top:14px}\n.t em{font-style:normal;color:#EC5C90}\n.g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:26px}\n.g div{background:rgba(255,255,255,.09);border-radius:16px;padding:20px 16px;font-size:30px;font-weight:800;text-align:center;line-height:1.25;display:flex;align-items:center;justify-content:center;min-height:84px}\n.n{margin-top:auto;font-size:26px;font-weight:700;color:#cdbcc6;line-height:1.5}\n.row{display:flex;gap:20px;align-items:center;margin-top:30px;background:rgba(255,255,255,.09);border-radius:20px;padding:34px 30px}\n.row .h{font-size:40px;font-weight:900;color:#F5C518;width:250px;flex:none}\n.row .m{font-size:46px;font-weight:800;line-height:1.4}",
+   "alt": "DAIBAKUSHOW 2026 で2026年11月20日に追加発表された7組。第一部（10:00開演）はダイタク、バッテリィズ、レイザーラモン。第二部（16:30開演）はダブルヒガシ、男性ブランコ、ツートライブ、フースーヤ。一般発売は各回指定券（1公演1人1枚・10,000円）のみ。出典：吉本興業のプレスリリース（PR TIMES・2026年11月20日）"
+  }
+ ]
 }
