@@ -45,7 +45,7 @@ READ_ONLY_LINE = re.compile(r"^\s*(#|echo|printf|cat |grep |sed -n|awk |head |ta
 QUOTE = re.compile(r'^\s*POST_APPROVAL_QUOTE="([^"]+)"', re.M)
 AT = re.compile(r'^\s*POST_APPROVAL_AT="([^"]+)"', re.M)
 # 投稿を指示する言葉。選択肢の名前（「A 短い版」「動く版 GIF」）はここに当たらない
-ORDER = re.compile(r"投稿して|投稿しろ|投稿していい|投稿してOK|投稿OK|出して|出していい|ポストして|ツイートして|tweet")
+ORDER = re.compile(r"投稿して|投稿予約して|予約投稿して|投稿しろ|投稿していい|投稿してOK|投稿OK|出して|出していい|ポストして|ツイートして|tweet")
 # 2026-10-18: どのレビューページの組を出すか。drafts（ページで利用者が直接 書き換えた文面）の取り込みを確かめるのに使う
 SET_KEY = re.compile(r'^\s*POST_SET_KEY="([^"]+)"', re.M)
 DRAFT_MAX_AGE_MIN = 60
