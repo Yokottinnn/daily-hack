@@ -87,6 +87,19 @@ for (const [key, m] of meta) {
     calendar.push({ ...base, state: "planned", date: st.planDate, time: st.planTime || "" });
   }
 }
+// 投稿済みなのにカレンダーに出ていない組（page.html から外れた組・IDが空の組）を set-status から補う（2026-12-06）
+{
+  const seen = new Set(calendar.map((c) => c.key));
+  for (const [key, st] of Object.entries(status)) {
+    if (seen.has(key) || st.status !== "posted" || !(st.postedAt || st.scheduledAt)) continue;
+    const t = jst(st.tweetId ? fromId(st.tweetId) : Date.parse(st.postedAt || st.scheduledAt));
+    const m = meta.get(key);
+    const why = String(st.why || key).replace(/^【[^】]*】/, "");
+    const title = (m && m.title) || why.split(/[。]/)[0].slice(0, 60);
+    const sid = (styles[key] && styles[key].style) || "";
+    calendar.push({ key, title, styleName: styleName.get(sid) || sid, state: "posted", date: t.slice(0, 10), time: t.slice(11, 16), ...(st.tweetId ? { url: "https://x.com/heng_ji31590/status/" + st.tweetId } : {}) });
+  }
+}
 calendar.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
 const doc = { updatedAt: new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 19) + "+09:00", reviewUrl: "https://claude.ai/artifact/1o7gjZZghit8kn3W4AXUdH", drafts, calendar };
 fs.writeFileSync(out, JSON.stringify(doc, null, 2) + "\n");
