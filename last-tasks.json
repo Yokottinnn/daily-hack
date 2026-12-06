@@ -1,3 +1,3 @@
 [
-      {"task": "x627-prioritize-unfollow.sh", "rc": 0, "out": "バックアップ: Library/LaunchAgents/ai.openclaw.competitor-follower-follow.plist.bak-x627     COMPETITOR_FOLLOW_DAILY_CAP = 8   bootstrap rc=0    → 載っている（print で確認） 	"}
+      {"task": "x628-read-mutual-prune-zero.sh", "rc": 0, "out": "## 12/5 09:19Z の回（候補 8・外した 0）の中身 ``` [2026-12-05T10:01:43.832Z]   ・ @<伏せ> — 認証済み [2026-12-05T10:01:43.833Z]   ・ @<伏せ> — 認証済み [2026-12-05T10:01:43.833Z] "}
   ]
