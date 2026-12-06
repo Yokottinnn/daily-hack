@@ -60,14 +60,14 @@
           "中古",
           "◆"
         ],
-        "url": null,
-        "price": null,
+        "url": "https://store.shopping.yahoo.co.jp/ksdenki/4550533130829.html",
+        "price": 9878,
         "shippingFree": null,
         "point": null,
         "reviewAverage": null,
         "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "ケーズデンキ Yahoo!ショップ",
+        "checkedAt": "2026-12-06T10:33:41Z"
       },
       "amazon": {
         "keyword": "山善 くるみケット Over Air PD YKTPD-15",
@@ -146,22 +146,12 @@
         ]
       },
       "yahoo": {
-        "keyword": "山善 くるみケット LIGHT YHK-PD43",
-        "must": [
-          "YHK-PD43"
-        ],
+        "keyword": "",
+        "must": [],
         "exclude": [
           "中古",
           "◆"
-        ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
-        "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        ]
       },
       "amazon": {
         "keyword": "山善 くるみケット LIGHT PD YHK-PD43",

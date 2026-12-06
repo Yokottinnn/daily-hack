@@ -410,25 +410,15 @@
         ]
       },
       "yahoo": {
-        "keyword": "ツインバード CM-D495B",
-        "must": [
-          "CM-D495"
-        ],
+        "keyword": "",
+        "must": [],
         "exclude": [
           "中古",
           "交換",
           "部品",
           "◆",
           "並行輸入"
-        ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
-        "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        ]
       },
       "amazon": {
         "keyword": "ツインバード 匠バリスタ CM-D495B",
