@@ -134,7 +134,7 @@ references:
     <thead><tr><th>比べること</th><th>Kindle と 楽天Kobo</th></tr></thead>
     <tbody>
       <tr><td>読める本</td><td><strong>Kindle は Kindle ストア、Kobo は楽天Kobo の本</strong><span class="cell-sub">端末から直接ストアに入って買える。楽天Kobo は端末から買うときに楽天ポイントで払える（<a href="https://books.rakuten.co.jp/event/e-book/ereaders/" target="_blank" rel="noopener">楽天Kobo 公式のよくある質問</a>）</span></td></tr>
-      <tr><td>読み放題</td><td><strong>Kindle は Kindle+（有料）と Prime Reading</strong><span class="cell-sub"><a href="https://www.amazon.co.jp/dp/B0G4SL3W21?tag=dailyhack-22" target="_blank" rel="noopener">Amazon の商品ページ</a>の案内では、Kindle+ は500万冊以上が読み放題（同時に20冊まで）、Prime Reading はプライム会員なら千冊以上</span></td></tr>
+      <tr><td>読み放題</td><td><strong>Kindle は Kindle+（有料）と Prime Reading</strong><span class="cell-sub"><a href="https://www.amazon.co.jp/s?k=Kindle+16GB+%E6%9C%80%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB&tag=dailyhack-22" target="_blank" rel="noopener">Amazon の商品ページ</a>の案内では、Kindle+ は500万冊以上が読み放題（同時に20冊まで）、Prime Reading はプライム会員なら千冊以上</span></td></tr>
       <tr><td>ポイント</td><td><strong>楽天Kobo は楽天の SPU の対象</strong><span class="cell-sub">電子書籍を月1回・1注文3,000円以上買うと、その月の楽天市場の買い物のポイントが+0.5倍（<a href="https://event.rakuten.co.jp/campaign/point-up/everyday/point/" target="_blank" rel="noopener">楽天市場の SPU の公式ページ</a>）</span></td></tr>
       <tr><td>端末の種類</td><td><strong>Kindle は無印・Paperwhite・Colorsoft・Scribe、Kobo は4機種</strong><span class="cell-sub">楽天Kobo の現行機は Clara BW・Clara Colour・Libra Colour・<a href="https://books.rakuten.co.jp/event/e-book/ereaders/koboelipsa2e/" target="_blank" rel="noopener">Elipsa 2E</a>（10.3インチ・ペン付き54,800円）</span></td></tr>
     </tbody>
@@ -209,7 +209,7 @@ references:
       <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/dp/B0GV5VHTL6?tag=dailyhack-22" target="_blank" rel="noopener">Kindle Paperwhite</a></span></td><td><strong>IPX8</strong><span class="cell-sub">真水で水深2mまで最大60分、海水で水深0.25mまで最大3分（Amazon の商品ページ）</span></td></tr>
       <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/dp/B0GV62167S?tag=dailyhack-22" target="_blank" rel="noopener">Kindle Colorsoft</a></span></td><td><strong>IPX8</strong><span class="cell-sub">Paperwhite と同じ条件（Amazon の商品ページ）</span></td></tr>
       <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kobo.png" alt="" loading="lazy" /><a href="https://books.rakuten.co.jp/event/e-book/ereaders/" target="_blank" rel="noopener">Kobo Clara BW・Clara Colour・Libra Colour</a></span></td><td><strong>IPX8 規格準拠</strong><span class="cell-sub">水深2m・最大60分。水中での長時間の利用は前提にしていない。充電するときは本体が乾いていることを確かめる</span></td></tr>
-      <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/dp/B0G4SL3W21?tag=dailyhack-22" target="_blank" rel="noopener">Kindle（16GB）</a></span></td><td><strong>防水なし</strong><span class="cell-sub">Amazon の比較表で防水機能は「—」</span></td></tr>
+      <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/s?k=Kindle+16GB+%E6%9C%80%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB&tag=dailyhack-22" target="_blank" rel="noopener">Kindle（16GB）</a></span></td><td><strong>防水なし</strong><span class="cell-sub">Amazon の比較表で防水機能は「—」</span></td></tr>
       <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/boox.png" alt="" loading="lazy" /><a href="https://sktgroup.co.jp/boox-go7gen2/" target="_blank" rel="noopener">BOOX Go7</a></span></td><td><strong>撥水加工（防水の等級の表記なし）</strong><span class="cell-sub">SKT の案内は「撥水加工で急な水しぶきにも安全」。お風呂で読む前提の機種ではない</span></td></tr>
     </tbody>
   </table>
@@ -238,7 +238,7 @@ references:
   <table class="cmp-table prose-table">
     <thead><tr><th>機種</th><th>大きさ・バッテリー</th></tr></thead>
     <tbody>
-      <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/dp/B0G4SL3W21?tag=dailyhack-22" target="_blank" rel="noopener">Kindle（16GB）</a></span></td><td><strong>152.8×108×6.9mm・140g</strong><span class="cell-sub">最大6週間。20Wの電源アダプターで約2時間で充電</span></td></tr>
+      <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/s?k=Kindle+16GB+%E6%9C%80%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB&tag=dailyhack-22" target="_blank" rel="noopener">Kindle（16GB）</a></span></td><td><strong>152.8×108×6.9mm・140g</strong><span class="cell-sub">最大6週間。20Wの電源アダプターで約2時間で充電</span></td></tr>
       <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/dp/B0GV5VHTL6?tag=dailyhack-22" target="_blank" rel="noopener">Kindle Paperwhite</a></span></td><td><strong>174.7×126.8×6.8mm・204g</strong><span class="cell-sub">最大12週間。約2.5時間で充電</span></td></tr>
       <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/dp/B0GV62167S?tag=dailyhack-22" target="_blank" rel="noopener">Kindle Colorsoft</a></span></td><td><strong>174.7×126.8×6.8mm・204g</strong><span class="cell-sub">最大8週間（明るさ13・無線オフで1日30分）。約2.5時間で充電</span></td></tr>
       <tr><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ereader-comparison-2026/logos/kindle.png" alt="" loading="lazy" /><a href="https://www.amazon.co.jp/dp/B0FC1PBJRB?tag=dailyhack-22" target="_blank" rel="noopener">Kindle Scribe</a></span></td><td><strong>189×245×5.4mm・400g</strong><span class="cell-sub">読書なら最大12週間・手書きなら最大2週間。約3時間で充電</span></td></tr>
@@ -272,7 +272,7 @@ references:
   <table class="cmp-table prose-table">
     <thead><tr><th>こんな人</th><th>向き・不向き</th></tr></thead>
     <tbody>
-      <tr><td>Amazon でもう本を何冊も買っている</td><td><strong>Kindle が向いている</strong><span class="cell-sub">買った本がそのまま端末に入る。お風呂で読むなら <a href="https://www.amazon.co.jp/dp/B0GV5VHTL6?tag=dailyhack-22" target="_blank" rel="noopener">Paperwhite</a>、軽さなら <a href="https://www.amazon.co.jp/dp/B0G4SL3W21?tag=dailyhack-22" target="_blank" rel="noopener">無印の Kindle</a></span></td></tr>
+      <tr><td>Amazon でもう本を何冊も買っている</td><td><strong>Kindle が向いている</strong><span class="cell-sub">買った本がそのまま端末に入る。お風呂で読むなら <a href="https://www.amazon.co.jp/dp/B0GV5VHTL6?tag=dailyhack-22" target="_blank" rel="noopener">Paperwhite</a>、軽さなら <a href="https://www.amazon.co.jp/s?k=Kindle+16GB+%E6%9C%80%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB&tag=dailyhack-22" target="_blank" rel="noopener">無印の Kindle</a></span></td></tr>
       <tr><td>楽天市場でよく買い物をする</td><td><strong>Kobo が向いている</strong><span class="cell-sub">電子書籍を月1回3,000円以上買うと SPU が+0.5倍。端末から楽天ポイントで本を買える</span></td></tr>
       <tr><td>Kindle と Kobo の両方に本がある</td><td><strong>1台にまとめたいなら BOOX Go7</strong><span class="cell-sub">Google Play で Kindle アプリを入れられる。ただし Kobo のアプリは Go7 と相性が悪いと SKT が案内している（2025年6月時点）</span></td></tr>
       <tr><td>小説だけを安く読みたい</td><td><strong>カラーは要らない</strong><span class="cell-sub">白黒の300ppi の <a href="https://books.rakuten.co.jp/event/e-book/ereaders/koboclarabw/" target="_blank" rel="noopener">Kobo Clara BW</a>（25,800円）や無印の Kindle で足りる</span></td></tr>
@@ -287,7 +287,7 @@ references:
 
 <figure class="rn-figure">
   <img src="/images/ereader-comparison-2026/photos/kindle-16gb.jpg" alt="Kindle（16GB）2026年モデルのグラファイトを両手で持ち、縦書きの本を表示している写真" loading="lazy" />
-  <figcaption>2026年モデルの無印 Kindle。画面とふちの段差が無いフラットな前面になった。<cite>出典：<a href="https://www.amazon.co.jp/dp/B0G4SL3W21?tag=dailyhack-22" target="_blank" rel="noopener">Amazon.co.jp の商品ページ</a></cite></figcaption>
+  <figcaption>2026年モデルの無印 Kindle。画面とふちの段差が無いフラットな前面になった。<cite>出典：<a href="https://www.amazon.co.jp/s?k=Kindle+16GB+%E6%9C%80%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB&tag=dailyhack-22" target="_blank" rel="noopener">Amazon.co.jp の商品ページ</a></cite></figcaption>
 </figure>
 
 <table class="cmp-table spec-table">
