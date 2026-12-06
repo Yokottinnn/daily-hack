@@ -1,6 +1,6 @@
 {
   "_doc": "レビューページの書き換え（drafts）のスナップショット。sync-drafts.mjs が書く。build.mjs と guard-post-approval.py が読む",
-  "syncedAt": "2026-12-06T10:27:02.990Z",
+  "syncedAt": "2026-12-06T11:52:28.152Z",
   "drafts": {},
   "acknowledged": {
     "blue-badge-a/text-1": {
