@@ -22,6 +22,8 @@ for (const slug of fs.readdirSync(ROOT)) {
     if (/^https?:\/\/(www\.)?amazon\.co\.jp/.test(u) && !u.includes(TAG)) bad.push([slug, 'Amazon にタグが無い', u]);
     if (/^https?:\/\/item\.rakuten\.co\.jp/.test(u)) bad.push([slug, '楽天の商品リンクが楽天 ID で包まれていない', u]);
     if (!isPR && /^https?:\/\/(store\.)?shopping\.yahoo\.co\.jp/.test(u)) bad.push([slug, 'isPR でない記事の Yahoo! リンク（成果リンクに書き換わらない）', u]);
+    // LOHACO（lohaco.yahoo.co.jp）はバリューコマースの提携が無く、LinkSwitch も書き換えない（2026-12-06）。Yahoo!ショッピング本体の同じ商品へ
+    if (/^https?:\/\/(lohaco\.yahoo\.co\.jp|(www\.)?lohaco\.jp)/.test(u)) bad.push([slug, 'LOHACO の直リンク（提携が無く成果リンクにならない）', u]);
   }
 }
 if (bad.length) {
