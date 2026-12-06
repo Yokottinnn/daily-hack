@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x605-read-follow-code.sh", "rc": 0, "out": "# フォローのコードを読む（2026-12-06 15:04 JST・読むだけ・$0）  ## 1. follow-handle.js の 2 行目（全文） ``` /* x352: X のアクションの間隔待ち（x-action-pacer）。空かなければ押さずに終わる */ { const _r=require(child_process).spawnSync(process.e"}
+  ]
