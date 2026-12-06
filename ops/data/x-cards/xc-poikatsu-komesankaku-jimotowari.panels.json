@@ -1,0 +1,24 @@
+{
+ "_note": "2026-12-06 候補づくり。素材は浜友E.F.のプレスリリースの画像（blog3 取得・komesankaku-jimotowari-toyosu-2026/photos）。公式の画像のため出所は ALT のみ。告知画像（flyer.jpg）は『16区』表記で第17弾（17区）と食い違うため使わない。",
+ "imageBase": "public/images/komesankaku-jimotowari-toyosu-2026",
+ "out": "public/images/xc-poikatsu-komesankaku-jimotowari/x",
+ "theme": "plum",
+ "panels": [
+  {
+   "file": "1-sake.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"c\"><img class=\"ph\" src=\"photos/sake.jpg\" alt=\"\"><div class=\"sc\"></div><div class=\"tx\"><div class=\"kk\">豊洲 千客万来 2F 日本酒ペアリング酒場</div><div class=\"nm\">米三角<small>こめさんかく</small></div><div class=\"pr\"><span>日本酒</span> 660円<i>→</i><em>330円</em></div><div class=\"sub\">地元割 第17弾｜営業中ずっと 対象ドリンク50%オフ</div></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.c{position:relative;height:1080px;overflow:hidden;background:#2A1923;color:#fff}\n.ph{position:absolute;left:0;top:0;width:1080px;height:680px;object-fit:cover;object-position:62% 100%}\n.sc{position:absolute;left:0;top:600px;width:1080px;height:80px;background:linear-gradient(180deg,rgba(42,25,35,0),#2A1923)}\n.tx{position:absolute;left:56px;right:56px;top:640px}\n.kk{font-size:32px;font-weight:800;color:#F5C518}\n.nm{font-size:128px;font-weight:900;line-height:1.05;margin-top:4px}\n.nm small{font-size:40px;font-weight:700;margin-left:20px;color:#fff}\n.pr{font-size:64px;font-weight:900;margin-top:10px;line-height:1.2}\n.pr span{font-size:38px;font-weight:800;color:#F5C518;margin-right:10px}\n.pr i{font-style:normal;margin:0 16px;color:#F5C518}\n.pr em{font-style:normal;font-size:90px;color:#F5C518}\n.sub{font-size:34px;font-weight:800;margin-top:10px;background:#D63E76;display:inline-block;border-radius:14px;padding:8px 20px}",
+   "alt": "豊洲 千客万来2階の日本酒ペアリング酒場「米三角（こめさんかく）」の日本酒の瓶とグラス。地元割の第17弾で、営業中ずっと対象ドリンクが50%オフ。日本酒は660円から330円。公式の案内画像（株式会社浜友E.F.のプレスリリースの画像）を使用"
+  },
+  {
+   "file": "2-prices.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"band\"><img src=\"photos/sour.jpg\" alt=\"\"></div><div class=\"k\">米三角の地元割 第17弾</div><div class=\"t\">ふだんの値段が<em>半額</em>になる飲み物</div><div class=\"r\"><div class=\"n\">日本酒</div><div class=\"a\">660円</div><div class=\"ar\">→</div><div class=\"o\">330円</div></div><div class=\"r\"><div class=\"n\">生レモンサワー</div><div class=\"a\">540円</div><div class=\"ar\">→</div><div class=\"o\">270円</div></div><div class=\"r\"><div class=\"n\">本格焼酎「鳥飼」</div><div class=\"a\">660円</div><div class=\"ar\">→</div><div class=\"o\">330円</div></div><div class=\"cd\"><b>使える人</b>17区に住むか働く人と同伴者（最大10名）。身分証か名刺</div><div class=\"cd\"><b>条件</b>1人1品はフード注文。宴会コースの飲み放題は対象外</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;display:flex;flex-direction:column;padding:0 50px 40px}\n.band{margin:0 -50px;height:260px;overflow:hidden;position:relative}\n.band img{width:100%;height:100%;object-fit:cover;object-position:center 62%;display:block}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#fff;background:#D63E76;border-radius:999px;padding:6px 26px;margin-top:-20px;position:relative}\n.t{font-size:50px;font-weight:900;line-height:1.25;margin-top:16px}\n.t em{font-style:normal;color:#A82959;background:linear-gradient(transparent 62%,#F5C518 62%)}\n.r{display:flex;align-items:center;gap:14px;margin-top:18px;background:#fff;border:3px solid #F1DCE5;border-radius:24px;padding:20px 28px}\n.n{flex:1;font-size:36px;font-weight:900}\n.a{font-size:36px;font-weight:700;color:#5A4651;text-decoration:line-through;text-decoration-thickness:3px}\n.ar{font-size:36px;font-weight:900;color:#D63E76}\n.o{flex:0 0 190px;text-align:right;font-size:56px;font-weight:900;color:#A82959}\n.cd{margin-top:16px;background:#2A1923;color:#fff;border-radius:20px;padding:16px 26px;font-size:28px;font-weight:700;line-height:1.4}\n.cd b{display:inline-block;color:#F5C518;font-size:26px;font-weight:900;margin-right:12px}",
+   "alt": "米三角の地元割 第17弾の対象ドリンクの値段。日本酒は660円から330円、生レモンサワーは540円から270円、本格焼酎「鳥飼」は660円から330円。江東区・中央区など17区に住むか働く人と同伴者（最大10名）が対象で、身分証か名刺を見せる。1人1品のフード注文が条件で、宴会コースの飲み放題は対象外。上の写真は公式の案内画像（株式会社浜友E.F.のプレスリリースの画像）"
+  }
+ ]
+}

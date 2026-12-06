@@ -24,6 +24,18 @@ const OUT = process.argv[2] || path.join(ROOT, ".image-review.built.html");
 
 // 画像を足す・差し替えるときはここと page.html の SETS を**両方** 直す
 const FILES = {
+  "xc-blog-xmas-cake-tsuhan": ["1-henri.jpg", "2-stock.jpg", "3-thaw.jpg"],
+  "xc-blog-senmenjo-heater": ["1-split.jpg", "2-place.jpg"],
+  "xc-blog-kairo-rechargeable": ["1-score.jpg", "2-payback.jpg", "3-burn.jpg"],
+  "xc-social-year-end-question": ["1-question.jpg"],
+  "xc-poikatsu-komesankaku-jimotowari": ["1-sake.jpg", "2-prices.jpg"],
+  "xc-poikatsu-hoso-daigaku": ["1-ouj.jpg", "2-keisan.jpg", "3-kiku.jpg"],
+  "xc-poikatsu-harumi-triton-okaimono": ["1-flyer.jpg", "2-calc.jpg"],
+  "xc-news-startup-expo": ["1-official.jpg", "2-steps.jpg"],
+  "xc-news-live-2027": ["1-collage.jpg", "2-list.jpg"],
+  "xc-news-chuo-gomi": ["1-saisho.jpg", "2-table.jpg"],
+  "xc-blog-pet-robot-cost": ["1-total.jpg", "2-lovot.jpg", "3-nomonthly.jpg"],
+  "xc-blog-ereader-hikaku": ["1-store.jpg", "2-numbers.jpg", "3-boox.jpg"],
   // **予約済み**（2026-11-29）。Rocket Now の紹介
   // "cruise-port-ranking-2026" は投稿済み（2026-11-25）。2026-11-28 にページの容量（16MB）のため外した。戻すときは page.html の blog-cruise-ranking も戻す
   // **未投稿**（2026-11-28）。湾岸の週まとめ 第 2 回
@@ -166,7 +178,7 @@ for (const [slug, files] of Object.entries(FILES)) {
     // 利用者が「レビューページを軽くする」を選んだ）。別ファイルで出す方式は 2026-09-20 に公開後 画像が出なかったので使わない。
     // 投稿に使う元のファイルは触らない。コメントの位置は割合なので縮めてもずれない
     else if (!f.endsWith(".gif")) {
-      buf = await sharp(buf).resize(760, 760, { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 78, mozjpeg: true }).toBuffer();
+      buf = await sharp(buf).resize(680, 680, { fit: "inside", withoutEnlargement: true }).jpeg({ quality: 70, mozjpeg: true }).toBuffer();
     }
     raw += buf.length;
     // **拡張子で型を変える。** GIF を image/jpeg で埋めると動かないことがある

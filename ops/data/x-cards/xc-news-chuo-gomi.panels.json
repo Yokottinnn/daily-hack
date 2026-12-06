@@ -1,0 +1,25 @@
+{
+ "_doc": "node scripts/gen-x-panels.mjs ops/data/x-cards/xc-news-chuo-gomi.panels.json",
+ "_note": "2026-12-06 候補づくり。1枚目は記事（chuo-nenmatsu-gomi-tsukishima-2026）の表から、種類ごとにいちばん早く終わる町を自作のカードに。2枚目は中央区の年末年始収集予定表（月島地域・blog3 取得 photos/tsukishima-table.jpg）を、表の左（町名）と右の欄を切り出して拡大し並べた。出所は ALT。",
+ "imageBase": "public/images/xc-news-chuo-gomi",
+ "out": "public/images/xc-news-chuo-gomi/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-saisho.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">中央区の年末年始のごみ</div><div class=\"t\">年内の最後の日、<br>いちばん早いのは<em>12/24（木）</em></div><div class=\"r top\"><div class=\"ty\">資源<small>古紙・びん・缶・ペットボトル</small></div><div class=\"d\">12/24（木）</div><div class=\"m\">晴海・佃</div></div><div class=\"r\"><div class=\"ty\">プラマーク</div><div class=\"d\">12/24（木）</div><div class=\"m\">月島</div></div><div class=\"r\"><div class=\"ty\">燃やさないごみ</div><div class=\"d\">12/25（金）</div><div class=\"m\">築地</div></div><div class=\"r\"><div class=\"ty\">燃やすごみ</div><div class=\"d\">12/28（月）</div><div class=\"m\">勝どき・豊海町・築地</div></div><div class=\"n\">種類ごとに、年内でいちばん早く終わる町。<br><b>粗大ごみの電話は12/28（月）19時まで。</b></div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;padding:56px 52px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:32px;font-weight:900;color:#fff;background:#2A1923;border-radius:999px;padding:6px 24px}\n.t{font-size:58px;font-weight:900;line-height:1.2;margin-top:18px}\n.t em{font-style:normal;background:linear-gradient(transparent 58%,#F5C518 58%);padding:0 4px}\n.r{display:flex;align-items:center;gap:22px;margin-top:26px;border-radius:24px;padding:30px 28px;background:#fff;box-shadow:0 8px 24px -14px rgba(42,25,35,.35)}\n.r.top{background:#FFF1C8}\n.ty{flex:none;width:310px;font-size:34px;font-weight:900}\n.ty small{display:block;font-size:19px;white-space:nowrap;font-weight:500;color:#5A4651}\n.d{flex:none;width:250px;font-size:44px;font-weight:900;color:#A82959;white-space:nowrap}\n.m{font-size:30px;font-weight:800;line-height:1.35}\n.n{margin-top:auto;font-size:27px;font-weight:800;color:#5A4651;line-height:1.5}\n.n b{color:#A82959}",
+   "alt": "中央区の年末年始のごみ、種類ごとにいちばん早く終わる町。資源（古紙・びん・缶・ペットボトル）は12月24日（木）に晴海・佃。プラマークは12月24日（木）に月島。燃やさないごみは12月25日（金）に築地。燃やすごみは12月28日（月）に勝どき・豊海町・築地。粗大ごみの電話受付は12月28日（月）19時まで。出典：中央区「令和8年度 年末年始収集予定表」と「年末年始のごみと資源の収集」"
+  },
+  {
+   "file": "2-table.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">区の予定表（月島地域）そのまま</div><div class=\"t\">勝どき・月島・佃・豊海町・晴海の<br><em>取り終り</em>（最後の日）と取り始め</div><div class=\"band\"><div class=\"pa\"></div></div><div class=\"band\"><div class=\"pt\"></div><div class=\"pr\"></div></div><div class=\"hb\"><b>晴海</b>の最後の日　資源 12/24（木）→ プラマーク 12/25（金）→<br>燃やさないごみ 12/28（月）→ 燃やすごみ 12/30（水）</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;padding:40px 20px 30px;display:flex;flex-direction:column;gap:24px}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#fff;background:#2A1923;border-radius:999px;padding:6px 24px;margin-left:12px}\n.t{font-size:44px;font-weight:900;line-height:1.25;margin-left:12px}\n.t em{font-style:normal;background:linear-gradient(transparent 58%,#F5C518 58%);padding:0 4px}\n.band{flex:none;display:flex;gap:10px;height:281px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px -14px rgba(42,25,35,.35)}\n.pa{height:281px;background:url(../../chuo-nenmatsu-gomi-tsukishima-2026/photos/tsukishima-table.jpg) no-repeat;background-size:1920px 383px;background-position:0 -102px;width:1040px}\n.pt{height:281px;background:url(../../chuo-nenmatsu-gomi-tsukishima-2026/photos/tsukishima-table.jpg) no-repeat;background-size:1920px 383px;background-position:0 -102px;width:152px;flex:none}\n.pr{height:281px;background:url(../../chuo-nenmatsu-gomi-tsukishima-2026/photos/tsukishima-table.jpg) no-repeat;background-size:1920px 383px;background-position:-1032px -102px;width:588px;flex:none}\n.s{font-size:26px;font-weight:800;color:#5A4651;margin-left:12px}\n.hb{margin:0 12px;background:#FFF1C8;border-radius:18px;padding:20px 26px;font-size:29px;font-weight:800;line-height:1.5}.hb b{font-size:34px;color:#A82959}",
+   "alt": "中央区の公式の案内画像。令和8年度 年末年始収集予定表（月島地域）の表を拡大して並べたもの。勝どき・月島・佃・豊海町・晴海の、燃やすごみ・燃やさないごみ・プラマーク・資源の取り終りと取り始め。画像：中央区（中央清掃事務所）"
+  }
+ ]
+}
