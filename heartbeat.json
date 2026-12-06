@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:10:14Z",
+  "generated_at": "2026-12-06T15:40:24Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 8, "expected": 8, "ai_total": 63, "halted": false, "missing": []},
@@ -113,7 +113,9 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [],
+  "tasks": [
+      {"task": "x629-read-mutual-prune-code.sh", "rc": 0, "out": "```      340 /Users/ny/.openclaw/workspace/scripts/mutual-prune.js      662 /Users/ny/.openclaw/workspace/scripts/follow-balance.js     1002 total 3 Dec 5 23:41 follow-balance-notfollow"}
+  ],
   "running": null,
   "auth": {
     "ok": true,
@@ -158,11 +160,11 @@
     "dirty": 0
   },
   "followers": {
-    "now": 620,
+    "now": 619,
     "prev": 616,
     "prev_date": "2026-12-03",
-    "span_days": 2,
-    "record_age_days": 1,
+    "span_days": 3,
+    "record_age_days": 0,
     "record_stale": false,
     "target": 300,
     "deadline": "2026-09-30"
