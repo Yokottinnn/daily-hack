@@ -874,14 +874,17 @@
     ]
   },
   "blog-subway-ranking": {
-    "status": "draft",
+    "status": "scheduled",
     "date": "2026-11-15",
     "purpose": "blog",
     "why": "【ブログ記事の紹介・ランキング】blog3 の依頼（11/15）。既にある駅のランキングの案（豊洲5位）と角度を変え、新宿駅は丸ノ内線より都営新宿線のほうが多いという意外さで入る",
     "check": [
       "文面（駅のランキングの案と重ならないか）",
       "画像 2 枚（写真は CC BY-SA。撮影者は ALT に）"
-    ]
+    ],
+    "planDate": "2026-12-11",
+    "planTime": "12:14",
+    "scheduledAt": "2026-12-11T12:14:00+09:00"
   },
   "news-tokyobay-light-wish": {
     "status": "dropped",
