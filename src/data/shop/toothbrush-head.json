@@ -16,7 +16,7 @@
       "label": "公式の値段（1本あたり）"
     }
   ],
-  "pricesCheckedAt": "2026-11-23T21:44:00.508Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "philips-c2-hx9024",
@@ -48,14 +48,14 @@
           "互換",
           "対応"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/himawari-company/0559-001210.html",
-        "price": 5880,
+        "url": "https://store.shopping.yahoo.co.jp/aimode-1/hx9024.html",
+        "price": 5280,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "ひまわりカンパニー",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "shop": "アイモードワン",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "フィリップス ソニッケアー クリーンプラス HX9024/14",
@@ -99,7 +99,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ナインスターズ",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "フィリップス ソニッケアー プレミアムガムケア HX9054/91",
@@ -149,7 +149,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ヤマキシヤフー店",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ブラウン オーラルB iO 替えブラシ アルティメイトクリーン 6本",
@@ -239,7 +239,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "特価COM",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック ドルツ 替えブラシ トータルケアブラシ EW0810",
@@ -277,7 +277,15 @@
           "互換",
           "対応",
           "EW08304"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/mary-b/ew0830.html",
+        "price": 1667,
+        "shippingFree": false,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "換気扇の通販ショップ プロペラ君",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック ドルツ 替えブラシ 歯間フィットブラシ EW0830",
@@ -317,7 +325,15 @@
           "対応",
           "5P",
           "6セット"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/goodsania/4975479198762.html",
+        "price": 759,
+        "shippingFree": false,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 1,
+        "shop": "Goodsaniaマック土居店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "オムロン 歯垢除去ブラシ SB-172",

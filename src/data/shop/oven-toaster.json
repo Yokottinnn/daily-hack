@@ -28,7 +28,7 @@
       "label": "焼き方の特徴"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "balmuda-the-toaster",
@@ -106,9 +106,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.58,
-        "reviewCount": 1235,
+        "reviewCount": 1236,
         "shop": "plywood",
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "BALMUDA The Toaster KTT02JP",
@@ -186,14 +186,14 @@
           "ケース",
           "ジャンク"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/smart-kitchen/s10011910.html",
-        "price": 38999,
+        "url": "https://store.shopping.yahoo.co.jp/beisiadenki/4962365071018.html",
+        "price": 35910,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "SmartKitchen",
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "reviewCount": 0,
+        "shop": "Bサプライズ(ベイシア電器)",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アラジン AET-GP14C",
@@ -271,14 +271,14 @@
           "ケース",
           "ジャンク"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/excellenttop/aet-gs13d-g.html",
-        "price": 17980,
+        "url": "https://store.shopping.yahoo.co.jp/densidonya/4962365070806.html",
+        "price": 14920,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "エクセレトップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewCount": 1,
+        "shop": "電子問屋",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アラジン AET-GS13D",
@@ -363,7 +363,7 @@
         "reviewAverage": null,
         "reviewCount": 2,
         "shop": "ディーライズ2号",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック NT-D700",
@@ -441,14 +441,14 @@
           "ケース",
           "ジャンク"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/emedama/4550719160183.html",
-        "price": 9990,
+        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000976576.html",
+        "price": 9860,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "カメラのキタムラヤフー店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewCount": 0,
+        "shop": "ディーライズ2号",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック NT-D500",
@@ -533,7 +533,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ラクデン",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "象印 EQ-JA22",
@@ -611,14 +611,14 @@
           "ケース",
           "ジャンク"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4904710436356.html",
-        "price": 16730,
-        "shippingFree": true,
-        "point": 0,
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "総合通販PREMOA Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "タイガー KAT-B131",
@@ -696,14 +696,14 @@
           "ケース",
           "ジャンク"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/eightloop2nd/4589919830084.html",
-        "price": 17680,
+        "url": "https://store.shopping.yahoo.co.jp/lachance/gtc1402.html",
+        "price": 17721,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 5,
-        "reviewCount": 3,
-        "shop": "eightloop 2nd",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "スタイルキッチン",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "シロカ ST-2D451",

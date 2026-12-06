@@ -28,7 +28,7 @@
       "label": "重さ"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "iris-fk-w3-w",
@@ -88,7 +88,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "マイルーム Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ カラリエ FK-W3-W",
@@ -146,14 +146,14 @@
           "専用",
           "フィルター"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/sanrex/rf-fb20-wa.html",
-        "price": 14900,
+        "url": "https://store.shopping.yahoo.co.jp/kaden-outlet/rf-fb20-wa.html",
+        "price": 14550,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 1,
-        "shop": "サンサン マーケット",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "ウービルストア",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "象印 スマートドライ RF-FB20",
@@ -211,14 +211,14 @@
           "専用",
           "フィルター"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/sanrex/rf-ua10-wa.html",
-        "price": 12570,
+        "url": "https://store.shopping.yahoo.co.jp/wink-digital/257652.html",
+        "price": 11954,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "サンサン マーケット",
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "reviewAverage": 5,
+        "reviewCount": 3,
+        "shop": "ウインクデジタル ヤフー店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "象印 スマートドライ RF-UA10",
@@ -276,14 +276,14 @@
           "専用",
           "フィルター"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/aprice/4526044017485.html",
-        "price": 15400,
+        "url": "https://store.shopping.yahoo.co.jp/gbft/7a-qo5e-9q5b.html",
+        "price": 15300,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4,
-        "reviewCount": 8,
-        "shop": "XPRICE Yahoo!店",
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "reviewAverage": 4.44,
+        "reviewCount": 9,
+        "shop": "GBFT Premium",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "日立 ふとん乾燥機 HFK-VS6000",
@@ -341,14 +341,14 @@
           "専用",
           "フィルター"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4526044017379.html",
-        "price": 10999,
+        "url": "https://store.shopping.yahoo.co.jp/onesmart/4526044017379.html",
+        "price": 11788,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.15,
-        "reviewCount": 20,
-        "shop": "コジマYahoo!店",
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "ワンズマートYahoo!ショッピング店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "日立 ふとん乾燥機 HFK-CV1B",
@@ -407,13 +407,13 @@
           "フィルター"
         ],
         "url": "https://store.shopping.yahoo.co.jp/howmuch/lr0007608.html",
-        "price": 7669,
+        "price": 7009,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ハウマッチYahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック ふとん暖め乾燥機 FD-F06X2",
@@ -478,7 +478,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "いーぐるネクスト店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "シャープ ふとん乾燥機 UD-DF1",

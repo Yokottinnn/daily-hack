@@ -24,7 +24,7 @@
       "label": "大きさ"
     }
   ],
-  "pricesCheckedAt": null,
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "yamazen-ypp182hk",
@@ -85,7 +85,15 @@
           "部品",
           "カバー",
           "替え"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/eccurrent/4549980262894.html",
+        "price": 12776,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": 4.71,
+        "reviewCount": 7,
+        "shop": "ECカレント",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック デスクヒーター DC-PKD4",
@@ -135,7 +143,15 @@
           "部品",
           "カバー",
           "替え"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/e-kurashi/98705.html",
+        "price": 8980,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": 4.44,
+        "reviewCount": 9,
+        "shop": "くらしのeショップ",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "山善 パネルヒーター YPHS-160",
@@ -185,7 +201,15 @@
           "部品",
           "カバー",
           "替え"
-        ]
+        ],
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
+        "reviewAverage": null,
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "山善 足もと ホット＆クール YA-ASM2",
@@ -235,7 +259,15 @@
           "部品",
           "カバー",
           "替え"
-        ]
+        ],
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
+        "reviewAverage": null,
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "山善 2WAYミニパネルヒーター EDP-SJ031",
@@ -285,7 +317,15 @@
           "部品",
           "カバー",
           "替え"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/e-kurashi/r6i66.html",
+        "price": 3980,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": 4.47,
+        "reviewCount": 36,
+        "shop": "くらしのeショップ",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "山善 手元あったかヒーター DMF-D022",

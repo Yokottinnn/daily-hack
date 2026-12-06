@@ -20,7 +20,7 @@
       "label": "上の隙間"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "sharp-ax-rs1d",
@@ -79,14 +79,14 @@
           "アクセサリー",
           "ケーブル"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/gbft/ax-rs1d-w222.html",
-        "price": 109800,
+        "url": "https://store.shopping.yahoo.co.jp/ana-den/ax-rs1d-w.html",
+        "price": 113100,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "GBFT Premium",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "あなデジ工房",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "シャープ ヘルシオ AX-RS1D",
@@ -150,14 +150,14 @@
           "アクセサリー",
           "ケーブル"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/a-denki/78766.html",
-        "price": 152850,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/wink-digital/274539.html",
+        "price": 149497,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "インボイス対応 アサヒデンキヤフー店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "ウインクデジタル ヤフー店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック ビストロ NE-UBS10E",
@@ -221,14 +221,14 @@
           "アクセサリー",
           "ケーブル"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/n-chacha/er-d5000c-k.html",
-        "price": 91800,
+        "url": "https://store.shopping.yahoo.co.jp/densidonya/4904530145223-a.html",
+        "price": 96000,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "日本橋CHACHA!ヤフー店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "電子問屋",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "東芝 石窯ドーム ER-D5000C",
@@ -293,13 +293,13 @@
           "ケーブル"
         ],
         "url": "https://store.shopping.yahoo.co.jp/shop-id/mro-w1e-k.html",
-        "price": 74940,
+        "price": 77800,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ショップID",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "日立 ヘルシーシェフ MRO-W1E",
@@ -363,14 +363,14 @@
           "アクセサリー",
           "ケーブル"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/gbft/re-wf27-7w00.html",
-        "price": 47038,
+        "url": "https://store.shopping.yahoo.co.jp/gbft-online/re-wf27-7bk0.html",
+        "price": 45780,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "GBFT Premium",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "GBFT Online",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "シャープ 過熱水蒸気オーブンレンジ RE-WF277",
@@ -434,14 +434,14 @@
           "アクセサリー",
           "ケーブル"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/idosawa/4550719178362.html",
+        "url": "https://store.shopping.yahoo.co.jp/joshin/4550719178362-24-381.html",
         "price": 37965,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "イドサワヤフーショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewCount": 2,
+        "shop": "Joshin web",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック オーブンレンジ NE-FS3E",
@@ -512,7 +512,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ヤマキシヤフー店",
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ スチームオーブンレンジ MO-F1808",

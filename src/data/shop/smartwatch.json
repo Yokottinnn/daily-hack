@@ -24,7 +24,7 @@
       "label": "タッチ決済"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "apple-watch-series-12",
@@ -105,7 +105,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-11-24T21:44:09.463Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Apple Watch Series 12",
@@ -184,10 +184,10 @@
         "price": 39800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.4,
-        "reviewCount": 5,
+        "reviewAverage": 4.5,
+        "reviewCount": 6,
         "shop": "スマホとウォッチのNCモバイル Yahoo!店",
-        "checkedAt": "2026-11-24T21:44:09.463Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Apple Watch SE 3",
@@ -269,7 +269,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "MASATOMI STORE",
-        "checkedAt": "2026-11-24T21:44:09.463Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Apple Watch Ultra 4",
@@ -345,14 +345,14 @@
           "対応",
           "専用"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/densidonya/0840353961920.html",
-        "price": 56541,
+        "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-pixel-watch5-41mm-obsidian.html",
+        "price": 49701,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 1,
-        "shop": "電子問屋",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "shop": "Quality Shop",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Google Pixel Watch 5",
@@ -436,9 +436,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
+        "reviewCount": 2,
         "shop": "スマホとウォッチのNCモバイル Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Galaxy Watch9",
@@ -513,14 +513,14 @@
           "並行輸入",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ida-online/010-02985-36-.html",
-        "price": 47520,
+        "url": "https://store.shopping.yahoo.co.jp/pcastore/10002932-h.html",
+        "price": 968,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "IDA-Online",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": 4.23,
+        "reviewCount": 13,
+        "shop": "pcastore",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "vivoactive 6",
@@ -600,13 +600,13 @@
           "プロ"
         ],
         "url": "https://store.shopping.yahoo.co.jp/huaweistore/55027233.html",
-        "price": 40800,
+        "price": 37800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.74,
-        "reviewCount": 78,
+        "reviewAverage": 4.75,
+        "reviewCount": 80,
         "shop": "HUAWEI 公式 Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "HUAWEI WATCH GT 7",
@@ -681,14 +681,14 @@
           "並行輸入",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/xiaomijapanofficial/702760.html",
-        "price": 28800,
+        "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/6932554463397.html",
+        "price": 26715,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.89,
-        "reviewCount": 9,
-        "shop": "Xiaomi公式ストア",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "測定の森Yahoo!ショッピング店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Xiaomi Watch S5 46mm",

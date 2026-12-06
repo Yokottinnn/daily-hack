@@ -28,7 +28,7 @@
       "label": "公式の価格"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "cosori-caf-dc601",
@@ -121,14 +121,14 @@
           "クリスパープレート",
           "ふるさと納税"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/smart-kitchen/s10012433.html",
-        "price": 19980,
+        "url": "https://store.shopping.yahoo.co.jp/digital7/0810123674169.html",
+        "price": 19800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.83,
-        "reviewCount": 18,
-        "shop": "SmartKitchen",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": null,
+        "reviewCount": 1,
+        "shop": "トキワダイレクト ヤフー店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "COSORI TurboBlaze 6.0L ノンフライヤー",
@@ -284,10 +284,10 @@
         "price": 19800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.8,
-        "reviewCount": 46,
+        "reviewAverage": 4.75,
+        "reviewCount": 55,
         "shop": "SharkNinja公式ヤフーショッピング店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Ninja Crispi FN100J",
@@ -394,7 +394,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "ブライトトレジャー",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "COSORI ノンフライヤー 4.7L CAF-L501",
@@ -497,9 +497,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.73,
-        "reviewCount": 657,
+        "reviewCount": 676,
         "shop": "良品生活館",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "COSORI ミニノンフライヤー 2L LITE",
@@ -596,7 +596,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ホームセンターバローYahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ 過熱水蒸気エアフライヤー FV-M30A",
@@ -693,7 +693,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "日本市場",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "山善 エアフライヤー YAH-AC120",
