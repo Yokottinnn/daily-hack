@@ -1,0 +1,13 @@
+{
+ "rakpo": {
+  "brand": "Rakpo（ラクポ）",
+  "file": "rakpo.png",
+  "source": "https://rakpo.com/images/hlogo.png",
+  "page": "https://rakpo.com/",
+  "license_note": "公式サイトのヘッダーのロゴ（商標・識別目的・改変なし）",
+  "width": 328,
+  "height": 130,
+  "fetched": "2026-12-07"
+ },
+ "_todo": "挨拶状ドットコム（logo_nenga.svg）と年賀状スクエアのロゴは、クラウドから取れない（挨拶状ドットコムは海外からのアクセスを制限・年賀状スクエアはロゴ画像の候補が取れていない）。ops/tasks/t1772-nenga-assets-1207.sh が Mac で取る。取れたらここに足して、記事の h3 に brand-logo を入れる"
+}
