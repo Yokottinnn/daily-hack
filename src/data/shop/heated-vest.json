@@ -24,7 +24,7 @@
       "label": "洗濯"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "thanko-heat25sbk",
@@ -51,14 +51,14 @@
         "must": [
           "HEAT25SBK"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/handskotera/heat25sbk.html",
-        "price": 6776,
+        "url": "https://store.shopping.yahoo.co.jp/akibaoo/4580060603831.html",
+        "price": 5940,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "ハンズコテラ Yahoo!ショップ",
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "shop": "あきばおー ヤフーショップ",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "サンコー HEAT25SBK",
@@ -97,7 +97,7 @@
         "reviewAverage": 4.36,
         "reviewCount": 11,
         "shop": "ウエノ電器 Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": null,
@@ -137,7 +137,7 @@
         "reviewAverage": 4,
         "reviewCount": 3,
         "shop": "メガストア Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ GT21622",
@@ -176,7 +176,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "作業服 キノウェアショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "サンエス EH32490",
@@ -215,7 +215,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "作業服 キノウェアショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "雷神服 RD9570",
@@ -272,7 +272,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "WORCTION",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "バートル サーモクラフト TC500",
@@ -304,14 +304,14 @@
         "must": [
           "CV202D"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/k-tenyarou/cv202dz.html",
-        "price": 15500,
+        "url": "https://store.shopping.yahoo.co.jp/kabutechno/cv202dzm.html",
+        "price": 15463,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "軽天野郎",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "kabutechno",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "マキタ CV202DZ",

@@ -20,7 +20,7 @@
       "label": "ゴミ捨て"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "shark-lc050j",
@@ -70,9 +70,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewCount": 2,
         "shop": "SharkNinja公式ヤフーショッピング店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Shark GlideClean LC050J",
@@ -123,13 +123,13 @@
           "中古"
         ],
         "url": "https://store.shopping.yahoo.co.jp/gion/lc900jsl.html",
-        "price": 76080,
+        "price": 73000,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ぎおん",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Shark ActiClean LC900J",
@@ -186,7 +186,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "カデンの救急社",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "日立 PV-BG1000R",
@@ -238,14 +238,14 @@
           "◆",
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/easy-style2007/001y01898.html",
-        "price": 75000,
+        "url": "https://store.shopping.yahoo.co.jp/andonya-y/ava96q-3x07.html",
+        "price": 11000,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "プロテクション",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "あんどんや-Yahoo!店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック MC-NX600KM",
@@ -297,14 +297,14 @@
           "中古",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/dyson/699160-01.html",
-        "price": 52900,
+        "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/5025155116425.html",
+        "price": 55874,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "Dyson公式Yahoo!ショッピング店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewCount": 2,
+        "shop": "測定の森Yahoo!ショッピング店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Dyson PencilVac Fluffycones SV50 FC",
@@ -356,14 +356,14 @@
           "中古",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001023927.html",
-        "price": 72896,
+        "url": "https://store.shopping.yahoo.co.jp/ksdenki/5025155139196.html",
+        "price": 60280,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "秋葉原　アウトレットプラザ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "ケーズデンキ Yahoo!ショップ",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Dyson V12 Detect Slim Absolute SV46 ABL",
@@ -418,7 +418,14 @@
           "専用",
           "部品"
         ],
-        "checkedAt": "2026-11-25T21:42:36.999Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z",
+        "url": "https://store.shopping.yahoo.co.jp/torakiti-sayama/cl287fdz.html",
+        "price": 37400,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "とら吉"
       },
       "amazon": {
         "keyword": "マキタ CL287FD",
@@ -468,14 +475,14 @@
           "中古",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/petkan/m517427.html",
-        "price": 10980,
+        "url": "https://store.shopping.yahoo.co.jp/joylight/m296970.html",
+        "price": 10978,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.22,
-        "reviewCount": 3285,
-        "shop": "メガストア Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": 4.64,
+        "reviewCount": 11,
+        "shop": "マイルーム Yahoo!店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ SCD-186P",

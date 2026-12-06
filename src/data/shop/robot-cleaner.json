@@ -24,7 +24,7 @@
       "label": "ステーション"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "irobot-roomba-mini",
@@ -79,7 +79,7 @@
         "reviewAverage": 4.53,
         "reviewCount": 34,
         "shop": "ケーズデンキ Yahoo!ショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ルンバ Mini F155260",
@@ -136,14 +136,14 @@
           "プロ",
           "並行輸入"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/switchbot/w3001000.html",
-        "price": 35271,
+        "url": "https://store.shopping.yahoo.co.jp/yamada-denki/1386019013.html",
+        "price": 32580,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.67,
-        "reviewCount": 12,
-        "shop": "SWITCHBOT公式ショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": 4.25,
+        "reviewCount": 4,
+        "shop": "ヤマダデンキ Yahoo!店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "SwitchBot ロボット掃除機 K11+",
@@ -205,7 +205,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ディーライズ2号",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Eufy Robot Vacuum Auto-Empty C10",
@@ -268,7 +268,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Anker 公式ストア ヤフー店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Eufy Robot Vacuum Omni C28",
@@ -335,7 +335,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "エコバックス公式ストア",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "エコバックス DEEBOT T90 MAX OMNI",
@@ -398,13 +398,13 @@
           "並行輸入"
         ],
         "url": "https://store.shopping.yahoo.co.jp/roborockjapandirect/6936905906625.html",
-        "price": 189800,
+        "price": 179800,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.82,
-        "reviewCount": 40,
+        "reviewCount": 49,
         "shop": "ROBOROCK JAPAN DIRECT",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Roborock Saros 20",
@@ -462,9 +462,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewCount": 1,
         "shop": "ケーズデンキ Yahoo!ショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ルンバ Max 775 Combo X285060",

@@ -28,7 +28,7 @@
       "label": "公式価格（税込・12/5）"
     }
   ],
-  "pricesCheckedAt": null,
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "delonghi-rhj10f0812",
@@ -80,7 +80,15 @@
           "ハンガー",
           "キャスター",
           "リモコン"
-        ]
+        ],
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
+        "reviewAverage": null,
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ オイルヒーター RHJ10F0812",
@@ -137,7 +145,15 @@
           "ハンガー",
           "キャスター",
           "リモコン"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/g--shop/b0cf8f9kzr.html",
+        "price": 29070,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "G-ショップ",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ ヴェルティカルド RHJ21F1015",
@@ -194,7 +210,15 @@
           "ハンガー",
           "キャスター",
           "リモコン"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/ec-nandemo/23100032.html",
+        "price": 16980,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 1,
+        "shop": "総合通販なんでも",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ アミカルド RHJ35M0812",
@@ -251,7 +275,15 @@
           "ハンガー",
           "キャスター",
           "リモコン"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/howmuch/lt0013779.html",
+        "price": 9819,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "ハウマッチYahoo!店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ ユニカルド RHJ65L0915",
@@ -308,7 +340,15 @@
           "ハンガー",
           "キャスター",
           "リモコン"
-        ]
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/jetprice/b78527.html",
+        "price": 12494,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 2,
+        "shop": "JetPrice",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ オイルヒーター IOH-1208KS",

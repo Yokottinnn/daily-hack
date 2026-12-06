@@ -28,7 +28,7 @@
       "label": "言語数"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "plaud-note-pro",
@@ -81,14 +81,14 @@
           "アプリ",
           "セット"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/softbank-selection/0199284926073.html",
-        "price": 23760,
+        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000925254.html",
+        "price": 23740,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.58,
-        "reviewCount": 134,
-        "shop": "トレテク!ソフトバンクセレクション",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "ディーライズ2号",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE Pro",
@@ -155,9 +155,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.62,
-        "reviewCount": 143,
+        "reviewCount": 144,
         "shop": "トレテク!ソフトバンクセレクション",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE ボイスレコーダー",
@@ -217,10 +217,10 @@
         "price": 22880,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.5,
-        "reviewCount": 8,
+        "reviewAverage": 4.4,
+        "reviewCount": 10,
         "shop": "トレテク!ソフトバンクセレクション",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "PLAUD NotePin S",
@@ -270,14 +270,14 @@
           "フィルム",
           "アウトレット"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/y-kojima/0860013896409.html",
-        "price": 23500,
+        "url": "https://store.shopping.yahoo.co.jp/yamada-denki/4222871011.html",
+        "price": 21000,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.22,
-        "reviewCount": 9,
-        "shop": "コジマYahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "ヤマダデンキ Yahoo!店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Notta Memo",
@@ -324,14 +324,14 @@
           "ケース",
           "フィルム"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/y-sofmap/4595430577216.html",
-        "price": 24000,
+        "url": "https://store.shopping.yahoo.co.jp/eccurrent/4595430577223.html",
+        "price": 23999,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "ソフマップ Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "shop": "ECカレント",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "Notta Memo Pro",
@@ -374,7 +374,7 @@
         "reviewAverage": 4.11,
         "reviewCount": 9,
         "shop": "ヤマダデンキ Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "オートメモ S AMSWH",

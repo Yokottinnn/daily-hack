@@ -28,7 +28,7 @@
       "label": "替えブラシ（公式の目安）"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "philips-hx4021",
@@ -79,7 +79,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "フィリップス ソニッケアー HX4021/01",
@@ -135,7 +135,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "フィリップス ソニッケアー 7100 HX7421/11",
@@ -191,7 +191,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "彩涼ショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "フィリップス ダイヤモンドクリーン 9000 HX9911/72",
@@ -240,14 +240,14 @@
           "交換",
           "iO20"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/fines-f/4987176264220.html",
-        "price": 6798,
-        "shippingFree": true,
+        "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21893848.html",
+        "price": 6714,
+        "shippingFree": false,
         "point": 0,
-        "reviewAverage": 4.3,
-        "reviewCount": 10,
-        "shop": "くすりのエビス",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "エクセレントショップ",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ブラウン オーラルB iO2",
@@ -301,7 +301,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ブラウン オーラルB PRO1 D305",
@@ -350,14 +350,14 @@
           "専用",
           "交換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/keitaiichiba/rs-789-pew-h260924.html",
+        "url": "https://store.shopping.yahoo.co.jp/keitaiichiba/rs-abt-pew-h260924.html",
         "price": 1975,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "スマホカバーのKEITAIICHIBA",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック ドルツ EW-DA49",
@@ -406,14 +406,14 @@
           "専用",
           "交換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000917319.html",
-        "price": 43780,
+        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000917320.html",
+        "price": 43095,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewCount": 2,
         "shop": "ディーライズ2号",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック ドルツ EW-DT88",
@@ -464,10 +464,10 @@
         "price": 9980,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.6,
-        "reviewCount": 10,
+        "reviewAverage": 4.64,
+        "reviewCount": 11,
         "shop": "オムロン ヘルスケア公式 Yahoo!店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "オムロン 音波式電動歯ブラシ HT-B3221-JT",

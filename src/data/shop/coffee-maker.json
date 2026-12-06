@@ -24,7 +24,7 @@
       "label": "公式の価格"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "panasonic-nc-a58",
@@ -74,9 +74,9 @@
         "shippingFree": false,
         "point": 0,
         "reviewAverage": 5,
-        "reviewCount": 3,
+        "reviewCount": 4,
         "shop": "イドサワヤフーショップ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "パナソニック コーヒーメーカー NC-A58",
@@ -133,7 +133,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ラクデン",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "象印 コーヒーメーカー EC-RT40",
@@ -192,7 +192,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "eightloop 2nd",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "シロカ カフェばこPRO SC-C261",
@@ -244,14 +244,14 @@
           "◆",
           "並行輸入"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/excellar-plus/1100020893.html",
-        "price": 25480,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/bakuyasuearth/4975058445713.html",
+        "price": 30980,
+        "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "エクセラープラス",
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "reviewAverage": 4.75,
+        "reviewCount": 4,
+        "shop": "World Free Store",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ツインバード 全自動コーヒーメーカー CM-D457B",
@@ -307,13 +307,13 @@
           "並行輸入"
         ],
         "url": "https://store.shopping.yahoo.co.jp/makxasstore/3022917.html",
-        "price": 28300,
+        "price": 25000,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "買取マクス",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ マグニフィカS ECAM22112B",
@@ -368,13 +368,13 @@
           "並行輸入"
         ],
         "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4988371024756-wake.html",
-        "price": 80489,
+        "price": 80790,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "測定の森Yahoo!ショッピング店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ マグニフィカ スタート ECAM22020B",
@@ -428,7 +428,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ツインバード 匠バリスタ CM-D495B",
@@ -479,14 +479,14 @@
           "◆",
           "並行輸入"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000993660.html",
-        "price": 270000,
-        "shippingFree": true,
-        "point": 0,
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "ディーライズ2号",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ リヴェリア EXAM44055B",

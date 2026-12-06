@@ -28,7 +28,7 @@
       "label": "消費電力"
     }
   ],
-  "pricesCheckedAt": "2026-11-26T21:42:56.292Z",
+  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
   "items": [
     {
       "id": "tfal-ko8601j0",
@@ -110,7 +110,7 @@
         "reviewAverage": 4.8,
         "reviewCount": 5,
         "shop": "ソムリエ@ギフト Yahoo!ショッピング店",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ティファール アプレシア ロック コントロール KO8601J0",
@@ -197,7 +197,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "Anchor Shop",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "ティファール カフェ ロック コントロール KO9208JP",
@@ -277,14 +277,14 @@
           "ジャンク",
           "カバー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/sanrex/ck-ka10-bm.html",
+        "url": "https://store.shopping.yahoo.co.jp/sanrex/ck-ka10-wm.html",
         "price": 7880,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewAverage": 4,
+        "reviewCount": 4,
         "shop": "サンサン マーケット",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "象印 電気ケトル CK-KA10",
@@ -371,7 +371,7 @@
         "reviewAverage": null,
         "reviewCount": 2,
         "shop": "おしゃれcafe",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "タイガー 蒸気レス電気ケトル PTV-A080",
@@ -452,13 +452,13 @@
           "カバー"
         ],
         "url": "https://store.shopping.yahoo.co.jp/gbft/kp-t03j-pwh0.html",
-        "price": 15648,
+        "price": 15647,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "GBFT Premium",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "BALMUDA The Pot KPT03JP",
@@ -543,9 +543,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewCount": 1,
         "shop": "にじいろ",
-        "checkedAt": "2026-11-26T21:42:56.292Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "デロンギ アイコナ 温度設定機能付き電気カフェケトル KBOE1260J",
@@ -632,7 +632,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "デジ倉",
-        "checkedAt": "2026-11-24T21:44:09.463Z"
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "山善 湯こぼれ防止温調電気ケトル YKU-SC1210J",
@@ -714,14 +714,14 @@
           "カバー",
           "EGL-C1280"
         ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
-        "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-11-23T21:44:00.508Z"
+        "url": "https://store.shopping.yahoo.co.jp/shopch/4000763583.html",
+        "price": 7980,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": 4.39,
+        "reviewCount": 23,
+        "shop": "ショップチャンネル Yahoo!店",
+        "checkedAt": "2026-12-06T04:46:22.592Z"
       },
       "amazon": {
         "keyword": "山善 温度調節機能付き電気ケトル EGL-C1281",
