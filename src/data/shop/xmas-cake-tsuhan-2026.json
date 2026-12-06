@@ -1,0 +1,113 @@
+{
+  "id": "xmas-cake-tsuhan-2026",
+  "title": "クリスマスケーキ通販 2026（届く日・締め切り・解凍時間）",
+  "_note": "2026-12-06 blog3。楽天・Yahoo! だけ（Amazon なし）。ボタンのリンクだけに使う（keyword を入れないので自動の価格取得はしない。価格・届く日・締め切り・解凍時間は記事の本文に Yahoo! の商品ページの値と確認日を書いた）。楽天のボタンは、商品の URL をクラウドから確かめられなかった（楽天の商品ページはクラウドから開けない）ので、商品名の検索結果へ飛ぶ（itemUrl に検索の URL を入れて、価格の自動取得に拾われないようにしてある）。Mac の確認タスクで商品ページの URL に置き換えられる",
+  "columns": [],
+  "pricesCheckedAt": null,
+  "items": [
+    {
+      "id": "theobroma",
+      "brand": "テオブロマ",
+      "name": "【Xmas】2026 テオブロマ ショコラジャンドゥーヤ 4号",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/usamart/8000000054548.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/テオブロマ ショコラジャンドゥーヤ 4号 クリスマス/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/usamart/8000000054548.html"
+      }
+    },
+    {
+      "id": "senbikiya-brownie",
+      "brand": "銀座千疋屋",
+      "name": "銀座千疋屋 銀座ショコラブラウニー 直径約15cm（冷凍）",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/bishokuc/sk-xc14.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/銀座千疋屋 銀座ショコラブラウニー クリスマスケーキ 2026/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/bishokuc/sk-xc14.html"
+      }
+    },
+    {
+      "id": "henri-opera",
+      "brand": "アンリ・シャルパンティエ",
+      "name": "オペラ・ドゥ・ノエル（冷凍・4〜6人分）",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/henri-charpentier/hon-50g.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/アンリ・シャルパンティエ オペラ・ドゥ・ノエル クリスマスケーキ 2026/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/henri-charpentier/hon-50g.html"
+      }
+    },
+    {
+      "id": "letao-pere-noel",
+      "brand": "ルタオ（LeTAO）",
+      "name": "ペールノエル 4号（冷凍・直径12cm）",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/letao/r093.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/ルタオ クリスマスケーキ 2026 ペールノエル 4号/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/letao/r093.html"
+      }
+    },
+    {
+      "id": "letao-set",
+      "brand": "ルタオ（LeTAO）",
+      "name": "ドゥーブルフロマージュと選べるクリスマスケーキ 2個セット（冷凍）",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/letao/n437.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/ルタオ クリスマスケーキ 2026 ドゥーブルフロマージュと選べるクリスマスケーキ 2個/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/letao/n437.html"
+      }
+    },
+    {
+      "id": "morin-choco",
+      "brand": "morin（もりん）",
+      "name": "Xmas チョコショートケーキ 4号（冷凍）",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/kasyou-morin/chocolatecake.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/morin クリスマスケーキ 2026 チョコ ショートケーキ 4号/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/kasyou-morin/chocolatecake.html"
+      }
+    },
+    {
+      "id": "morin-kuma",
+      "brand": "morin（もりん）",
+      "name": "Xmas 苺ショートケーキ・熊ちゃん 5号（冷凍）",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/kasyou-morin/sacher-tart-02christmas.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/morin クリスマスケーキ 2026 いちご ショートケーキ くま 5号/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/kasyou-morin/sacher-tart-02christmas.html"
+      }
+    },
+    {
+      "id": "cozy-allergy",
+      "brand": "銀座コージーコーナー",
+      "name": "小麦と卵と乳を使わないデコレーション 5号（冷凍）",
+      "recommended": false,
+      "source": "https://store.shopping.yahoo.co.jp/cozycorner/ktndr.html",
+      "rakuten": {
+        "itemUrl": "https://search.rakuten.co.jp/search/mall/銀座コージーコーナー 小麦と卵と乳を使わないデコレーション 5号/"
+      },
+      "yahoo": {
+        "url": "https://store.shopping.yahoo.co.jp/cozycorner/ktndr.html"
+      }
+    }
+  ]
+}

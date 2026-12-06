@@ -131,6 +131,17 @@ if [ -n "$NODE_BIN" ] && [ -s "$RJS" ] && [ -s "$RPUSH" ]; then
   rm -f "$RPRIV"
 fi
 
+# 2g) X の投稿予定（予約・予定・直近 7 日の投稿）。作戦室の「投稿予定カレンダー」用。読むだけ・$0（2026-12-06 追加・affiliate の依頼 2026-11-19）
+XS_OK=false
+XSJS="$WORK/x-schedule.mjs"
+git -C "$REPO" show origin/main:scripts/strategy-board/x-schedule.mjs > "$XSJS" 2>/dev/null
+if [ -n "$NODE_BIN" ] && [ -s "$XSJS" ] && [ -f "$W/data/post_queue.json" ]; then
+  run_limited 30 "$NODE_BIN" "$XSJS" "$W/data/post_queue.json" "$WORK/x-schedule.json" > "$WORK/xs.log" 2>&1
+  if [ -s "$WORK/x-schedule.json" ] && "$NODE_BIN" -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' "$WORK/x-schedule.json" 2>/dev/null; then
+    mv "$WORK/x-schedule.json" "$BOARD/x-schedule.json"; XS_OK=true
+  fi
+fi
+
 # 3) 実行結果（自分で parse して確かめる）
 cat > "$BOARD/mac-weekly-status.json" <<JSONEOF
 {"generated":"$(date '+%Y-%m-%dT%H:%M:%S%z')","gsc":{"rc":$GSC_RC,"ok":$GSC_OK},"a8_partnered":{"rc":$A8_RC,"ok":$A8_OK},"others":{"rc":$OT_RC,"ok":$OT_OK},"x":{"ok":$X_OK},"x_numbers":{"ok":$XN_OK},"shop":{"ok":$SHOP_OK},"asp_results":{"ok":$RES_OK}}
