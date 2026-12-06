@@ -1,13 +1,13 @@
 # 3 店ボタンの確認: robot-cleaner-comparison-2026（scripts/shop/verify-buttons.mjs・**$0**）
 
-生成: **2026-12-06T05:30:31.128Z**
+生成: **2026-12-06T05:30:43.216Z**
 
 - 記事のボタン（同じリンクは 1 回だけ・amazon だけ）: 7 個
 - LinkSwitch のスクリプト: 読み込まれている（vc_pid=892728470）
 
 ## 01 amazon｜Anker（Eufy） Eufy Robot Vacuum Omni C28（T211A）
 - 押したリンク: https://www.amazon.co.jp/dp/B0FX7M29RP?tag=dailyhack-22
-- 途中: https://m.media-amazon.com/images/S/sash/9XwBXtpYaSXsvH5.html
+- 途中: （転送なし）
 - 着いた先: https://www.amazon.co.jp/dp/B0FX7M29RP?tag=dailyhack-22&th=1
 - アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印）
 - 買えるか: その商品のページ（カートに入れるボタンあり）（Anker ロボット掃除機 eufy c28 用 交換部品 ユーフィ eufy robot vacuum omni c28 に対応 消耗品 フィルター 4枚 紙パック 4枚 サイド）
@@ -71,6 +71,6 @@
 - 着いた先: https://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%B3%E3%83%90+Max+775+Combo+X285060&tag=dailyhack-22
 - アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印）
 - 買えるか: その商品のページ（カートに入れるボタンあり）
-- 商品: 検索結果 47 件・型番「ルンバ Max 775 Combo X285060」の表示: あり・カートに入れるボタンあり
+- 商品: 検索結果 43 件・型番「ルンバ Max 775 Combo X285060」の表示: あり・カートに入れるボタンあり
 - 題名: Amazon.co.jp : ルンバ Max 775 Combo X285060
 - 写真: Mac の手元のみ（private-shots/shop-verify/robot-cleaner-comparison-2026/t1673-07-amazon.jpg・公開しない）

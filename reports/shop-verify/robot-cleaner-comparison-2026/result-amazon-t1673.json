@@ -1,6 +1,6 @@
 {
  "slug": "robot-cleaner-comparison-2026",
- "generated": "2026-12-06T05:31:27.597Z",
+ "generated": "2026-12-06T05:31:37.678Z",
  "total": 7,
  "rows": [
   {
@@ -10,7 +10,6 @@
    "model": "",
    "href": "https://www.amazon.co.jp/dp/B0FX7M29RP?tag=dailyhack-22",
    "chain": [
-    "https://m.media-amazon.com/images/S/sash/9XwBXtpYaSXsvH5.html",
     "https://www.amazon.co.jp/dp/B0FX7M29RP?tag=dailyhack-22&th=1"
    ],
    "fin": "https://www.amazon.co.jp/dp/B0FX7M29RP?tag=dailyhack-22&th=1",
@@ -144,13 +143,11 @@
     "C10"
    ],
    "ads": null,
-   "items": 9,
+   "items": 1,
    "hits": 0,
    "hitTitles": [],
    "top": [
-    "https://www.amazon.co.jp/dp/B0DLG93BX5",
-    "Amazonのストアでお買い物 ›",
-    "5つ星のうち4.3"
+    "https://www.amazon.co.jp/dp/B0DLG93BX5"
    ],
    "titleHit": true,
    "h1": "商品概要には、主要な商品情報が記載されています \nキーボードショートカット  Shift + opt + D",
@@ -248,12 +245,12 @@
    ],
    "fin": "https://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%B3%E3%83%90+Max+775+Combo+X285060&tag=dailyhack-22",
    "aff": "着いた先の URL に tag=dailyhack-22（アソシエイトの印）",
-   "found": "検索結果 47 件",
+   "found": "検索結果 43 件",
    "buy": "その商品のページ（カートに入れるボタンあり）",
    "title": "Amazon.co.jp : ルンバ Max 775 Combo X285060",
    "robot": false,
    "cart": true,
-   "amazonResults": 47,
+   "amazonResults": 43,
    "rakutenResults": 0,
    "yahooResults": 0,
    "noHit": false,
@@ -262,16 +259,16 @@
     "X285060"
    ],
    "ads": null,
-   "items": 47,
+   "items": 43,
    "hits": 0,
    "hitTitles": [],
    "top": [
-    "2026年5月発売 | 46%小型化したルンバ | 薄型小型 | 全自動 | ロボット掃除機 | 水拭き両用 | カメラで物体認識 | Amazon限定品 | 黒",
-    "はじめてのルンバ | 2026年モデル | 薄型スリムデザイン | ロボット掃除機 | 掃き掃除のみ | Amazon限定品 | ホワイト",
-    "障害物回避、自動充電、落下防止、2年保証、使い捨て掃除シート30枚付き、禁止エリア、2.4GWi-Fi対応 Alexa Google Home IFTTT Siriに対応 アイボリ"
+    "2026年8月発売 | 強力な水拭きのルンバ | 全自動 | ロボット掃除機 | 水拭き 両用 |ローラーモップ式 | カメラで物体認識| ブラック",
+    "ローラーモップ/全自動クリーニングステーション/自動ゴミ収集/モップ洗浄・乾燥/20000Pa 吸引力/モップリフト/洗剤投入/水拭き/マッピング/AIカメラ 障害物回避/毛がらみ",
+    "伸縮式ローラーモップ/全自動クリーニングステーション/自動ゴミ収集/モップ温水洗浄・温風乾燥/30000Pa 吸引力/サイクロン式/水拭き/3Dマッピング/AIカメラ/障害物回避/"
    ],
    "titleHit": true,
-   "h1": "37件の結果 \"ルンバ Max 775 Combo X285060\"\n並べ替え::\nおすすめ\n価格: 安い順\n価格: 高い順\n標準的なカスタマーレビュー\n新着商品\nベストセラー\n並",
+   "h1": "35件の結果 \"ルンバ Max 775 Combo X285060\"\n並べ替え::\nおすすめ\n価格: 安い順\n価格: 高い順\n標準的なカスタマーレビュー\n新着商品\nベストセラー\n並",
    "shot": "t1673-07-amazon.jpg"
   }
  ]
