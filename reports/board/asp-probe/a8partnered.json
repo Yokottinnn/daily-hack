@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-06T21:41:31.121Z",
- "total": 402,
+ "generated": "2026-12-07T21:41:26.989Z",
+ "total": 403,
  "from": 0,
- "to": 402,
+ "to": 403,
  "rows": [
+  {
+   "id": "s00000025286001",
+   "name": "アマゾンキンドル（Kindle）の電子書籍・ペーパーバック出版代行パブフル",
+   "reward": "新規注文2000円 EPC",
+   "self": false,
+   "point": true,
+   "listing": "リスティング一部OK"
+  },
   {
    "id": "s00000013309002",
    "name": "『Rakpo』豊富なデザイン！激安、簡単年賀状",
@@ -3222,5 +3230,5 @@
   }
  ],
  "missing": 0,
- "applyingCount": 69
+ "applyingCount": 67
 }

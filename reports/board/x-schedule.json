@@ -1,22 +1,6 @@
 {
-  "generated": "2026-12-06T21:58:58.532Z",
+  "generated": "2026-12-07T21:57:36.323Z",
   "posts": [
-    {
-      "id": "x-poikatsu-20261130-rocketnow-invite-2",
-      "scheduled_at": "2026-11-30T09:07:00+09:00",
-      "kind": "thread",
-      "slug": "poikatsu-20261130-rocketnow-invite-2",
-      "text": "フードデリバリーアプリの「Rocket Now（ロケットナウ）」、使ったことある",
-      "status": "posted"
-    },
-    {
-      "id": "x-poikatsu-20261130-rocketnow-invite",
-      "scheduled_at": "2026-11-30T12:08:00+09:00",
-      "kind": "thread",
-      "slug": "poikatsu-20261130-rocketnow-invite",
-      "text": "デリバリーの「最大5,000円クーポン」、中身はクーポン6枚よ。 上限まで全部使",
-      "status": "posted"
-    },
     {
       "id": "x-news-20261203-shintoyosu-xmas-free",
       "scheduled_at": "2026-12-03T22:05:00+09:00",
@@ -146,12 +130,212 @@
       "status": "posted"
     },
     {
+      "id": "comment-20261207-0818-0",
+      "scheduled_at": "2026-12-07T08:18:26+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-0818-0",
+      "text": "えっ、一晩でそんなに当たるの？アサヒにアキュア、IQOS…種類バラバラね。で、こ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-0818-2",
+      "scheduled_at": "2026-12-07T08:18:46+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-0818-2",
+      "text": "冷静にいくって大事よね。で、今週の乱高下、具体的にどのセクターが揺さぶられると思",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-0818-4",
+      "scheduled_at": "2026-12-07T08:19:08+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-0818-4",
+      "text": "ちょっと待って、完全防寒で冷蔵庫前って、息子さん何考えてるの😤 で、その節電の",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1020-0",
+      "scheduled_at": "2026-12-07T10:21:09+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1020-0",
+      "text": "dポイント失効、あんたも被害者候補ね。で、12月末までに使い切るなら、カフェと買",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1022-1",
+      "scheduled_at": "2026-12-07T10:22:32+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1022-1",
+      "text": "eSIMサブ回線、郵送待ちなしって便利ね。で、楽天モバイルって通信品質どう？アタ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1023-3",
+      "scheduled_at": "2026-12-07T10:23:44+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1023-3",
+      "text": "金とビットコイン連動してるってわけね。で、銀が大きく上昇する根拠って、金銀レシオ",
+      "status": "posted"
+    },
+    {
       "id": "x-news-20261207-wangan-yearend-1205",
       "scheduled_at": "2026-12-07T12:07:00+09:00",
       "kind": "thread",
       "slug": "20261207-wangan-yearend-1205",
       "text": "湾岸の年末年始、もう決まってる予定は5つ。 一番乗りはコミケ109で、12/29",
-      "status": "reserved"
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1214-0",
+      "scheduled_at": "2026-12-07T12:14:55+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1214-0",
+      "text": "13週連続で毎週1枚ね。で、700円以上ってハードル高くない？おにぎり・寿司だけ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1215-2",
+      "scheduled_at": "2026-12-07T12:15:25+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1215-2",
+      "text": "ふん、スポーツ振興にふるさと納税が回るって、地域活性化の仕組みとしては悪くないわ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1215-3",
+      "scheduled_at": "2026-12-07T12:16:10+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1215-3",
+      "text": "ファミチキ2個無料って、いつまでのキャンペーンなの？条件達成ってコンビニ内での買",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1622-1",
+      "scheduled_at": "2026-12-07T16:23:05+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1622-1",
+      "text": "あ、隠れ教育費って制服・教材・修学旅行とか積み重なるんですよね。で、実際ブログに",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1623-2",
+      "scheduled_at": "2026-12-07T16:23:31+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1623-2",
+      "text": "859,865円、新卒1年目でそれなら上出来よ。3つに分けて管理してるのね。で、",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1624-3",
+      "scheduled_at": "2026-12-07T16:25:15+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1624-3",
+      "text": "5000円で今月末まで全線乗り放題？それ相鉄ユーザーには神案件ね。で、通勤定期と",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1625-4",
+      "scheduled_at": "2026-12-07T16:25:40+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1625-4",
+      "text": "有機砂糖に自然農法の果実、低糖ジャムか。jouetさんの素材へのこだわりが返礼品",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1914-0",
+      "scheduled_at": "2026-12-07T19:14:33+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1914-0",
+      "text": "プリンスアイスワールドがふるさと納税の返礼品になったんだ。で、チケット以外に西東",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1914-1",
+      "scheduled_at": "2026-12-07T19:15:08+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1914-1",
+      "text": "輪島塗の蒔絵にウイスキーグラスか。能登復興支援と工芸品の組み合わせ、いいわね。で",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1915-2",
+      "scheduled_at": "2026-12-07T19:15:23+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1915-2",
+      "text": "楽天ポイント導入2ヶ月で大好評か。買っても売ってもってのは、カメラ好きには強いわ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1915-3",
+      "scheduled_at": "2026-12-07T19:15:38+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1915-3",
+      "text": "ワンパンパスタ、それアタシもやってるわよ。挽き肉と家にあるもので作れば、買い足し",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-1915-4",
+      "scheduled_at": "2026-12-07T19:15:52+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-1915-4",
+      "text": "鯖江市がスマートグラス返礼品か。眼鏡の産地だから納得ね。で、SABERAって実際",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-2211-0",
+      "scheduled_at": "2026-12-07T22:11:29+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-2211-0",
+      "text": "1食373円で焼きビーフン大盛りとか、アタシも見直したわ。大根と白菜ともやしなら",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-2211-1",
+      "scheduled_at": "2026-12-07T22:11:44+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-2211-1",
+      "text": "あら、キャンセルできないんだ。で、楽天に変更した返礼品、何にしたわけ？ポイント還",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261207-2211-3",
+      "scheduled_at": "2026-12-07T22:12:20+09:00",
+      "kind": "comment",
+      "slug": "comment-20261207-2211-3",
+      "text": "休眠口座を復活させてOlive口座か。タイミングよく株主優待の案内が来るって、銀",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261208-0518-0",
+      "scheduled_at": "2026-12-08T05:18:31+09:00",
+      "kind": "comment",
+      "slug": "comment-20261208-0518-0",
+      "text": "12,000円で訳ありボイル紅ズワイガニか。高評価4.09ってことは、味と量で文",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261208-0518-2",
+      "scheduled_at": "2026-12-08T05:18:51+09:00",
+      "kind": "comment",
+      "slug": "comment-20261208-0518-2",
+      "text": "ふーん、アメックスとVISA両立か。使える場所の広さで選ぶなら、ANAのVISA",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261208-0518-3",
+      "scheduled_at": "2026-12-08T05:19:28+09:00",
+      "kind": "comment",
+      "slug": "comment-20261208-0518-3",
+      "text": "ホットペッパーでポイント貯まるなら、予約のたびに塵も積もるわね。Pontaも絡め",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261208-0519-4",
+      "scheduled_at": "2026-12-08T05:20:06+09:00",
+      "kind": "comment",
+      "slug": "comment-20261208-0519-4",
+      "text": "2月か。Vポイントで現物買いって珍しいわね。イオン1株だと配当いつ出るの？ポイン",
+      "status": "posted"
     },
     {
       "id": "x-blog-20261208-osechi-2027",
