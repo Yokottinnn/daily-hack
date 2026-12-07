@@ -68,6 +68,7 @@
 | `furusato-tax-2026-reform-guide` | 1 |  |
 | `futon-dryer-comparison-2026` | 3 店ボタン（`src/data/shop/futon-dryer.json`） | 3 店ボタン（2026-11-22） |
 | `countertop-dishwasher-comparison-2026` | 3 店ボタン（`src/data/shop/countertop-dishwasher.json`） | 3 店ボタン（2026-11-22） |
+| `hikinzoku-tire-chain-2026` | 3 店ボタン（`src/data/shop/hikinzoku-tire-chain.json`）＋ 本文の出典リンク 1 | 3 店ボタン（2026-12-07）。出典の公式楽天ストアの QE10 を包んだ |
 | `furusato-tax-beginner-guide-2026` | 1 |  |
 | `furusato-tax-food-picks-2026` | 16 | 2026-11-08 返礼品の item.rakuten.co.jp 15 本を包んだ |
 | `rakuten-blackfriday-vs-supersale-dec-2026` | 9 | 2026-11-20 ブラックフライデー会場・スーパーSALE・タイガー JPL-H10NK・Anker Solix C1000 Gen 2 |
