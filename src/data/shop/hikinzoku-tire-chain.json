@@ -1,0 +1,69 @@
+{
+  "id": "hikinzoku-tire-chain",
+  "title": "非金属タイヤチェーン（カーメイト バイアスロン）",
+  "_note": "仕様はカーメイト公式（lps.carmate.co.jp/lp/biathlon/ と公式の楽天ストア item.rakuten.co.jp/carmate/qe10/）だけ。2026-12-07 に Mac が t1773 で読み、クラウドで公式の「タイヤチェーンについて」「タイヤサイズ適合表」も読んだ。型番は各サイズ帯の代表（QE10・EF107）。タイヤサイズごとの適合品番は公式の適合表で決まるので、記事では品番を選ぶ手順を書く。EF107 の対応タイヤサイズは公式で読めていないので specs に書かない。Amazon の ASIN は取れていない（検索リンクのまま）。QE10L が QE10 に当たらないよう exclude に入れた。",
+  "columns": [
+    { "key": "fit", "label": "取り付け（公式）" },
+    { "key": "size", "label": "サイズ帯（公式）" },
+    { "key": "jasaa", "label": "JASAA認定" }
+  ],
+  "pricesCheckedAt": null,
+  "items": [
+    {
+      "id": "carmate-qe10",
+      "brand": "カーメイト",
+      "name": "バイアスロン クイックイージー QE10",
+      "badge": "車両の移動不要・3か所のロック",
+      "summary": "カーメイト公式の楽天ストアは「ジャッキアップ不要・車両の移動が不要」と書く。ロックは3か所を締める。QE10 は 195/65R15・205/45R17 などのサイズ向けで、スタッドレスだと品番が変わる場合がある。",
+      "recommended": true,
+      "specs": {
+        "fit": "裏側へ回し込み、ワンタッチジョイント1か所とフック2か所を接続し、ロック3か所を締める（3ステップ）",
+        "size": "Mサイズ（QE10〜QE14）",
+        "jasaa": "公式に「JASAA認定品」と記載"
+      },
+      "source": "https://lps.carmate.co.jp/lp/biathlon/quickeasy/",
+      "rakuten": {
+        "keyword": "カーメイト バイアスロン クイックイージー QE10",
+        "must": ["QE10"],
+        "exclude": ["QE10L", "中古", "◆", "並行輸入", "交換", "パーツ"]
+      },
+      "yahoo": {
+        "keyword": "カーメイト バイアスロン クイックイージー QE10",
+        "must": ["QE10"],
+        "exclude": ["QE10L", "中古", "◆", "並行輸入", "交換", "パーツ"]
+      },
+      "amazon": {
+        "keyword": "カーメイト バイアスロン クイックイージー QE10",
+        "asin": null
+      }
+    },
+    {
+      "id": "carmate-ef107",
+      "brand": "カーメイト",
+      "name": "バイアスロン イージーフィット EF107",
+      "badge": "リールのワイヤーを巻き取る",
+      "summary": "2024年10月発売の新型。リールのワイヤーを伸ばしてフックを接続し、巻き取って締める（4ステップ）。公式は非金属チェーンの国内販売台数No1と書く（2024年4月時点・当社調べ）。",
+      "recommended": false,
+      "specs": {
+        "fit": "裏側へ回し込んで接続し、リールのワイヤーを伸ばしてフックを接続、巻き取る（4ステップ）",
+        "size": "Mサイズ（EF107〜EF114）",
+        "jasaa": "公式に「JASAA認定品」と記載"
+      },
+      "source": "https://lps.carmate.co.jp/lp/biathlon/easyfit/",
+      "rakuten": {
+        "keyword": "カーメイト バイアスロン イージーフィット EF107",
+        "must": ["EF107"],
+        "exclude": ["中古", "◆", "並行輸入", "交換", "パーツ"]
+      },
+      "yahoo": {
+        "keyword": "カーメイト バイアスロン イージーフィット EF107",
+        "must": ["EF107"],
+        "exclude": ["中古", "◆", "並行輸入", "交換", "パーツ"]
+      },
+      "amazon": {
+        "keyword": "カーメイト バイアスロン イージーフィット EF107",
+        "asin": null
+      }
+    }
+  ]
+}

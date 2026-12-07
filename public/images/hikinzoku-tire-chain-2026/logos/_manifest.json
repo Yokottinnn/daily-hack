@@ -1,0 +1,10 @@
+{
+ "carmate.png": {
+  "brand": "カーメイト",
+  "page": "https://lps.carmate.co.jp/lp/biathlon/",
+  "src": "https://lps.carmate.co.jp/lp/biathlon/common/img/TOP/aboutus-logo.png",
+  "license": "商標（識別目的・改変なし。余白だけ落とした）",
+  "fetched": "2026-12-07",
+  "task": "公式のバイアスロンブランドサイトから直接取得（t1773 のロゴ候補）"
+ }
+}
