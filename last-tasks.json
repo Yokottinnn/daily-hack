@@ -1,4 +1,1 @@
-[
-      {"task": "x636-geocode-kyoto-two.sh", "rc": 0, "out": "``` [京都市下京区四条通高倉西入立売西町79]   [] [京都市下京区立売西町79]   [{geometry:{coordinates:[135.761841,35.003681],type:Point},type:Feature,properties:{addressCode:,title:�"},
-      {"task": "x637-buzz-posts-1207.sh", "rc": 0, "out": "---  **対象 6 / X が読めた 6**  LLM 不使用。**$0/回**（1 回きり）。"}
-  ]
+[]
