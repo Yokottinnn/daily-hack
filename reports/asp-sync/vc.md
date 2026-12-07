@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-06T21:12:06.231Z**
+生成: **2026-12-07T21:12:06.101Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -18,11 +18,11 @@
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
 | Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=4933233 |
-| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
+| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
-| アニメ・ゲーム・キャラクターグッズの通販サイト【eeo Store】 | https://aff.valuecommerce.ne.jp/ad/adDetail/2165665 |
-| 株式会社オズテック「OZgaming」販売促進プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2171974 |
 | 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
+| FRONTIER基本プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2143156 |
+| アニメ・ゲーム・キャラクターグッズの通販サイト【eeo Store】 | https://aff.valuecommerce.ne.jp/ad/adDetail/2165665 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
 | 広告主のセール・キャンペーン情報が一覧に。成果につながる投稿ネタがすぐ見つかる！ | https://www.valuecommerce.ne.jp/event/ad_calendar/ |
 | SOWAKAPURE「国産高麗人参サプリ」定期購入プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176115 |
@@ -35,9 +35,9 @@
 ```text
 ログアウト
 人気ワード：
-食べログ|
-さとふる|
-楽天ひかり
+ストーム|
+パソコン工房|
+プチバトー
 ダッシュボード
 レポート
 詳細検索
@@ -64,23 +64,23 @@ MyLink一括変換
 ITPタグ
 レポートAPI
 Chrome拡張機能
-メッセージ 2
+メッセージ 3
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/05 ～ 2026/12/06
+レポート期間： 2026/11/06 ～ 2026/12/07
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
-ジャルパック 国内ツアー [提携申請済] 246 62 広告プログラムを見る
-Softbank 光 124 46 広告プログラムを見る
+ジャルパック 国内ツアー [提携申請済] 256 64 広告プログラムを見る
+Softbank 光 123 45 広告プログラムを見る
 ふるさとチョイス 37 37 広告プログラムを見る
+エアトリ 42 28 広告プログラムを見る
 サムスンオンラインショップ 156 26 広告プログラムを見る
 ジャルパック 海外ツアー [提携申請済] 104 25 広告プログラムを見る
 LOHACO by ASKUL 77 24 広告プログラムを見る
-エアトリ 36 24 広告プログラムを見る
 TOWER RECORDS ONLINE 34 17 広告プログラムを見る
-サンワダイレクト 16 16 広告プログラムを見る
+サンワダイレクト 15 15 広告プログラムを見る
 JTB旅物語公式サイト 3 3 広告プログラムを見る
 【JTB】国内旅行(宿泊+ツアー)予約サイト [提携申請済] 4 2 広告プログラムを見る
 【公式】ブルーノオンライン [提携申請済] 6 2 広告プログラムを見る
