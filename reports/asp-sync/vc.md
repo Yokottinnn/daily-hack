@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-07T21:12:06.101Z**
+生成: **2026-12-08T21:12:06.415Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -17,12 +17,13 @@
 | MyLink一括変換 | https://aff.valuecommerce.ne.jp/tools/mylinkEcList |
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=4933233 |
 | 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
+| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=4933233 |
+| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
+| 【JTB】国内宿泊予約(旅館・ホテル)と国内ツアー予約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2024978 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
 | FRONTIER基本プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2143156 |
-| アニメ・ゲーム・キャラクターグッズの通販サイト【eeo Store】 | https://aff.valuecommerce.ne.jp/ad/adDetail/2165665 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
 | 広告主のセール・キャンペーン情報が一覧に。成果につながる投稿ネタがすぐ見つかる！ | https://www.valuecommerce.ne.jp/event/ad_calendar/ |
 | SOWAKAPURE「国産高麗人参サプリ」定期購入プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176115 |
@@ -35,9 +36,9 @@
 ```text
 ログアウト
 人気ワード：
-ストーム|
-パソコン工房|
-プチバトー
+タオル|
+VAIO|
+hotels.com
 ダッシュボード
 レポート
 詳細検索
@@ -68,7 +69,7 @@ Chrome拡張機能
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/06 ～ 2026/12/07
+レポート期間： 2026/11/07 ～ 2026/12/08
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
@@ -77,7 +78,7 @@ Softbank 光 123 45 広告プログラムを見る
 ふるさとチョイス 37 37 広告プログラムを見る
 エアトリ 42 28 広告プログラムを見る
 サムスンオンラインショップ 156 26 広告プログラムを見る
-ジャルパック 海外ツアー [提携申請済] 104 25 広告プログラムを見る
+ジャルパック 海外ツアー [提携申請済] 106 26 広告プログラムを見る
 LOHACO by ASKUL 77 24 広告プログラムを見る
 TOWER RECORDS ONLINE 34 17 広告プログラムを見る
 サンワダイレクト 15 15 広告プログラムを見る
