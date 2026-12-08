@@ -1,0 +1,4 @@
+{
+ "ogp.png": {"page": "https://ariake-arena.tokyo/", "credit": "TOKYO ARIAKE ARENA 公式サイトのOGP画像（ロゴ）", "rights": "TOKYO ARIAKE ARENA INC.", "fetched": "2026-12-08"},
+ "eyecatch.jpg": {"page": "https://ariake-arena.tokyo/", "credit": "ogp.png を gen-news-cover.py で 1600×900 に整えたもの", "rights": "TOKYO ARIAKE ARENA INC.", "fetched": "2026-12-08"}
+}
