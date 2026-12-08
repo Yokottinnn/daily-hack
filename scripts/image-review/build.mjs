@@ -114,7 +114,7 @@ const FILES = {
   "wangan-receipt-2026-11": ["1-receipt.jpg"],
   "harumi-triton-november-deals-2026": ["1-official.jpg", "2-point.jpg"],
   "airport-passenger-ranking-2026": ["1-rank.jpg", "2-growth.jpg"],
-  "dept-store-sales-ranking-2026": ["1-rank.jpg", "2-move.jpg"],
+  "dept-store-sales-ranking-2026": ["1-rank.jpg", "2-move.jpg", "3-map.jpg"],
   "station-ridership-ranking-2026": ["1-metro.jpg", "2-jr.jpg"],
   "convenience-store-count-ranking-2026": ["1-chain.jpg", "2-map.jpg"],
   "npb-attendance-ranking-2026": ["1-rank.jpg", "2-league.jpg"],
