@@ -1,0 +1,25 @@
+{
+  "_doc": "node scripts/gen-x-panels.mjs ops/data/x-cards/xc-poikatsu-lalaport-paypay-1208.panels.json",
+  "_note": "2026-12-08 毎日の候補づくり。1枚目は公式の告知画像を加工せず正方形に（出所は ALT）。2枚目は自作のカレンダー。",
+  "imageBase": "public/images/lalaport-toyosu-points-winter-2026",
+  "out": "public/images/xc-poikatsu-lalaport-paypay-1208/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-official.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/paypay.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/paypay.jpg\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.5)}\n.fg{position:absolute;left:28px;top:28px;width:1024px;height:1024px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+      "alt": "アーバンドック ららぽーと豊洲の公式サイトに載ったPayPayクーポンの告知画像。2026年12月11日から25日まで、PayPayで払うと最大5%のPayPayポイントが戻る（付与上限3,000ポイント）。画像：アーバンドック ららぽーと豊洲 公式サイト（© 三井不動産商業マネジメント）"
+    },
+    {
+      "file": "2-calendar.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">ららぽーと豊洲 PayPayクーポン</div><div class=\"t\">使える週末は<em>2回だけ</em></div><div class=\"g\"><div class=\"h\">月</div><div class=\"h\">火</div><div class=\"h\">水</div><div class=\"h\">木</div><div class=\"h\">金</div><div class=\"h we\">土</div><div class=\"h we\">日</div><div class=\"c pre\"><b>7</b><i>取れる日</i></div><div class=\"c pre\"><b>8</b></div><div class=\"c pre\"><b>9</b></div><div class=\"c pre\"><b>10</b></div><div class=\"c use\"><b>11</b><i>使える初日</i></div><div class=\"c use wk\"><b>12</b></div><div class=\"c use wk\"><b>13</b></div><div class=\"c use\"><b>14</b></div><div class=\"c use\"><b>15</b></div><div class=\"c use\"><b>16</b></div><div class=\"c use\"><b>17</b></div><div class=\"c use\"><b>18</b></div><div class=\"c use wk\"><b>19</b></div><div class=\"c use wk\"><b>20</b></div><div class=\"c use\"><b>21</b></div><div class=\"c use\"><b>22</b></div><div class=\"c use\"><b>23</b></div><div class=\"c use\"><b>24</b></div><div class=\"c use\"><b>25</b><i>最終日</i></div><div class=\"c off\"><b>26</b></div><div class=\"c off\"><b>27</b></div></div><div class=\"n\"><span class=\"a\"></span>12/11〜25に使える日<span class=\"b\"></span>うち土日（12/12・13、12/19・20）</div><div class=\"f\">最大5%分のPayPayポイント（上限3,000ポイント）・クーポンは12/7からアプリで取る</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#2A1923;color:#fff;overflow:hidden;padding:40px 44px}\n.k{display:inline-block;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin-top:16px;font-size:84px;font-weight:900;line-height:1.1}.t em{font-style:normal;color:#FF7FAF}\n.g{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:34px}\n.h{text-align:center;font-size:30px;font-weight:700;color:#d9c3cf;padding-bottom:4px}.h.we{color:#FF7FAF}\n.c{height:178px;border-radius:14px;background:#3a2331;padding:10px 12px;position:relative}\n.c b{font-size:46px;font-weight:900;color:#fff}\n.c i{position:absolute;left:8px;right:8px;bottom:8px;font-style:normal;font-size:19px;font-weight:700;line-height:1.2;color:#F5C518}\n.c.pre{opacity:.55}.c.off{background:transparent}\n.c.use{background:#5a3350}\n.c.wk{background:#F5C518}.c.wk b{color:#2A1923}\n.n{margin-top:22px;font-size:26px;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}\n.n span{display:inline-block;width:26px;height:26px;border-radius:6px}.n .a{background:#5a3350}.n .b{background:#F5C518;margin-left:14px}\n.f{position:absolute;left:44px;right:44px;bottom:34px;font-size:26px;font-weight:500;line-height:1.5;color:#e8d8e0}",
+      "alt": "ららぽーと豊洲のPayPayクーポンの12月のカレンダー。12月7日（月）からアプリでクーポンを取れる。使えるのは12月11日（金）〜25日（金）で、その間の土日は12日・13日と19日・20日の2回だけ。最大5%分のPayPayポイント（上限3,000ポイント）が後日付与される。出典：アーバンドック ららぽーと豊洲 公式サイト（2026年12月7日に確認）"
+    }
+  ]
+}
