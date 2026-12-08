@@ -24,6 +24,8 @@ const OUT = process.argv[2] || path.join(ROOT, ".image-review.built.html");
 
 // 画像を足す・差し替えるときはここと page.html の SETS を**両方** 直す
 const FILES = {
+  "xc-poikatsu-lalaport-paypay-1208": ["1-official.jpg", "2-calendar.jpg"],
+  "xc-news-ariake-shinshun-300-1208": ["1-official.jpg", "2-numbers.jpg"],
   "xc-blog-xmas-cake-tsuhan": ["1-henri.jpg", "2-stock.jpg", "3-thaw.jpg"],
   "xc-blog-senmenjo-heater": ["1-split.jpg", "2-place.jpg"],
   "xc-blog-kairo-rechargeable": ["1-score.jpg", "2-payback.jpg", "3-burn.jpg"],
