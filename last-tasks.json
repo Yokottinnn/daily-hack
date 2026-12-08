@@ -1,3 +1,1 @@
-[
-      {"task": "x638-read-osechi-thread.sh", "rc": 0, "out": " status: awaiting_approval,  kind: thread,  last_result: {   ok: false,   step: thread-reply-1-exec,"}
-  ]
+[]
