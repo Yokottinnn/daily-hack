@@ -589,8 +589,10 @@ const affDoc = { generated: snapshot.generatedAt, affInventory: affA };
 const aff2Doc = { generated: snapshot.generatedAt, affInventoryB: affB };
 const affiDoc = { generated: snapshot.generatedAt, affByItem: itemA };
 const affi2Doc = { generated: snapshot.generatedAt, affByItemB: itemB };
-for (const k of ['articles', 'affInventory', 'affByItem']) delete snapshot[k];
-snapshot.splitDocs = ['snapshot/a8', 'snapshot/arts', 'snapshot/aff', 'snapshot/aff2', 'snapshot/affitem', 'snapshot/affitem2'];
+// 2026-12-09: snapshot/latest が日本語を \u で数えて 261KB（上限 262,144 の 99.7%）になったので、記事×検索語（pq・約 53KB）を snapshot/pq に分けた（利用者が「pq を分けて作り直す」を選んだ）
+const pqDoc = { generated: snapshot.generatedAt, pq: snapshot.pq || [] };
+for (const k of ['articles', 'affInventory', 'affByItem', 'pq']) delete snapshot[k];
+snapshot.splitDocs = ['snapshot/a8', 'snapshot/arts', 'snapshot/aff', 'snapshot/aff2', 'snapshot/affitem', 'snapshot/affitem2', 'snapshot/pq'];
 const OUT_AFF2 = OUT.replace(/\.json$/, '') + '.aff2.json', OUT_AFFI2 = OUT.replace(/\.json$/, '') + '.affitem2.json';
 fs.writeFileSync(OUT, JSON.stringify(snapshot, null, 1));
 fs.writeFileSync(OUT_A8, JSON.stringify(a8Doc, null, 1));
@@ -599,6 +601,8 @@ fs.writeFileSync(OUT_AFF, JSON.stringify(affDoc, null, 1));
 fs.writeFileSync(OUT_AFFI, JSON.stringify(affiDoc, null, 1));
 fs.writeFileSync(OUT_AFF2, JSON.stringify(aff2Doc, null, 1));
 fs.writeFileSync(OUT_AFFI2, JSON.stringify(affi2Doc, null, 1));
+const OUT_PQ = OUT.replace(/\.json$/, '') + '.pq.json';
+fs.writeFileSync(OUT_PQ, JSON.stringify(pqDoc, null, 1));
 // 2026-11-19: 全体像の「前週・前月との差」用の日ごとの記録（db の snapshot/hist）。前日までの記録を --hist で受け取り、今日の 1 行を足す
 const OUT_HIST = OUT.replace(/\.json$/, '') + '.hist.json';
 if (args.hist) {
@@ -610,4 +614,4 @@ if (args.hist) {
 }
 for (const f of [OUT, OUT_A8, OUT_ARTS, OUT_AFF, OUT_AFFI, OUT_AFF2, OUT_AFFI2]) JSON.parse(fs.readFileSync(f, 'utf8')); // 書いたものを読み直す（最上位ルール 13）
 for (const [f, lim] of [[OUT, 262144], [OUT_A8, 262144], [OUT_ARTS, 262144], [OUT_AFF, 262144], [OUT_AFFI, 262144], [OUT_AFF2, 262144], [OUT_AFFI2, 262144]]) { const s = JSON.stringify(JSON.parse(fs.readFileSync(f, 'utf8'))); const b = Buffer.byteLength(s), e = s.replace(/[\u0080-\uffff]/g, '______').length; if (b > lim * 0.9 || e > lim * 0.9) console.error(`警告: ${f} が ${b} バイト（日本語を \\u で数えると ${e}・上限 ${lim} の 9 割を超えた）`); }
-console.log(`snapshot: ${OUT} + ${OUT_A8} + ${OUT_ARTS} + ${OUT_AFF} + ${OUT_AFF2} + ${OUT_AFFI} + ${OUT_AFFI2}  gsc=${!!gsc}(${gscFile}) pv=${lastDay} a8=${a8 ? a8Rows.length : 0} findings=${findings.length}`);
+console.log(`snapshot: ${OUT} + ${OUT_PQ} + ${OUT_A8} + ${OUT_ARTS} + ${OUT_AFF} + ${OUT_AFF2} + ${OUT_AFFI} + ${OUT_AFFI2}  gsc=${!!gsc}(${gscFile}) pv=${lastDay} a8=${a8 ? a8Rows.length : 0} findings=${findings.length}`);
