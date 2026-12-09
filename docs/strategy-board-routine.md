@@ -51,7 +51,7 @@
    各カテゴリーの「編集部おすすめ」と 404 のおすすめは、この数（直近 28 日の読者）の多い順に出る（`src/lib/popular.ts`）
 3. **サイトの db に書く**（`ArtifactData` の `batch`・1 回の承認）:
    - `snapshot/latest`（`set`。既存なので **先に `get` して `if_version`**）
-   - `snapshot/arts`（`<名前>.arts.json`・記事の一覧）と `snapshot/aff`（`<名前>.aff.json`・成果リンクの一覧）（どちらも `set`）。**2026-11-07 に分けた**: snapshot/latest が 214KB（日本語を \u で数えると 283KB）になり、作戦室の画面に届かなくなった（「データ：読み込み中」のまま）。**latest・a8・arts・aff・affitem の 5 つをそろえて書く**（batch で 1 回に）。2026-11-17 に `snapshot/affitem`（`<名前>.affitem.json`・案件ごとの集計 affByItem）を aff から分けた（aff が上限の 9 割を超えたため）。**2026-11-23 に aff と affitem をそれぞれ前半・後半に分けた**（`snapshot/aff2`＝`<名前>.aff2.json` の affInventoryB、`snapshot/affitem2`＝`<名前>.affitem2.json` の affByItemB。比較記事が 20 本以上増え、aff が日本語を \u で数えて 295KB と上限を超えたため）。**いまは latest・a8・arts・aff・aff2・affitem・affitem2 の 7 つ**をそろえて書く。作戦室は前半と後半をつないで描く
+   - `snapshot/arts`（`<名前>.arts.json`・記事の一覧）と `snapshot/aff`（`<名前>.aff.json`・成果リンクの一覧）（どちらも `set`）。**2026-11-07 に分けた**: snapshot/latest が 214KB（日本語を \u で数えると 283KB）になり、作戦室の画面に届かなくなった（「データ：読み込み中」のまま）。**latest・a8・arts・aff・affitem の 5 つをそろえて書く**（batch で 1 回に）。2026-11-17 に `snapshot/affitem`（`<名前>.affitem.json`・案件ごとの集計 affByItem）を aff から分けた（aff が上限の 9 割を超えたため）。**2026-11-23 に aff と affitem をそれぞれ前半・後半に分けた**（`snapshot/aff2`＝`<名前>.aff2.json` の affInventoryB、`snapshot/affitem2`＝`<名前>.affitem2.json` の affByItemB。比較記事が 20 本以上増え、aff が日本語を \u で数えて 295KB と上限を超えたため）。**2026-12-09 に pq（記事×検索語）を `snapshot/pq`（`<名前>.pq.json`）に分けた。いまは latest・a8・arts・aff・aff2・affitem・affitem2・pq の 8 つ**をそろえて書く（1 回の batch は 1MB までなので 2 回に分ける）。作戦室は前半と後半をつないで描く
    - `snapshot/a8`（`set`・`--out` の隣にできる `<名前>.a8.json`。A8 の提携中の一覧）。**2026-11-03 に分けた**:
      A8 の提携が 313 件になり、1 文書の上限（256KB）を超えて書けなくなったため。作戦室は 2 つを読んで合わせて描く。
      `build-snapshot.mjs` は、どちらかが上限の 9 割を超えると「警告」を出す。出たら同じように分ける
@@ -115,7 +115,7 @@
 
 - 2026-10-12: このセッション（書き込み権限あり）で手順 1〜10 を通し、db の更新と push・PR・マージまで通った
 
-## snapshot/latest が上限に近い（2026-12-08・提案・未実施）
+## snapshot/latest が上限に近い（2026-12-08 提案 → 2026-12-09 実施済み: pq を snapshot/pq に分けた）
 
 - 12/8 の実測: latest は 187,744 バイト、日本語を `\u` で数えると **254,283（上限 262,144 の 97%）**。12/7 は 237,332（91%）だった。1 日で 6 ポイント増えている。
 - 大きい順: `pq`（記事×検索語）52,992・`xData` 33,593・`home` 18,189・`compare` 15,951。
