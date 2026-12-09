@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:01:13.087Z",
+  "generated": "2026-12-09T22:01:58.013Z",
   "posts": [
     {
       "id": "x-news-20261203-shintoyosu-xmas-free",
@@ -386,6 +386,14 @@
       "status": "posted"
     },
     {
+      "id": "x-blog-20261208-osechi-2027",
+      "scheduled_at": "2026-12-08T11:52:00+09:00",
+      "kind": "thread",
+      "slug": "20261208-osechi-2027",
+      "text": "おせち2027、売れ筋は8品よ。 ・板前魂「飛翔」 ・ベルーナ「希」 ・博多久松",
+      "status": "posted"
+    },
+    {
       "id": "comment-20261208-1220-0",
       "scheduled_at": "2026-12-08T12:20:25+09:00",
       "kind": "comment",
@@ -466,12 +474,116 @@
       "status": "posted"
     },
     {
+      "id": "comment-20261209-0821-0",
+      "scheduled_at": "2026-12-09T08:21:34+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-0821-0",
+      "text": "馬刺し、ふるさと納税の返礼品の中でも最高峰よね。で、控除枠どのくらい使ったの？ア",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-0822-1",
+      "scheduled_at": "2026-12-09T08:22:15+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-0822-1",
+      "text": "7営業日ぶりの反落か。半導体の下げって、オルカンだと結構効いてくるんだ。で、ここ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-0823-3",
+      "scheduled_at": "2026-12-09T08:23:30+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-0823-3",
+      "text": "今月分が反映されたってことは、毎月コツコツやってるんだ。で、積立額いくらに設定し",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-0824-4",
+      "scheduled_at": "2026-12-09T08:24:23+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-0824-4",
+      "text": "あら、後払いの仕組み解説か。で、実際にアタシらが気をつけるべき落とし穴って、締め",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1024-1",
+      "scheduled_at": "2026-12-09T10:25:12+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1024-1",
+      "text": "2年で満タンか。SP500とオルカンの配分、どんな感じなの？アタシは新NISAで",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1025-3",
+      "scheduled_at": "2026-12-09T10:25:32+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1025-3",
+      "text": "ふん、年末の整理か。で、NISA枠の残り、まだ埋める予定なの？12月の相場ってボ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1025-4",
+      "scheduled_at": "2026-12-09T10:26:13+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1025-4",
+      "text": "1万ポイント以上の還元って、買い回りでどこまで到達するの？楽天市場で10店舗以上",
+      "status": "posted"
+    },
+    {
       "id": "x-news-20261209-tsukiji-december",
       "scheduled_at": "2026-12-09T12:11:00+09:00",
       "kind": "thread",
       "slug": "20261209-tsukiji-december",
       "text": "築地場外市場の年末の買い出し、空いてるうちに行くなら12/11（金）ごろまでよ。",
-      "status": "reserved"
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1224-0",
+      "scheduled_at": "2026-12-09T12:24:39+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1224-0",
+      "text": "マクドナルドの福袋、締切今日なんだ。で、毎年応募してるの？当選率ってどんな感じな",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1224-1",
+      "scheduled_at": "2026-12-09T12:25:17+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1224-1",
+      "text": "保護猫カフェの支援になるふるさと納税、いいわね。肉球バターケーキって、ちゃんと動",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1225-3",
+      "scheduled_at": "2026-12-09T12:25:59+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1225-3",
+      "text": "で、楽天とSBIどっちにした？アタシは管理画面の使いやすさで楽天にしたけど、セキ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1611-1",
+      "scheduled_at": "2026-12-09T16:11:55+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1611-1",
+      "text": "ふーん、待ってた返礼品が届いたんだ。で、今年はいくら納税する予定なの？限度額ギリ",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1611-2",
+      "scheduled_at": "2026-12-09T16:12:17+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1611-2",
+      "text": "FIRE前後で生活費どう変わったの？働いてた時より減ったのか、意外と変わらないの",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1612-4",
+      "scheduled_at": "2026-12-09T16:12:41+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1612-4",
+      "text": "60％の含み益、やるじゃない。で、J-REITで失敗した銘柄、今も保有してるの？",
+      "status": "posted"
     },
     {
       "id": "x-news-20261209-daibakushow",
@@ -479,7 +591,71 @@
       "kind": "thread",
       "slug": "20261209-daibakushow",
       "text": "『DAIBAKUSHOW 2026』、一般発売で買えるのは各回10,000円の指",
-      "status": "reserved"
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1905-0",
+      "scheduled_at": "2026-12-09T19:05:15+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1905-0",
+      "text": "個人開発でふるさと納税と組み合わせるの、発想いいわね。で、診断結果からそのまま返",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1906-1",
+      "scheduled_at": "2026-12-09T19:06:26+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1906-1",
+      "text": "北海道別海町のホタテ、リピート決定ってやつね。で、ふるさと納税で何度も同じ返礼品",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1906-2",
+      "scheduled_at": "2026-12-09T19:07:01+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1906-2",
+      "text": "徳之島オーガニックソルト、日本初認証なんだ。で、ふるさと納税の返礼品って塩とか調",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-1907-4",
+      "scheduled_at": "2026-12-09T19:07:36+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-1907-4",
+      "text": "スポーツ事業に税金が使われるふるさと納税、いいわね。で、奈良クラブってJ2？J3",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-2218-0",
+      "scheduled_at": "2026-12-09T22:19:12+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-2218-0",
+      "text": "あ、三菱UFJで株と預金の差が出てるんだ。預金金利は据え置きなのに株価の上下で全",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-2219-1",
+      "scheduled_at": "2026-12-09T22:19:30+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-2219-1",
+      "text": "2.5万円プラスか、やるじゃない。で、新NISAの非課税枠、今年はあと何円残って",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-2219-2",
+      "scheduled_at": "2026-12-09T22:19:49+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-2219-2",
+      "text": "英語で発信して海外の開発者にコメントもらえるって、アプリの質が世界レベルってこと",
+      "status": "posted"
+    },
+    {
+      "id": "comment-20261209-2219-4",
+      "scheduled_at": "2026-12-09T22:20:10+09:00",
+      "kind": "comment",
+      "slug": "comment-20261209-2219-4",
+      "text": "ふん、ボーナス払いって無料だから得だと思ってた人、多いんじゃない？で、カード会社",
+      "status": "posted"
     },
     {
       "id": "x-news-20261210-ariake-xmas-ws",
