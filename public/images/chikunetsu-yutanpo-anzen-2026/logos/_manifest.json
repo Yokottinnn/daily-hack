@@ -1,0 +1,12 @@
+{
+ "yamazen.png": {
+  "brand": "山善（YAMAZEN）",
+  "src": "https://www.yamazen.co.jp/themes/yamazen-2025/assets/images/logo/logo_01.svg",
+  "page": "https://www.yamazen.co.jp/",
+  "lic": "商標（識別目的）",
+  "note": "山善 公式サイトのヘッダーのロゴ（改変なし）",
+  "fetched": "2026-11-08",
+  "copied_from": "public/images/electric-blanket-comparison-2026/logos/yamazen.png"
+ },
+ "_todo": "BRUNO のロゴは bruno-inc.com が 403 で取れなかった。回収対象品の購入導線は作らないので、ロゴも置いていない。"
+}
