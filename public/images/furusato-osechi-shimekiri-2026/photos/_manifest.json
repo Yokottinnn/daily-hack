@@ -1,0 +1,10 @@
+{
+  "_note": "各自治体の返礼品の商品画像（出典を記事に表示）。2026-12-09 に Mac の ops/tasks/t1801 が楽天ふるさと納税の返礼品ページの og:image を保存したもの。eyecatch.jpg は scripts/gen-tile6-hero.py で6枚をタイルにした",
+  "sue-hakataiwai.jpg": {"page": "https://item.rakuten.co.jp/f403440-sue/115-1259-08/", "lic": "返礼品の商品画像（出典を記事に表示）", "fetched": "2026-12-09"},
+  "izumisano-itamae.jpg": {"page": "https://item.rakuten.co.jp/f272132-izumisano/y015/", "lic": "返礼品の商品画像（出典を記事に表示）", "fetched": "2026-12-09"},
+  "komaki-senga.jpg": {"page": "https://item.rakuten.co.jp/f232190-komaki/a37_001/", "lic": "返礼品の商品画像（出典を記事に表示）", "fetched": "2026-12-09"},
+  "kyoto-iwamoto.jpg": {"page": "https://item.rakuten.co.jp/f261009-kyoto/a-zv001/", "lic": "返礼品の商品画像（出典を記事に表示）", "fetched": "2026-12-09"},
+  "kyoto-yasaka.jpg": {"page": "https://item.rakuten.co.jp/f261009-kyoto/b2095-r/", "lic": "返礼品の商品画像（出典を記事に表示）", "fetched": "2026-12-09", "note": "記事では未使用"},
+  "kameoka-nomura.jpg": {"page": "https://item.rakuten.co.jp/f262064-kameoka/85162-30039062/", "lic": "返礼品の商品画像（出典を記事に表示）", "fetched": "2026-12-09"},
+  "tagawa-hakata.jpg": {"page": "https://item.rakuten.co.jp/f402061-tagawashi/ht103-0017/", "lic": "返礼品の商品画像（出典を記事に表示）", "fetched": "2026-12-09"}
+}
