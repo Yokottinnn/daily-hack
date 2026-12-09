@@ -1,0 +1,72 @@
+{
+  "id": "chikunetsu-yutanpo",
+  "title": "蓄熱式（充電式）湯たんぽ（山善 YTY-S401H・YTS-M402）",
+  "_note": "仕様は山善の取扱説明書（YAMAZEN BOOK の YTY-S401H と YTS-M402・2026-12-09 にクラウドで PDF を読んだ）と、YAMAZEN BOOK の YTS-M402 の商品ページ、山善ビズコムの YTY-S401H 2個セットのページだけ。他社の機種は公式の数字を読めていないので入れない。BRUNO の蓄熱式湯たんぽ（BOA117）は2020年のリコール対象なので、購入の導線は作らない。Amazon の ASIN は取れていないので検索リンクのまま。YTY-A410（アニマル柄）は手を入れられない別型番なので S401H の must で外している。",
+  "columns": [
+    { "key": "heat", "label": "蓄熱時間（公式・室温20℃）" },
+    { "key": "use", "label": "連続使用時間（公式）" },
+    { "key": "weight", "label": "本体の重さ（公式）" },
+    { "key": "cost", "label": "電気代の目安（1回）" }
+  ],
+  "pricesCheckedAt": null,
+  "items": [
+    {
+      "id": "yamazen-yty-s401h",
+      "brand": "山善",
+      "name": "山善 蓄熱式湯たんぽ（手入れタイプ）YTY-S401H",
+      "badge": "布団内 約8時間・約1.3kg",
+      "summary": "取扱説明書で、蓄熱は約7分。布団内（あんか目的）で約8時間、体に当てて（カイロ目的）約4時間。本体は約1.3kgで、保温カバーは手を入れられる形。使用環境温度は5〜25℃。",
+      "recommended": true,
+      "specs": {
+        "heat": "約7分",
+        "use": "布団内 約8時間／体に当てて 約4時間",
+        "weight": "本体 約1.3kg",
+        "cost": "約1.5円"
+      },
+      "source": "https://book.yamazen.co.jp/support/manual_search/?category=2&subcategory=154",
+      "rakuten": {
+        "keyword": "山善 蓄熱式 湯たんぽ YTY-S401H",
+        "must": ["S401H"],
+        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+      },
+      "yahoo": {
+        "keyword": "山善 蓄熱式 湯たんぽ YTY-S401H",
+        "must": ["S401H"],
+        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+      },
+      "amazon": {
+        "keyword": "山善 蓄熱式 湯たんぽ YTY-S401H",
+        "asin": null
+      }
+    },
+    {
+      "id": "yamazen-yts-m402",
+      "brand": "山善",
+      "name": "山善 蓄熱式 足用湯たんぽ YTS-M402",
+      "badge": "デスクの足元・約4時間",
+      "summary": "取扱説明書で、蓄熱は約10分、連続使用は約4時間。本体は約1.8kgで、足を入れるカバー付き。使用環境温度は5〜25℃。",
+      "recommended": false,
+      "specs": {
+        "heat": "約10分",
+        "use": "約4時間",
+        "weight": "本体 約1.8kg",
+        "cost": "約2.1円"
+      },
+      "source": "https://book.yamazen.co.jp/product/detail/I00009268",
+      "rakuten": {
+        "keyword": "山善 蓄熱式 足用湯たんぽ YTS-M402",
+        "must": ["M402"],
+        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+      },
+      "yahoo": {
+        "keyword": "山善 蓄熱式 足用湯たんぽ YTS-M402",
+        "must": ["M402"],
+        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+      },
+      "amazon": {
+        "keyword": "山善 蓄熱式 足用湯たんぽ YTS-M402",
+        "asin": null
+      }
+    }
+  ]
+}
