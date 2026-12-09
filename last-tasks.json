@@ -1,3 +1,3 @@
 [
-      {"task": "t1810-yutanpo-facts3-1209.sh", "rc": 0, "out": "本文: ```  ``` - rc=0"}
+      {"task": "x640-osechi-reply-and-writeback.sh", "rc": 0, "out": "{rows:[{href:/heng_ji31590/status/2130134589721247936,text:おせち2027、売れ筋は8品よ。  ・板前魂「飛翔」 ・ベルーナ「希」 ・博多久}],reply:null} {ok:true,reply_tweet_id:2130645642733351261,url:https://x.com/heng_ji31590/status/2130645642733351261,captured_via:graphql_r"}
   ]
