@@ -72,6 +72,31 @@ async function googleReauth(page, url) {
   return 'relogged';
 }
 
+// 2026-12-09 利用者「パスコードを保存して、同じ質問をしない」。12/9 の朝、A8 が「ログイン再認証」の画面になり成果を読めなかった。
+// asp-probe.mjs・asp-search.mjs と同じく、Keychain（dailyhack-asp-a8・アカウント＝ログイン ID）の値で入り直し、元の画面を開き直す。値はどこにも書かない
+async function a8Reauth(page, url) {
+  if (!/re-authentication|login/i.test(page.url()) && !(await page.locator('input[type=password]:visible').count())) return 'not-needed';
+  let pass = '', user = '';
+  try {
+    const meta = execFileSync('/usr/bin/security', ['find-generic-password', '-s', 'dailyhack-asp-a8'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    user = (meta.match(/"acct"<blob>="([^"]*)"/) || [])[1] || '';
+    pass = execFileSync('/usr/bin/security', ['find-generic-password', '-s', 'dailyhack-asp-a8', '-w'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).replace(/\n$/, '');
+  } catch { return 'no-keychain'; }
+  if (!pass) return 'no-keychain';
+  const id = page.locator('input[type=text]:visible, input[name=mediaLoginName]:visible').first();
+  if ((await id.count()) && !(await id.inputValue().catch(() => 'x')) && user) { await id.click().catch(() => {}); await id.pressSequentially(user, { delay: 30 }); }
+  const pw = page.locator('input[type=password]:visible').first();
+  if (!(await pw.count())) return 'no-password-field';
+  await pw.click().catch(() => {}); await pw.fill('').catch(() => {}); await pw.pressSequentially(pass, { delay: 30 });
+  await pw.press('Enter').catch(() => {});
+  await page.waitForLoadState('domcontentloaded', { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(4000);
+  if (/re-authentication|login/i.test(page.url())) return 'still-signin';
+  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {});
+  await page.waitForTimeout(2500);
+  return 'relogged';
+}
+
 try {
   for (const e of ENTRY.filter((x) => !process.env.RESULTS_ONLY || process.env.RESULTS_ONLY.split(',').includes(x.id))) {
     lines.push(`## ${e.name}`, '');
@@ -87,6 +112,10 @@ try {
     for (let ui = 0; ui < urls.length; ui++) {
       const u = urls[ui];
       await go(u);
+      if (e.id === 'a8') {
+        const r = await a8Reauth(p, u);
+        if (r !== 'not-needed') lines.push(`- A8 の再ログイン: ${r}`);
+      }
       if (e.id === 'adsense') {
         const r = await googleReauth(p, u);
         if (r !== 'not-needed') lines.push(`- Google の再ログイン: ${r}`);
