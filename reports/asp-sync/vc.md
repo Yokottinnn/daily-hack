@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-08T21:12:06.415Z**
+生成: **2026-12-09T21:12:06.418Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -17,9 +17,8 @@
 | MyLink一括変換 | https://aff.valuecommerce.ne.jp/tools/mylinkEcList |
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
-| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=4933233 |
 | ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
+| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
 | 【JTB】国内宿泊予約(旅館・ホテル)と国内ツアー予約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2024978 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
@@ -36,9 +35,8 @@
 ```text
 ログアウト
 人気ワード：
-タオル|
-VAIO|
-hotels.com
+マウス|
+住宅ローン
 ダッシュボード
 レポート
 詳細検索
@@ -65,15 +63,15 @@ MyLink一括変換
 ITPタグ
 レポートAPI
 Chrome拡張機能
-メッセージ 3
+メッセージ 4
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/07 ～ 2026/12/08
+レポート期間： 2026/11/08 ～ 2026/12/09
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
-ジャルパック 国内ツアー [提携申請済] 256 64 広告プログラムを見る
+ジャルパック 国内ツアー [提携申請済] 263 65 広告プログラムを見る
 Softbank 光 123 45 広告プログラムを見る
 ふるさとチョイス 37 37 広告プログラムを見る
 エアトリ 42 28 広告プログラムを見る
