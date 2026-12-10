@@ -156,6 +156,10 @@ D.U.N.K.の公式Xは、2026年11月28日に「開催決定」を知らせ、12�
 
 <blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/dunk_dance/status/2126556695472013458"></a></blockquote>
 
+12月8日の第1弾発表の投稿は、こちら。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/dunk_dance/status/2130225888599937277"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

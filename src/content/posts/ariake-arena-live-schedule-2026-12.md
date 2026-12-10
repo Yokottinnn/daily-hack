@@ -134,6 +134,12 @@ event:
   <li><div class="checklist-body"><strong>バスより、ゆりかもめと徒歩</strong><p>新豊洲・有明テニスの森から徒歩約8分。</p></div></li>
 </ul>
 
+## SNS ではこう言われている｜大みそかのももいろ歌合戦
+
+ももいろクローバーZの公式Xは、2026年12月4日に「第10回 ももいろ歌合戦」（12月31日・有明アリーナ）の第1弾出演者発表とチケットの抽選受付開始を投稿している。下が公式の投稿よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/mcz517_official/status/2128736008430833986"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
