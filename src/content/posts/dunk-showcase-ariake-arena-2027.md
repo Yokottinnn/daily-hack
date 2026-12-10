@@ -89,7 +89,7 @@ event:
 <tr><td><strong>Ayumu Imazu</strong></td></tr>
 <tr><td><strong>MAZZEL</strong></td></tr>
 <tr><td><strong>ONE OR EIGHT</strong></td></tr>
-<tr><td><strong>s**t kingz</strong></td></tr>
+<tr><td><strong>s*&#8203;*t kingz</strong></td></tr>
 <tr><td><strong>SKY-HI</strong></td></tr>
 <tr><td><strong>STARGLOW</strong></td></tr>
 <tr><td><strong>龍宮城</strong></td></tr>
@@ -162,7 +162,7 @@ D.U.N.K.の公式Xは、2026年11月28日に「開催決定」を知らせ、12�
   <table class="cmp-table spec-table faq-table">
     <tbody>
       <tr><th>D.U.N.K. Showcase 2027はいつ？どこ？</th><td>2027年3月20日（土）・21日（日）・22日（月・祝）の3日間、有明アリーナ（東京都江東区有明1-11-1）で開かれる。</td></tr>
-      <tr><th>第1弾の出演者は誰？</th><td>Ayumu Imazu、MAZZEL、ONE OR EIGHT、s**t kingz、SKY-HI、STARGLOW、龍宮城の7組（2026年12月8日発表）。ほかにも出演者が追加される。</td></tr>
+      <tr><th>第1弾の出演者は誰？</th><td>Ayumu Imazu、MAZZEL、ONE OR EIGHT、s*&#8203;*t kingz、SKY-HI、STARGLOW、龍宮城の7組（2026年12月8日発表）。ほかにも出演者が追加される。</td></tr>
       <tr><th>チケットはいつ・いくらで買える？</th><td>発売日・料金は2026年12月10日時点で未発表。SKY-HI公式サイトのお知らせでは「チケット情報など詳細は後日発表」とされている。</td></tr>
       <tr><th>どの日に誰が出る？</th><td>日割りは2026年12月10日時点で未発表。公式サイトと公式Xの発表を待つ。</td></tr>
     </tbody>
