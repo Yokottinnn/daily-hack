@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T03:01:37Z",
+  "generated_at": "2026-12-10T03:32:00Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 8, "expected": 8, "ai_total": 63, "halted": false, "missing": []},
-  "last_reply": {"at": "2026-12-09T13:20:10.296Z", "age_hours": 13, "stale": true},
+  "last_reply": {"at": "2026-12-09T13:20:10.296Z", "age_hours": 14, "stale": true},
   "supervisor": {"at":"2026-12-09T20:10:51Z","date_jst":"2026-12-10","ran":5,"total":9,"not_run":["comment-warmup","hashtag-follow","badge-followback","mutual-prune"],"fixed":[]},
   "followback_bands": {"with_count":727,"total_rows":1112,"bands":{"1000-4999":{"n":247,"back":40,"mature":247,"mature_back":40,"rate":16.2},"300-999":{"n":188,"back":28,"mature":187,"mature_back":28,"rate":15},"0-99":{"n":128,"back":16,"mature":128,"mature_back":16,"rate":12.5},"5000-49999":{"n":120,"back":7,"mature":120,"mature_back":7,"rate":5.8},"100-299":{"n":41,"back":6,"mature":41,"mature_back":6,"rate":14.6},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":850,"revenge_ghost_already_unfollowed":102,"yes_late":21,"yes":125,"no":13,"pending":1},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
@@ -112,7 +112,7 @@
   "running": null,
   "auth": {
     "ok": true,
-    "expires_at": "2026-12-10T03:19:44Z",
+    "expires_at": "2026-12-10T11:14:48Z",
     "detail": "有効期限内"
   },
   "activity": {
