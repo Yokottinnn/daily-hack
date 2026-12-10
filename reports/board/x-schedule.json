@@ -1,14 +1,6 @@
 {
-  "generated": "2026-12-09T22:01:58.013Z",
+  "generated": "2026-12-10T22:01:08.046Z",
   "posts": [
-    {
-      "id": "x-news-20261203-shintoyosu-xmas-free",
-      "scheduled_at": "2026-12-03T22:05:00+09:00",
-      "kind": "thread",
-      "slug": "20261203-shintoyosu-xmas-free",
-      "text": "【速報】東京クリスマスマーケット2026の新豊洲会場、12/4（金）まで入場無料",
-      "status": "posted"
-    },
     {
       "id": "x-blog-20261204-xmas-market-hikaku",
       "scheduled_at": "2026-12-04T11:53:00+09:00",
@@ -656,14 +648,6 @@
       "slug": "comment-20261209-2219-4",
       "text": "ふん、ボーナス払いって無料だから得だと思ってた人、多いんじゃない？で、カード会社",
       "status": "posted"
-    },
-    {
-      "id": "x-news-20261210-ariake-xmas-ws",
-      "scheduled_at": "2026-12-10T11:57:00+09:00",
-      "kind": "thread",
-      "slug": "20261210-ariake-xmas-ws",
-      "text": "有明ガーデンの12月の手作りイベント、3つが全部そろう土日は12/19（土）・2",
-      "status": "reserved"
     },
     {
       "id": "x-blog-20261211-subway-station-ranking",
