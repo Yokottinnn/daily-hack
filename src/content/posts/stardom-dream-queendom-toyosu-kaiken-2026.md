@@ -161,6 +161,12 @@ event:
   <li><div class="checklist-body"><strong>撮影のルールを先に読む</strong><p>静止画は周りの邪魔にならないように。動画は禁止。</p></div></li>
 </ul>
 
+## SNS ではこう言われている｜公式の告知
+
+スターダムの公式Xは、2026年12月8日に会見の第1弾登壇者と時間・会場を告知している。会見はこれからなので、会場で観た人の感想はまだ無いわ。下が公式の告知よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/wwr_stardom/status/2130269433012842570"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

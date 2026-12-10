@@ -143,6 +143,10 @@ references:
 
 <blockquote class="twitter-tweet" data-lang="ja"><p lang="ja">築地市場跡地再開発 築地まちづくりの合意書が8月6日付で中央区と事業者の間で「合意書」が取り交わされました！ 緑化率40%以上の確保や防災拠点の整備、駐輪場の設置など、安心・安全な街づくり。 今後の「継続協議事項」も含めまとめました。 #中央区 #築地再開発</p>&mdash; アルール@Utako (@UtakoCo) <a href="https://twitter.com/UtakoCo/status/2085325680032543094">2026年8月6日</a></blockquote>
 
+2026年12月の協議会の内容は、中央区議会議員の投稿でも報告されている。「継続協議事項の検討体制」と「築地・東銀座における都市基盤整備方針の検討状況」の報告があった、という内容よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/yamarie0324/status/2130174324942467544"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

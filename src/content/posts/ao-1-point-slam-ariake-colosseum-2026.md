@@ -138,6 +138,10 @@ event:
 
 日本テニス協会（JTA）は、日本予選の初開催を2026年12月8日にプレスリリースで発表している。開催は12月19日なので、会場で観た人の感想はまだ無いわ。
 
+日本テニス協会（JTA）の公式Xは、12月7日に一般参加者7名の決定を投稿している。下が公式の投稿よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/JTA_Alljapan/status/2129878607241892055"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
