@@ -1,0 +1,20 @@
+{
+ "visual.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000524.000062100.html",
+  "credit": "シャトルバスのキービジュアル（プレスリリースの画像）",
+  "rights": "住友不動産商業マネジメント株式会社",
+  "fetched": "2026-12-11"
+ },
+ "timetable.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000524.000062100.html",
+  "credit": "時刻表（プレスリリースの画像）",
+  "rights": "住友不動産商業マネジメント株式会社",
+  "fetched": "2026-12-11"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000524.000062100.html",
+  "credit": "visual.jpg を gen-news-cover.py で 1600×900 に整えたもの",
+  "rights": "住友不動産商業マネジメント株式会社",
+  "fetched": "2026-12-11"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "keyvisual.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000027.000026467.html",
+  "credit": "第3回のキービジュアル（プレスリリースの画像）",
+  "rights": "株式会社ニード",
+  "fetched": "2026-12-11"
+ },
+ "lab.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000027.000026467.html",
+  "credit": "アイデアラボの様子（プレスリリースの画像）",
+  "rights": "株式会社ニード",
+  "fetched": "2026-12-11"
+ },
+ "walk.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000027.000026467.html",
+  "credit": "佃島を歩く街歩きの様子（プレスリリースの画像）",
+  "rights": "株式会社ニード",
+  "fetched": "2026-12-11"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000027.000026467.html",
+  "credit": "keyvisual.jpg を gen-news-cover.py で 1600×900 に整えたもの",
+  "rights": "株式会社ニード",
+  "fetched": "2026-12-11"
+ }
+}

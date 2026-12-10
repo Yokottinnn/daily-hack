@@ -1,0 +1,26 @@
+{
+ "terrace.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000578.000030888.html",
+  "credit": "6階ドリームテラスの会場（プレスリリースの画像）",
+  "rights": "株式会社テレビ朝日",
+  "fetched": "2026-12-11"
+ },
+ "genin.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000578.000030888.html",
+  "credit": "「原因は自分にある。」の手書きネオンアート（プレスリリースの画像）",
+  "rights": "株式会社テレビ朝日",
+  "fetched": "2026-12-11"
+ },
+ "fantastics.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000578.000030888.html",
+  "credit": "FANTASTICSの手書きネオンアート（プレスリリースの画像）",
+  "rights": "株式会社テレビ朝日",
+  "fetched": "2026-12-11"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000578.000030888.html",
+  "credit": "terrace.jpg を gen-news-cover.py で 1600×900 に整えたもの",
+  "rights": "株式会社テレビ朝日",
+  "fetched": "2026-12-11"
+ }
+}
