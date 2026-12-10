@@ -1,0 +1,5 @@
+{
+ "_note": "識別目的で使うロゴ。商標であり自由ライセンスではない。改変しない（CSS の枠は可）。",
+ "dunk-event.svg": {"brand": "D.U.N.K. Showcase", "src": "https://dunk.dance/assets2027/imgs/header_event-logo.svg", "page": "https://dunk.dance/", "note": "公式サイトのヘッダーのロゴ（白抜きなので暗い枠に置く）", "fetched": "2026-12-10"},
+ "ariake-arena.png": {"brand": "有明アリーナ", "src": "https://ariake-arena.tokyo/wp-content/themes/ariake-arena/assets/images/common/logo.png", "page": "https://ariake-arena.tokyo/", "note": "TOKYO ARIAKE ARENA 公式サイトのヘッダーのロゴ", "fetched": "2026-12-08", "copied_from": "public/images/ariake-arena-dec-2026/logos"}
+}
