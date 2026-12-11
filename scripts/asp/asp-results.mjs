@@ -86,7 +86,17 @@ async function a8Reauth(page, url) {
   const id = page.locator('input[type=text]:visible, input[name=mediaLoginName]:visible').first();
   if ((await id.count()) && !(await id.inputValue().catch(() => 'x')) && user) { await id.click().catch(() => {}); await id.pressSequentially(user, { delay: 30 }); }
   const pw = page.locator('input[type=password]:visible').first();
-  if (!(await pw.count())) return 'no-password-field';
+  // 12/11: 12/9〜12/11 の 3 日、ここで no-password-field だった。入力欄が出るのを最大 10 秒待つ。それでも無ければ、画面に出ている入力欄とボタンの名前（値は出さない）を返す
+  await pw.waitFor({ state: 'visible', timeout: 10000 }).catch(() => {});
+  if (!(await pw.count())) {
+    const seen = await page.evaluate(() => {
+      const vis = (e) => !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length);
+      const ins = [...document.querySelectorAll('input')].filter(vis).map((e) => `input[type=${e.type || 'text'}${e.name ? ' name=' + e.name : ''}${e.placeholder ? ' ph=' + e.placeholder.slice(0, 12) : ''}]`);
+      const btns = [...document.querySelectorAll('button, [role=button], input[type=submit], a')].filter(vis).map((b) => (b.innerText || b.value || '').replace(/\s+/g, ' ').trim().slice(0, 14)).filter(Boolean).slice(0, 8);
+      return `${(location.origin + location.pathname).slice(0, 90)} ／ 入力欄: ${ins.join(' ') || 'なし'} ／ ボタン: ${btns.join(' | ') || 'なし'}`;
+    }).catch(() => '画面を読めない');
+    return `no-password-field（${seen}）`;
+  }
   await pw.click().catch(() => {}); await pw.fill('').catch(() => {}); await pw.pressSequentially(pass, { delay: 30 });
   await pw.press('Enter').catch(() => {});
   await page.waitForLoadState('domcontentloaded', { timeout: 20000 }).catch(() => {});
