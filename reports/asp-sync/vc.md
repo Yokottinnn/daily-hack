@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-10T21:12:06.083Z**
+生成: **2026-12-11T13:15:39.740Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -16,18 +16,18 @@
 | 提携候補先 | https://aff.valuecommerce.ne.jp/report/autoMyLink/candidate |
 | MyLink一括変換 | https://aff.valuecommerce.ne.jp/tools/mylinkEcList |
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
+| 冬季休業のお知らせ（アフィリエイトサイト向け） | https://www.valuecommerce.ne.jp/support/maintenance/23362.html |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
-| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
 | Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
+| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
 | 【JTB】国内宿泊予約(旅館・ホテル)と国内ツアー予約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2024978 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
 | FRONTIER基本プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2143156 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
 | 広告主のセール・キャンペーン情報が一覧に。成果につながる投稿ネタがすぐ見つかる！ | https://www.valuecommerce.ne.jp/event/ad_calendar/ |
+| 不動産投資【ランドネット】無料個別相談プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176334 |
 | SOWAKAPURE「国産高麗人参サプリ」定期購入プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176115 |
-| Hyper3D AI 3D生成ツール 有料購入プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176079 |
 | 旅行サイト「Yahoo!トラベル」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2026983 |
 | アフィリエイトサイト運営者利用規約 | http://www.valuecommerce.ne.jp/st_affiliate/terms.html |
 
@@ -36,9 +36,8 @@
 ```text
 ログアウト
 人気ワード：
-チュチュアンナ|
-じゃらん|
-ヒトサラ
+Trip.com|
+近畿日本ツーリスト|
 ダッシュボード
 レポート
 詳細検索
