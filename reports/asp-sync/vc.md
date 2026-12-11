@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-11T13:15:39.740Z**
+生成: **2026-12-11T21:12:06.096Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -18,8 +18,8 @@
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 冬季休業のお知らせ（アフィリエイトサイト向け） | https://www.valuecommerce.ne.jp/support/maintenance/23362.html |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
 | ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
+| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
 | 【JTB】国内宿泊予約(旅館・ホテル)と国内ツアー予約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2024978 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
@@ -36,8 +36,8 @@
 ```text
 ログアウト
 人気ワード：
-Trip.com|
-近畿日本ツーリスト|
+セブン-イレブン|
+kate
 ダッシュボード
 レポート
 詳細検索
@@ -68,12 +68,12 @@ Chrome拡張機能
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/09 ～ 2026/12/10
+レポート期間： 2026/11/10 ～ 2026/12/11
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
-ジャルパック 国内ツアー [提携申請済] 265 66 広告プログラムを見る
-Softbank 光 122 44 広告プログラムを見る
+ジャルパック 国内ツアー [提携申請済] 262 65 広告プログラムを見る
+Softbank 光 121 43 広告プログラムを見る
 ふるさとチョイス 37 37 広告プログラムを見る
 エアトリ 39 26 広告プログラムを見る
 サムスンオンラインショップ 156 26 広告プログラムを見る
