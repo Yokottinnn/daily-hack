@@ -1,0 +1,20 @@
+{
+ "kv.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000527.000062100.html",
+  "credit": "コラボキャンペーンのキービジュアル（プレスリリースの画像）",
+  "rights": "住友不動産商業マネジメント株式会社",
+  "fetched": "2026-12-12"
+ },
+ "menu.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000527.000062100.html",
+  "credit": "コラボフード・ドリンクのメニュー表（プレスリリースの画像）",
+  "rights": "住友不動産商業マネジメント株式会社",
+  "fetched": "2026-12-12"
+ },
+ "eyecatch.jpg": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000527.000062100.html",
+  "credit": "kv.jpg を 16:9 に整えたもの",
+  "rights": "住友不動産商業マネジメント株式会社",
+  "fetched": "2026-12-12"
+ }
+}
