@@ -76,7 +76,7 @@ for (const [key, m] of meta) {
   const st = status[key] || {};
   const ids = (st.ids && st.ids.length ? st.ids : m.ids) || [];
   const sid = (styles[key] && styles[key].style) || "";
-  const base = { key, title: m.title, styleName: styleName.get(sid) || sid };
+  const base = { key, title: (st.missed ? "【出ていない・要対応】" : "") + m.title, styleName: styleName.get(sid) || sid };
   if (ids.length && (st.status === "posted" || m.posted || !st.status)) {
     const t = jst(fromId(ids[0]));
     calendar.push({ ...base, state: "posted", date: t.slice(0, 10), time: t.slice(11, 16), url: "https://x.com/heng_ji31590/status/" + ids[0] });
