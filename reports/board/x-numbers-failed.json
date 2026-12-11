@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:43:31.024Z",
+ "generated": "2026-12-11T21:43:30.397Z",
  "handle": "heng_ji31590",
  "header": {
   "following": null,
@@ -10,11 +10,13 @@
   }
  },
  "debug": {
-  "url": "https://x.com/heng_ji31590",
-  "title": "",
-  "text": ""
+  "url": "https://x.com/account/access",
+  "title": "しばらくお待ちください...",
+  "text": "x.com\nセキュリティ検証の実行\n\nこの Web サイトは、悪意のあるボットから保護するためにセキュリティ サービスを使用しています。このページは、Web サイトがボットではないことを確認している間に表示されます。\n\nRay ID: a687aa516cd24881\nCloudflare によるパフォーマンスとセキュリティ\nプライバシー"
  },
- "debugTabs": [],
+ "debugTabs": [
+  "プライバシー"
+ ],
  "d7": {
   "impressions": null,
   "profileVisits": null,

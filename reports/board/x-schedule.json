@@ -1,14 +1,6 @@
 {
-  "generated": "2026-12-10T22:01:08.046Z",
+  "generated": "2026-12-11T21:59:14.302Z",
   "posts": [
-    {
-      "id": "x-blog-20261204-xmas-market-hikaku",
-      "scheduled_at": "2026-12-04T11:53:00+09:00",
-      "kind": "thread",
-      "slug": "20261204-xmas-market-hikaku",
-      "text": "東京のクリスマスマーケット、2026年は8会場よ。 ・新豊洲（初開催） ・芝公園",
-      "status": "posted"
-    },
     {
       "id": "x-blog-20261205-onsen-ranking",
       "scheduled_at": "2026-12-05T12:08:00+09:00",
@@ -648,14 +640,6 @@
       "slug": "comment-20261209-2219-4",
       "text": "ふん、ボーナス払いって無料だから得だと思ってた人、多いんじゃない？で、カード会社",
       "status": "posted"
-    },
-    {
-      "id": "x-blog-20261211-subway-station-ranking",
-      "scheduled_at": "2026-12-11T12:14:00+09:00",
-      "kind": "thread",
-      "slug": "20261211-subway-station-ranking",
-      "text": "「新宿駅でいちばん利用されてる路線」って知ってる？ 都営新宿線の新宿は1日30万",
-      "status": "reserved"
     },
     {
       "id": "x-blog-20261212-jleague-attendance",
