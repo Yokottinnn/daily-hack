@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x647-read-compose-dom.sh", "rc": 0, "out": " ## 1. post-via-playwright.js の先頭 ```js 47:    // 2026-05-31 fix: dialog 自動 dismiss (notification permission 等で Playwright が死ぬ問題回避) 48:    page.on(dialog, d => { d.dismiss().catch(() =>"}
+  ]
