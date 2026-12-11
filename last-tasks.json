@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x641-buzz-posts-1211.sh", "rc": 0, "out": "---  **対象 6 / X が読めた 6**  LLM 不使用。**$0/回**（1 回きり）。"},
+      {"task": "x642-read-queue-1211.sh", "rc": 0, "out": " ## 1. キューの予約（12/10〜12/13） ``` x-news-20261210-ariake-xmas-ws | status awaiting_approval | x_tweet_id - | chain -,- | last NG thread-main-exec x-blog-20261211-subway-station-ranking | status "}
+  ]
