@@ -1,3 +1,8 @@
 [
-      {"task": "x643-read-missed-publish-logs.sh", "rc": 0, "out": " ## ログ: ariake-xmas-ws ``` -rw-r--r--  1 ny  staff     0 Dec 10 11:57 /Users/ny/.openclaw/workspace/logs/publish-ariake-xmas-ws-oneshot-err.log -rw-r--r--  1 ny  staff     0 Dec 10 11:57 /Users/ny/.openclaw/workspa"}
+      {"task": "t1860-verify-buttons-chikunetsu-yutanpo-rakuten.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印） - 買えるか: 検索結果 46 件のうち、型番「M402」の商品が 1 件（山善 蓄熱式湯たんぽ YTS-M402BE） - 商品: 検索結果 46 件・型番「山善 蓄熱式 足用"},
+      {"task": "t1861-verify-buttons-chikunetsu-yutanpo-yahoo.sh", "rc": 0, "out": "- アフィリエイト: バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった） - 買えるか: 検索結果 30 件（広告・別枠 13 件は数えない）のうち、型番「M402」の商品が 4 件（[山善] 蓄熱式 湯たんぽ 電気湯た�"},
+      {"task": "t1862-verify-buttons-chikunetsu-yutanpo-amazon.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（[山善] 蓄熱式 湯たんぽ 電気湯たんぽ 足用 コードレス 省エネ あんか カイロ 最大連続使"},
+      {"task": "t1863-verify-buttons-bousai-bichiku-rakuten.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に scid=af_pc_etc（楽天アフィリエイト経由の印） - 買えるか: 検索結果 45 件のうち、型番「KOKUBO 100回」の商品が 1 件（緊急簡易トイレ 100回分 汚物袋 処理袋 凝固剤 断水 災害 防災 備蓄 日本�"},
+      {"task": "t1864-verify-buttons-bousai-bichiku-yahoo.sh", "rc": 0, "out": "- アフィリエイト: バリューコマースの転送を通った（LinkSwitch で成果リンクに差し替わった） - 買えるか: **検索結果 30 件に型番「KOKUBO 100回」の商品が無い** - 商品: 検索結果 30 件・型番「KOKUBO 緊急簡易トイレ 100回分 KM-485�"},
+      {"task": "t1865-verify-buttons-bousai-bichiku-amazon.sh", "rc": 0, "out": "- アフィリエイト: 着いた先の URL に tag=dailyhack-22（アソシエイトの印） - 買えるか: その商品のページ（カートに入れるボタンあり）（KOKUBO(コクボ) 緊急簡易トイレ 100回分 非常用 防災 災害 凝固剤 日本製） - 商品: 検索結果"}
   ]
