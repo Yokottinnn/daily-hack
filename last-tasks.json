@@ -1,3 +1,3 @@
 [
-      {"task": "t1850-bousai-bichiku-facts-1211.sh", "rc": 0, "out": "## メーカー｜https://prtimes.jp/main/html/rd/p/000000095.000079439.html エラー: Error: page.goto: Navigation to https://prtimes.jp/main/html/rd/p/000000095.000079439.html is interrupted by another navigation to https://kokubo.co.jp/goods/km-485.html Call log:   - navigating t - rc=0"}
+      {"task": "t1851-bousai-bichiku-facts2-1211.sh", "rc": 0, "out": "74		88	凝固剤1袋あたり	265	192	55	57.0 L	16 個 基本仕様 セット内容	凝固剤15g×30個、汚物袋 ``` - rc=0"}
   ]
