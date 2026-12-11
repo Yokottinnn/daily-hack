@@ -1,3 +1,3 @@
 [
-      {"task": "x650-read-attach-by-chooser.sh", "rc": 0, "out": " textarea の値の長さ: 9 ### 文字を入れたあと ``` {btn"}
+      {"task": "x651-read-post-comment-selectors.sh", "rc": 0, "out": "``` 50:    // primary: tweetTextarea_0 (inline compose、 常時表示 bar) 53:      'div[data-testid^=tweetTextarea_][contenteditable=true]', 54:      'div[data-testid=tweetTextarea_0]', 69:      const replyBtn = await page.$('[data-testid=reply]').catch(()=>"}
   ]
