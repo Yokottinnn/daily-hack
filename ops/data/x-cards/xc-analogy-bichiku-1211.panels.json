@@ -1,0 +1,25 @@
+{
+  "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-analogy-bichiku-1211.panels.json",
+  "_note": "2026-12-11 アナロジー型。素材は blog3 の記事 bousai-bichiku-1nichi-tanka-2026 が取得した各社公式の商品画像（富士ミネラルウォーター・尾西食品・小久保工業所・セイエンタプライズ）。1枚目は公式の商品画像 3 点を並べた自作（加工なし）、2枚目は公式のサバイバルフーズ缶の画像に3通りの合計を載せた自作。出所は画像に出さず ALT に書く。",
+  "imageBase": "public/images/bousai-bichiku-1nichi-tanka-2026",
+  "out": "public/images/xc-analogy-bichiku-1211/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-three.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">防災庁は最低3日・できれば1週間</div><div class=\"t\">備蓄は<em>1人1日</em><br>約2,653円</div><div class=\"g\"><div class=\"c\"><div class=\"p\"><img src=\"photos/fuji-water-2l.jpg\" alt=\"\"></div><b>水 3L</b><span>598円</span></div><div class=\"c\"><div class=\"p\"><img src=\"photos/onisi-gohan.png\" alt=\"\"></div><b>ごはん 3食</b><span>1,230円</span></div><div class=\"c\"><div class=\"p\"><img src=\"photos/kokubo-toilet-100.jpg\" alt=\"\"></div><b>トイレ 5回</b><span>825円</span></div></div><div class=\"n\">尾西の白飯で選んだ場合。水とトイレは<br>どの銘柄でも合計 約1,423円で動かない</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#2A1923;color:#fff;overflow:hidden;padding:44px}\n.k{display:inline-block;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin-top:20px;font-size:92px;font-weight:900;line-height:1.12}.t em{font-style:normal;color:#FF7FAF}\n.g{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}\n.c{background:#3a2331;border-radius:20px;padding:16px;text-align:center}.p{height:300px;background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden}.p img{max-height:280px;max-width:100%;object-fit:contain}\n.c b{display:block;margin-top:14px;font-size:34px;font-weight:900}.c span{display:block;margin-top:2px;font-size:48px;font-weight:900;color:#F5C518}\n.n{margin-top:30px;font-size:30px;font-weight:700;line-height:1.55;color:#f0dfe7}",
+      "alt": "備蓄の1人1日の費用を、水3L（598円）・ごはん3食（1,230円）・簡易トイレ5回（825円）で並べたカード。合計は約2,653円。使った商品は、富士ミネラルウォーターの保存水、尾西食品のアルファ米、小久保工業所の簡易トイレ。画像：各社の公式の商品画像。価格は2026年12月11日に各社の公式ページで確認"
+    },
+    {
+      "file": "2-three-plans.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">非常食の選び方で変わる</div><div class=\"t\">1週間分は<br><em>18,571円〜31,283円</em></div><div class=\"row\"><div class=\"ph\"><img src=\"photos/survival-foods-can.jpg\" alt=\"\"></div><div class=\"tb\"><div class=\"hh\"><span>非常食</span><span>1日</span><span>1週間</span></div><div class=\"r\"><span>尾西の白飯</span><span>2,653円</span><span>18,571円</span></div><div class=\"r\"><span>クラッカー大缶</span><span>3,302円</span><span>23,114円</span></div><div class=\"r\"><span>チキンカレー大缶</span><span>4,469円</span><span>31,283円</span></div></div></div><div class=\"bar\"><b>簡易トイレは箱買いに注意</b>100回分の箱は1人3日でも<em>22,580円</em></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#2A1923;color:#fff;overflow:hidden;padding:44px}\n.k{display:inline-block;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin-top:20px;font-size:76px;font-weight:900;line-height:1.15}.t em{font-style:normal;color:#FF7FAF}\n.row{margin-top:40px;display:grid;grid-template-columns:330px 1fr;gap:24px}\n.ph{height:480px;border-radius:20px;overflow:hidden;background:#fff}.ph img{height:480px;width:auto;margin-left:-90px}\n.tb{background:#3a2331;border-radius:20px;padding:10px 22px}.hh,.r{display:grid;grid-template-columns:1.5fr 1fr 1.1fr;align-items:center;gap:6px}.hh{font-size:24px;font-weight:700;color:#d9c3cf;padding:12px 0;border-bottom:2px solid rgba(255,255,255,.2)}.r{padding:30px 0;border-bottom:2px solid rgba(255,255,255,.12);font-size:30px;font-weight:700}.r:last-child{border-bottom:0}.r span:last-child{font-size:36px;color:#F5C518;font-weight:900}\n.bar{position:absolute;left:44px;right:44px;bottom:44px;background:#F5C518;color:#2A1923;border-radius:22px;padding:22px 30px;font-size:40px;font-weight:900;line-height:1.4}.bar b{display:block;font-size:28px}.bar em{font-style:normal;background:#2A1923;color:#F5C518;border-radius:10px;padding:0 12px;margin-left:6px}",
+      "alt": "備蓄の1人1日・1週間の費用を3通りで比べた表。尾西食品の白飯なら1日2,653円・1週間18,571円、サバイバルフーズのクラッカー大缶なら3,302円・23,114円、チキンカレー大缶なら4,469円・31,283円。水とトイレは共通。簡易トイレは100回分の箱を買うと、1人3日でも22,580円。画像：セイエンタプライズ サバイバルフーズの公式の商品画像。価格は2026年12月11日に各社の公式ページで確認"
+    }
+  ]
+}
