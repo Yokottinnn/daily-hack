@@ -1,3 +1,3 @@
 [
-      {"task": "t1870-a8-open-login-1211.sh", "rc": 0, "out": "- 既存のタブ: 5 枚 - 開いたタブ: 題名「ログイン再認証｜A8.netメディア管理画面」／住所 https://media-console.a8.net/common/re-authentication?messageType=login_required - 画面: パスワード欄 false／「信頼する」のチェック false／認証の文言 fals"}
+      {"task": "x646-read-compose-dialog.sh", "rc": 0, "out": " ## 1. post-via-playwright.js の先頭 ```js 47:    // 2026-05-31 fix: dialog 自動 dismiss (notification permission 等で Playwright が死ぬ問題回避) 48:    page.on(dialog, d => { d.dismiss().catch(() =>"}
   ]
