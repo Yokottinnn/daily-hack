@@ -1,0 +1,7 @@
+{
+ "fuji-mineral.png": {"brand": "富士ミネラルウォーター", "src": "https://www.fujimineral.jp/_common/img/logo.svg", "page": "https://www.fujimineral.jp/", "lic": "商標（識別目的）", "note": "公式サイトのヘッダーのロゴ（SVGをPNGにしただけ・改変なし）", "fetched": "2026-12-11"},
+ "onisi.png": {"brand": "尾西食品", "src": "https://www.onisifoods.co.jp/assets/img/common/logo.png", "page": "https://www.onisifoods.co.jp/", "lic": "商標（識別目的）", "note": "公式サイトのヘッダーのロゴ（改変なし）", "fetched": "2026-12-11"},
+ "sei-enterprise.jpg": {"brand": "セイエンタプライズ（サバイバルフーズ総販売元）", "src": "https://www.sei-inc.co.jp/wp-content/themes/sei/images/pc%E2%88%92logosub.jpg", "page": "https://www.sei-inc.co.jp/", "lic": "商標（識別目的）", "note": "公式サイトのヘッダーのロゴ（改変なし）", "fetched": "2026-12-11"},
+ "kokubo.png": {"brand": "小久保工業所（KOKUBO）", "src": "https://kokubo.co.jp/asset/images/common/logo.svg", "page": "https://kokubo.co.jp/", "lic": "商標（識別目的）", "note": "公式サイトのヘッダーのロゴ（SVGをPNGにしただけ・改変なし）", "fetched": "2026-12-11"},
+ "_todo": "アイリスオーヤマのロゴは公式のロゴ画像の URL が 403/HTML で取れなかったため置いていない。"
+}
