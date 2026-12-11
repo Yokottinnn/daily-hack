@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x644-diagnose-compose.sh", "rc": 0, "out": "#!/usr/bin/env node /**  * post-via-playwright.js v3 (2026-05-15: GraphQL response 捕捉、main post の tweet_id 確実取得)  * Args: <text-base64> [<image-path>]  *"},
+      {"task": "x645-disable-hashtag-follow.sh", "rc": 0, "out": "ai.openclaw.hashtag-follow.plist.pre020.20260822-153905 --- print（載っていなければ Could not find が出る） Bad request. Could not find service ai.openclaw.hashtag-follow in domain for user gui: 501 ```"}
+  ]
