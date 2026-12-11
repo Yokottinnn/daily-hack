@@ -185,6 +185,15 @@ Wish Neon Parkは、臨海副都心の冬の体験型イルミネーション「
   <li><div class="checklist-body"><strong>『START UP！ドリームエンタ』を見たい人は12月18日以降</strong><p>この番組のネオンアートだけ、2026年12月18日（金）からセントラル広場に出る。</p></div></li>
 </ul>
 
+<table class="cmp-table">
+<thead><tr><th>見たいもの</th><th>いつ・どこで</th></tr></thead>
+<tbody>
+<tr><td>ネオンアートの全体</td><td>2026年12月10日（木）〜12月31日（木）の16:00〜21:00・6F ドリームテラス</td></tr>
+<tr><td>『START UP！ドリームエンタ』のネオンアート</td><td>2026年12月18日（金）以降</td></tr>
+<tr><td>スタンプラリー（11か所）・限定メッセージ映像</td><td>会場内・スマホで参加（入場は無料）</td></tr>
+</tbody>
+</table>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
