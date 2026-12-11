@@ -1,0 +1,25 @@
+{
+  "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-news-wish-neon-park-1211.panels.json",
+  "_note": "2026-12-11 毎日の候補づくり。素材はテレビ朝日のプレスリリース画像（blog3 の記事 wish-neon-park-tokyo-dream-park-2026 が PR TIMES から取得済み）。1枚目は公式の会場写真を加工せず正方形へ（余白はぼかし）。2枚目は公式のネオンアート写真（右半分を切り出し）に要点を載せた自作。人物写真（左半分）は使わない。出所は画像に出さず ALT に書く。",
+  "imageBase": "public/images/wish-neon-park-tokyo-dream-park-2026",
+  "out": "public/images/xc-news-wish-neon-park-1211/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-official.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/terrace.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/terrace.jpg\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#06060f}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(30px) brightness(.55)}\n.fg{position:absolute;left:0;top:236px;width:1080px;height:607px;object-fit:cover;filter:drop-shadow(0 18px 40px rgba(0,0,0,.5))}",
+      "alt": "有明の東京ドリームパーク6階ドリームテラスの夜。手書きのネオンアートが並び、手前に「Wish Neon Park」の看板がある。画像：株式会社テレビ朝日（2026年12月9日のプレスリリース）"
+    },
+    {
+      "file": "2-neon.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">12/10（木）〜12/31（木）</div><div class=\"t\">Wish Neon Park<br><em>入場無料</em></div><div class=\"row\"><div class=\"ph\"><img src=\"photos/genin.jpg\" alt=\"\"></div><div class=\"info\"><div class=\"i\"><b>時間</b>16:00〜21:00</div><div class=\"i\"><b>場所</b>東京ドリームパーク6階<br>ドリームテラス（有明3丁目）</div><div class=\"i\"><b>中身</b>10番組の手書きネオン<br>スマホをかざすと限定映像</div></div></div><div class=\"bar\"><b>スタンプ11か所</b>集めると、6階のUMIKAZE KITCHENが<em>5%引き</em></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#10101e;color:#fff;overflow:hidden;padding:44px 44px}\n.k{display:inline-block;font-size:30px;font-weight:900;color:#10101e;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin-top:20px;font-size:84px;font-weight:900;line-height:1.12}.t em{font-style:normal;color:#5BE3FF}\n.row{margin-top:36px;display:grid;grid-template-columns:480px 1fr;gap:28px}\n.ph{width:480px;height:480px;border-radius:22px;overflow:hidden;background:#000}.ph img{height:480px;width:auto;margin-left:-700px;display:block}\n.info{display:flex;flex-direction:column;gap:18px}.i{background:#1c1c33;border-radius:18px;padding:18px 22px;font-size:32px;font-weight:700;line-height:1.45}.i b{display:block;font-size:24px;color:#F5C518;margin-bottom:4px}\n.bar{position:absolute;left:44px;right:44px;bottom:44px;background:#F5C518;color:#10101e;border-radius:22px;padding:22px 30px;font-size:38px;font-weight:900;line-height:1.4}.bar b{display:block;font-size:28px}.bar em{font-style:normal;background:#10101e;color:#F5C518;border-radius:10px;padding:0 12px;margin-left:6px}",
+      "alt": "東京ドリームパークのWish Neon Parkで展示される手書きネオンアート（『目指せ夢の東京ドーム』）。会期は2026年12月10日から12月31日、入場無料、16:00〜21:00、6階ドリームテラス（有明3丁目）。参加は10番組・コンテンツで、スマートフォンをかざすと限定メッセージ映像が見られる。スタンプラリー11か所を集めると6階のUMIKAZE KITCHENの会計が5%割引になる。画像：株式会社テレビ朝日（2026年12月9日のプレスリリース）の写真を切り出して作成"
+    }
+  ]
+}

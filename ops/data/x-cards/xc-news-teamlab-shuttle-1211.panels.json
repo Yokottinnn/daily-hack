@@ -1,0 +1,25 @@
+{
+  "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-news-teamlab-shuttle-1211.panels.json",
+  "_note": "2026-12-11 毎日の候補づくり。素材は住友不動産商業マネジメントのプレスリリース画像（blog3 の記事 teamlab-ariake-garden-shuttle-bus-2026 が PR TIMES から取得済み）。1枚目は公式のキービジュアルを加工せず正方形へ（余白はその画像のぼかし）。2枚目は公式の時刻表の画像に、乗る条件を足した自作の合成。出所は画像に出さず ALT に書く。",
+  "imageBase": "public/images/teamlab-ariake-garden-shuttle-bus-2026",
+  "out": "public/images/xc-news-teamlab-shuttle-1211/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-official.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/visual.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/visual.jpg\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.6)}\n.fg{position:absolute;left:0;top:140px;width:1080px;height:800px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+      "alt": "有明ガーデンとチームラボプラネッツ TOKYOを結ぶ無料シャトルバスのキービジュアル。東京駅からチームラボまで20分、チームラボから有明ガーデンまで5分、有明ガーデンから東京駅まで30分と書かれている。画像：住友不動産商業マネジメント（2026年12月10日のプレスリリース）"
+    },
+    {
+      "file": "2-timetable.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">12/14（月）〜2027/6/11（金）・平日だけ</div><div class=\"t\">東京駅→チームラボ<br><em>無料バス</em>の時刻表</div><div class=\"tt\"><img src=\"photos/timetable.jpg\" alt=\"\"></div><div class=\"cards\"><div class=\"c\"><b>乗れる人</b>チームラボプラネッツの<br>入場チケットを見せる人だけ</div><div class=\"c\"><b>定員</b>1便33名<br>1日6便</div><div class=\"c\"><b>運休</b>土日と<br>12/31</div></div><div class=\"n\">所要時間<br>東京駅→チームラボ 約20分<br>チームラボ→有明ガーデン 約5分<br>有明ガーデン→東京駅 約30分</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#2A1923;color:#fff;overflow:hidden;padding:44px 44px}\n.k{display:inline-block;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin-top:20px;font-size:72px;font-weight:900;line-height:1.18}.t em{font-style:normal;color:#FF7FAF}\n.tt{margin-top:40px;background:#fff;border-radius:18px;padding:14px;overflow:hidden}.tt img{display:block;width:100%}\n.cards{margin-top:34px;display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:16px}.n{margin-top:36px;font-size:32px;font-weight:700;line-height:1.55;color:#f0dfe7}\n.c{background:#3a2331;border-radius:18px;padding:18px 20px;font-size:27px;font-weight:700;line-height:1.5}.c b{display:block;font-size:26px;color:#F5C518;margin-bottom:6px}",
+      "alt": "チームラボプラネッツ TOKYOと有明ガーデンを結ぶ無料シャトルバスの時刻表。東京駅発は11:00・12:35・14:00・16:35・18:00・19:25の1日6便で、東京駅からチームラボまで約20分。運行は2026年12月14日から2027年6月11日までの平日、定員33名、12月31日は運休。乗れるのはチームラボプラネッツ TOKYOの入場チケットを提示した人だけ。出典：住友不動産商業マネジメント（2026年12月10日のプレスリリース）の時刻表に、記事の内容を足して作成"
+    }
+  ]
+}
