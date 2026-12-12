@@ -376,6 +376,9 @@ tr[data-ccount]::after{top:4px;right:4px}
   <div class="c" data-cid="x.review-link"><div class="b"><b>投稿レビューページ</b>：文面の書き換え・画像へのコメント・型の変更はこちらで。<a href="https://claude.ai/artifact/1o7gjZZghit8kn3W4AXUdH" target="_blank" rel="noopener">レビューページを開く</a></div></div>
   <p class="src" id="xdrafts-meta">下書きの一覧を読み込み中</p>
   <div class="list" id="xdrafts"><p class="empty">読み込み中</p></div>
+  <h2 data-cid="x.actions.head">X の動き（日別のフォロー・解除・コメント）</h2>
+  <p class="src" id="xactions-meta">Mac が毎朝、実際に押した数を数えて書きます（読み込み中）</p>
+  <div class="tbl"><table><thead><tr><th>日</th><th>フォロー（こちらから）</th><th>解除</th><th>コメント（他人の投稿へ）</th></tr></thead><tbody id="tbl-xactions"><tr><td colspan="4" class="empty">データ待ち</td></tr></tbody></table></div>
   <h2>X の収益化までの距離</h2>
   <div class="tbl"><table><thead><tr><th>条件</th><th>いま</th><th>足りない</th></tr></thead><tbody id="tbl-xcond"><tr><td colspan="3" class="empty">データ待ち</td></tr></tbody></table></div>
   <p class="src">数字は共通戦略の「共有の数字」から（X 担当のセッションが一次情報で更新）。返信の表示は条件に数えられない。</p>
@@ -1028,7 +1031,7 @@ tr[data-ccount]::after{top:4px;right:4px}
   function renderThread(){ if(!target) return; const mine=ALL.filter(c=>c.cid===target.cid).sort((a,b)=>a.createdAt.localeCompare(b.createdAt)); $('#panel-thread').replaceChildren(...mine.map(c=>renderComment(c,false))); }
 
   // ---- 保存先 ----
-  let db=null, SNAP=null;
+  let db=null, SNAP=null, XACT_DB=null;
   (async()=>{
     try{ db=window.claude&&window.claude.use?await window.claude.use('db'):null; }catch(e){ db=null; }
     const sendBtn=$('#panel-send');
@@ -1055,6 +1058,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     $$('#fb-filters button').forEach(b=>b.addEventListener('click',()=>{ fbF=b.dataset.f; $$('#fb-filters button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false')); renderList(); }));
     // スナップショット・更新履歴
     db.collection('ideas').onSnapshot(snap=>{ IDEAS=snap.docs.map(d=>Object.assign({id:d.id},d.data())); ideaFilters(); renderIdeas(); renderHome(); const n=IDEAS.filter(t=>t.status==='idea').length, b=$('a[data-page="ideas"] .badge',toc); if(b){ b.hidden=!n; b.textContent=n; } },()=>{ $('#ideas').innerHTML='<p class="empty">読み込めませんでした。</p>'; });
+    db.doc('xactions/current').onSnapshot(s=>{ if(s.exists){ const d=s.data(); XACT_DB=d; try{ renderXActions(d); }catch(e){} } },()=>{});
     db.doc('xdrafts/current').onSnapshot(s=>{ const d=s.exists?s.data():null; renderXDrafts(d); XCAL=(d&&d.calendar)||[]; renderXCal(); renderHome(); },()=>{ $('#xdrafts-meta').textContent='読み込めませんでした。'; });
     db.collection('linkplan').onSnapshot(snap=>{ LINKS=snap.docs.map(d=>Object.assign({id:d.id},d.data())); renderLinkplan(); },()=>{});
     db.doc('results/latest').onSnapshot(s=>{ RESULTS=s.exists?s.data():null; renderResults(); if(SNAP) renderCalc(); renderHome(); },()=>{});
@@ -1145,6 +1149,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     ].map(([t,v,dl,s2,cid])=>'<div class="tile" data-cid="'+cid+'"><div class="k">'+esc(t)+'</div><div class="v">'+esc(v)+dl+'</div><div class="s">'+esc(s2)+'</div></div>').join('');
     $('#tbl-month').innerHTML=(S.monthly||[]).map(m=>'<tr data-cid="now.month.'+m.month+'"><td>'+m.month+(m.days&&m.days<28?'（'+m.days+' 日分）':'')+'</td><td class="num">'+fmtN(m.published||0)+'</td><td class="num">'+fmtN(m.updated||0)+'</td><td class="num">'+(m.visits!=null?fmtN(m.visits):'—')+'</td><td class="num">'+(m.human!=null?fmtN(m.human):'—')+'</td><td class="num"><b>'+(m.pvHuman!=null?fmtN(m.pvHuman):'—')+'</b>'+(m.pvDays&&m.days&&m.pvDays<m.days?'<br><span class="status">'+m.pvDays+' 日分</span>':'')+'</td><td class="num">'+(m.pvAll!=null?fmtN(m.pvAll):'—')+'</td><td class="num">'+(m.pageViews!=null?fmtN(m.pageViews):'—')+'</td><td class="num">'+(m.uniquesSum!=null?fmtN(m.uniquesSum):'—')+'</td></tr>').join('')||'<tr><td colspan="9" class="empty">データなし</td></tr>';
     renderX(S);
+    try{ const _a=(S.home&&S.home.xActions)||null; renderXActions(XACT_DB&&(!_a||String(XACT_DB.generated||'')>=String(_a.generated||''))?XACT_DB:_a); }catch(e){}
     const X=S.xShared||[], xv=(k)=>(X.find(r=>r.k===k)||{}).v||'—';
     $('#x-tiles').innerHTML=[['認証済みフォロワー（収益化の条件 500）',xv('認証済みフォロワー'),'x.verified'],['フォロワー',xv('フォロワー'),'x.followers'],['表示（7 日・返信を含む）',xv('インプレッション（7 日）'),'x.imp7'],['認証済みの表示（90 日・条件 50 万）',xv('認証済みインプレッション（90 日・ホーム・返信除く）'),'x.vimp']].map(([t,v,cid])=>'<div class="tile" data-cid="'+cid+'"><div class="k">'+esc(t)+'</div><div class="v" style="font-size:20px">'+esc(v)+'</div><div class="s">'+esc(((X.find(r=>r.k==='フォロワー')||{}).at)||'')+'</div></div>').join('');
     const vf=parseInt(String(xv('認証済みフォロワー')).replace(/,/g,''),10), vi=parseInt(String(xv('認証済みインプレッション（90 日・ホーム・返信除く）')).replace(/,/g,''),10);
@@ -1365,6 +1370,13 @@ tr[data-ccount]::after{top:4px;right:4px}
     box.innerHTML=cells.join(''); applyCounts(); }
   document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('#cal-prev,#cal-next'); if(!b||!calYM) return; calYM.m+=b.id==='cal-next'?1:-1; if(calYM.m<0){calYM.m=11;calYM.y--;} if(calYM.m>11){calYM.m=0;calYM.y++;} renderXCal(); });
 
+  // ---- X の動き（日別の実数。Mac の x-actions.mjs が followed.json・各ログ・キューから数える。0 の日は赤く出す＝止まった日が見える）----
+  function renderXActions(A){ const tb=$('#tbl-xactions'), meta=$('#xactions-meta'); if(!tb) return;
+    if(!A||!A.days||!A.days.length){ if(meta) meta.textContent='まだ届いていません。Mac の朝のジョブ（mac-weekly）が書きます。'; return; }
+    const L=A.days.slice(-14).reverse(); const z=(n)=>n===0?' style="color:#c0392b;font-weight:700"':'';
+    if(meta) meta.textContent='更新 '+String(A.generated||'').replace('T',' ').slice(0,16)+'（UTC）・最後のコメント '+((A.lastCommentAt||A.last_comment_at)?String(A.lastCommentAt||A.last_comment_at).replace('T',' ').slice(0,16)+'（UTC）':'記録なし')+'・赤は 0 件の日';
+    tb.innerHTML=L.map(d=>'<tr><td>'+esc(d.date.slice(5).replace('-','/'))+'</td><td class="num"'+z(d.follow)+'>'+fmtN(d.follow)+'</td><td class="num"'+z(d.unfollow)+'>'+fmtN(d.unfollow)+'</td><td class="num"'+z(d.comment)+'>'+fmtN(d.comment)+'</td></tr>').join('');
+  }
   function renderXDrafts(D){ const box=$('#xdrafts'), meta=$('#xdrafts-meta'), home=$('#home-xdrafts'); if(!box) return;
     const L=((D&&D.drafts)||[]);
     meta.textContent=D?('更新 '+String(D.updatedAt||'').replace('T',' ').slice(0,16)+'・'+L.length+' 組（投稿していないものだけ）'):'まだ届いていません。';

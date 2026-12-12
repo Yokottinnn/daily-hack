@@ -451,6 +451,9 @@ const xSchedRaw = json(show(HB, 'reports/board/x-schedule.json'));
 // 2026-12-12 利用者「自ら投稿した文章だけの投稿スケジュールにして。他人の投稿への返信をカレンダーに含めないで」: 返信・コメント・DM（kind が dm・reply・comment、id が comment- で始まるもの）は除く。除いてから 60 件に切る
 const xSchedOwn = (p) => !/^(dm|reply|comment)$/i.test(String(p?.kind || '')) && !/^comment-/.test(String(p?.id || ''));
 const xSchedule = xSchedRaw ? { generated: xSchedRaw.generated || xSchedRaw.generatedAt || null, items: (Array.isArray(xSchedRaw) ? xSchedRaw : (xSchedRaw.posts || xSchedRaw.items || xSchedRaw.schedule || [])).filter(xSchedOwn).slice(0, 60) } : null;
+// X の動き（日別のフォロー・解除・コメント。Mac の mac-weekly が reports/board/x-actions.json に書く・2026-12-12）。まだ無ければ null
+const xActionsRaw = json(show(HB, 'reports/board/x-actions.json'));
+const xActions = xActionsRaw && Array.isArray(xActionsRaw.days) ? { generated: xActionsRaw.generated || null, today: xActionsRaw.today || null, lastCommentAt: xActionsRaw.last_comment_at || null, days: xActionsRaw.days.slice(-30) } : null;
 // 依頼表の「未対応」「対応中」を宛先ごとに数える（blog2 は blog3 に数える）
 const reqText = fs.existsSync(path.join(ROOT, 'docs/cross-session-requests.md')) ? fs.readFileSync(path.join(ROOT, 'docs/cross-session-requests.md'), 'utf8') : '';
 const reqOpen = { blog3: 0, tweet2: 0, affiliate: 0 }, reqNew = { blog3: 0, tweet2: 0, affiliate: 0 };
@@ -524,7 +527,7 @@ if (resultsDoc) {
 }
 // ⑤ manual.json の blocked のうち、データからは見えないもの（自動の行に当たらなかった key）も出す（what が書いてあるものだけ）
 for (const k of Object.keys(manual.blocked || {})) { const m = blockedNote(k); if (m && m.what && !blocked.some((b) => b.key === k)) blocked.push({ key: k, kind: m.kind || 'manual', what: m.what, impact: m.impact || null, fix: m.fix || null, status: m.status || null, since: m.since || null, src: m.src || 'ops/data/board/manual.json の blocked' }); }
-const home = { today: jstToday, end: homeEnd, blogPlan, events, xSchedule, requests: { open: reqOpen, new7: reqNew }, openPRs, stale: staleList, macFail, deadlines: manual.deadlines || [], blocked, blockedChecked: new Date().toISOString() };
+const home = { today: jstToday, end: homeEnd, blogPlan, events, xSchedule, xActions, requests: { open: reqOpen, new7: reqNew }, openPRs, stale: staleList, macFail, deadlines: manual.deadlines || [], blocked, blockedChecked: new Date().toISOString() };
 
 // ---------- 成果報酬つき比較記事の観察（2026-12-05・利用者「直近あまり記事が上がっていない／リライトと状況観察ができていない」） ----------
 // 公開のペース・14 日たっても検索表示が 0 の記事・リライト候補・docs/rewrite-log.md の前後の差・比較記事全体の合計。AI 不使用。作り方は compare-watch.mjs
