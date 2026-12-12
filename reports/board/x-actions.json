@@ -1,21 +1,8 @@
 {
- "generated": "2026-12-12T12:44:47.780Z",
- "today": "2026-12-12",
+ "generated": "2026-12-12T15:53:30.653Z",
+ "today": "2026-12-13",
  "last_comment_at": "2026-12-09T13:20:10.296Z",
  "days": [
-  {
-   "date": "2026-11-13",
-   "follow": 10,
-   "follow_by": {
-    "badge-followback": 10
-   },
-   "unfollow": 20,
-   "unfollow_by": {
-    "follow-balance": 20,
-    "mutual-prune": 0
-   },
-   "comment": 14
-  },
   {
    "date": "2026-11-14",
    "follow": 5,
@@ -372,6 +359,16 @@
   },
   {
    "date": "2026-12-12",
+   "follow": 0,
+   "follow_by": {},
+   "unfollow": 0,
+   "unfollow_by": {
+    "follow-balance": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-12-13",
    "follow": 0,
    "follow_by": {},
    "unfollow": 0,
