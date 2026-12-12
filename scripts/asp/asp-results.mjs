@@ -45,7 +45,7 @@ const readTables = () => p.evaluate(() => [...document.querySelectorAll('table')
   head: [...t.querySelectorAll('thead th, tr:first-child th')].map((x) => x.innerText.replace(/\s+/g, ' ').trim()).slice(0, 16),
   rows: [...t.querySelectorAll('tbody tr')].slice(0, 40).map((r) => [...r.children].map((c) => c.innerText.replace(/\s+/g, ' ').trim()).slice(0, 16)),
 })));
-const result = { generatedAt: new Date().toISOString(), asps: {} };
+const result = { generatedAt: new Date().toISOString(), asps: {}, reauth: {} };   // reauth: 再ログインの結果（値は入れない）。クラウドからも A8 の失敗の理由を読めるように（2026-12-13）
 
 // 2026-12-05 利用者「また何回もログインするのは辛い。パスワードを保存して、常にログインできるように」。
 // AdSense が Google の本人確認（accounts.google.com）に飛ばされたら、Keychain（dailyhack-asp-adsense・アカウント＝ログイン ID）の値で入り直す。値はどこにも書かない
@@ -124,10 +124,12 @@ try {
       await go(u);
       if (e.id === 'a8') {
         const r = await a8Reauth(p, u);
+        result.reauth.a8 = r;
         if (r !== 'not-needed') lines.push(`- A8 の再ログイン: ${r}`);
       }
       if (e.id === 'adsense') {
         const r = await googleReauth(p, u);
+        result.reauth.google = r;
         if (r !== 'not-needed') lines.push(`- Google の再ログイン: ${r}`);
       }
       if (e.wait) await p.waitForTimeout(e.wait);
