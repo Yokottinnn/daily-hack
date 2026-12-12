@@ -1,3 +1,1 @@
-[
-      {"task": "x654-patch-new-composer.sh", "rc": 0, "out": "``` ## DRYRUN（2 枚＋ALT・投稿しない） ``` [post-via-playwright] attached 2/2 image(s) {ok:false,step:alt-text,error:locator.fill: Timeout 30000ms exceeded.nCall log:n  - waiting for locator('[role=dialog]').last().locator('textarea').first()n    - locator resolved to <textarea rows=3 id=_"}
-  ]
+[]
