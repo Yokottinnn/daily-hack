@@ -1,3 +1,1 @@
-[
-      {"task": "x687-kickstart-balance-read-candidates.sh", "rc": 0, "out": "``` 15:CONFIG=/Users/ny/.openclaw/openclaw.json 16:eval $(/usr/local/bin/node -e  24:CAN=$(/usr/local/bin/node $SCRIPTS/comment-state.js can-comment 2>&1) 25:CAN_"}
-  ]
+[]
