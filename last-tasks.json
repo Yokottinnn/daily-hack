@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "t1890-hikkoshi-tanshin-facts-1212.sh", "rc": 0, "out": "エラー: Error: page.goto: Download is starting Call log:   - navigating to https://www.mlit.go.jp/common/001233073.xlsx, waiting until domcontentloaded  - rc=0"}
+  ]
