@@ -1,0 +1,383 @@
+{
+ "generated": "2026-12-12T12:44:47.780Z",
+ "today": "2026-12-12",
+ "last_comment_at": "2026-12-09T13:20:10.296Z",
+ "days": [
+  {
+   "date": "2026-11-13",
+   "follow": 10,
+   "follow_by": {
+    "badge-followback": 10
+   },
+   "unfollow": 20,
+   "unfollow_by": {
+    "follow-balance": 20,
+    "mutual-prune": 0
+   },
+   "comment": 14
+  },
+  {
+   "date": "2026-11-14",
+   "follow": 5,
+   "follow_by": {
+    "badge-followback": 5
+   },
+   "unfollow": 2,
+   "unfollow_by": {
+    "follow-balance": 2,
+    "mutual-prune": 0
+   },
+   "comment": 11
+  },
+  {
+   "date": "2026-11-15",
+   "follow": 2,
+   "follow_by": {
+    "badge-followback": 2
+   },
+   "unfollow": 6,
+   "unfollow_by": {
+    "follow-balance": 6,
+    "mutual-prune": 0
+   },
+   "comment": 27
+  },
+  {
+   "date": "2026-11-16",
+   "follow": 4,
+   "follow_by": {
+    "badge-followback": 4
+   },
+   "unfollow": 9,
+   "unfollow_by": {
+    "follow-balance": 6,
+    "mutual-prune": 3
+   },
+   "comment": 23
+  },
+  {
+   "date": "2026-11-17",
+   "follow": 7,
+   "follow_by": {
+    "badge-followback": 7
+   },
+   "unfollow": 12,
+   "unfollow_by": {
+    "follow-balance": 9,
+    "mutual-prune": 3
+   },
+   "comment": 25
+  },
+  {
+   "date": "2026-11-18",
+   "follow": 4,
+   "follow_by": {
+    "badge-followback": 4
+   },
+   "unfollow": 12,
+   "unfollow_by": {
+    "follow-balance": 12,
+    "mutual-prune": 0
+   },
+   "comment": 6
+  },
+  {
+   "date": "2026-11-19",
+   "follow": 6,
+   "follow_by": {
+    "badge-followback": 6
+   },
+   "unfollow": 11,
+   "unfollow_by": {
+    "follow-balance": 11,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-20",
+   "follow": 5,
+   "follow_by": {
+    "badge-followback": 5
+   },
+   "unfollow": 4,
+   "unfollow_by": {
+    "follow-balance": 3,
+    "mutual-prune": 1
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-21",
+   "follow": 2,
+   "follow_by": {
+    "badge-followback": 2
+   },
+   "unfollow": 6,
+   "unfollow_by": {
+    "follow-balance": 6,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-22",
+   "follow": 7,
+   "follow_by": {
+    "badge-followback": 7
+   },
+   "unfollow": 4,
+   "unfollow_by": {
+    "follow-balance": 4,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-23",
+   "follow": 7,
+   "follow_by": {
+    "badge-followback": 7
+   },
+   "unfollow": 2,
+   "unfollow_by": {
+    "follow-balance": 1,
+    "mutual-prune": 1
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-24",
+   "follow": 6,
+   "follow_by": {
+    "badge-followback": 6
+   },
+   "unfollow": 4,
+   "unfollow_by": {
+    "follow-balance": 2,
+    "mutual-prune": 2
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-25",
+   "follow": 11,
+   "follow_by": {
+    "badge-followback": 11
+   },
+   "unfollow": 5,
+   "unfollow_by": {
+    "follow-balance": 5,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-26",
+   "follow": 2,
+   "follow_by": {
+    "badge-followback": 2
+   },
+   "unfollow": 6,
+   "unfollow_by": {
+    "follow-balance": 5,
+    "mutual-prune": 1
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-27",
+   "follow": 5,
+   "follow_by": {
+    "badge-followback": 5
+   },
+   "unfollow": 7,
+   "unfollow_by": {
+    "follow-balance": 6,
+    "mutual-prune": 1
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-28",
+   "follow": 4,
+   "follow_by": {
+    "badge-followback": 4
+   },
+   "unfollow": 2,
+   "unfollow_by": {
+    "follow-balance": 2,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-29",
+   "follow": 5,
+   "follow_by": {
+    "badge-followback": 5
+   },
+   "unfollow": 7,
+   "unfollow_by": {
+    "follow-balance": 7,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-11-30",
+   "follow": 6,
+   "follow_by": {
+    "badge-followback": 6
+   },
+   "unfollow": 2,
+   "unfollow_by": {
+    "follow-balance": 1,
+    "mutual-prune": 1
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-12-01",
+   "follow": 5,
+   "follow_by": {
+    "badge-followback": 5
+   },
+   "unfollow": 2,
+   "unfollow_by": {
+    "follow-balance": 1,
+    "mutual-prune": 1
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-12-02",
+   "follow": 6,
+   "follow_by": {
+    "badge-followback": 6
+   },
+   "unfollow": 3,
+   "unfollow_by": {
+    "follow-balance": 3,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-12-03",
+   "follow": 9,
+   "follow_by": {
+    "badge-followback": 9
+   },
+   "unfollow": 4,
+   "unfollow_by": {
+    "follow-balance": 3,
+    "mutual-prune": 1
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-12-04",
+   "follow": 9,
+   "follow_by": {
+    "badge-followback": 9
+   },
+   "unfollow": 4,
+   "unfollow_by": {
+    "follow-balance": 4,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-12-05",
+   "follow": 4,
+   "follow_by": {
+    "badge-followback": 4
+   },
+   "unfollow": 0,
+   "unfollow_by": {
+    "follow-balance": 0,
+    "mutual-prune": 0
+   },
+   "comment": 0
+  },
+  {
+   "date": "2026-12-06",
+   "follow": 2,
+   "follow_by": {
+    "badge-followback": 2
+   },
+   "unfollow": 12,
+   "unfollow_by": {
+    "follow-balance": 12,
+    "mutual-prune": 0
+   },
+   "comment": 10
+  },
+  {
+   "date": "2026-12-07",
+   "follow": 6,
+   "follow_by": {
+    "badge-followback": 6
+   },
+   "unfollow": 8,
+   "unfollow_by": {
+    "follow-balance": 8,
+    "mutual-prune": 0
+   },
+   "comment": 23
+  },
+  {
+   "date": "2026-12-08",
+   "follow": 9,
+   "follow_by": {
+    "badge-followback": 9
+   },
+   "unfollow": 10,
+   "unfollow_by": {
+    "follow-balance": 10,
+    "mutual-prune": 0
+   },
+   "comment": 17
+  },
+  {
+   "date": "2026-12-09",
+   "follow": 3,
+   "follow_by": {
+    "badge-followback": 3
+   },
+   "unfollow": 8,
+   "unfollow_by": {
+    "follow-balance": 8,
+    "mutual-prune": 0
+   },
+   "comment": 24
+  },
+  {
+   "date": "2026-12-10",
+   "follow": 0,
+   "follow_by": {},
+   "unfollow": 0,
+   "unfollow_by": {},
+   "comment": 0
+  },
+  {
+   "date": "2026-12-11",
+   "follow": 0,
+   "follow_by": {},
+   "unfollow": 0,
+   "unfollow_by": {},
+   "comment": 0
+  },
+  {
+   "date": "2026-12-12",
+   "follow": 0,
+   "follow_by": {},
+   "unfollow": 0,
+   "unfollow_by": {},
+   "comment": 0
+  }
+ ],
+ "notes": []
+}
