@@ -1,4 +1,4 @@
 [
-      {"task": "x674-read-why-silent.sh", "rc": 0, "out": "``` 12/10 以降の行数: 99 --- 12/10 以降の末尾 18 行 [2026-12-12T06:29:02.207Z] /home が空。開き直す [2026-12-12T06:29:17.563Z] 自分のハンドルが画�"},
-      {"task": "x675-run-x-actions-now.sh", "rc": 0, "out": "2026-12-03 | 9 | 4 | 0 2026-12-04 | 9 | 4 | 0 2026-12-05 | 4 | 0 | 0 2026-12-06 | 2 | 12 | 10 202"}
+      {"task": "x676-read-reservations-truth.sh", "rc": 0, "out": " ## ① 予約ジョブ（plist の日時） ``` com.dailyhack.publish-ariake-xmas-ws-oneshot | {Day:14,Minute:9,Hour:12,Month:12} | 載っている com.dailyhack.publish-bf-matome-oneshot | {Day:19,Minute:8,Hour:12,Month:"},
+      {"task": "x677-read-new-x-dom.sh", "rc": 0, "out": "# 新しい X の DOM（2026-12-12 21:49:02 JST・読むだけ・$0）  ## フォロー中の一覧 https://x.com/heng_ji31590/following url=/heng_ji31590/following ／ title=あんたバカぁ？まだ損してるの？速報💸（@heng_ji31590）さんがフォロ ／ testid の種類=1 ／ artic"}
   ]
