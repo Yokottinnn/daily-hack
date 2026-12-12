@@ -24,7 +24,7 @@
       "label": "耐水"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "fitbit-air",
@@ -66,14 +66,14 @@
           "充電",
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/light-hikari/840353943353.html",
-        "price": 18110,
+        "url": "https://store.shopping.yahoo.co.jp/tk-retail2-fb/ga11014-au.html",
+        "price": 16800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "らいぶshop",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewAverage": 4.67,
+        "reviewCount": 3,
+        "shop": "Fitbitオフィシャルストア",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Google Fitbit Air",
@@ -124,14 +124,14 @@
           "専用",
           "交換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/joshin/6972596108726-51-57518.html",
+        "url": "https://store.shopping.yahoo.co.jp/jw-oomiya/ama-014.html",
         "price": 15490,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "Joshin web",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewCount": 2,
+        "shop": "oomiyaオンラインストア Yahoo!店",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Amazfit Helio Strap",
@@ -181,7 +181,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "NEEL 横浜 ヤフーショッピング店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "POLAR Loop ポラール",

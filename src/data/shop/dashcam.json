@@ -20,7 +20,7 @@
       "label": "付属の電源・取り付け"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "comtec-zdr065",
@@ -84,7 +84,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "家電問屋 大黒やストア ヤフー店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "コムテック ZDR065",
@@ -155,7 +155,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "シャチホコストア",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "コムテック ZDR-851R",
@@ -226,7 +226,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Mount Shop Sun",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ユピテル Y-3300",
@@ -293,9 +293,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewCount": 1,
         "shop": "Joshin web",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "カロッツェリア VREC-DZ810DII",
@@ -364,7 +364,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "キューティクルスタイル",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "セルスター CS-N210",
@@ -439,9 +439,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewCount": 2,
         "shop": "オートバックスYahoo!ショッピング店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ケンウッド DRV-X80EM",
@@ -509,10 +509,10 @@
         "price": 74800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.33,
-        "reviewCount": 12,
+        "reviewAverage": 4.38,
+        "reviewCount": 13,
         "shop": "オートバックスYahoo!ショッピング店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "アルパイン DVR-DM1200A2-IC",
