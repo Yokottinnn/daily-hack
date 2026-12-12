@@ -146,6 +146,17 @@ if [ -n "$NODE_BIN" ] && [ -s "$XSJS" ] && [ -f "$W/data/post_queue.json" ]; the
   fi
 fi
 
+# 2h) X の動き（日別のフォロー・解除・コメントの実数）。作戦室の「X の動き」用。読むだけ・$0（2026-12-12 追加・利用者「フォローと解除の実数を作戦室に実際に記録する仕組みを」）
+XA_OK=false
+XAJS="$WORK/x-actions.mjs"
+git -C "$REPO" show origin/main:scripts/strategy-board/x-actions.mjs > "$XAJS" 2>/dev/null
+if [ -n "$NODE_BIN" ] && [ -s "$XAJS" ]; then
+  run_limited 60 "$NODE_BIN" "$XAJS" "$W" "$WORK/x-actions.json" > "$WORK/xa.log" 2>&1
+  if [ -s "$WORK/x-actions.json" ] && "$NODE_BIN" -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' "$WORK/x-actions.json" 2>/dev/null; then
+    mv "$WORK/x-actions.json" "$BOARD/x-actions.json"; XA_OK=true
+  fi
+fi
+
 # 3) 実行結果（自分で parse して確かめる）
 cat > "$BOARD/mac-weekly-status.json" <<JSONEOF
 {"generated":"$(date '+%Y-%m-%dT%H:%M:%S%z')","gsc":{"rc":$GSC_RC,"ok":$GSC_OK},"a8_partnered":{"rc":$A8_RC,"ok":$A8_OK},"others":{"rc":$OT_RC,"ok":$OT_OK},"x":{"ok":$X_OK},"x_numbers":{"ok":$XN_OK},"shop":{"ok":$SHOP_OK},"asp_results":{"ok":$RES_OK}}
