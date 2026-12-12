@@ -1,3 +1,1 @@
-[
-      {"task": "x694-read-trend-parse.sh", "rc": 0, "out": "```  *   B. Hashtag search: see HASHTAGS list  *   C. Competitor accounts: see COMPETITORS list  *   - PER_ITEM_TIMEOUT_MS (default 12s) — hashtag/account 個別 scrape の hard cap  *  "}
-  ]
+[]
