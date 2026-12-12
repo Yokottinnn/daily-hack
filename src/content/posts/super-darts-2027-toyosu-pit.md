@@ -198,6 +198,12 @@ event:
   </ul>
 </aside>
 
+## SNS ではこう言われている｜公式の発売の告知
+
+SUPER DARTS の公式Xは、2026年12月10日にチケット販売の開始を告知している。大会は2027年1月なので、会場で観た人の感想はまだ無いわ。下が公式の投稿よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/SUPER_DARTS/status/2130980931234316476"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

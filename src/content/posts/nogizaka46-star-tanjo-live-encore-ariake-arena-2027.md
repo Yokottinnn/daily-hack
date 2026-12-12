@@ -154,6 +154,12 @@ event:
   <li><div class="checklist-body"><strong>出演者は予告なく変わることがある</strong><p>公式のお知らせに、そう書いてある。</p></div></li>
 </ul>
 
+## SNS ではこう言われている｜公式の開催決定
+
+乃木坂46の公式Xは、2026年12月11日に「乃木坂スター誕生！LIVE アンコール」の開催決定を投稿している。公演は2027年1月なので、会場で観た人の感想はまだ無いわ。下が公式の投稿よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/nogizaka46/status/2131223107100672225"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
