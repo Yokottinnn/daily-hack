@@ -1,4 +1,4 @@
 [
-      {"task": "x676-read-reservations-truth.sh", "rc": 0, "out": " ## ① 予約ジョブ（plist の日時） ``` com.dailyhack.publish-ariake-xmas-ws-oneshot | {Day:14,Minute:9,Hour:12,Month:12} | 載っている com.dailyhack.publish-bf-matome-oneshot | {Day:19,Minute:8,Hour:12,Month:"},
-      {"task": "x677-read-new-x-dom.sh", "rc": 0, "out": "# 新しい X の DOM（2026-12-12 21:49:02 JST・読むだけ・$0）  ## フォロー中の一覧 https://x.com/heng_ji31590/following url=/heng_ji31590/following ／ title=あんたバカぁ？まだ損してるの？速報💸（@heng_ji31590）さんがフォロ ／ testid の種類=1 ／ artic"}
+      {"task": "x678-read-new-x-rows.sh", "rc": 0, "out": " ## フォロー中の一覧の 1 行 https://x.com/heng_ji31590/following ```html <div id=_R_16em5cpe9kp2ql56_ role=link tabindex=0 data-navigation-stop= aria-labelledby=_R_16em5cpe9kp2ql56_ data-href=/<handle"},
+      {"task": "x679-reschedule-conbini-count-1214.sh", "rc": 0, "out": "コンビニの都道府県別店舗数を 12/14 20:37 に予約した / x679-schedule-conbini-count.md"}
   ]
