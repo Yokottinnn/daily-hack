@@ -1,3 +1,3 @@
 [
-      {"task": "x656-diagnose-post-disabled.sh", "rc": 0, "out": "[post-via-playwright] alt set for image 2 (18 chars) [dbg-x656] {dialogs:1,ta:[いまどうしてる?:0,いまどうしてる?:12],btns:[{tid:null,dis:true,ad:null,inDlg:false},{tid:tweetButton,dis:false,ad:true,inDlg:true}]} {ok:false,step:verify-submittable,error:X refused to enable the post butto"}
+      {"task": "x657-fix-sync-and-comment.sh", "rc": 0, "out": "[post-via-playwright] alt set for image 1 (18 chars) [post-via-playwright] alt set for image 2 (18 chars) {ok:true,dry:true,state:{post:true,dis:false,removes:2,ta:12}} ``` 投稿していない（X_DRYRUN）。LLM 不使用・$0。"}
   ]
