@@ -67,7 +67,7 @@ event:
 <div class="cmp-table-wrap">
 <table class="cmp-table spec-table">
 <tbody>
-<tr><th>大会名</th><td>SUPER DARTS 2027（今回で<strong>12回目</strong>。第1回は2007年）</td></tr>
+<tr><th>大会名</th><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/super-darts-2027-toyosu-pit/logos/superdarts-2027.png" alt="" loading="lazy" /></span>SUPER DARTS 2027（今回で<strong>12回目</strong>。第1回は2007年）</td></tr>
 <tr><th>日時</th><td><strong>2027年1月30日（土）開演14:00／1月31日（日）開演13:00</strong></td></tr>
 <tr><th>会場</th><td><strong>豊洲PIT</strong>（東京都江東区豊洲6-1-23）</td></tr>
 <tr><th>行き方</th><td>ゆりかもめ「新豊洲駅」北口から徒歩3分／東京メトロ有楽町線「豊洲駅」7番出口から徒歩12分</td></tr>
