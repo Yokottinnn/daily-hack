@@ -1,3 +1,3 @@
 [
-      {"task": "t1882-embed-wangan-1212.sh", "rc": 0, "out": "- YT f50JR_EMxvo 「乃木坂スター誕生！SIX #69 ⑫『乃木スタLIVE紹介２』【乃木坂46💜6期生】」 / ファンタジードールSIX / 1.1万 1 か月前 - YT 4Yk96pRaF4Y 「乃木坂スター誕生！SIX #69 ⑨『パジャマパーティー９』【乃木坂46💜6期生】」"}
+      {"task": "x654-patch-new-composer.sh", "rc": 0, "out": "``` ## DRYRUN（2 枚＋ALT・投稿しない） ``` [post-via-playwright] attached 2/2 image(s) {ok:false,step:alt-text,error:locator.fill: Timeout 30000ms exceeded.nCall log:n  - waiting for locator('[role=dialog]').last().locator('textarea').first()n    - locator resolved to <textarea rows=3 id=_"}
   ]
