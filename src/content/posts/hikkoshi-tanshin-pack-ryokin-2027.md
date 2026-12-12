@@ -225,6 +225,40 @@ references:
 
 <p class="source-note">出典：<a href="https://www.hakobu.rocks/%E5%8D%98%E8%BA%AB%E3%81%AE%E3%81%8A%E5%BC%95%E3%81%A3%E8%B6%8A%E3%81%97" target="_blank" rel="noopener">ハコブ引っ越しサービス公式「単身のお引っ越し」</a>と、<a href="https://hikkoshizamurai.jp/company/d-hakobuyo/" target="_blank" rel="noopener">引越し侍「ハコブ引っ越しサービスの会社概要」</a>（どちらも2026年12月12日確認）。会社の自己紹介の文であり、第三者の評価ではない。</p>
 
+## 段ボールは何個いる？｜日通の目安と、ヤマトが公式に売っている箱
+
+見積もりのあとに地味に迷うのが、段ボールの数よ。日通（NX）の公式ページには、荷物量ごとの目安が書いてある。
+
+<div class="cmp-table-wrap">
+  <table class="cmp-table spec-table">
+    <thead><tr><th>荷物量</th><th>日通（NX）の目安（Mサイズ）</th></tr></thead>
+    <tbody>
+      <tr><td>荷物が少ない・主に単身の人</td><td><strong>10〜20個程度</strong></td></tr>
+      <tr><td>荷物が多い・主に家族の人</td><td><strong>30〜40個程度</strong></td></tr>
+      <tr><td>1個の大きさ（組み立て後）</td><td>幅54cm×高さ34cm×奥行32cm</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p class="source-note">出典：<a href="https://www.nipponexpress.com/jp/ja/site/hikkoshi/moving-f/packing/" target="_blank" rel="noopener">日本通運「梱包用ダンボール 家族の引越し」</a>（2026年12月12日確認）。枚数は目安で、変わることがあると公式に書いてある。ページは家族引越しのものだが、「荷物が少ない、主に単身の方」の目安も同じページに載っている。段ボールはメーカーの指定は無く、自分で用意したものや他社のものも使えて、使い終わった箱の引き取りもできる（日通の公式の記載）。</p>
+
+自分で箱を買うなら、ヤマト運輸が公式のネット販売「クロネコマーケット」で売っている段ボールが、外寸と値段をはっきり出している。一番大きいのが「クロネコボックス14」よ。
+
+<div class="cmp-table-wrap">
+  <table class="cmp-table">
+    <thead><tr><th>箱</th><th>外寸（縦×横×高さ）</th><th>値段（税込）</th></tr></thead>
+    <tbody>
+      <tr><td>クロネコボックス6</td><td>20×27×13cm</td><td>140円</td></tr>
+      <tr><td>クロネコボックス8</td><td>27×38×15cm</td><td>160円</td></tr>
+      <tr><td>クロネコボックス10</td><td>27×38×35cm</td><td>220円</td></tr>
+      <tr><td>クロネコボックス12</td><td>38×53×29cm</td><td>260円</td></tr>
+      <tr><td>クロネコボックス14</td><td>40×60×40cm</td><td>370円</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p class="source-note">出典：<a href="https://faq.kuronekoyamato.co.jp/app/answers/detail/a_id/8661/~/%E3%83%A4%E3%83%9E%E3%83%88%E3%81%A7%E8%B2%A9%E5%A3%B2%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%80%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%BA%E3%82%92%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84%E3%80%82" target="_blank" rel="noopener">ヤマト運輸 よくあるご質問「ヤマトで販売しているダンボールのサイズ」</a>（2026年12月12日確認）。これは宅急便向けの箱で、引越し用の大きさではない。日通の目安の箱（54×34×32cm）より小さいので、同じ個数で比べないこと。</p>
+
 ## 3月を避けるときの順番｜公式の数字から言えること
 
 <div class="cmp-table-wrap">
