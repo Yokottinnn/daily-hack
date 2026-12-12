@@ -1,16 +1,20 @@
 {
-  "generated": "2026-12-11T21:12:06.096Z",
+  "generated": "2026-12-12T21:12:06.139Z",
   "providers": {
     "a8": {
       "name": "A8.net",
-      "loggedIn": true,
-      "needsHuman": false,
+      "loggedIn": false,
+      "needsHuman": true,
       "credentialsInKeychain": true,
-      "reason": "",
-      "url": "https://media-console.a8.net/program/list/partnered",
-      "title": "参加中プログラム｜A8.netメディア管理画面",
-      "partnered": 100,
-      "menus": 40
+      "reason": "二段階認証・画像認証が出た。利用者が 1 回 通す必要がある",
+      "url": "https://auth.a8.net/realms/a8/protocol/openid-connect/auth",
+      "title": "ログイン｜A8.net メディア管理画面",
+      "formSeen": [
+        "input[type=text name=username id=username]",
+        "input[type=password name=password id=password]",
+        "input[type=checkbox name=a8_trust_device id=a8-trust-device]",
+        "input[type=submit name=login id=kc-login]"
+      ]
     },
     "moshimo": {
       "name": "もしもアフィリエイト",
