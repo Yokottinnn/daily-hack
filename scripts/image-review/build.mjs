@@ -35,7 +35,7 @@ const FILES = {
   "xc-blog-kairo-rechargeable": ["1-score.jpg", "2-payback.jpg", "3-burn.jpg"],
   "xc-social-year-end-question": ["1-question.jpg"],
   "xc-poikatsu-komesankaku-jimotowari": ["1-sake.jpg", "2-prices.jpg"],
-  "xc-poikatsu-hoso-daigaku": ["1-ouj.jpg", "2-keisan.jpg", "3-kiku.jpg"],
+  "xc-poikatsu-hoso-daigaku": ["1-ouj.jpg", "2-keisan.jpg", "3-kiku.jpg", "4-kikanai.jpg"],
   "xc-poikatsu-harumi-triton-okaimono": ["1-flyer.jpg", "2-calc.jpg"],
   "xc-news-startup-expo": ["1-official.jpg", "2-steps.jpg"],
   "xc-news-live-2027": ["1-collage.jpg", "2-list.jpg"],
