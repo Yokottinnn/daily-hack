@@ -1,0 +1,7 @@
+{
+  "_note": "取得日 2026-12-12。各社の公式サイトの公開ロゴ。改変なし（引越し侍の白抜き SVG は PNG に変換しただけ・on-dark の枠で表示）。取得は ops/tasks/t1894。",
+  "nx": {"brand": "日本通運（NX）の国内引越サービス", "src": "https://www.nipponexpress.com/jp/ja/site/hikkoshi/img/cmn/logo_hikkoshi.png"},
+  "yamato-art": {"brand": "アートセッティングデリバリー（旧ヤマトホームコンビニエンス）", "src": "https://www.008008.jp/common/img/header/logo.png"},
+  "hakobu": {"brand": "ハコブ株式会社（引越し侍の会社情報ページ掲載）", "src": "https://hikkoshizamurai.jp/pg_img/73x41/hakobuyo_logo.gif"},
+  "samurai-wh": {"brand": "引越し侍", "src": "https://hikkoshizamurai.jp/dst/pc/img/header_logo_wh.svg", "note": "白抜き。20周年版のヘッダーロゴを PNG 化"}
+}
