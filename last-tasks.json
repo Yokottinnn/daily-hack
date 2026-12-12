@@ -1,1 +1,5 @@
-[]
+[
+      {"task": "x688-read-trend-detect-and-balance.sh", "rc": 0, "out": " ## follow-balance（x687 の再実行の結果） ``` [2026-12-12T15:03:31.832Z] プロフィールを開いた: 0 件 / **外す候補 合計 12 件** [2026-12-12T15:03:31.832Z] プロフィールを開いた: 0 件 / **外す候補 �"},
+      {"task": "x689-find-artist-official-images.sh", "rc": 0, "out": " ## https://www.livenationhip.co.jp/all-events/maroon-5-tickets-ae618 ``` HTTP=200 <meta property=og:image content=https://networksites.livenationinternational.com/networksites/qybb2uad/static_outdoor-concertvision_1920x108"},
+      {"task": "x690-read-conbini-reservations.sh", "rc": 0, "out": "# コンビニ予約の二重チェック（2026-12-13 00:14:07 JST・読むだけ）  ## launchd の予約ジョブ（com.dailyhack.publish-*-oneshot） ``` com.dailyhack.publish-ariake-xmas-ws-oneshot | <?xmlversion=1.0encoding=UTF-8?><!DOCTYPEplistPUBLIC-//Apple//DTDPLIST1.0// |	state = not "}
+  ]
