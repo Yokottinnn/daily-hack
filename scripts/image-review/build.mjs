@@ -24,6 +24,7 @@ const OUT = process.argv[2] || path.join(ROOT, ".image-review.built.html");
 
 // 画像を足す・差し替えるときはここと page.html の SETS を**両方** 直す
 const FILES = {
+  "x-news-wangan-week-1213": ["1-cover.jpg", "2-yotei.jpg"],
   "xc-analogy-bichiku-1211": ["1-three.jpg", "2-three-plans.jpg"],
   "xc-news-wish-neon-park-1211": ["1-official.jpg", "2-neon.jpg"],
   "xc-news-teamlab-shuttle-1211": ["1-official.jpg", "2-timetable.jpg"],
