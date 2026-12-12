@@ -1,3 +1,3 @@
 [
-      {"task": "x680-read-playwright-newpage.sh", "rc": 0, "out": "/Users/ny/.openclaw/workspace/node_modules/playwright-core    version: 1.55.1, /Users/ny/openclaw/node_modules/playwright-core    version: 1.60.0, ```  ## �"}
+      {"task": "x681-install-x-testid-shim.sh", "rc": 0, "out": " ## ③ 確認（読むだけ・何も押さない） ``` フォロー中の一覧 {UserCell:15,unfollowBtn:12,followBtn:0,tweet:0,tweetText:0,userName:0,like:0,unlike:0,reply:0,shim:true} ホーム {UserCell:3,unfollowBtn:0,followBtn:0,tweet:10,tweetText:8,userName:8,like:8,unlike:0,reply:8,s"}
   ]
