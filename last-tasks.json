@@ -1,5 +1,4 @@
 [
-      {"task": "x688-read-trend-detect-and-balance.sh", "rc": 0, "out": " ## follow-balance（x687 の再実行の結果） ``` [2026-12-12T15:03:31.832Z] プロフィールを開いた: 0 件 / **外す候補 合計 12 件** [2026-12-12T15:03:31.832Z] プロフィールを開いた: 0 件 / **外す候補 �"},
-      {"task": "x689-find-artist-official-images.sh", "rc": 0, "out": " ## https://www.livenationhip.co.jp/all-events/maroon-5-tickets-ae618 ``` HTTP=200 <meta property=og:image content=https://networksites.livenationinternational.com/networksites/qybb2uad/static_outdoor-concertvision_1920x108"},
-      {"task": "x690-read-conbini-reservations.sh", "rc": 0, "out": "# コンビニ予約の二重チェック（2026-12-13 00:14:07 JST・読むだけ）  ## launchd の予約ジョブ（com.dailyhack.publish-*-oneshot） ``` com.dailyhack.publish-ariake-xmas-ws-oneshot | <?xmlversion=1.0encoding=UTF-8?><!DOCTYPEplistPUBLIC-//Apple//DTDPLIST1.0// |	state = not "}
+      {"task": "x692-run-trend-detect.sh", "rc": 0, "out": "  return items.map(x => ({ ...x, source: label })); }  async function scrapeHashtag(page, hashtag) {   const url = `https://x.com/search?q=${encodeURIComp"},
+      {"task": "x693-fetch-artist-key-visuals.sh", "rc": 0, "out": "# 公式の画像を取る（2026-12-13 00:21:05 JST）  ``` maroon5 og: https://networksites.livenationinternational.com/networksites/qybb2uad/static_outdoor-concertvision_1920x1080_maroon5_2027_regional_venue_date_v2.jpg   maroon5.jpg              693695 bytes  JPEG image data, Exif standard: [TIF"}
   ]
