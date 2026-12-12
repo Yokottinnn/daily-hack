@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x655-fix-alt-tab.sh", "rc": 0, "out": "[post-via-playwright] alt set for image 1 (18 chars) [post-via-playwright] alt set for image 2 (18 chars) {ok:false,step:verify-submittable,error:X refused to enable the post button — nothing was posted,reason:post_button_disabled,weighted_length:12,image_attached:true} ``` 投稿していない�"}
+  ]
