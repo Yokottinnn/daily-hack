@@ -68,7 +68,7 @@ event:
 <tbody>
 <tr><th>期間</th><td><strong>2026年12月15日（火）〜18日（金）</strong></td></tr>
 <tr><th>場所</th><td>住友不動産 ショッピングシティ <strong>有明ガーデン</strong>（東京都江東区有明2-1-8）</td></tr>
-<tr><th>公演</th><td>CLAN QUEEN ONEMAN LIVE 2026「Secret Empire」<strong>2026年12月18日（金）</strong>・東京ガーデンシアター</td></tr>
+<tr><th>公演</th><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/ariake-garden-clan-queen-collab-2026-12/logos/clanqueen-mark.png" alt="" loading="lazy" /></span>CLAN QUEEN ONEMAN LIVE 2026「Secret Empire」<strong>2026年12月18日（金）</strong>・東京ガーデンシアター</td></tr>
 <tr><th>行き方</th><td>ゆりかもめ「有明」駅から徒歩4分／「有明テニスの森」駅から徒歩3分／りんかい線「国際展示場」駅から徒歩6分</td></tr>
 <tr><th>BGMジャック</th><td><strong>2026年12月18日（金）10:00〜23:00</strong>、館内でCLAN QUEENの楽曲が流れる</td></tr>
 </tbody>
