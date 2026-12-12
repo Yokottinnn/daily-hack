@@ -25,6 +25,15 @@
         else if (/^(フォローする|フォローバック|Follow|Follow back)$/.test(t)) b.setAttribute('data-testid', 'x-follow'); });
       const ind = Array.from(row.querySelectorAll('div,span')).find((e) => e.children.length === 0 && /^(フォローされています|Follows you)$/.test((e.textContent || '').trim())); T(ind, 'userFollowIndicator');
     });
+    /* x686: プロフィールページ（/ハンドル）。「フォロー中」ボタン（aria-label=「@xさんのフォローを解除」）に *-unfollow、「フォローする」に *-follow を付け、
+       ページが読めた印（UserName）を、そのボタンの親に付ける（旧スクリプトの waitForSelector 用） */
+    if (/^\/[A-Za-z0-9_]{1,15}$/.test(location.pathname)) {
+      const main = document.querySelector('main') || document;
+      const u = main.querySelector('button[aria-label$="さんのフォローを解除"],button[aria-label^="Unfollow @"]');
+      const f = main.querySelector('button[aria-label$="さんをフォロー"],button[aria-label^="Follow @"]');
+      if (u) { u.setAttribute('data-testid', '0-unfollow'); T(u.parentElement, 'UserName'); }
+      if (f && !u) { f.setAttribute('data-testid', '0-follow'); T(f.parentElement, 'UserName'); }
+    }
     document.querySelectorAll('[role="dialog"] button,[role="alertdialog"] button').forEach((b) => { const t = (b.innerText || '').trim();
       if (/^(フォロー解除|Unfollow)$/.test(t)) b.setAttribute('data-testid', 'confirmationSheetConfirm');
       else if (/^(キャンセル|Cancel)$/.test(t)) b.setAttribute('data-testid', 'confirmationSheetCancel'); });
