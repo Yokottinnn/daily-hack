@@ -1,25 +1,25 @@
 {
-  "_doc": "node scripts/gen-x-panels.mjs ops/data/x-cards/xc-news-ariake-shinshun-300-1208.panels.json",
-  "_note": "2026-12-08 毎日の候補づくり。1枚目は公式の告知画像を加工せず正方形に（出所は ALT）。2枚目は公式の当選本数を自作の表に。",
-  "imageBase": "public/images/ariake-garden-shinshun-300-2027",
-  "out": "public/images/xc-news-ariake-shinshun-300-1208/x",
-  "theme": "ink",
-  "panels": [
-    {
-      "file": "1-official.jpg",
-      "kind": "html",
-      "noHeader": true,
-      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/300.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/300.jpg\" alt=\"\"></div>",
-      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.5)}\n.fg{position:absolute;left:28px;top:28px;width:1024px;height:1024px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
-      "alt": "有明ガーデン「新春300本引き」の告知画像。1等5万円から5等6,000円のお買物券が当たり、現金5,000円で6,000円以上のお買物券が必ずもらえる。2027年1月1日から3日。画像：有明ガーデン 公式サイト イベント案内"
-    },
-    {
-      "file": "2-numbers.jpg",
-      "kind": "html",
-      "noHeader": true,
-      "html": "<div class=\"w\"><div class=\"k\">有明ガーデン 新春300本引き</div><div class=\"t\">5,000円で<em>6,000円分以上</em>必ず戻る</div><div class=\"tb\"><div class=\"hh\"><span>当たり</span><span>お買物・お食事券</span><span>1日あたり</span></div><div class=\"r\"><span class=\"d\">1等</span><span class=\"v\">50,000円</span><span class=\"c\">1本</span></div><div class=\"r\"><span class=\"d\">2等</span><span class=\"v\">20,000円</span><span class=\"c\">7本</span></div><div class=\"r\"><span class=\"d\">3等</span><span class=\"v\">10,000円</span><span class=\"c\">14本</span></div><div class=\"r\"><span class=\"d\">4等</span><span class=\"v\">8,000円</span><span class=\"c\">40本</span></div><div class=\"r\"><span class=\"d\">5等</span><span class=\"v\">6,000円</span><span class=\"c\">238本</span></div></div><div class=\"n\">1/1（金）〜3（日）12:00〜15:00・モール2F<br>各日先着300本・整理券は当日10:00からWEB</div><div class=\"f\">戻るのは現金ではなくお買物・お食事券。整理券のサイトは12/25公開予定</div></div>",
-      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#2A1923;color:#fff;overflow:hidden;padding:40px 44px}\n.k{display:inline-block;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin-top:16px;font-size:64px;font-weight:900;line-height:1.15}.t em{font-style:normal;color:#FF7FAF}\n.tb{margin-top:26px;background:#3a2331;border-radius:20px;padding:10px 26px}\n.hh,.r{display:grid;grid-template-columns:150px 1fr 160px;align-items:center}\n.hh{font-size:26px;font-weight:700;color:#d9c3cf;padding:12px 0;border-bottom:2px solid rgba(255,255,255,.2)}\n.r{padding:10px 0;border-bottom:2px solid rgba(255,255,255,.12)}.r:last-child{border-bottom:0}\n.d{font-size:40px;font-weight:900;color:#F5C518}.v{font-size:52px;font-weight:900}.c{font-size:42px;font-weight:700;text-align:right}\n.n{margin-top:26px;font-size:28px;font-weight:700;line-height:1.55}\n.f{position:absolute;left:44px;right:44px;bottom:34px;font-size:25px;font-weight:500;line-height:1.5;color:#e8d8e0}",
-      "alt": "有明ガーデン「新春300本引き」の当たりの内訳。1日あたり1等50,000円が1本、2等20,000円が7本、3等10,000円が14本、4等8,000円が40本、5等6,000円が238本（計300本）。券は住友不動産 ショッピングシティのお買物・お食事券で現金ではない。2027年1月1日〜3日の12:00〜15:00、参加費は現金5,000円。出典：有明ガーデン 公式サイト（2026年12月7日に確認）"
-    }
-  ]
+ "_doc": "node scripts/gen-x-panels.mjs ops/data/x-cards/xc-news-ariake-shinshun-300-1208.panels.json",
+ "_note": "2026-12-08 毎日の候補づくり。1枚目は公式の告知画像を加工せず正方形に（出所は ALT）。2枚目は公式の当選本数を自作の表に。 2026-12-12 利用者のコメント「有明ガーデン自体の画像も2枚目に挿入して」で、2枚目の右下に有明ガーデンの建物の写真（シャトルバスのキービジュアルの一部）を足した。",
+ "imageBase": "public/images/ariake-garden-shinshun-300-2027",
+ "out": "public/images/xc-news-ariake-shinshun-300-1208/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-official.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/300.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/300.jpg\" alt=\"\"></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.5)}\n.fg{position:absolute;left:28px;top:28px;width:1024px;height:1024px;object-fit:contain;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+   "alt": "有明ガーデン「新春300本引き」の告知画像。1等5万円から5等6,000円のお買物券が当たり、現金5,000円で6,000円以上のお買物券が必ずもらえる。2027年1月1日から3日。画像：有明ガーデン 公式サイト イベント案内"
+  },
+  {
+   "file": "2-numbers.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">有明ガーデン 新春300本引き</div><div class=\"t\">5,000円で<em>6,000円分以上</em>必ず戻る</div><div class=\"tb\"><div class=\"hh\"><span>当たり</span><span>お買物・お食事券</span><span>1日あたり</span></div><div class=\"r\"><span class=\"d\">1等</span><span class=\"v\">50,000円</span><span class=\"c\">1本</span></div><div class=\"r\"><span class=\"d\">2等</span><span class=\"v\">20,000円</span><span class=\"c\">7本</span></div><div class=\"r\"><span class=\"d\">3等</span><span class=\"v\">10,000円</span><span class=\"c\">14本</span></div><div class=\"r\"><span class=\"d\">4等</span><span class=\"v\">8,000円</span><span class=\"c\">40本</span></div><div class=\"r\"><span class=\"d\">5等</span><span class=\"v\">6,000円</span><span class=\"c\">238本</span></div></div><div class=\"n\">1/1（金）〜3（日）12:00〜15:00・モール2F<br>各日先着300本・整理券は当日10:00からWEB</div><div class=\"bld\"><img src=\"../teamlab-ariake-garden-shuttle-bus-2026/photos/visual.jpg\" alt=\"\"></div><div class=\"f\">戻るのは現金ではなくお買物・お食事券。整理券のサイトは12/25公開予定</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#2A1923;color:#fff;overflow:hidden;padding:40px 44px}\n.k{display:inline-block;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin-top:16px;font-size:64px;font-weight:900;line-height:1.15}.t em{font-style:normal;color:#FF7FAF}\n.tb{margin-top:26px;background:#3a2331;border-radius:20px;padding:10px 26px}\n.hh,.r{display:grid;grid-template-columns:150px 1fr 160px;align-items:center}\n.hh{font-size:26px;font-weight:700;color:#d9c3cf;padding:12px 0;border-bottom:2px solid rgba(255,255,255,.2)}\n.r{padding:10px 0;border-bottom:2px solid rgba(255,255,255,.12)}.r:last-child{border-bottom:0}\n.d{font-size:40px;font-weight:900;color:#F5C518}.v{font-size:52px;font-weight:900}.c{font-size:42px;font-weight:700;text-align:right}\n.n{margin-top:26px;font-size:28px;font-weight:700;line-height:1.55}\n.f{position:absolute;left:44px;right:44px;bottom:34px;font-size:25px;font-weight:500;line-height:1.5;color:#e8d8e0}\n.bld{position:absolute;right:44px;top:772px;width:340px;height:200px;border-radius:16px;overflow:hidden;background:#111;box-shadow:0 8px 24px rgba(0,0,0,.4)}.bld img{display:block;width:1814px;max-width:none;margin-left:-1474px;margin-top:-840px}",
+   "alt": "有明ガーデン「新春300本引き」の当たりの内訳。1日あたり1等50,000円が1本、2等20,000円が7本、3等10,000円が14本、4等8,000円が40本、5等6,000円が238本（計300本）。券は住友不動産 ショッピングシティのお買物・お食事券で現金ではない。2027年1月1日〜3日の12:00〜15:00、参加費は現金5,000円。出典：有明ガーデン 公式サイト（2026年12月7日に確認）。右下の写真は有明ガーデンの建物（チームラボ無料シャトルバスのキービジュアルの一部・住友不動産商業マネジメントの2026年12月10日のプレスリリースの画像）"
+  }
+ ]
 }
