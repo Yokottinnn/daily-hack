@@ -35,7 +35,7 @@ event:
 <div class="event-picks">
   <a class="event-pick" href="#日時と場所2026年12月15日火18日金有明ガーデン" style="--pick-img:url('/images/ariake-garden-clan-queen-collab-2026-12/photos/kv.jpg')">
     <span class="pick-date">2026年12月15日（火）〜18日（金）</span>
-    <h4>有明ガーデンで4日間</h4>
+    <h4 class="brand-h"><img class="brand-logo" src="/images/ariake-garden-clan-queen-collab-2026-12/logos/ariake-garden.svg" alt="有明ガーデンのロゴ" loading="lazy" /><span>有明ガーデンで4日間</span></h4>
     <p>公演は<strong>12月18日（金）</strong>。</p>
     <span class="pick-go">詳しく見る →</span>
   </a>
