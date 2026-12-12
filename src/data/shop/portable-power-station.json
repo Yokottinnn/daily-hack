@@ -28,7 +28,7 @@
       "label": "公式ストアの価格"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "anker-c300-dc",
@@ -106,7 +106,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "リファン Yahoo!ショップ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Anker Solix C300 DC",
@@ -178,14 +178,14 @@
           "300Plus",
           "300 New"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ecjoyecj26/21890646.html",
-        "price": 23809,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/borderless01/rc-itbu8ji3nz7g-wtfv.html",
+        "price": 18800,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "ライフアンドグッツ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "工具販売専門店BORDERLESS",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Jackery ポータブル電源 300D",
@@ -268,7 +268,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Jackery ポータブル電源 240 New",
@@ -349,9 +349,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.52,
-        "reviewCount": 75,
+        "reviewCount": 77,
         "shop": "Jackery Japan ヤフーショッピング店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Jackery ポータブル電源 500 New",
@@ -438,7 +438,7 @@
         "reviewAverage": null,
         "reviewCount": 2,
         "shop": "ビバホーム オンライン ヤフー店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "EcoFlow RIVER 2 Pro",
@@ -519,7 +519,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "すまこれ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Anker Solix C800 Plus",

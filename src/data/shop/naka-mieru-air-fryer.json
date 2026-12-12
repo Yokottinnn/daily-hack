@@ -24,7 +24,7 @@
       "label": "食洗機（公式の記載）"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "bruno-boe122",
@@ -62,14 +62,14 @@
           "パーツ",
           "◆"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/bruno-official/7761270.html",
-        "price": 3300,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/refun/mop1pd3156kz6r8i.html",
+        "price": 11990,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "BRUNOブルーノ公式ヤフーショッピング店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "リファン Yahoo!ショップ",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "BRUNO ガラスエアフライヤー BOE122",
@@ -158,14 +158,14 @@
           "交換",
           "専用"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ebest/4573502855660.html",
-        "price": 19860,
+        "url": null,
+        "price": null,
         "shippingFree": null,
         "point": null,
         "reviewAverage": null,
         "reviewCount": null,
-        "shop": "イーベスト",
-        "checkedAt": "2026-12-06T10:33:41Z"
+        "shop": null,
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "EPEIOS ガラスボウルエアフライヤー EPAO248",
@@ -210,10 +210,10 @@
         "price": 16500,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.64,
-        "reviewCount": 14,
+        "reviewAverage": 4.72,
+        "reviewCount": 18,
         "shop": "インテリアショップ roomy",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "レコルト エアーオーブン 4L RAO-4",
@@ -254,14 +254,14 @@
           "中古",
           "パーツ"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/somurie/t-fal-514.html",
+        "url": "https://store.shopping.yahoo.co.jp/kurashiya/201-9313000.html",
         "price": 25800,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "ソムリエ@ギフト Yahoo!ショッピング店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "くらし屋 Yahoo!ショッピング店",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ティファール EY8228J0",
