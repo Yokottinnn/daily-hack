@@ -181,6 +181,12 @@ event:
   <li><div class="checklist-body"><strong>12月18日（金）は10:00から館内のBGMがCLAN QUEENの曲</strong><p>公演の前から世界観を楽しめる。</p></div></li>
 </ul>
 
+## SNS ではこう言われている｜公式の告知
+
+CLAN QUEEN の公式Xは、2026年12月5日に、12月18日の公演を記念した有明ガーデンとのコラボキャンペーンを告知している。下が公式の投稿よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/clan_queen_/status/2129004353919107232"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

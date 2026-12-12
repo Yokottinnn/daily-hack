@@ -144,6 +144,12 @@ event:
   <li><div class="checklist-body"><strong>チケットの料金・買い方は球団のお知らせで</strong><p><a href="https://tokyo-greatbears.com/news/10995/" target="_blank" rel="noopener">東京グレートベアーズの公式お知らせ</a>に詳しい情報がある。</p></div></li>
 </ul>
 
+## SNS ではこう言われている｜球団の告知
+
+東京グレートベアーズの公式Xは、2026年12月10日に、1月17日の有明ホームゲームへの声優・林勇さんの来場を告知している。呼び込みと始球式、ハーフタイムの出演予定よ。下が球団の投稿よ。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/greatbears_vb/status/2130875154381066448"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
