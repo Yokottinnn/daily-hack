@@ -368,7 +368,7 @@ tr[data-ccount]::after{top:4px;right:4px}
   <h1>X は入口であり、もう 1 本の収益源。まずは認証済みフォロワー 500</h1>
   <p class="lead">X の運用は tweet2 のセッションの担当です。<strong>アフィリエイト記事は、記事の一番の驚きを 2 投稿のスレッドで出し、記事へ誘導します。</strong></p>
   <h2 data-cid="x.cal.head">投稿カレンダー</h2>
-  <p class="src" data-cid="x.cal.rule"><b>翌週（月〜金）の投稿は、金曜までに Claude が準備してレビューページに出す。土日にあなたが決める。</b>決まったものは予約して、この表に出す。</p>
+  <p class="src" data-cid="x.cal.rule"><b>翌週（月〜金）の投稿は、金曜までに Claude が準備してレビューページに出す。土日にあなたが決める。</b>決まったものは予約して、この表に出す。<b>出すのは 1 日最大 2 本：昼 12 時前後に 1 本・夜 20 時前後に 1 本</b>（時刻の前の「昼」「夜」が枠）。</p>
   <div class="calbar"><button type="button" class="linkish" id="cal-prev">← 前の月</button><b id="cal-title"></b><button type="button" class="linkish" id="cal-next">次の月 →</button>
     <span class="cal-legend"><i class="st-posted"></i>投稿済み <i class="st-scheduled"></i>予約済み <i class="st-planned"></i>想定投稿日（出す日はあなたが決める）</span></div>
   <div class="cal" id="xcal"><p class="empty">読み込み中</p></div>
@@ -1364,7 +1364,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     const cells=['月','火','水','木','金','土','日'].map(d=>'<div class="dow">'+d+'</div>');
     for(let i=0;i<42;i++){ const d=new Date(start.getTime()+i*864e5), iso=d.toISOString().slice(0,10), wd=d.getUTCDay();
       if(i>=35&&d.getUTCMonth()!==m) break;
-      const evs=xCalAll().filter(e=>e.date===iso).map(e=>{ const lab='<i class="st-'+esc(e.state)+'" title="'+NAME[e.state]+'"></i>'+(e.time?'<small>'+esc(e.time)+' </small>':'')+esc(String(e.title||e.key).split('｜')[0]);
+      const evs=xCalAll().filter(e=>e.date===iso).map(e=>{ const lab='<i class="st-'+esc(e.state)+'" title="'+NAME[e.state]+'"></i>'+(e.time?'<small>'+(e.time<'16'?'昼 ':'夜 ')+esc(e.time)+' </small>':'')+esc(String(e.title||e.key).split('｜')[0]);
         return e.url?'<a class="ev" href="'+esc(e.url)+'" target="_blank" rel="noopener" title="'+esc(e.title)+'">'+lab+'</a>':'<span class="ev" title="'+esc(e.title)+'（'+NAME[e.state]+'）">'+lab+'</span>'; }).join('');
       cells.push('<div class="day'+(d.getUTCMonth()!==m?' out':'')+(iso===today?' today':'')+(wd===6?' sat':wd===0?' sun':'')+'" data-cid="x.cal.'+iso+'"><div class="n">'+d.getUTCDate()+'</div>'+evs+'</div>'); }
     box.innerHTML=cells.join(''); applyCounts(); }
