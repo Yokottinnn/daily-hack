@@ -1,4 +1,3 @@
 [
-      {"task": "x682-kickstart-x-jobs.sh", "rc": 0, "out": "``` ai.openclaw.badge-followback: 起動した →  state = running; runs = 43; state = active; state = active; ai.openclaw.follow-balance: 起動した →  state = running; runs = 21; state = active; state = active; ai.openclaw.comment-warmup: 起動した →  state = running; runs = 61; state = "},
-      {"task": "x683-read-after-restart.sh", "rc": 0, "out": " ## follow-balance（最終更新 12-12 22:12） ``` [x-jitter] 2026-12-12T15:15:05 821 秒 待ってから始める（最大 1500） [x-jitter] 2026-12-12T20:15:05 1216 秒"}
+      {"task": "x684-read-after-restart-2.sh", "rc": 0, "out": " ## badge-followback（最終更新 12-12 22:14） ``` [2026-12-12T13:14:40.134Z] verified_followers: 読めた 494 人 / まだフォローしていない 3 人 [2026-12-12T13:14:40.147Z] scanned=808 verified=0 new_candidates=3 DRY"}
   ]
