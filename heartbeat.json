@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:32:27Z",
+  "generated_at": "2026-12-12T12:02:35Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
@@ -7,7 +7,7 @@
   "supervisor": {"at":"2026-12-12T08:00:05Z","date_jst":"2026-12-12","ran":8,"total":9,"not_run":["hashtag-follow"],"fixed":[]},
   "followback_bands": {"with_count":727,"total_rows":1112,"bands":{"1000-4999":{"n":247,"back":38,"mature":247,"mature_back":38,"rate":15.4},"300-999":{"n":188,"back":23,"mature":188,"mature_back":23,"rate":12.2},"0-99":{"n":128,"back":13,"mature":128,"mature_back":13,"rate":10.2},"5000-49999":{"n":120,"back":7,"mature":120,"mature_back":7,"rate":5.8},"100-299":{"n":41,"back":6,"mature":41,"mature_back":6,"rate":14.6},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":852,"revenge_ghost_already_unfollowed":112,"yes_late":21,"yes":115,"no":12},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
-  "job_count": 97,
+  "job_count": 98,
   "jobs": [
     "ai.openclaw.auto-detect-and-unfollow-inactive",
     "ai.openclaw.auto-thread-chainifier",
@@ -99,6 +99,7 @@
     "com.dailyhack.publish-subway-ranking-oneshot",
     "com.dailyhack.publish-wangan-illumination-oneshot",
     "com.dailyhack.publish-wangan-map-oneshot",
+    "com.dailyhack.publish-wangan-week-1213-oneshot",
     "com.dailyhack.publish-xmas-market-hikaku-oneshot",
     "com.dailyhack.publish-xmas-market-hikaku2-oneshot",
     "com.dailyhack.rc-keeper",
@@ -108,12 +109,14 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [],
+  "tasks": [
+      {"task": "x664-schedule-wangan-week-1213.sh", "rc": 0, "out": "今週の湾岸ニュース第3回を 12/13 19:54 に予約した / x664-schedule-wangan-week-1213.md"}
+  ],
   "running": null,
   "auth": {
-    "ok": false,
-    "expires_at": "2026-12-12T11:27:58Z",
-    "detail": "トークンの有効期限を過ぎている"
+    "ok": true,
+    "expires_at": "2026-12-12T19:38:41Z",
+    "detail": "有効期限内"
   },
   "activity": {
     "date": "2026-12-12",
