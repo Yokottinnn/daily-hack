@@ -82,10 +82,14 @@ if [ -n "$NODE_BIN" ] && [ -s "$W/.x-numbers.js" ]; then
   ( cd "$W" && run_limited 150 "$NODE_BIN" "$W/.x-numbers.js" "$WORK/x-numbers.json" > "$WORK/xn.log" 2>&1 )
   # 10/26・10/27 は 6:4x に題名も本文も空のページを読んで失敗し、10 分後の読み直し（t355）では取れた。
   # 画面が読み込み終わる前に読んでいるとみて、取れなかったときだけ 30 秒おいてもう 1 回読む（読むだけ・$0）
-  if ! "$NODE_BIN" -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));process.exit(j.header&&j.header.followers?0:1)' "$WORK/x-numbers.json" 2>/dev/null; then
-    sleep 30
+  # 2026-12-12: 失敗した朝（12/6・12/7・12/12）の読み取りは、X の「しばらくお待ちください…／セキュリティ検証の実行」（Cloudflare の確認画面・URL は /account/access）を読んでいた。
+  # 30 秒の 1 回では抜けないことがあるので、待ちを伸ばして最大 2 回まで読み直す（45 秒・90 秒）。確認画面を突破・回避する操作はしない（待つだけ）
+  for XN_WAIT in 45 90; do
+    if "$NODE_BIN" -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));process.exit(j.header&&j.header.followers?0:1)' "$WORK/x-numbers.json" 2>/dev/null; then break; fi
+    echo "[x_numbers] 読めなかった。${XN_WAIT} 秒待って読み直す" >> "$WORK/xn.log"
+    sleep "$XN_WAIT"
     ( cd "$W" && run_limited 150 "$NODE_BIN" "$W/.x-numbers.js" "$WORK/x-numbers.json" >> "$WORK/xn.log" 2>&1 )
-  fi
+  done
   # **読めなかったときは前回の良いファイルを上書きしない**（2026-10-22、全部 null のファイルで上書きした）。読めなかった記録は別名で残す
   if "$NODE_BIN" -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));process.exit(j.header&&j.header.followers?0:1)' "$WORK/x-numbers.json" 2>/dev/null; then
     mv "$WORK/x-numbers.json" "$BOARD/x-numbers.json"; XN_OK=true
