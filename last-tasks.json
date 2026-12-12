@@ -1,3 +1,1 @@
-[
-      {"task": "x663-fix-post-comment.sh", "rc": 0, "out": "[textarea] found via primary sel: div[data-testid^=tweetTextarea_][contenteditable=true], [role=dialog] textarea[aria-label^=いまどうしてる], textarea[aria-label^=返信をポスト] t=7002ms [step] type-text t=7002ms {ok:true,dry:true,state:{btn:true,btnDisabled:false,ariaDisabled:false,ta:1"}
-  ]
+[]
