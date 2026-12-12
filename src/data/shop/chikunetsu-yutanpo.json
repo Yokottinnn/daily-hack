@@ -3,12 +3,24 @@
   "title": "蓄熱式（充電式）湯たんぽ（山善 YTY-S401H・YTS-M402）",
   "_note": "仕様は山善の取扱説明書（YAMAZEN BOOK の YTY-S401H と YTS-M402・2026-12-09 にクラウドで PDF を読んだ）と、YAMAZEN BOOK の YTS-M402 の商品ページ、山善ビズコムの YTY-S401H 2個セットのページだけ。他社の機種は公式の数字を読めていないので入れない。BRUNO の蓄熱式湯たんぽ（BOA117）は2020年のリコール対象なので、購入の導線は作らない。Amazon の ASIN は取れていないので検索リンクのまま。YTY-A410（アニマル柄）は手を入れられない別型番なので S401H の must で外している。",
   "columns": [
-    { "key": "heat", "label": "蓄熱時間（公式・室温20℃）" },
-    { "key": "use", "label": "連続使用時間（公式）" },
-    { "key": "weight", "label": "本体の重さ（公式）" },
-    { "key": "cost", "label": "電気代の目安（1回）" }
+    {
+      "key": "heat",
+      "label": "蓄熱時間（公式・室温20℃）"
+    },
+    {
+      "key": "use",
+      "label": "連続使用時間（公式）"
+    },
+    {
+      "key": "weight",
+      "label": "本体の重さ（公式）"
+    },
+    {
+      "key": "cost",
+      "label": "電気代の目安（1回）"
+    }
   ],
-  "pricesCheckedAt": null,
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "yamazen-yty-s401h",
@@ -26,13 +38,45 @@
       "source": "https://book.yamazen.co.jp/support/manual_search/?category=2&subcategory=154",
       "rakuten": {
         "keyword": "山善 蓄熱式 湯たんぽ YTY-S401H",
-        "must": ["S401H"],
-        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+        "must": [
+          "S401H"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "パーツ",
+          "カバーのみ",
+          "替えカバー",
+          "専用カバー"
+        ]
       },
       "yahoo": {
         "keyword": "山善 蓄熱式 湯たんぽ YTY-S401H",
-        "must": ["S401H"],
-        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+        "must": [
+          "S401H"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "パーツ",
+          "カバーのみ",
+          "替えカバー",
+          "専用カバー"
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/ririnana/14adabf9a32.html",
+        "price": 3422,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "LIKE.ショップ",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "山善 蓄熱式 湯たんぽ YTY-S401H",
@@ -55,13 +99,45 @@
       "source": "https://book.yamazen.co.jp/product/detail/I00009268",
       "rakuten": {
         "keyword": "山善 蓄熱式 足用湯たんぽ YTS-M402",
-        "must": ["M402"],
-        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+        "must": [
+          "M402"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "パーツ",
+          "カバーのみ",
+          "替えカバー",
+          "専用カバー"
+        ]
       },
       "yahoo": {
         "keyword": "山善 蓄熱式 足用湯たんぽ YTS-M402",
-        "must": ["M402"],
-        "exclude": ["中古", "◆", "並行輸入", "交換", "部品", "パーツ", "カバーのみ", "替えカバー", "専用カバー"]
+        "must": [
+          "M402"
+        ],
+        "exclude": [
+          "中古",
+          "◆",
+          "並行輸入",
+          "交換",
+          "部品",
+          "パーツ",
+          "カバーのみ",
+          "替えカバー",
+          "専用カバー"
+        ],
+        "url": "https://store.shopping.yahoo.co.jp/suzuran7/suzurslt-p6b-j8p.html",
+        "price": 5545,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "すずらん",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "山善 蓄熱式 足用湯たんぽ YTS-M402",

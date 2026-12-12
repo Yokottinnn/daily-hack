@@ -24,7 +24,7 @@
       "label": "重さ"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "moflin-pe-m11",
@@ -64,14 +64,14 @@
           "カバー",
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028573.html",
-        "price": 72711,
+        "url": null,
+        "price": null,
         "shippingFree": null,
         "point": null,
         "reviewAverage": null,
         "reviewCount": null,
-        "shop": "愛グループヤフー店",
-        "checkedAt": "2026-12-06T10:33:41Z"
+        "shop": null,
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "カシオ モフリン PE-M11",
@@ -125,7 +125,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "XPRICE Yahoo!店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ユカイ工学 Qoobo",
