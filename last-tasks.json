@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x686-update-shim-profile.sh", "rc": 0, "out": "## プロフィールページの確認（読むだけ） ``` プロフィール 1 件: {unf:1,fol:0,userName:1}   旧スクリプトの待ち条件（UserName か emptyState）: 通る プロフィ"}
+  ]
