@@ -1,0 +1,17 @@
+{
+  "_note": "識別目的で使うロゴ。**商標であり自由ライセンスではない。** 改変しない（CSS の枠は可）。",
+  "ariake-garden.svg": {
+    "brand": "有明ガーデン",
+    "src": "https://ariake.shopping-sumitomo-rd.com/wp-content/themes/ariake-garden/assets/images/common/logo.svg",
+    "page": "https://ariake.shopping-sumitomo-rd.com/",
+    "note": "有明ガーデン公式サイトのヘッダーのロゴ",
+    "fetched": "2026-12-07",
+    "copied_from": "public/images/ariake-garden-closing-shops-2026-12/logos/ariake-garden.svg"
+  },
+  "clanqueen-mark.png": {
+    "brand": "CLAN QUEEN",
+    "src": "https://www.clanqueen.jp/assets/img/logo_mark.png",
+    "page": "https://www.clanqueen.jp/",
+    "note": "公式サイトから取得（2026-12-12・Mac の t1898）。商標。改変なし。"
+  }
+}

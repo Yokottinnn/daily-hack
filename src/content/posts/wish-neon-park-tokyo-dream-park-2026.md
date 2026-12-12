@@ -73,7 +73,7 @@ event:
 <tr><th>会場</th><td>TOKYO DREAM PARK（東京ドリームパーク）6F ドリームテラス（東京都江東区有明3丁目3番8）</td></tr>
 <tr><th>行き方</th><td>ゆりかもめ「東京ビッグサイト駅」徒歩約5分／りんかい線「国際展示場駅」徒歩約9分</td></tr>
 <tr><th>入場料</th><td><strong>無料</strong>（飲食などを除く）</td></tr>
-<tr><th>主催</th><td>株式会社テレビ朝日</td></tr>
+<tr><th>主催</th><td><span class="cell-brand"><img class="brand-logo-sm" src="/images/wish-neon-park-tokyo-dream-park-2026/logos/tv-asahi.svg" alt="" loading="lazy" /><a href="https://www.tv-asahi.co.jp/" target="_blank" rel="noopener">株式会社テレビ朝日</a></span></td></tr>
 </tbody>
 </table>
 </div>
