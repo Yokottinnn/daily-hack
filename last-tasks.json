@@ -1,4 +1,3 @@
 [
-      {"task": "x692-run-trend-detect.sh", "rc": 0, "out": "  return items.map(x => ({ ...x, source: label })); }  async function scrapeHashtag(page, hashtag) {   const url = `https://x.com/search?q=${encodeURIComp"},
-      {"task": "x693-fetch-artist-key-visuals.sh", "rc": 0, "out": "# 公式の画像を取る（2026-12-13 00:21:05 JST）  ``` maroon5 og: https://networksites.livenationinternational.com/networksites/qybb2uad/static_outdoor-concertvision_1920x1080_maroon5_2027_regional_venue_date_v2.jpg   maroon5.jpg              693695 bytes  JPEG image data, Exif standard: [TIF"}
+      {"task": "x694-read-trend-parse.sh", "rc": 0, "out": "```  *   B. Hashtag search: see HASHTAGS list  *   C. Competitor accounts: see COMPETITORS list  *   - PER_ITEM_TIMEOUT_MS (default 12s) — hashtag/account 個別 scrape の hard cap  *  "}
   ]
