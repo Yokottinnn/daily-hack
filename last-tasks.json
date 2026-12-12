@@ -1,3 +1,3 @@
 [
-      {"task": "t1891-hikkoshi-tanshin-price-1212.sh", "rc": 0, "out": "エラー: Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.hakobu-hikkoshi.com/ Call log:   - navigating to https://www.hakobu-hikkoshi.com/, waiting until domcontentloaded  - rc=0"}
+      {"task": "t1892-hikkoshi-tanshin-nx-1212.sh", "rc": 0, "out": "プライバシーポリシー 利用規約・行動履歴情報の取り扱いに関する原則 参加引越し会社様募集 転勤相見積り代行サービス サイトマップ お問い合わせ よくある質問  引越し見積もり 引越し侍  © 2026 Ateam LifeDesign Inc ``` - rc"}
   ]
