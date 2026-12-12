@@ -1,3 +1,1 @@
-[
-      {"task": "x657-fix-sync-and-comment.sh", "rc": 0, "out": "[post-via-playwright] alt set for image 1 (18 chars) [post-via-playwright] alt set for image 2 (18 chars) {ok:true,dry:true,state:{post:true,dis:false,removes:2,ta:12}} ``` 投稿していない（X_DRYRUN）。LLM 不使用・$0。"}
-  ]
+[]
