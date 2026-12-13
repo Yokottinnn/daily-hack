@@ -88,6 +88,15 @@ async function a8Reauth(page, url) {
   const pw = page.locator('input[type=password]:visible').first();
   // 12/11: 12/9〜12/11 の 3 日、ここで no-password-field だった。入力欄が出るのを最大 10 秒待つ。それでも無ければ、画面に出ている入力欄とボタンの名前（値は出さない）を返す
   await pw.waitFor({ state: 'visible', timeout: 10000 }).catch(() => {});
+  // 12/14: 再認証の画面は入力欄が無く「ログインする」のボタンだけ（12/13 の reauth に画面の名前が残っていた）。押して、ログインの入力欄が出るのを待つ
+  if (!(await pw.count())) {
+    const go = page.getByRole('link', { name: /^ログインする$/ }).or(page.getByRole('button', { name: /^ログインする$/ })).or(page.locator('input[type=submit][value=ログインする]')).first();
+    if (await go.count()) {
+      await go.click().catch(() => {});
+      await page.waitForLoadState('domcontentloaded', { timeout: 20000 }).catch(() => {});
+      await pw.waitFor({ state: 'visible', timeout: 15000 }).catch(() => {});
+    }
+  }
   if (!(await pw.count())) {
     const seen = await page.evaluate(() => {
       const vis = (e) => !!(e.offsetWidth || e.offsetHeight || e.getClientRects().length);
