@@ -1,6 +1,6 @@
 #!/bin/bash
-# x713（2026-12-13・$0）: 予約済みの 2 本（有明ガーデンの手作りイベント 12/14・無料シャトルバス 12/17）の「2 本目の投稿」に、公式ページのリンクを 1 行足す。
-# 利用者（2026-12-13）がダイアログで「手作りイベント（12/14）に足す」「無料シャトルバス（12/17）に足す」を選んだ。1 本目の文面は変えない。
+# x713（2026-12-13・$0）: 予約済みの有明ガーデンの手作りイベント（12/14）の「2 本目の投稿」に、公式ページのリンクを 1 行足す。
+# 利用者（2026-12-13）がダイアログで「手作りイベント（12/14）に足す」を選んだ。無料シャトルバス（12/17）は 2 本目が重み 304 になり 275 を超えるので足していない（承認済みの文面を削らないと入らない）。1 本目の文面は変えない。
 # キューの該当エントリの thread_chain[1].text を、main の posts.json の [2/2]（公式リンク入り）に差し替えるだけ。予約のジョブはそのまま（出す時にキューを読む）。
 set -uo pipefail
 W="$HOME/.openclaw/workspace"; D="$W/data"
@@ -15,7 +15,7 @@ const [qp,repo]=process.argv.slice(1);
 const show=p=>execFileSync("git",["-C",repo,"show","origin/main:"+p],{encoding:"utf8",maxBuffer:16*1024*1024});
 const P=JSON.parse(show("scripts/image-review/posts.json"));
 const w=s=>{let n=0;for(const c of s.replace(/https?:\/\/\S+/g,"#".repeat(23)))n+=c.codePointAt(0)<0x80?1:2;return n};
-const targets=[["x-news-20261214-ariake-xmas-ws","news-ariake-xmas-ws","https://ariake.shopping-sumitomo-rd.com/event/"],["x-news-20261217-teamlab-shuttle","news-teamlab-shuttle-1211","https://ariake.shopping-sumitomo-rd.com/facility_notice/5759/"]];
+const targets=[["x-news-20261214-ariake-xmas-ws","news-ariake-xmas-ws","https://ariake.shopping-sumitomo-rd.com/event/"]];
 const q=JSON.parse(fs.readFileSync(qp,"utf8"));const rows=Array.isArray(q)?q:(q.queue||q.items||q.posts);
 if(!Array.isArray(rows)){console.log("FAIL キューの配列が取れない");process.exit(1);}
 let ok=0;
@@ -32,11 +32,11 @@ for(const [id,key,url] of targets){
   console.log("  "+id+": 2 本目を差し替えた（重み "+w(t[1])+"／前 "+w(before)+"）status="+e.status+" scheduled_at="+e.scheduled_at);ok++;
 }
 fs.writeFileSync(qp+".tmp",JSON.stringify(q,null,2));fs.renameSync(qp+".tmp",qp);JSON.parse(fs.readFileSync(qp,"utf8"));
-console.log("対象 2 / 足した "+ok);
+console.log("対象 1 / 足した "+ok);
 ' "$D/post_queue.json" "$REPO" 2>&1
 echo '```'
 echo; echo "## 予約のジョブが載っているか"; echo '```'
-for L in com.dailyhack.publish-ariake-xmas-ws-oneshot com.dailyhack.publish-teamlab-shuttle-oneshot; do
+for L in com.dailyhack.publish-ariake-xmas-ws-oneshot; do
   if launchctl print "gui/$(id -u)/$L" >/dev/null 2>&1; then echo "  $L → 載っている"; else echo "  $L → **載っていない**"; fi; done
 echo '```'
 echo; echo "**読み取りと書き換えだけ（\$0／回・\$0／日・\$0／月）。**"
