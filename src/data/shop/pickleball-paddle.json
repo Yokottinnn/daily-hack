@@ -24,7 +24,7 @@
       "label": "中身"
     }
   ],
-  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
+  "pricesCheckedAt": "2026-12-13T21:46:58.477Z",
   "items": [
     {
       "id": "kenko-paddle",
@@ -74,7 +74,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "卓球専門店いしかわスポーツ",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "ナガセケンコー KENKO ピックルボールパドル",
@@ -113,14 +113,14 @@
         "exclude": [
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/sportsguide/pbstkny-blrd.html",
+        "url": "https://store.shopping.yahoo.co.jp/ishidasp/pb-st-kny.html",
         "price": 11000,
-        "shippingFree": false,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "スポーツガイドonline",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "shop": "イシダスポーツ",
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "ナガセケンコー ピックルボール スターターセット",
@@ -166,7 +166,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ソフトテニス館",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "ミズノ ピックルボール パドル CALIBER 63GPB690",
@@ -212,7 +212,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "HEDが街にやって来る!",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "ナガセケンコー PROJECT sante ピックルボール",
