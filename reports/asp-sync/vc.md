@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-12T21:12:06.139Z**
+生成: **2026-12-13T21:12:03.969Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -18,8 +18,9 @@
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 冬季休業のお知らせ（アフィリエイトサイト向け） | https://www.valuecommerce.ne.jp/support/maintenance/23362.html |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
+| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
 | Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
+| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
 | 【JTB】国内宿泊予約(旅館・ホテル)と国内ツアー予約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2024978 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
@@ -36,8 +37,9 @@
 ```text
 ログアウト
 人気ワード：
-アイルミネ|
-ネットオフ
+Apple|
+退職代行|
+ベルトラ
 ダッシュボード
 レポート
 詳細検索
@@ -64,11 +66,11 @@ MyLink一括変換
 ITPタグ
 レポートAPI
 Chrome拡張機能
-メッセージ 6
+メッセージ 5
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/11 ～ 2026/12/12
+レポート期間： 2026/11/12 ～ 2026/12/13
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
@@ -80,7 +82,7 @@ Softbank 光 121 43 広告プログラムを見る
 ジャルパック 海外ツアー [提携申請済] 106 26 広告プログラムを見る
 LOHACO by ASKUL 77 24 広告プログラムを見る
 TOWER RECORDS ONLINE 34 17 広告プログラムを見る
-サンワダイレクト 14 14 広告プログラムを見る
+サンワダイレクト 13 13 広告プログラムを見る
 JTB旅物語公式サイト 3 3 広告プログラムを見る
 【JTB】国内旅行(宿泊+ツアー)予約サイト [提携申請済] 4 2 広告プログラムを見る
 ハンズ ネットストア [提携申請済] 4 2 広告プログラムを見る
