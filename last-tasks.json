@@ -1,4 +1,1 @@
-[
-      {"task": "x695-find-more-artist-official.sh", "rc": 0, "out": "## TXT 公式（txt-official.jp） ``` <title>TOMORROW X TOGETHER OFFICIAL SITE</title> og: https://officialsite.cds-jp.online/prod/site/103/2f9b807e4985464ba0d51790f70a7460.webp   txt.webp 35120 bytes RIFF (little-endian) data, Web/P image, VP8 encodi"},
-      {"task": "x696-shim-time-and-rerun-detect.sh", "rc": 0, "out": "```  ## trend-detect を 1 回（最大 150 秒） ``` /var/folders/qm/dwxlvygj76q_fq054b8jrrr80000gn/T//ops-tasks/x696-shim-time-and-rerun-detect.sh: line 19: 50076 Terminated: 15          ( $NODE"}
-  ]
+[]
