@@ -1,14 +1,6 @@
 {
-  "generated": "2026-12-12T22:02:18.655Z",
+  "generated": "2026-12-13T22:02:20.977Z",
   "posts": [
-    {
-      "id": "x-news-20261206-wangan-week-1206",
-      "scheduled_at": "2026-12-06T20:12:00+09:00",
-      "kind": "thread",
-      "slug": "20261206-wangan-week-1206",
-      "text": "【今週の湾岸ニュース 11/30〜12/6】 先に来る締め切りは、ナム・ウヒョン",
-      "status": "posted"
-    },
     {
       "id": "x-news-20261207-wangan-yearend-1205",
       "scheduled_at": "2026-12-07T12:07:00+09:00",
@@ -47,7 +39,7 @@
       "kind": "thread",
       "slug": "poikatsu-20261213-lalaport-paypay",
       "text": "ららぽーと豊洲のPayPay最大5%、使える週末は2回だけよ。 12/12（土）",
-      "status": "reserved"
+      "status": "posted"
     },
     {
       "id": "x-news-20261213-wangan-week-1213",
@@ -55,7 +47,7 @@
       "kind": "thread",
       "slug": "20261213-wangan-week-1213",
       "text": "【今週の湾岸ニュース 12/7〜12/13】 来週いちばん先に動くのは12/14",
-      "status": "reserved"
+      "status": "posted"
     },
     {
       "id": "x-news-20261214-ariake-xmas-ws",
@@ -87,6 +79,30 @@
       "kind": "thread",
       "slug": "20261216-jleague-attendance",
       "text": "Jリーグの浦和の観客員数は1試合平均37,350人よ。プロ野球12球団の平均（3",
+      "status": "reserved"
+    },
+    {
+      "id": "x-news-20261217-teamlab-shuttle",
+      "scheduled_at": "2026-12-17T12:07:00+09:00",
+      "kind": "thread",
+      "slug": "20261217-teamlab-shuttle",
+      "text": "東京駅からチームラボ豊洲まで、無料のバスが走るの知ってた？😏 12/14（月）",
+      "status": "reserved"
+    },
+    {
+      "id": "x-news-20261218-live-2027",
+      "scheduled_at": "2026-12-18T12:13:00+09:00",
+      "kind": "thread",
+      "slug": "20261218-live-2027",
+      "text": "年明け以降もまだ受付が残っている有明・豊洲の4本を、日付と値段と締め切りで並べた",
+      "status": "reserved"
+    },
+    {
+      "id": "x-news-20261219-artists-2027",
+      "scheduled_at": "2026-12-19T12:09:00+09:00",
+      "kind": "thread",
+      "slug": "20261219-artists-2027",
+      "text": "2027年、海外の超大物が日本に来るわよ。東京ドームだけで5組、年明けから春まで",
       "status": "reserved"
     }
   ]

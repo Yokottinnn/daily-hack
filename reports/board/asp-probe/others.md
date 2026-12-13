@@ -1,6 +1,6 @@
 # ASP の画面調べ: others（asp-probe）
 
-生成: **2026-12-12T21:45:35.204Z**
+生成: **2026-12-13T21:45:36.807Z**
 
 - ⚠️ VC: 提携済みを選べない: TimeoutError: locator.check: Timeout 5000ms exceeded.
 - もしも: 読まない（2026-11-02 メディア登録削除・放置）
