@@ -139,6 +139,14 @@ TOKYO ATLASの会期は<strong>2026年12月20日（日）まで</strong>。公�
 
 <div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/jCgMZ75ICIY" title="国際美術展「TOKYO ATLAS」オープニングセレモニー（令和8年10月15日 No.882）" loading="lazy" allowfullscreen
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+会場を見た人の投稿もある。2026年11月23日には「青海南ふ頭公園の4作品は、どれも良かった。海辺に漂着したかのような大きなボトル（内部で生活できる）」と書いた人がいる。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/taroigarashi/status/2124689609858925012"></a></blockquote>
+
+ボトルの到着を知らせた2026年11月15日の投稿は、こちら。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/plastic_candy/status/2121943819054907712"></a></blockquote>
+
 <p class="source-note">動画：YouTube「L'artiste Abraham Poincheval s'enferme dans une bouteille pendant les JO」（France Inter）／「今週の話題『国際美術展「TOKYO ATLAS」開幕 など』」（江東区公式チャンネル）／「国際美術展「TOKYO ATLAS」オープニングセレモニー」（東京都 Tokyo Metropolitan Government）</p>
 
 ## 見に行く前の確認
