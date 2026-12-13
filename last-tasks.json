@@ -1,3 +1,3 @@
 [
-      {"task": "x705-read-work-window.sh", "rc": 0, "out": "use strict; /**  * work-window.js — 自動化専用ウィンドウを作り、そこだけで作業する。  *  * 2026-08-09: Jordan の作業ウィンドウ（Gma"}
+      {"task": "x706-read-worktab-tail-and-charlie.sh", "rc": 0, "out": "   // 目印が一致するページだけを採用   let page = null;   for (let i = 0; i < 40 && !page; i++) {     page = context.pages().find(p => (p.url() || ).includes(marker"}
   ]
