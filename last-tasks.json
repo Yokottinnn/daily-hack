@@ -1,4 +1,4 @@
 [
-      {"task": "t1883-rakuten-ws-open-1213.sh", "rc": 0, "out": "Reference #18.af494317.1797136051.18a6fa2c  © Rakuten Group, Inc. ``` - rc=0"},
-      {"task": "t1884-embed-wangan-1213.sh", "rc": 0, "out": "- YT O3v1dUS2LyU 「12月13日 インドアコート3 | 全日本テニス選手権101st【WOWOW】」 / WOWOW official / 44 人が視聴中 - YT jT_-VdJJ6f4 「10月11日 有明コロシアム | 全日本テニス選手権100th【WOWOW】」 / WOWOW official / 6.1万 1 年前 に配信済み  --- �"}
+      {"task": "x695-find-more-artist-official.sh", "rc": 0, "out": "## TXT 公式（txt-official.jp） ``` <title>TOMORROW X TOGETHER OFFICIAL SITE</title> og: https://officialsite.cds-jp.online/prod/site/103/2f9b807e4985464ba0d51790f70a7460.webp   txt.webp 35120 bytes RIFF (little-endian) data, Web/P image, VP8 encodi"},
+      {"task": "x696-shim-time-and-rerun-detect.sh", "rc": 0, "out": "```  ## trend-detect を 1 回（最大 150 秒） ``` /var/folders/qm/dwxlvygj76q_fq054b8jrrr80000gn/T//ops-tasks/x696-shim-time-and-rerun-detect.sh: line 19: 50076 Terminated: 15          ( $NODE"}
   ]
