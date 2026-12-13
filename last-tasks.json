@@ -1,3 +1,1 @@
-[
-      {"task": "x703-read-comment-log.sh", "rc": 0, "out": "``` [2026-12-12T19:00:30] === comment orchestrator start (max_picks=5, reply_follow_cap=30) ===   ng-filter: 0 件すべて通過 [2026-12-12T19:03:31] no candidates [2026-12-12T22:19:39] === "}
-  ]
+[]
