@@ -28,7 +28,7 @@
       "label": "言語数"
     }
   ],
-  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
+  "pricesCheckedAt": "2026-12-13T21:46:58.477Z",
   "items": [
     {
       "id": "plaud-note-pro",
@@ -81,14 +81,14 @@
           "アプリ",
           "セット"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/d-rise/p000000925255.html",
-        "price": 27490,
+        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000925255.html",
+        "price": 27283,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "ディーライズ",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "reviewCount": 0,
+        "shop": "ディーライズ2号",
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE Pro",
@@ -157,7 +157,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "イルーナ本舗",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE ボイスレコーダー",
@@ -220,7 +220,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "じゃんぱら Yahoo!店",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "PLAUD NotePin S",
@@ -277,7 +277,7 @@
         "reviewAverage": 4.22,
         "reviewCount": 9,
         "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "Notta Memo",
@@ -331,7 +331,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ハウズ Yahoo!店",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "Notta Memo Pro",
@@ -374,7 +374,7 @@
         "reviewAverage": 4.11,
         "reviewCount": 9,
         "shop": "ヤマダデンキ Yahoo!店",
-        "checkedAt": "2026-12-12T21:46:54.842Z"
+        "checkedAt": "2026-12-13T21:46:58.477Z"
       },
       "amazon": {
         "keyword": "オートメモ S AMSWH",
