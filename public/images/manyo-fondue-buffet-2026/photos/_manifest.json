@@ -1,0 +1,18 @@
+{
+ "buffet.jpg": {
+  "page": "https://tokyo-toyosu.manyo.co.jp/20261201cfrc/",
+  "src": "https://tokyo-toyosu.manyo.co.jp/admin/wp-content/uploads/2026/11/toyosu_winter-fair_buffet_2612.jpg",
+  "credit": "東京豊洲 万葉倶楽部 公式ポスター「濃厚チーズフォンデュ＆激旨ローストチキン食べ放題付きビュッフェ」",
+  "rights": "東京豊洲 万葉倶楽部",
+  "fetched": "2026-12-14",
+  "note": "元の画像。表紙は上部を 16:9 に切り取り"
+ },
+ "buffet-lineup-price.jpg": {
+  "from": "buffet.jpg",
+  "note": "ポスターの下半分（ラインアップと料金）を切り出し"
+ },
+ "buffet-top.jpg": {
+  "from": "buffet.jpg",
+  "note": "ポスターの上半分を切り出し・縮小"
+ }
+}
