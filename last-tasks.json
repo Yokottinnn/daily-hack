@@ -1,3 +1,1 @@
-[
-      {"task": "x701-kickstart-comment-after-top.sh", "rc": 0, "out": "``` [2026-12-12T16:07:08] === comment orchestrator start (max_picks=5, reply_follow_cap=30) === [2026-12-12T16:10:08] no candidates [2026-12-12T19:00:30] === comment orchestrator start (max_picks=5, reply_follow_cap=30) === ["}
-  ]
+[]
