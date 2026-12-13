@@ -10,6 +10,7 @@
 import { chromium } from "playwright";
 import fs from "node:fs";
 import path from "node:path";
+import os from "node:os";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const cfg = JSON.parse(fs.readFileSync(path.resolve(process.argv[2]), "utf8"));
@@ -46,7 +47,11 @@ function cal(c) {
   return `<div class="cal"><div class="axis"><div class="cn"></div><div class="ct">${months}</div></div>${rows}<div class="marks"><div class="cn"></div><div class="ct">${marks}</div></div></div>`;
 }
 
+// 2026-12-13: クラウドの Chromium は ~/.fonts を見ないことがあり、Noto Sans JP が Arial・IPAゴシックに落ちて他の画像と字体が変わった（利用者の指摘）。ファイルを @font-face で直接読む
+const FONT_DIR = process.env.FONT_DIR || path.join(os.homedir(), ".fonts");
+const FONT_FACE = [400, 500, 700, 900].map((w) => ["japanese", "latin"].map((k) => { const f = path.join(FONT_DIR, `NotoSansJP-${k}-${w}.ttf`); return fs.existsSync(f) ? `@font-face{font-family:"Noto Sans JP";font-weight:${w};src:url("file://${f}")${k === "latin" ? ";unicode-range:U+0000-00FF,U+2000-206F" : ""}}` : ""; }).join("")).join("");
 const page = (p) => `<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>
+${FONT_FACE}
 :root{--b1:${T.b1};--b2:${T.b2};--k:${T.k};--em:${T.em};--pink:#D63E76;--pink-700:#A82959;--cream:#FFFBEE;--cream-2:#FFF1C8;--yellow:#F5C518;--ink:#2A1923;--ink-2:#5A4651;--line:#F1DCE5}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1080px;overflow:hidden}
