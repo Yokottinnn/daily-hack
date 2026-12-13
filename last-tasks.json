@@ -1,4 +1,3 @@
 [
-      {"task": "x707-read-intl-artists-list.sh", "rc": 0, "out": "@graph: [ { @type: NewsMediaOrganization, @id: https://metropolisjapan.com/#organization, name: Metropolis"},
-      {"task": "x708-inject-shim-into-worktab.sh", "rc": 0, "out": "## trend-detect を 1 回（最大 220 秒） ``` 終わった 経過 181 秒 --- 標準エラー（�"}
+      {"task": "x709-schedule-live-2027.sh", "rc": 0, "out": "ライブ2027を 12/18 12:13 に予約した / x709-schedule-live-2027.md"}
   ]
