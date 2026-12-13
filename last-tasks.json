@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x712-schedule-artists-2027.sh", "rc": 0, "out": "来日まとめを 12/19 12:09 に予約した / x712-schedule-artists-2027.md"},
+      {"task": "x713-add-official-link-to-queued.sh", "rc": 0, "out": "  x-news-20261214-ariake-xmas-ws: 2 本目を差し替えた（重み 175／前 104）status=awaiting_approval scheduled_at=2026-12-14T03:09:00.000Z 対象 1 / 足した 1 ```  ## 予約のジョブが載ってい�"}
+  ]
