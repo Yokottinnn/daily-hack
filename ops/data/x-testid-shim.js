@@ -17,6 +17,14 @@
       const lk = act('like'); if (lk) lk.setAttribute('data-testid', lk.getAttribute('aria-pressed') === 'true' ? 'unlike' : 'like');
       const rt = act('retweet'); if (rt) rt.setAttribute('data-testid', rt.getAttribute('aria-pressed') === 'true' ? 'unretweet' : 'retweet');
     });
+    /* x696: 新しい画面の投稿には <time datetime> が無い（投稿時刻が相対表示だけ）。旧スクリプトの投稿時刻の読み取り用に、
+       投稿の番号（スノーフレーク）から時刻を割り出して、見えない <time> を足す */
+    document.querySelectorAll('article').forEach((a) => {
+      if (a.querySelector('time')) return;
+      const l = a.querySelector('a[href*="/status/"]'); const m = l && (l.getAttribute('href') || '').match(/\/status\/(\d+)/);
+      if (!m) return;
+      try { const ms = Number(BigInt(m[1]) >> 22n) + 1288834974657; const t = document.createElement('time'); t.setAttribute('datetime', new Date(ms).toISOString()); t.style.display = 'none'; a.appendChild(t); } catch (_) {}
+    });
     document.querySelectorAll('div[role="link"][data-href]').forEach((row) => {
       if (!/^\/[A-Za-z0-9_]{1,15}$/.test(row.getAttribute('data-href') || '')) return;
       T(row, 'UserCell');
