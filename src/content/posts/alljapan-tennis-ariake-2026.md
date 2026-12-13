@@ -146,6 +146,14 @@ JTAの2025年10月の大会レポートによると、2025年大会の優勝者�
 
 <div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/u8Si8RXjeBA" title="【全日本選手権】日本一が決まる！伊藤あおい&瀬間詠里花vs光崎楓奈&松田美咲（女子ダブルス決勝）【有明コロシアム 第2試合 11/5（日）】" loading="lazy" allowfullscreen
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+大会の公式Xは、2026年12月6日に「日本人選手たちが、ついに決戦の地『有明』へ集結」と投稿している。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/JTA_Alljapan/status/2129516210081370472"></a></blockquote>
+
+初日前日の2026年12月12日には、有明コロシアムでガットを張る人の投稿もある（「試合は全部室内」）。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/tns_wk/status/2131678454584320325"></a></blockquote>
+
 <p class="source-note">動画：YouTube「【全日本選手権】悲願の初優勝へ！白石 光vs徳田廉大（男子シングルス決勝）」「【全日本選手権】日本一が決まる！伊藤あおい&瀬間詠里花vs光崎楓奈&松田美咲（女子ダブルス決勝）」（スターテニスアカデミー / スタテニ。どちらも2023年11月5日の有明コロシアム）</p>
 
 ## 観戦の前に
