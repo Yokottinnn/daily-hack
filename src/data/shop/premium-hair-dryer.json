@@ -24,7 +24,7 @@
       "label": "髪のための機能"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "dyson-supersonic-nural-shine",
@@ -78,14 +78,14 @@
           "フィルター",
           "カバー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/refun/064795.html",
-        "price": 23980,
+        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000925140.html",
+        "price": 36690,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "リファン Yahoo!ショップ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "ディーライズ2号",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Dyson Supersonic Nural Shine HD16",
@@ -145,13 +145,13 @@
           "カバー"
         ],
         "url": "https://store.shopping.yahoo.co.jp/archholesale/1312588.html",
-        "price": 37760,
+        "price": 37999,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ア-チホ-ルセ-ル",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "Dyson Supersonic Travel HD19",
@@ -202,14 +202,14 @@
           "スタンド",
           "ホルダー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/hows-yho/4549980975046.html",
-        "price": 32490,
+        "url": "https://store.shopping.yahoo.co.jp/kotsubu-store/4549980975039.html",
+        "price": 31400,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 1,
-        "shop": "ハウズ Yahoo!店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "KOTSUBU-store",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "パナソニック ナノケア EH-NA0K",
@@ -262,14 +262,14 @@
           "ホルダー",
           "EH-NB70KT"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/joshin/4550719162279-23-7078.html",
-        "price": 40962,
+        "url": "https://store.shopping.yahoo.co.jp/kaikyou/4550719162293.html",
+        "price": 40628,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.89,
-        "reviewCount": 9,
-        "shop": "Joshin web",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "モバイル販売",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "パナソニック ナノケア EH-NB70",
@@ -331,7 +331,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ブランドハンズ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ReFa BEAUTECH DRYER SMART W",
@@ -378,14 +378,14 @@
           "ノズル",
           "交換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4550556218429.html",
-        "price": 50787,
-        "shippingFree": true,
+        "url": "https://store.shopping.yahoo.co.jp/ecj/22367227.html",
+        "price": 40235,
+        "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "測定の森Yahoo!ショッピング店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "ECJOY!",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "シャープ IB-WX903",
@@ -443,7 +443,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "PURECO HOUSE forBusiness",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "SALONIA スムースシャインドライヤー",

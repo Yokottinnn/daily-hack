@@ -329,9 +329,6 @@ tr[data-ccount]::after{top:4px;right:4px}
     <tr><td><b>③ 読まれている記事の収益化</b></td><td>X や検索で読まれているのに成果リンクが 0 の記事に、読者の次の行動に合う案件を置く</td><td>1〜6 週</td></tr>
     <tr><td><b>④ 独自の切り口の比較記事</b></td><td>「そこを比べるのか」という視点のお得比較に、成果報酬の案件を組み合わせる。湾岸の一次データ（マンション別の回線・同じホテルの予約サイト別の価格など）はこの中の武器の 1 つ</td><td>3〜12 週</td></tr>
     </tbody></table></div>
-  <h2>決めてほしいこと</h2>
-  <p>チェックは保存され、Claude が毎日読みます。迷うものは、その行にコメントを付けてください。</p>
-  <div class="decide" id="decide"></div>
 </section>
 
 <!-- ============ 記事の構想 ============ -->
@@ -382,11 +379,10 @@ tr[data-ccount]::after{top:4px;right:4px}
   <h2>X の収益化までの距離</h2>
   <div class="tbl"><table><thead><tr><th>条件</th><th>いま</th><th>足りない</th></tr></thead><tbody id="tbl-xcond"><tr><td colspan="3" class="empty">データ待ち</td></tr></tbody></table></div>
   <p class="src">数字は共通戦略の「共有の数字」から（X 担当のセッションが一次情報で更新）。返信の表示は条件に数えられない。</p>
-  <h2>分かったこと</h2>
-  <ul class="findings" id="x-facts"><li class="empty">Mac からの書き出し待ち</li></ul>
   <h2>フォロワーの推移</h2>
   <div class="chart" id="chart-x"><p class="empty">Mac からの書き出し待ち</p></div>
   <h2>投稿のランキング（表示回数）</h2>
+  <p class="src" data-xfresh></p>
   <p class="src">表示・いいね・リポスト・返信は、Mac が 3 時間おきに記録している最新値。「記事の読者」は告知した日と翌日にその記事を読んだ人（ボット除外・9/13 から記録）。「フォロワー」は前日から翌日までの増減（その 2 日の記録がそろうときだけ）。</p>
   <div class="tbl"><table class="wf"><thead id="thead-xposts"><tr><th>投稿</th><th>表示</th></tr></thead><tbody id="tbl-xposts"><tr><td colspan="2" class="empty">Mac からの書き出し待ち</td></tr></tbody></table></div>
   <h2>これまでの投稿（記事の告知など）</h2>
@@ -437,12 +433,11 @@ tr[data-ccount]::after{top:4px;right:4px}
   <h3 data-cid="now.x.h.daily">日ごとの増減（直近 14 日）</h3>
   <div class="tbl"><table><thead><tr><th>日付</th><th>フォロワー</th><th>前日から</th></tr></thead><tbody id="now-xdaily"><tr><td colspan="3" class="empty">データ待ち</td></tr></tbody></table></div>
   <h3 data-cid="now.x.h.posts">投稿のランキング（表示回数）</h3>
+  <p class="src" data-xfresh></p>
   <p class="src">表示・いいね・リポスト・返信は Mac が 3 時間おきに記録している最新値。「記事の読者」は告知した日と翌日にその記事を読んだ人（ボット除外）、「フォロワー」は前日から翌日までの増減。</p>
   <div class="fbar" id="now-xposts-bar"><input type="search" id="now-xp-q" placeholder="投稿で探す（例：ふるさと、青バッジ）" aria-label="投稿で探す"><select id="now-xp-period" aria-label="期間"><option value="all">全期間</option><option value="7">直近 7 日</option><option value="30">直近 30 日</option><option value="90">直近 90 日</option></select><select id="now-xp-kind" aria-label="種類"><option value="all">すべて</option><option value="art">記事の告知</option><option value="other">それ以外</option></select><span class="status" id="now-xp-n"></span></div>
   <p class="src">見出しを押すとその列で並べ替えます（もう一度押すと逆順）。</p>
   <div class="tbl"><table class="wf"><thead id="now-thead-xposts"><tr><th>投稿</th><th>表示</th></tr></thead><tbody id="now-xposts"><tr><td colspan="2" class="empty">データ待ち</td></tr></tbody></table></div>
-  <h3 data-cid="now.x.h.facts">分かったこと</h3>
-  <ul class="findings" id="now-x-facts"><li class="empty">データ待ち</li></ul>
 
   <div class="secbar" id="now-blog" data-cid="now.sec.blog" data-toc="ブログ">ブログ（daily-hack.fieldbeside.com）<small>検索（Search Console）・訪問（Cloudflare）・記事ごとの数字</small></div>
   <div class="grid" id="now-kpi"><p class="empty">データ待ち</p></div>
@@ -479,19 +474,6 @@ tr[data-ccount]::after{top:4px;right:4px}
   <h2 data-cid="now.pq">2 ページ目（20 位）までに入っている検索語と記事（直近 90 日）</h2>
   <p class="src">強化する記事を選ぶための表です。<b>平均の掲載順位が 20 位以内の語</b>がある記事を、その語の表示回数の多い順に並べ、同じ記事が<b>ほかにどんな語で表示されているか</b>も並べます。Search Console は表示の少ない語を伏せるので、ここに出るのは伏せられなかった語だけです。毎日の更新で入れ替わります。</p>
   <div class="tbl"><table class="wf"><thead><tr><th>記事</th><th>20 位以内の語（順位・表示・クリック）</th><th>ほかの語（順位・表示）</th></tr></thead><tbody id="tbl-pq"><tr><td colspan="3" class="empty">データ待ち</td></tr></tbody></table></div>
-  <h2 data-cid="now.m5dkh">読まれている記事（直近 28 日）</h2>
-  <p class="src">「読者」はボット（機械的なアクセス）を除いた訪問、「訪問」はボットを含む数。「検索から」は Search Console のクリックで、読者との差が検索以外（X・直接など）から来た分です。「内訳」を押すと日ごとの詳細が開きます。</p>
-  <div class="tbl"><table class="wf"><thead><tr><th>記事</th><th>読者（ボット除外）</th><th>訪問（ボット込み）</th><th>検索から</th><th>内訳</th><th>成果リンク</th></tr></thead><tbody id="tbl-read"><tr><td colspan="5" class="empty">データ待ち</td></tr></tbody></table></div>
-  <h2 data-cid="now.pages">記事以外のページ（トップ・カテゴリの一覧・地図など・直近 28 日）</h2>
-  <p class="src">記事ではないページがどれだけ開かれているか。「読者」はボットを除いた訪問で、<b>2026-11-21 から集め始めた</b>ので、集めた日の分だけの数です（何日分かは下に出ます）。「訪問」はボットを含む数で、28 日分そろっています。カテゴリの一覧は、上位に入らなくても全部出します。</p>
-  <div class="tbl"><table class="wf"><thead><tr><th>ページ</th><th>読者（ボット除外）</th><th>訪問（ボット込み）</th></tr></thead><tbody id="tbl-pages"><tr><td colspan="3" class="empty">データ待ち</td></tr></tbody></table></div>
-  <p class="src" id="pages-note"></p>
-  <h2>勝てている型・負けている型</h2>
-  <div class="grid">
-    <div class="tile"><div class="k">勝てている</div><p style="margin:6px 0 0"><b>公式の数字を並べたランキング</b>。ららぽーと売上ランキングは 7〜8 位で、検索クリックの大半を占める。数字の寿命が年単位で、競合が書いていない切り口。</p></div>
-    <div class="tile"><div class="k">負けている</div><p style="margin:6px 0 0"><b>大手と同じ話題の速報</b>。PayPay 改悪・値上げ一覧は 20〜100 位。<b>価格・キャンペーンのように数字の寿命が月単位の記事</b>は沈んでいる。</p></div>
-    <div class="tile"><div class="k">取りこぼし</div><p style="margin:6px 0 0"><b>1 ページ目の下（4〜10 位）にいる記事</b>のクリック率が低い。タイトルと説明文を直すだけで流入が増える余地がある。</p></div>
-  </div>
   <div class="secbar" id="now-aff" data-cid="now.sec.aff" data-toc="アフィリエイト">アフィリエイト<small>成果（クリック・発生・確定）と、記事に入っている成果リンク・提携中の案件</small></div>
   <div class="grid" id="now-aff-tiles"><p class="empty">データ待ち</p></div>
   <h3 data-cid="now.aff.h.results">成果（ASP ごと・今月と先月）</h3>
@@ -527,18 +509,6 @@ tr[data-ccount]::after{top:4px;right:4px}
     <tr><td><b>枠ごと・端末ごと・流入元ごと</b></td><td>切り口 <code>AD_UNIT_NAME</code>・<code>PLATFORM_TYPE_NAME</code>・<code>TRAFFIC_SOURCE_NAME</code></td><td>どの枠・スマホか PC か・Google か X かで差があるか</td><td class="empty">配信を始めたばかり（数字はまだ）</td></tr>
   </tbody></table></div>
   <p class="src">2026-11-15 に承認された（決定ログ 2026-11-15）。自動広告だけで始め、2 週間は成果リンクのクリックと比べてから手で置く枠を決める。本人確認（45 日以内）は利用者が行う。取り方の予定：Mac の毎日のジョブ（6:40）で AdSense の数字を読み、ASP の成果と同じ非公開の経路でここに届ける（AI 不使用・$0 の見込み。始める前に費用を出して聞く）。</p>
-  <h2>収益の仕掛けの現状</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>仕掛け</th><th>状態</th><th>メモ</th></tr></thead>
-    <tbody>
-    <tr><td>A8 の成果リンク</td><td><span class="pill ok">55 記事</span></td><td>498 か所（2026-10-17 時点）。主題とずれた自動挿入は 10/12 に外した。ワラウは不正アクセスのため 10/16 に全記事から外した</td></tr>
-    <tr><td>楽天アフィリエイト</td><td><span class="pill ok">12 記事</span></td><td>70 か所（2026-10-17 時点）。トラベル・ふるさと納税・商品。ID は個人名義で、入れた記事は docs/affiliate-registry.md に残す</td></tr>
-    <tr><td>バリューコマース</td><td><span class="pill ok">稼働</span></td><td>LinkSwitch を PR 記事に入れた（10/17）。一休・じゃらん・Yahoo!トラベル・Yahoo!ショッピングの普通のリンクが成果リンクに変わる。3 店ボタンの Yahoo! もこれで成果になる（10/25）</td></tr>
-    <tr><td>Amazon アソシエイト</td><td><span class="pill warn">仮の参加</span></td><td>もしも経由は 10/28 に否認（理由の開示なし）。10/30 に Amazon へ直接申し込み、ID dailyhack-22 で 3 店ボタンの Amazon を出している。<b>申し込みから 180 日以内（2027-04-28 ごろまで）に 3 件売れると本審査</b>（自分の注文は数えない・却下されたら再審査なし）</td></tr>
-    <tr><td>紹介コード</td><td><span class="pill ok">稼働</span></td><td>楽天カード・リクルートカード等（src/data/referrals.ts）</td></tr>
-    <tr><td>忍者AdMAX</td><td><span class="pill bad">外した</span></td><td>2026-11-03 に全ページから外した（利用者「儲けにつながらない」）。枠は A8 の成果報酬の広告で埋めている</td></tr>
-    <tr><td>AdSense</td><td><span class="pill ok">承認済み</span></td><td>2026-11-15 承認。自動広告で配信（手で置く枠はまだ置かない）。本人確認待ち（利用者・45 日以内）。数字は上の「Google のクリック広告の成果」に入れる</td></tr>
-    </tbody></table></div>
 </section>
 
 <!-- ============ ASP ============ -->
@@ -728,6 +698,7 @@ tr[data-ccount]::after{top:4px;right:4px}
 <section class="page" data-page="analyses" data-title="分析レポート" hidden>
   <div class="eyebrow">分析レポート</div>
   <h1>その時々の問いに答えた分析を、ここに積む</h1>
+  <p class="src">直近 10 件だけを表示します（古い分析は読み込みません。2026-12-12 利用者の指示で、サイトを軽くするため）。</p>
   <p class="lead">「なぜ増えたのか」「再現できるのか」のような、その時々の問いに答えた単発の分析です。<strong>結論と要点はここで読め、詳しい数字と図は各分析のページにあります。</strong>新しい分析は上に足されます（2026-10-26 から）。</p>
   <div class="list" id="analyses"><p class="empty">読み込み中</p></div>
 </section>
@@ -977,7 +948,7 @@ tr[data-ccount]::after{top:4px;right:4px}
 
   // ---- 決めてほしいこと ----
   const decideEl=$('#decide');
-  DECISIONS.forEach(d=>{const l=document.createElement('label');l.dataset.cid='home.decide.'+d.id;l.innerHTML='<input type="checkbox" id="d-'+d.id+'"><span><b>'+esc(d.t)+'</b><small>'+esc(d.s)+'</small></span>';decideEl.appendChild(l);});
+  if(decideEl) DECISIONS.forEach(d=>{const l=document.createElement('label');l.dataset.cid='home.decide.'+d.id;l.innerHTML='<input type="checkbox" id="d-'+d.id+'"><span><b>'+esc(d.t)+'</b><small>'+esc(d.s)+'</small></span>';decideEl.appendChild(l);});
 
   // ---- いまの週に色を付ける ----
   const now=new Date();
@@ -1043,7 +1014,7 @@ tr[data-ccount]::after{top:4px;right:4px}
       catch(e){ pState.textContent='保存できませんでした（'+(e&&e.code||'error')+'）。もう一度押してください。'; }
       sendBtn.disabled=false;
     });
-    DECISIONS.forEach(d=>{ const box=$('#d-'+d.id), ref=db.doc('decisions/'+d.id);
+    DECISIONS.forEach(d=>{ const box=$('#d-'+d.id), ref=db.doc('decisions/'+d.id); if(!box) return;
       ref.onSnapshot(s=>{const v=s.exists?s.data():null; box.checked=!!(v&&v.checked); renderHome();},()=>{});
       box.addEventListener('change',()=>{ ref.set({checked:box.checked,title:d.t,updatedAt:new Date().toISOString()}).catch(()=>{box.checked=!box.checked;}); }); });
     db.collection('feedback').orderBy('createdAt','desc').onSnapshot(snap=>{
@@ -1090,7 +1061,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     try{ db.doc('snapshot/latest').onSnapshot(s=>{ if(s.exists){ SNAP=withA8(s.data()); try{ renderSnapshot(SNAP); }catch(e){ console.error(e); snapFail('描画: '+String(e&&e.message||e).slice(0,80)); } } else { $('#meta-data').textContent='まだ届いていない'; } },(e)=>{ console.error(e); snapFail('読み込み: '+String(e&&(e.code||e.message)||e).slice(0,80)); }); }catch(e){ snapFail('購読: '+String(e&&e.message||e).slice(0,80)); }
     db.doc('snapshot/a8').onSnapshot(s=>{ if(!s.exists) return; A8ROWS=s.data().rows||[]; if(SNAP){ SNAP=withA8(SNAP); try{ renderSnapshot(SNAP); }catch(e){ console.error(e); } } },()=>{});
     // 分析レポート（アドホック）。結論と要点だけをここに置き、詳細は各分析のページへ（2026-10-26 利用者の指示）
-    db.collection('analyses').orderBy('date','desc').onSnapshot(s=>{ const box=$('#analyses'); if(!box) return; if(s.empty){box.innerHTML='<p class="empty">まだありません。</p>';return;} box.replaceChildren(...s.docs.map(d=>{ const v=d.data(), el=document.createElement('div'); el.className='c'; el.dataset.cid='analyses.'+d.id; el.innerHTML='<div class="h"><span class="pill info">'+esc(v.kind||'分析')+'</span><span>'+esc(v.date||'')+'</span>'+(v.by?'<span>'+esc(v.by)+'</span>':'')+'</div><div class="b"><b>'+esc(v.title||'')+'</b></div>'+(v.question?'<div class="q">問い：'+esc(v.question)+'</div>':'')+(v.summary?'<p style="margin:6px 0 0">'+esc(v.summary)+'</p>':'')+((v.points||[]).length?'<ul class="plain" style="margin:6px 0 0">'+v.points.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'')+(v.url?'<div class="row"><a href="'+esc(v.url)+'" target="_blank" rel="noopener">分析のページを開く</a></div>':''); return el; })); applyCounts(); },()=>{ const box=$('#analyses'); if(box) box.innerHTML='<p class="empty">読み込めませんでした。</p>'; });
+    db.collection('analyses').orderBy('date','desc').limit(10).onSnapshot(s=>{ const box=$('#analyses'); if(!box) return; if(s.empty){box.innerHTML='<p class="empty">まだありません。</p>';return;} box.replaceChildren(...s.docs.map(d=>{ const v=d.data(), el=document.createElement('div'); el.className='c'; el.dataset.cid='analyses.'+d.id; el.innerHTML='<div class="h"><span class="pill info">'+esc(v.kind||'分析')+'</span><span>'+esc(v.date||'')+'</span>'+(v.by?'<span>'+esc(v.by)+'</span>':'')+'</div><div class="b"><b>'+esc(v.title||'')+'</b></div>'+(v.question?'<div class="q">問い：'+esc(v.question)+'</div>':'')+(v.summary?'<p style="margin:6px 0 0">'+esc(v.summary)+'</p>':'')+((v.points||[]).length?'<ul class="plain" style="margin:6px 0 0">'+v.points.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'')+(v.url?'<div class="row"><a href="'+esc(v.url)+'" target="_blank" rel="noopener">分析のページを開く</a></div>':''); return el; })); applyCounts(); },()=>{ const box=$('#analyses'); if(box) box.innerHTML='<p class="empty">読み込めませんでした。</p>'; });
     db.collection('changelog').orderBy('date','desc').limit(60).onSnapshot(s=>{ const box=$('#changelog'); if(s.empty){box.innerHTML='<p class="empty">まだありません。</p>';return;} box.replaceChildren(...s.docs.map(d=>{ const v=d.data(), el=document.createElement('div'); el.className='c'; el.dataset.cid='changelog.'+d.id; el.innerHTML='<div class="h"><span class="pill info">'+esc(v.kind||'更新')+'</span><span>'+esc(v.date||'')+'</span></div><div class="b"><b>'+esc(v.summary||'')+'</b></div>'+((v.items||[]).length?'<ul class="plain" style="margin:6px 0 0">'+v.items.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':''); return el; })); },()=>{});
   })();
 
@@ -1125,9 +1096,9 @@ tr[data-ccount]::after{top:4px;right:4px}
       const q1=(r,full)=>'<li>'+esc(r.q)+' <span class="status">'+r.p.toFixed(1)+' 位・表示 '+fmtN(r.i)+(full?'・クリック '+fmtN(r.c):'')+'</span></li>';
       $('#tbl-pq').innerHTML=groups.map(g=>'<tr data-cid="now.pq.'+esc(g.slug)+'"><td>'+link(g)+'</td><td><ul class="plain" style="margin:0">'+g.top.slice(0,10).map(r=>q1(r,true)).join('')+'</ul>'+(g.top.length>10?'<details><summary>ほか '+(g.top.length-10)+' 語</summary><ul class="plain" style="margin:0">'+g.top.slice(10).map(r=>q1(r,true)).join('')+'</ul></details>':'')+'</td><td>'+(g.rest.length?'<ul class="plain" style="margin:0">'+g.rest.slice(0,8).map(r=>q1(r,false)).join('')+'</ul>':'<span class="status">ほかに出ている語は無い</span>')+'</td></tr>').join('')||'<tr><td colspan="3" class="empty">データなし</td></tr>'; }
     { const PB='https://daily-hack.fieldbeside.com', PMt=S.pagesMeta||{};
-      $('#tbl-pages').innerHTML=(S.pagesTop||[]).map(r=>'<tr data-cid="now.pages.'+esc(r.path)+'"><td><a href="'+esc(PB+r.path)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></td><td class="num"><b>'+(r.h28!=null?fmtN(r.h28):'—')+'</b></td><td class="num">'+fmtN(r.v28)+'</td></tr>').join('')||'<tr><td colspan="3" class="empty">データなし（作戦室の毎日の更新から出ます）</td></tr>';
+      const tp=$('#tbl-pages'); if(tp) tp.innerHTML=(S.pagesTop||[]).map(r=>'<tr data-cid="now.pages.'+esc(r.path)+'"><td><a href="'+esc(PB+r.path)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></td><td class="num"><b>'+(r.h28!=null?fmtN(r.h28):'—')+'</b></td><td class="num">'+fmtN(r.v28)+'</td></tr>').join('')||'<tr><td colspan="3" class="empty">データなし（作戦室の毎日の更新から出ます）</td></tr>';
       const pn=$('#pages-note'); if(pn) pn.textContent=PMt.days?('読者の数は '+(PMt.humanDays||0)+' 日分（'+(PMt.from||'まだ無し')+' から）／訪問は '+PMt.days+' 日分。'):''; }
-    $('#tbl-read').innerHTML=(S.readTop||[]).map(r=>{ const a=(S.articles||[]).find(x=>x.slug===r.slug)||{}; return '<tr data-cid="now.read.'+esc(r.slug)+'"><td>'+link(r)+'</td><td class="num"><b>'+(r.h28!=null?fmtN(r.h28):'—')+'</b></td><td class="num">'+fmtN(r.v)+'</td><td class="num">'+fmtN(r.c28)+'</td><td><button type="button" class="linkish" data-detail="'+esc(r.slug)+'">'+esc(whyShort(a,PM))+'</button></td><td>'+affPill(r.aff)+'</td></tr>'; }).join('')||'<tr><td colspan="6" class="empty">データなし</td></tr>';
+    const trd=$('#tbl-read'); if(trd) trd.innerHTML=(S.readTop||[]).map(r=>{ const a=(S.articles||[]).find(x=>x.slug===r.slug)||{}; return '<tr data-cid="now.read.'+esc(r.slug)+'"><td>'+link(r)+'</td><td class="num"><b>'+(r.h28!=null?fmtN(r.h28):'—')+'</b></td><td class="num">'+fmtN(r.v)+'</td><td class="num">'+fmtN(r.c28)+'</td><td><button type="button" class="linkish" data-detail="'+esc(r.slug)+'">'+esc(whyShort(a,PM))+'</button></td><td>'+affPill(r.aff)+'</td></tr>'; }).join('')||'<tr><td colspan="6" class="empty">データなし</td></tr>';
     $('#pv-note').innerHTML='<b>訪問の数の読み方</b>：記事ごとの訪問は Cloudflare の数で、<b>ボット（機械的なアクセス）を含みます</b>。ボットを除いた数が取れているのはサイト全体だけです（直近 28 日 '+fmtN((S.kpi||{}).pv28&&S.kpi.pv28.human)+'）。記録は '+esc(PM.first||'—')+' から（全期間 '+fmtN(PM.days90)+' 日）。'+(PM.spikeDays&&PM.spikeDays.length?'全記事が同じ日に跳ねた日（'+PM.spikeDays.map(d=>d.slice(5).replace('-','/')).join('・')+'）は、読者ではない一斉アクセスの疑いがあります。':'')+(PM.refFrom?'記事ごとのボット除外の訪問は '+esc(PM.refFrom)+' から記録しています。':'記事ごとのボット除外の訪問は 10/13 分から記録します。')+'<b>どこから来たか（X か検索か）は、Cloudflare の無料プランの集計では取れません</b>。Web Analytics を有効にすると取れるようになります（「タスク」のページ）。それまでは、日ごとの訪問と X の告知日・一斉アクセスの日を突き合わせて読みます（行を押すと詳細）。';
     ART=S.articles||[]; renderArticles(); ideaFilters(); renderIdeas();
     // 所見の時点
@@ -1239,7 +1210,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     ].join('');
     // X のグラフ・投稿の表で落ちても、ブログとアフィリエイトの表は描く（落ちた理由は最後に投げ直して「データ：」の行に出す）
     let xErr=null;
-    try{ mirror('#tbl-xcond','#now-xcond'); if(F.length>1){ drawFollowers('#now-chart-x',F); $('#now-chart-x').dataset.cid='now.x.followers-chart'; } renderNowPosts(); mirror('#x-facts','#now-x-facts');
+    try{ mirror('#tbl-xcond','#now-xcond'); if(F.length>1){ drawFollowers('#now-chart-x',F); $('#now-chart-x').dataset.cid='now.x.followers-chart'; } renderNowPosts();
     XDAILY={F,sg}; renderXDaily(); }catch(e){ xErr=e; }
     // ブログ
     mirror('#kpi-tiles','#now-kpi'); mirror('#chart-gsc','#now-chart-gsc');
@@ -1264,7 +1235,14 @@ tr[data-ccount]::after{top:4px;right:4px}
     if(xErr) throw xErr;
   }
   // X の投稿のランキング（現状の数字）。並べ替えと絞り込み（2026-10-25 利用者のコメント 6q1u6gj2wqp4bdf47unh）
-  function renderNowPosts(){ const tb=$('#now-xposts'); if(!tb) return; const XD=(SNAP||{}).xData||{}; const J=XD.joined||[];
+  // 2026-12-12 利用者「投稿ランキングが最新の投稿を拾えていない。元データの日付を確かめて、最終取得日を出して」: 元データの最終書き出しと、記録のある投稿の最新の投稿日、それ以降に出した投稿の本数を画面に出す
+  function xFreshNote(){ const S=SNAP||{}, XD=S.xData||{}, J=XD.joined||[]; const els=$$('[data-xfresh]'); if(!els.length) return;
+    const days=J.map(p=>p.day).filter(Boolean).sort(); const last=days.length?days[days.length-1]:null;
+    const sch=((S.home||{}).xSchedule||{}).items||[]; const after=last?sch.filter(i=>i.status==='posted'&&String(i.scheduled_at||'').slice(0,10)>last):[];
+    const gen=XD.generated?jst(XD.generated,16):'不明';
+    const txt='元データの最終書き出し：'+gen+'（JST）／記録のある投稿の最新の投稿日：'+(last||'なし')+(after.length?'。<b>それ以降に出した自分の投稿 '+after.length+' 本は、表示回数の記録がありません</b>（Mac の記録ジョブが、キューの id が blog-promo- で始まる投稿だけを読んでいるため。直す依頼を X 担当に出した）':'。');
+    els.forEach(e=>{ e.innerHTML=txt; }); }
+  function renderNowPosts(){ try{ xFreshNote(); }catch(e){} const tb=$('#now-xposts'); if(!tb) return; const XD=(SNAP||{}).xData||{}; const J=XD.joined||[];
     if(!J.length){ tb.innerHTML='<tr><td colspan="8" class="empty">データ待ち</td></tr>'; return; }
     const nm=(p)=>{ const art=ART.find(x=>x.slug===p.slug); if(art) return art.title; const rs=(XD.reviewSets||[]).find(r=>r.ids.includes(String(p.tweet_id))||(r.slug&&String(p.id||'').includes(r.slug))); return rs?rs.title:(p.id||p.tweet_id); };
     const isArt=(p)=>!!(p.slug||/blog-promo/.test(String(p.id||'')));
@@ -1342,7 +1320,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     if(J.length){ $('#thead-xposts').innerHTML='<tr><th>投稿</th><th>投稿日</th><th>表示</th><th>いいね</th><th>リポスト</th><th>返信</th><th>記事の読者</th><th>フォロワー</th></tr>';
       const nm=(p)=>{ const art=ART.find(x=>x.slug===p.slug); if(art) return art.title; const rs=(XD.reviewSets||[]).find(r=>r.ids.includes(String(p.tweet_id))||(r.slug&&String(p.id||'').includes(r.slug))); return rs?rs.title:(p.id||p.tweet_id); };
       $('#tbl-xposts').innerHTML=J.map(p=>'<tr data-cid="x.post.'+esc(p.tweet_id)+'"><td><a href="https://x.com/heng_ji31590/status/'+esc(p.tweet_id)+'" target="_blank" rel="noopener">'+esc(String(nm(p)).slice(0,60))+'</a></td><td style="white-space:nowrap">'+esc(p.day)+'</td><td class="num">'+fmtN(p.views)+'</td><td class="num">'+fmtN(p.likes)+'</td><td class="num">'+fmtN(p.reposts)+'</td><td class="num">'+fmtN(p.replies)+'</td><td class="num">'+(p.readers==null?'—':fmtN(p.readers))+'</td><td class="num">'+(p.folDelta==null?'—':(p.folDelta>=0?'+':'')+p.folDelta)+'</td></tr>').join(''); }
-    $('#x-facts').innerHTML=(XD.facts||[]).map((f,i)=>'<li data-cid="x.fact.'+i+'"><span class="pill info">事実</span><span>'+esc(f)+'</span></li>').join('')||'<li class="empty">Mac からの書き出し待ち</li>';
+    const xf=$('#x-facts'); if(xf) xf.innerHTML=(XD.facts||[]).map((f,i)=>'<li data-cid="x.fact.'+i+'"><span class="pill info">事実</span><span>'+esc(f)+'</span></li>').join('')||'<li class="empty">Mac からの書き出し待ち</li>';
     $('#tbl-xsets').innerHTML=(XD.reviewSets||[]).filter(r=>r.ids.length).map(r=>'<tr data-cid="x.set.'+esc(r.key)+'"><td>'+esc(r.title)+'</td><td>'+esc((r.at||'').slice(0,10))+'</td><td>'+(r.slug&&ART.find(a=>a.slug===r.slug)?'<a href="https://daily-hack.fieldbeside.com/posts/'+esc(r.slug)+'/" target="_blank" rel="noopener">記事</a>':'—')+'</td><td>'+r.ids.map((id,i)=>'<a href="https://x.com/heng_ji31590/status/'+esc(id)+'" target="_blank" rel="noopener">['+(i+1)+'/'+r.ids.length+']</a>').join(' ')+'</td></tr>').join('')||'<tr><td colspan="4" class="empty">データなし</td></tr>';
     applyCounts();
   }
@@ -1489,7 +1467,7 @@ tr[data-ccount]::after{top:4px;right:4px}
     const undec=DECISIONS.filter(d=>{ const b=$('#d-'+d.id); return b&&!b.checked; });
     const prs=H&&H.openPRs, recent=prs?prs.filter(p=>p.age!=null&&p.age<=14):[];
     cards.push(card('home.know.decide','あなたの判断待ち','',
-      '<ul>'+(db?'<li><a href="#home" data-hm-jump="decide">決めてほしいこと</a>：チェックの付いていないもの '+undec.length+' 件</li>':'<li>決めてほしいこと：データ待ち（保存先につながっていない）</li>')
+      '<ul>'
       +(prs?'<li>マージ待ちの PR '+prs.length+' 本（うち 14 日以内 '+recent.length+' 本）'+(recent.length?'<ul>'+recent.slice(0,5).map(p=>'<li><a href="https://github.com/Yokottinnn/daily-hack/pull/'+p.n+'" target="_blank" rel="noopener">#'+p.n+'</a> '+esc(p.t)+'</li>').join('')+'</ul>':'')+'</li>':'<li>マージ待ちの PR：データ待ち（毎朝のスナップショットで読む）</li>')+'</ul>'));
     // 止まっているデータ
     if(H){ const st=(H.stale||[]).filter(x=>x.days==null||x.days>=x.lim);
@@ -1613,6 +1591,8 @@ tr[data-ccount]::after{top:4px;right:4px}
     const rows=inv.map(a=>({...a,items:a.items.filter(i=>!/差し替えない/.test(i.asp)&&(fa==='all'||i.asp===fa))})).filter(a=>a.items.length)
       .filter(a=>!q||(a.title+' '+a.slug+' '+a.items.map(i=>i.item).join(' ')).toLowerCase().includes(q))
       .sort((x,y)=>((art[y.slug]||{}).h28||0)-((art[x.slug]||{}).h28||0)||y.total-x.total);
+    // 2026-12-12 利用者「最初から表示させておくと読み込みに時間がかかる。検索できるようにすれば大丈夫（記事のタイトル・記事に含まれる語・報酬になるもののキーワード）」: 検索語があるときだけ描く
+    if(!q){ $('#afl-n').textContent='全 '+inv.length+' 本（検索すると出ます）'; tb.innerHTML='<tr><td colspan="4" class="empty">上の検索欄に、記事のタイトル・記事に含まれる語・報酬になるもの（例：カイロ、WiFi、楽天トラベル）を入れると出ます。</td></tr>'; applyCounts(); renderCalc(); return; }
     $('#afl-n').textContent=rows.length+' / '+inv.length+' 本';
     tb.innerHTML=rows.map(a=>{ const by={}; a.items.forEach(i=>(by[i.asp]=by[i.asp]||[]).push(i));
       const cell=Object.entries(by).map(([asp,its])=>'<div class="afl-asp">'+esc(asp)+'</div><ul class="plain" style="margin:0">'+its.map(i=>'<li>'+esc(i.item)+' <span class="status">— '+esc(aflReward(asp,i.item,a.slug))+'</span></li>').join('')+'</ul>').join('');
@@ -1754,6 +1734,8 @@ tr[data-ccount]::after{top:4px;right:4px}
     const counts={}; all.forEach(r=>counts[r.asp]=(counts[r.asp]||0)+1);
     $$('#asp-tabs button').forEach(b=>{ const n=b.dataset.a==='all'?all.length:(counts[b.dataset.a]||0); b.textContent=(b.dataset.a==='all'?'すべて':b.dataset.a)+'（'+n+'）'; });
     const rows=all.filter(r=>aspF==='all'||r.asp===aspF).filter(r=>a8F==='all'||(a8F==='self'&&r.self&&!r.ng)||(a8F==='ng'&&r.ng)).filter(r=>{ const ws=normQ(a8Q).split(/\s+/).filter(Boolean); if(!ws.length) return true; const hay=normQ([r.name,r.asp,r.reward,r.note,JSON.stringify(r.articles||'')].join(' ')); return ws.every(w=>hay.includes(w)); }).sort((a,b)=>(b.yen||0)-(a.yen||0));
+    // 2026-12-12 利用者「最初から表示させておくと読み込みが多すぎてメモリを食って無駄。案件の名前や商品名で検索して出せるようにだけして」: 検索語があるときだけ描く
+    if(!a8Q.trim()){ const n0=$('#a8-n'); if(n0) n0.textContent='全 '+all.length+' 件（検索すると出ます）'; tb.innerHTML='<tr><td colspan="6" class="empty">上の検索欄に、案件の名前や商品名（例：ガス、光回線、ふるさと、カード）を入れると出ます。空白で区切ると全部を含むものだけ。</td></tr>'; return; }
     { const n=$('#a8-n'); if(n) n.textContent=rows.length+' 件'+(a8Q.trim()?'（「'+a8Q.trim()+'」で絞り込み）':''); }
     tb.innerHTML=rows.map(r=>'<tr data-cid="asp.p.'+esc(String(r.id||r.name).slice(-60))+'"><td>'+esc((r.name||'').slice(0,70))+'</td><td>'+esc(r.asp)+'</td><td>'+esc(r.reward||'')+'</td><td>'+(r.self===true?'<span class="pill ok">OK</span>':r.self===false?'<span class="pill">NG</span>':'—')+'</td><td>'+(r.asp==='A8'?artList(r.articles):'<span class="status">下の対応表</span>')+'</td><td>'+(r.ng?'<span class="pill bad">使わない</span>':esc(r.note||''))+'</td></tr>').join('')||'<tr><td colspan="6" class="empty">該当なし</td></tr>'; applyCounts(); }
   $$('#asp-tabs button').forEach(b=>b.addEventListener('click',()=>{ aspF=b.dataset.a; $$('#asp-tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false')); renderA8(); }));

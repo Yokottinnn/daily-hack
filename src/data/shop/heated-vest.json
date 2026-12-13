@@ -24,7 +24,7 @@
       "label": "洗濯"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "thanko-heat25sbk",
@@ -58,7 +58,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "あきばおー ヤフーショップ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "サンコー HEAT25SBK",
@@ -90,14 +90,14 @@
         "must": [
           "FC21620"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/insdenki-y/p290821.html",
-        "price": 7680,
-        "shippingFree": true,
-        "point": 0,
-        "reviewAverage": 4.36,
-        "reviewCount": 11,
-        "shop": "ウエノ電器 Yahoo!店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
+        "reviewAverage": null,
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": null,
@@ -130,14 +130,14 @@
         "must": [
           "GT21622"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/petkan/m290816.html",
-        "price": 3980,
-        "shippingFree": true,
+        "url": "https://store.shopping.yahoo.co.jp/jetprice/bz0586.html",
+        "price": 9838,
+        "shippingFree": false,
         "point": 0,
-        "reviewAverage": 4,
-        "reviewCount": 3,
-        "shop": "メガストア Yahoo!店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "JetPrice",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ GT21622",
@@ -176,7 +176,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "作業服 キノウェアショップ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "サンエス EH32490",
@@ -215,7 +215,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "作業服 キノウェアショップ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "雷神服 RD9570",
@@ -265,14 +265,14 @@
           "ファン",
           "変換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/worction/tc500.html",
-        "price": 9980,
+        "url": "https://store.shopping.yahoo.co.jp/peco1122/2022yr12mt18daywq069ic0b7jsc18k.html",
+        "price": 9299,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "WORCTION",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "ぺこストア",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "バートル サーモクラフト TC500",
@@ -304,14 +304,14 @@
         "must": [
           "CV202D"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/kabutechno/cv202dzm.html",
+        "url": "https://store.shopping.yahoo.co.jp/kabutechno/cv202dzs.html",
         "price": 15463,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "kabutechno",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "マキタ CV202DZ",

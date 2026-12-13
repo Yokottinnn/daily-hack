@@ -28,7 +28,7 @@
       "label": "公式価格（税込・12/5）"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "delonghi-rhj10f0812",
@@ -81,14 +81,14 @@
           "キャスター",
           "リモコン"
         ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
+        "url": "https://store.shopping.yahoo.co.jp/howmuch/lr0014889.html",
+        "price": 5839,
+        "shippingFree": true,
+        "point": 0,
         "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewCount": 0,
+        "shop": "ハウマッチYahoo!店",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "デロンギ オイルヒーター RHJ10F0812",
@@ -146,14 +146,14 @@
           "キャスター",
           "リモコン"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/g--shop/b0cf8f9kzr.html",
-        "price": 29070,
+        "url": "https://store.shopping.yahoo.co.jp/delonghi/0108156303.html",
+        "price": 32800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "G-ショップ",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewAverage": 4.29,
+        "reviewCount": 7,
+        "shop": "デロンギ公式Yahoo!ショッピング店",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "デロンギ ヴェルティカルド RHJ21F1015",
@@ -211,14 +211,14 @@
           "キャスター",
           "リモコン"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ec-nandemo/23100032.html",
-        "price": 16980,
+        "url": "https://store.shopping.yahoo.co.jp/delonghi/0185398313.html",
+        "price": 37800,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "総合通販なんでも",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewAverage": 4.57,
+        "reviewCount": 7,
+        "shop": "デロンギ公式Yahoo!ショッピング店",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "デロンギ アミカルド RHJ35M0812",
@@ -283,7 +283,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ハウマッチYahoo!店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "デロンギ ユニカルド RHJ65L0915",
@@ -341,14 +341,14 @@
           "キャスター",
           "リモコン"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/jetprice/b78527.html",
-        "price": 12494,
+        "url": "https://store.shopping.yahoo.co.jp/diy-tool/i14-15547.html",
+        "price": 12473,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 2,
-        "shop": "JetPrice",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewCount": 0,
+        "shop": "DIY FACTORY ONLINE SHOP",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ オイルヒーター IOH-1208KS",

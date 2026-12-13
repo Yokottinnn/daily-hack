@@ -20,7 +20,7 @@
       "label": "ジェル"
     }
   ],
-  "pricesCheckedAt": "2026-12-06T04:46:22.592Z",
+  "pricesCheckedAt": "2026-12-12T21:46:54.842Z",
   "items": [
     {
       "id": "panasonic-eh-sr90",
@@ -69,14 +69,14 @@
           "ケース",
           "専用"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/pcbomber/254660029292900.html",
-        "price": 96484,
+        "url": "https://store.shopping.yahoo.co.jp/densidonya/4550719183809-a.html",
+        "price": 97000,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "PCボンバー Yahoo!店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "shop": "電子問屋",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "パナソニック バイタリフト RF LUXE EH-SR90",
@@ -135,7 +135,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ディーライズ2号",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "パナソニック イオンブースト マルチ EX EH-SS85",
@@ -194,7 +194,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "FASTEP ONLINESHOP",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ヤーマン ディープリフト デュオ YJFA1P",
@@ -246,14 +246,14 @@
           "ケース",
           "専用"
         ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
+        "url": "https://store.shopping.yahoo.co.jp/refun/065303.html",
+        "price": 11990,
+        "shippingFree": true,
+        "point": 0,
         "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewCount": 0,
+        "shop": "リファン Yahoo!ショップ",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ReFa DERMA HEAT リファダーマヒート",
@@ -312,7 +312,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "総合通販なんでも",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "ReFa CARAT LIFT リファカラットリフト",
@@ -366,14 +366,14 @@
           "専用",
           "ドライヤー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/zozo/76772347.html",
-        "price": 19250,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/kotsubu-store/4582521683680.html",
+        "price": 19000,
+        "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.02,
-        "reviewCount": 58,
-        "shop": "ZOZOTOWN Yahoo!店",
-        "checkedAt": "2026-12-06T04:46:22.592Z"
+        "reviewAverage": 4.67,
+        "reviewCount": 6,
+        "shop": "KOTSUBU-store",
+        "checkedAt": "2026-12-12T21:46:54.842Z"
       },
       "amazon": {
         "keyword": "SALONIA EMSリフトブラシ",
