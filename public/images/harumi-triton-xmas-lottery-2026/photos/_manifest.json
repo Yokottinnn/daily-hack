@@ -1,0 +1,6 @@
+{
+  "xmas-kv.jpg": {"page": "https://harumi-triton.jp/event_news/event_news-11629/", "src": "https://harumi-triton.jp/wp-content/uploads/2026/11/HT26_Christmas_B1_1120_ol-scaled.jpg", "credit": "晴海トリトン「クリスマスキッズ抽選会」公式ポスター", "rights": "晴海トリトンスクエア", "fetched": "2026-12-14", "note": "元の画像（1810×2560）。表紙は上部を 16:9 に切り取り"},
+  "prizes.jpg": {"from": "xmas-kv.jpg", "note": "景品の部分を切り出し"},
+  "conditions.jpg": {"from": "xmas-kv.jpg", "note": "参加条件の部分を切り出し"},
+  "santa-line.jpg": {"from": "xmas-kv.jpg", "note": "同日開催（LINE週末プレゼント・サンタ撮影会）の部分を切り出し"}
+}
