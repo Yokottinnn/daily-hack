@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-13T21:12:03.969Z**
+生成: **2026-12-14T21:12:01.098Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -18,13 +18,12 @@
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 冬季休業のお知らせ（アフィリエイトサイト向け） | https://www.valuecommerce.ne.jp/support/maintenance/23362.html |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
-| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
 | ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
+| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
+| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
 | 【JTB】国内宿泊予約(旅館・ホテル)と国内ツアー予約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2024978 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
-| 看護師求人サイト【長期派遣】登録申込プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2170596 |
-| FRONTIER基本プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2143156 |
+| アニメ・ゲーム・キャラクターグッズの通販サイト【eeo Store】 | https://aff.valuecommerce.ne.jp/ad/adDetail/2165665 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
 | 広告主のセール・キャンペーン情報が一覧に。成果につながる投稿ネタがすぐ見つかる！ | https://www.valuecommerce.ne.jp/event/ad_calendar/ |
 | 不動産投資【ランドネット】無料個別相談プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176334 |
@@ -37,9 +36,8 @@
 ```text
 ログアウト
 人気ワード：
-Apple|
-退職代行|
-ベルトラ
+IIJmio|
+ナッシュ
 ダッシュボード
 レポート
 詳細検索
@@ -66,11 +64,11 @@ MyLink一括変換
 ITPタグ
 レポートAPI
 Chrome拡張機能
-メッセージ 5
+メッセージ 3
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/12 ～ 2026/12/13
+レポート期間： 2026/11/13 ～ 2026/12/14
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ふるさと納税「ふるなび」 [提携申請済] 270 81 広告プログラムを見る
