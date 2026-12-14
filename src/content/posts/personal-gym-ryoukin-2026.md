@@ -169,6 +169,7 @@ HPERは「格安ダイエット専門パーソナルジム」をうたう。公�
 </div>
 
 <p class="source-note">出典：<a href="https://www.rizap.jp/plan" target="_blank" rel="noopener">RIZAP「料金プラン」</a>、<a href="https://hper-gym.com/course/" target="_blank" rel="noopener">HPER「料金・コース」</a>、<a href="https://beyond-gym.com/price/" target="_blank" rel="noopener">BEYOND「料金」</a>（2026年12月14日確認）。RIZAPの返金対象は「コース代金」と書かれていて、<strong>入会金55,000円が返金に含まれるかは、確かめた公式ページからは読み取れなかった</strong>。HPERとBEYONDは、店舗ごと・契約書ごとに扱いが違う可能性もあるので、公式の窓口で聞くこと。</p>
+<p class="source-note">表紙の写真：<a href="https://commons.wikimedia.org/wiki/File:Dumbbells_on_rack_20180112.jpg" target="_blank" rel="noopener">Wikimedia Commons「Dumbbells on rack 20180112.jpg」</a>（CC BY-SA 4.0。撮影者の表記はリンク先のファイルページにあります）。</p>
 
 **言えること。** RIZAPの30日保証は、**30日以内に判断できるなら安心材料**になる。ただし、**手続きは来店と書面が必要で、使うと再入会できない**。入会金55,000円の扱いと、サプリなどの物品は返金に入らない点は、申し込む前に聞いておく。
 
