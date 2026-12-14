@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:29:08Z",
+  "generated_at": "2026-12-14T03:59:23Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
@@ -114,7 +114,7 @@
   "running": null,
   "auth": {
     "ok": true,
-    "expires_at": "2026-12-14T03:38:42Z",
+    "expires_at": "2026-12-14T11:38:42Z",
     "detail": "有効期限内"
   },
   "activity": {
