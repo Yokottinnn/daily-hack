@@ -1,21 +1,8 @@
 {
- "generated": "2026-12-13T22:02:24.338Z",
- "today": "2026-12-14",
- "last_comment_at": "2026-12-13T15:10:14.743Z",
+ "generated": "2026-12-14T22:01:56.891Z",
+ "today": "2026-12-15",
+ "last_comment_at": "2026-12-14T13:18:17.927Z",
  "days": [
-  {
-   "date": "2026-11-15",
-   "follow": 2,
-   "follow_by": {
-    "badge-followback": 2
-   },
-   "unfollow": 6,
-   "unfollow_by": {
-    "follow-balance": 6,
-    "mutual-prune": 0
-   },
-   "comment": 27
-  },
   {
    "date": "2026-11-16",
    "follow": 4,
@@ -368,11 +355,24 @@
   },
   {
    "date": "2026-12-14",
+   "follow": 2,
+   "follow_by": {
+    "badge-followback": 2
+   },
+   "unfollow": 8,
+   "unfollow_by": {
+    "follow-balance": 8,
+    "mutual-prune": 0
+   },
+   "comment": 29
+  },
+  {
+   "date": "2026-12-15",
    "follow": 0,
    "follow_by": {},
    "unfollow": 0,
    "unfollow_by": {},
-   "comment": 4
+   "comment": 0
   }
  ],
  "notes": []
