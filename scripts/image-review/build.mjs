@@ -29,6 +29,7 @@ const FILES = {
   "xc-news-wish-neon-park-1211": ["1-official.jpg", "2-neon.jpg"],
   "xc-news-teamlab-shuttle-1211": ["1-official.jpg", "2-timetable.jpg"],
   "xc-fukubukuro-2027-mie": ["1-hario.jpg", "2-yojiya.jpg"],
+  "xc-news-tokyo-atlas-bouteille": ["1-bottle.jpg"],
   "xc-poikatsu-lalaport-paypay-1208": ["1-official.jpg", "2-calendar.jpg"],
   "xc-news-ariake-shinshun-300-1208": ["1-official.jpg", "2-numbers.jpg"],
   "xc-blog-xmas-cake-tsuhan": ["1-henri.jpg", "2-stock.jpg", "3-thaw.jpg"],
