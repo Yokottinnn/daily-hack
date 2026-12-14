@@ -1,0 +1,17 @@
+{
+  "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-news-tokyo-atlas-bouteille.panels.json",
+  "_note": "2026-12-14 毎日の候補づくり（湾岸ニュース）。素材は TOKYO ATLAS 公式サイトのお知らせの写真 1 枚だけ（blog3 の記事 tokyo-atlas-bouteille-aomi-2026 が取得済み・写真：前谷開）。素材が 1 枚なので 1 枚にまとめた。出所・撮影者は画像に出さず ALT に書く。",
+  "imageBase": "public/images/tokyo-atlas-bouteille-aomi-2026",
+  "out": "public/images/xc-news-tokyo-atlas-bouteille/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-bottle.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><img class=\"ph\" src=\"photos/bouteille.jpg\" alt=\"\"><div class=\"sh\"></div><div class=\"k\">お台場・青海南ふ頭公園</div><div class=\"t\">巨大ボトルの中で<br><em>作家が8日間</em>暮らしてる</div><div class=\"cards\"><div class=\"c\"><b>いつまで</b>12/19（土）13時ごろ<br>（月曜は休み）</div><div class=\"c\"><b>いくら</b>観覧無料</div><div class=\"c\"><b>どこ</b>ゆりかもめ「テレコムセンター」<br>駅から徒歩約4分</div><div class=\"c\"><b>ボトルの大きさ</b>長さ580cm・直径190cm</div></div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{position:relative;height:1080px;background:#2A1923;color:#fff;overflow:hidden}\n.ph{position:absolute;left:0;top:0;width:1080px;height:690px;object-fit:cover;object-position:50% 62%}\n.sh{position:absolute;left:0;top:0;width:1080px;height:690px;background:linear-gradient(180deg,rgba(20,10,16,.55),rgba(20,10,16,0) 30%,rgba(20,10,16,0) 70%,rgba(42,25,35,.9))}\n.k{position:absolute;left:36px;top:30px;display:inline-block;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{position:absolute;left:44px;top:538px;font-size:60px;font-weight:900;line-height:1.15;text-shadow:0 2px 12px rgba(0,0,0,.6)}.t em{font-style:normal;color:#FF7FAF}\n.cards{position:absolute;left:36px;right:36px;top:716px;display:grid;grid-template-columns:1fr 1fr;gap:14px}\n.c{background:#3a2331;border-radius:18px;padding:16px 22px;font-size:30px;font-weight:700;line-height:1.45}.c b{display:block;font-size:25px;color:#F5C518;margin-bottom:4px}",
+      "alt": "海辺の芝生に置かれた長さ580cm・直径190cmの透明なボトル型の彫刻《Bouteille》。奥に東京湾とコンテナ埠頭のクレーンが見える。写真の下に、作家が8日間ボトルの中で暮らしていること、12月19日（土）13時ごろまで・観覧無料・月曜は休み、ゆりかもめ「テレコムセンター」駅から徒歩約4分と書いた。写真：前谷開（アブラハム・ポワンシュヴァル《Bouteille》2016/2026 TOKYO ATLAS青海南ふ頭公園での展示風景・TOKYO ATLAS公式サイト）に、記事の内容を足して作成"
+    }
+  ]
+}
