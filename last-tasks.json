@@ -1,4 +1,1 @@
-[
-      {"task": "x717-read-reply-queue-and-handle.sh", "rc": 0, "out": "## 返信の待ち行列（comment-20261213・comment-20261214） ``` 対象 20 件 {posted +投稿番号あり:20} comment-20261214-0820-4 posted tweet_id=2132254486429339766 scheduled=- auto=undefined posted_at=2026-12"},
-      {"task": "x718-buzz-posts-1214.sh", "rc": 0, "out": "---  **対象 6 / X が読めた 6**  LLM 不使用。**$0/回**（1 回きり）。"}
-  ]
+[]
