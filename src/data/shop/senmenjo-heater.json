@@ -24,7 +24,7 @@
       "label": "大きさ・重さ"
     }
   ],
-  "pricesCheckedAt": "2026-12-13T21:46:58.477Z",
+  "pricesCheckedAt": "2026-12-14T21:46:35.579Z",
   "items": [
     {
       "id": "panasonic-ds-fas1200",
@@ -74,10 +74,10 @@
         "price": 9420,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.67,
-        "reviewCount": 9,
+        "reviewAverage": 4.6,
+        "reviewCount": 10,
         "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-13T21:46:58.477Z"
+        "checkedAt": "2026-12-14T21:46:35.579Z"
       },
       "amazon": {
         "keyword": "パナソニック DS-FAS1200",
@@ -135,7 +135,7 @@
         "reviewAverage": 4.54,
         "reviewCount": 37,
         "shop": "ヤマダデンキ Yahoo!店",
-        "checkedAt": "2026-12-13T21:46:58.477Z"
+        "checkedAt": "2026-12-14T21:46:35.579Z"
       },
       "amazon": {
         "keyword": "パナソニック DS-FAN1200",
@@ -186,14 +186,14 @@
           "フィルター",
           "カバー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/onesmart/4549980793091.html",
-        "price": 18426,
+        "url": "https://store.shopping.yahoo.co.jp/den-mart/57202.html",
+        "price": 18060,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "ワンズマートYahoo!ショッピング店",
-        "checkedAt": "2026-12-13T21:46:58.477Z"
+        "shop": "Den-Mart",
+        "checkedAt": "2026-12-14T21:46:35.579Z"
       },
       "amazon": {
         "keyword": "パナソニック DS-FZX1200",
@@ -251,7 +251,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ダイユーエイト.com",
-        "checkedAt": "2026-12-13T21:46:58.477Z"
+        "checkedAt": "2026-12-14T21:46:35.579Z"
       },
       "amazon": {
         "keyword": "山善 DSF-VE122",
@@ -309,7 +309,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "セキチューヤフー店",
-        "checkedAt": "2026-12-13T21:46:58.477Z"
+        "checkedAt": "2026-12-14T21:46:35.579Z"
       },
       "amazon": {
         "keyword": "山善 DSF-S123",
@@ -367,7 +367,7 @@
         "reviewAverage": 4.5,
         "reviewCount": 242,
         "shop": "くらしのeショップ",
-        "checkedAt": "2026-12-13T21:46:58.477Z"
+        "checkedAt": "2026-12-14T21:46:35.579Z"
       },
       "amazon": {
         "keyword": "山善 DMSF-J063",
