@@ -1,3 +1,4 @@
 [
-      {"task": "x719-schedule-wish-neon-park.sh", "rc": 0, "out": "Wish Neon Park を 12/21 11:56 に予約した / x719-schedule-wish-neon-park.md"}
+      {"task": "x720-fukubukuro-official-images.sh", "rc": 0, "out": "# 福袋の公式画像（2026-12-15 01:23:59 JST） ``` hario-shop og:  hario-pr og: https://prcdn.freetls.fastly.net/release_image/68597/83/68597-83-f706499b6e48d2bf1ae8a5b75292ee72-3900x2600.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260   hario-pr.jpg             763"},
+      {"task": "x721-read-mutual-prune-me.sh", "rc": 0, "out": "    last = seen.size;     await page.mouse.wheel(0, 2600);     await page.waitForTimeout(1200);   }   return see"}
   ]
