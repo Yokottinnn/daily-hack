@@ -1,0 +1,6 @@
+{
+  "_note": "取得日 2026-12-14。各社の公式サイトの公開ロゴ。改変なし（RIZAP は SVG を PNG に変換しただけ。BEYOND は白抜きのため on-dark の枠で表示）。",
+  "hper": {"brand": "HPER（ハイパー）", "src": "https://hper-gym.com/wp-content/uploads/2025/07/logo.png"},
+  "beyond": {"brand": "BEYOND（ビヨンド）", "src": "https://beyond-gym.com/wp/wp-content/themes/beyond/assets_2025/images/shared/logo_wh.png"},
+  "rizap": {"brand": "RIZAP（ライザップ）", "src": "https://www.rizap.jp/_nuxt/logo.2lS_XVBi.svg"}
+}
