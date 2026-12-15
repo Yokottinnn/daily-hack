@@ -584,11 +584,14 @@ if (snapshot.a8) { snapshot.a8 = { ...snapshot.a8, rowsDoc: 'snapshot/a8' }; del
 // 記事の一覧を snapshot/arts、成果リンクの一覧を snapshot/aff に分ける（それぞれ 10 万バイト以下）。作戦室は 4 つを読んで合わせて描く
 // 2026-11-17: snapshot/aff が日本語を \u で数えて 240KB（上限 256KB の 9 割超）になったので、案件ごとの集計（affByItem）を snapshot/affitem に分けた
 const OUT_ARTS = OUT.replace(/\.json$/, '') + '.arts.json', OUT_AFF = OUT.replace(/\.json$/, '') + '.aff.json', OUT_AFFI = OUT.replace(/\.json$/, '') + '.affitem.json';
-const artsDoc = { generated: snapshot.generatedAt, articles: snapshot.articles };
 // 2026-11-23: 11/22〜23 に比較記事が 20 本以上増え、snapshot/aff が日本語を \u で数えて 295KB（上限 256KB 超）、affitem も 261KB になった。
 // どちらも前半・後半の 2 文書に分ける（aff + aff2 の affInventoryB、affitem + affitem2 の affByItemB）。作戦室は前半と後半をつないで描く
 // 件数ではなく大きさ（日本語を \u で数えた長さ）で半分に分ける。記事によって成果リンクの数が大きく違うため
 const half = (a) => { const arr = a || []; const sz = arr.map((x) => JSON.stringify(x).replace(/[\u0080-\uffff]/g, '______').length); const tot = sz.reduce((p, c) => p + c, 0); let acc = 0, m = 0; while (m < arr.length && acc + sz[m] <= tot / 2) acc += sz[m++]; return [arr.slice(0, m), arr.slice(m)]; };
+// 2026-12-16: 記事の一覧（snapshot/arts）が日本語を \u で数えて 259KB（上限 262,144 の 99%）になったので、これも前半・後半（articles + articlesB）に分けた
+const [artA, artB] = half(snapshot.articles);
+const artsDoc = { generated: snapshot.generatedAt, articles: artA };
+const arts2Doc = { generated: snapshot.generatedAt, articlesB: artB };
 const [affA, affB] = half(snapshot.affInventory), [itemA, itemB] = half(snapshot.affByItem);
 const affDoc = { generated: snapshot.generatedAt, affInventory: affA };
 const aff2Doc = { generated: snapshot.generatedAt, affInventoryB: affB };
@@ -597,11 +600,12 @@ const affi2Doc = { generated: snapshot.generatedAt, affByItemB: itemB };
 // 2026-12-09: snapshot/latest が日本語を \u で数えて 261KB（上限 262,144 の 99.7%）になったので、記事×検索語（pq・約 53KB）を snapshot/pq に分けた（利用者が「pq を分けて作り直す」を選んだ）
 const pqDoc = { generated: snapshot.generatedAt, pq: snapshot.pq || [] };
 for (const k of ['articles', 'affInventory', 'affByItem', 'pq']) delete snapshot[k];
-snapshot.splitDocs = ['snapshot/a8', 'snapshot/arts', 'snapshot/aff', 'snapshot/aff2', 'snapshot/affitem', 'snapshot/affitem2', 'snapshot/pq'];
+snapshot.splitDocs = ['snapshot/a8', 'snapshot/arts', 'snapshot/arts2', 'snapshot/aff', 'snapshot/aff2', 'snapshot/affitem', 'snapshot/affitem2', 'snapshot/pq'];
 const OUT_AFF2 = OUT.replace(/\.json$/, '') + '.aff2.json', OUT_AFFI2 = OUT.replace(/\.json$/, '') + '.affitem2.json';
 fs.writeFileSync(OUT, JSON.stringify(snapshot, null, 1));
 fs.writeFileSync(OUT_A8, JSON.stringify(a8Doc, null, 1));
 fs.writeFileSync(OUT_ARTS, JSON.stringify(artsDoc, null, 1));
+fs.writeFileSync(OUT.replace(/\.json$/, '') + '.arts2.json', JSON.stringify(arts2Doc, null, 1));
 fs.writeFileSync(OUT_AFF, JSON.stringify(affDoc, null, 1));
 fs.writeFileSync(OUT_AFFI, JSON.stringify(affiDoc, null, 1));
 fs.writeFileSync(OUT_AFF2, JSON.stringify(aff2Doc, null, 1));
