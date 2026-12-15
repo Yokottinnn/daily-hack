@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x731-read-incoming-reply-watcher.sh", "rc": 0, "out": "## 関数と主な見出し ``` 23:function log(s) { try { fs.appendFileSync(LOG_PATH, `[${new Date().toISOString()}] ${s}n`); } catch {}; console.log(s); } 25:function slackPost(text) { 35:function lo"}
+  ]
