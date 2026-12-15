@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x734-morning-check-replies-unfollow.sh", "rc": 0, "out": "``` [2026-12-15T20:21:20.088Z] no new replies [2026-12-15T20:36:20.302Z] scanning 11 recent posts [2026-12-15T20:36:20.305Z] today's auto-replies: 0 / 20 [2026-12-15T20:37:03.767Z] n"}
+  ]
