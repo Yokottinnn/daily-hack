@@ -1,14 +1,6 @@
 {
-  "generated": "2026-12-14T22:01:53.685Z",
+  "generated": "2026-12-15T22:01:59.858Z",
   "posts": [
-    {
-      "id": "x-blog-20261208-osechi-2027",
-      "scheduled_at": "2026-12-08T11:52:00+09:00",
-      "kind": "thread",
-      "slug": "20261208-osechi-2027",
-      "text": "おせち2027、売れ筋は8品よ。 ・板前魂「飛翔」 ・ベルーナ「希」 ・博多久松",
-      "status": "posted"
-    },
     {
       "id": "x-news-20261209-tsukiji-december",
       "scheduled_at": "2026-12-09T12:11:00+09:00",
@@ -63,7 +55,7 @@
       "kind": "thread",
       "slug": "20261215-subway-station-ranking",
       "text": "「新宿駅でいちばん利用されてる路線」って知ってる？ 都営新宿線の新宿は1日30万",
-      "status": "reserved"
+      "status": "posted"
     },
     {
       "id": "x-blog-20261216-jleague-attendance",
