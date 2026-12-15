@@ -1,0 +1,25 @@
+{
+  "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-furusato-osechi-shimekiri.panels.json",
+  "_note": "2026-12-15 毎日の候補づくり（アナロジー型・駆け込み期限を先に出す）。素材は blog3 の記事 furusato-osechi-shimekiri-2026 が楽天ふるさと納税の返礼品ページから取った商品画像（出典は ALT）。1枚目は商品画像 3 枚の自作の合成、2枚目は楽天の年末の案内の内容を並べた自作の図（写真なし）。",
+  "imageBase": "public/images/furusato-osechi-shimekiri-2026",
+  "out": "public/images/xc-furusato-osechi-shimekiri/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-deadlines.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">ふるさと納税のおせち</div><div class=\"t\">おせちの締め切りは<em>12/31じゃない</em></div><div class=\"g\"><div class=\"c\"><div class=\"d\">12/20（日）<small>23:59まで決済</small></div><div class=\"im\"><img src=\"photos/izumisano-itamae.jpg\" alt=\"\"></div><div class=\"n\">泉佐野市<small>板前魂の伊勢</small></div></div><div class=\"c\"><div class=\"d\">12/20ごろ<small>決済方法で早まる</small></div><div class=\"im\"><img src=\"photos/komaki-senga.jpg\" alt=\"\"></div><div class=\"n\">小牧市<small>千賀屋のおもいやり</small></div></div><div class=\"c\"><div class=\"d\">12/25（金）<small>入金確認まで</small></div><div class=\"im\"><img src=\"photos/kyoto-yasaka.jpg\" alt=\"\"></div><div class=\"n\">京都市<small>八坂</small></div></div></div><div class=\"f\">楽天ふるさと納税は、12/15（火）から1/8（金）まで銀行振込が使えない</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;padding:34px 36px 30px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:28px;font-weight:900;color:#fff;background:#D63E76;border-radius:999px;padding:5px 22px}\n.t{font-size:54px;font-weight:900;line-height:1.2;margin:14px 0 18px}.t em{font-style:normal;background:linear-gradient(transparent 58%,#F5C518 58%);padding:0 4px}\n.g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;flex:1;min-height:0}\n.c{position:relative;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 8px 20px -12px rgba(0,0,0,.5);display:flex;flex-direction:column}\n.c .d{background:#A82959;color:#fff;font-size:34px;font-weight:900;padding:14px 12px;line-height:1.2;text-align:center}\n.c .d small{display:block;font-size:22px;font-weight:700;opacity:.92;margin-top:2px}\n.c .im{flex:1;min-height:0;position:relative}.c .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n.c .n{padding:14px 12px;font-size:26px;font-weight:800;line-height:1.35;text-align:center}.c .n small{display:block;font-size:20px;font-weight:600;color:#5A4651;margin-top:2px}\n.f{margin-top:16px;background:#2A1923;color:#fff;border-radius:22px;padding:14px 24px;font-size:26px;font-weight:700;line-height:1.45}",
+      "alt": "ふるさと納税のおせちの申込みの締め切りを並べた図。泉佐野市「板前魂の伊勢」は12月20日（日）23:59までに決済、小牧市「千賀屋のおもいやり」は12月20日ごろ、京都市「八坂」は12月25日（金）の入金確認まで。下に、楽天ふるさと納税は12月15日（火）から1月8日（金）まで銀行振込が使えない、と書いた。返礼品の商品画像：楽天ふるさと納税の各返礼品ページ（2026年12月9日に確認）。図は記事の内容から作成"
+    },
+    {
+      "file": "2-rules.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">楽天ふるさと納税の年末</div><div class=\"t\">急ぐ前に、<em>この3つ</em>だけ</div><div class=\"r\"><b>締め切り</b>自治体によって12/31より前に終わる（楽天の案内ページの記載）</div><div class=\"r\"><b>決済</b>銀行振込は12/15（火）〜1/8（金）まで使えない</div><div class=\"r\"><b>ワンストップ特例の申請</b>期限は1/10まで。年末に寄付した人はオンライン申請が使える（対象外の自治体もある）</div><div class=\"n\">日付は2026年12月9日に、楽天ふるさと納税の案内と各返礼品のページで確かめたもの。申し込む前に返礼品のページも見直してね</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:44px 44px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:20px 0 26px;font-size:66px;font-weight:900;line-height:1.18}.t em{font-style:normal;color:#FF7FAF}\n.r{background:#3a2331;border-radius:20px;padding:28px 30px;margin-bottom:20px;font-size:37px;font-weight:700;line-height:1.5}.r b{display:block;font-size:30px;color:#F5C518;margin-bottom:4px}\n.n{margin-top:auto;font-size:27px;font-weight:600;color:#f0dfe7;line-height:1.5}",
+      "alt": "楽天ふるさと納税の年末の決まり3つ。締め切りは自治体によって12月31日より前に終わる、銀行振込は12月15日から1月8日まで使えない、ワンストップ特例の申請期限は1月10日まで。出典：楽天ふるさと納税の年末の案内ページ（2026年12月9日に確認）の内容から作成"
+    }
+  ]
+}
