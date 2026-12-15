@@ -1,0 +1,6 @@
+{
+  "_note": "取得日 2026-12-15。各社の公式サイトの公開ロゴ・アイコン。改変なし（noshとモグモは公式サイトが公開しているアイコン画像）。Oisixは公式サイトに接続できずロゴ未取得のため置いていない。",
+  "yoshikei": {"brand": "ヨシケイ", "src": "https://yoshikei-dvlp.co.jp/common/images/logo.png"},
+  "nosh": {"brand": "nosh（ナッシュ）", "src": "https://www.nosh.jp/apple-touch-icon.png"},
+  "mogumo": {"brand": "モグモ", "src": "https://d2w53g1q050m78.cloudfront.net/mogumojp/uploads/themes/mogumo_260929_uiux_20261117181526/ec_force/assets/images/open-uri20250508-626-1wbnbpw", "page": "https://mogumo.jp/"}
+}
