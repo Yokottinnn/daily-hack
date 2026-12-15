@@ -20,7 +20,7 @@
       "label": "ゴミ捨て"
     }
   ],
-  "pricesCheckedAt": "2026-12-14T21:46:35.579Z",
+  "pricesCheckedAt": "2026-12-15T21:46:49.560Z",
   "items": [
     {
       "id": "shark-lc050j",
@@ -69,10 +69,10 @@
         "price": 59950,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 2,
+        "reviewAverage": 4,
+        "reviewCount": 3,
         "shop": "SharkNinja公式ヤフーショッピング店",
-        "checkedAt": "2026-12-14T21:46:35.579Z"
+        "checkedAt": "2026-12-15T21:46:49.560Z"
       },
       "amazon": {
         "keyword": "Shark GlideClean LC050J",
@@ -129,7 +129,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "イートレンドヤフー店",
-        "checkedAt": "2026-12-14T21:46:35.579Z"
+        "checkedAt": "2026-12-15T21:46:49.560Z"
       },
       "amazon": {
         "keyword": "Shark ActiClean LC900J",
@@ -186,7 +186,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "住宅設備のプロショップDOOON!!",
-        "checkedAt": "2026-12-14T21:46:35.579Z"
+        "checkedAt": "2026-12-15T21:46:49.560Z"
       },
       "amazon": {
         "keyword": "日立 PV-BG1000R",
@@ -245,7 +245,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "あんどんや-Yahoo!店",
-        "checkedAt": "2026-12-14T21:46:35.579Z"
+        "checkedAt": "2026-12-15T21:46:49.560Z"
       },
       "amazon": {
         "keyword": "パナソニック MC-NX600KM",
@@ -304,7 +304,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ARCHERY",
-        "checkedAt": "2026-12-14T21:46:35.579Z"
+        "checkedAt": "2026-12-15T21:46:49.560Z"
       },
       "amazon": {
         "keyword": "Dyson PencilVac Fluffycones SV50 FC",
@@ -356,14 +356,14 @@
           "中古",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/sokutei/5025155139196.html",
-        "price": 62839,
+        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000989501.html",
+        "price": 62100,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "測定の森 2号店",
-        "checkedAt": "2026-12-14T21:46:35.579Z"
+        "shop": "ディーライズ2号",
+        "checkedAt": "2026-12-15T21:46:49.560Z"
       },
       "amazon": {
         "keyword": "Dyson V12 Detect Slim Absolute SV46 ABL",
@@ -418,7 +418,7 @@
           "専用",
           "部品"
         ],
-        "checkedAt": "2026-12-14T21:46:35.579Z",
+        "checkedAt": "2026-12-15T21:46:49.560Z",
         "url": "https://store.shopping.yahoo.co.jp/takahashihonsha/0197050025029.html",
         "price": 37399,
         "shippingFree": true,
@@ -476,13 +476,13 @@
           "互換"
         ],
         "url": "https://store.shopping.yahoo.co.jp/emedama/4967576845830.html",
-        "price": 10977,
+        "price": 11370,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "カメラのキタムラヤフー店",
-        "checkedAt": "2026-12-14T21:46:35.579Z"
+        "checkedAt": "2026-12-15T21:46:49.560Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ SCD-186P",
