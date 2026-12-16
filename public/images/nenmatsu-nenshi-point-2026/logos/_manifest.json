@@ -1,0 +1,140 @@
+{
+ "dpoint.png": {
+  "brand": "dポイントクラブ：お得情報満載のドコモ公式ポイントクラブ",
+  "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/79/93/90799377-ee74-a60c-d215-06da6457d571/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "page": "https://apps.apple.com/jp/app/id821434357",
+  "source_type": "App Store の登録アイコン（artworkUrl512・商標）",
+  "seller": "NTT DOCOMO, INC.",
+  "fetched": "2026-09-23",
+  "task": "ops/tasks/t185-appstore-icons.sh",
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json",
+  "file": "dpoint.png"
+ },
+ "paypay.png": {
+  "brand": "PayPay",
+  "source": "https://travel.yahoo.co.jp/ 上の PayPay アイコン",
+  "page": "https://travel.yahoo.co.jp/ 上の PayPay アイコン",
+  "fetched": "2026-09-20",
+  "license_note": "商標。識別目的で使用",
+  "task": "ops/tasks/t130-*.sh",
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json",
+  "copied": "2026-09-22",
+  "file": "paypay.png"
+ },
+ "vpoint.png": {
+  "brand": "Vポイントアプリ",
+  "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/b5/38/f3b5381e-a365-d46a-19a7-c24ee53c77eb/vpointapp_logo-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "page": "https://apps.apple.com/jp/app/id468976361",
+  "source_type": "App Store の登録アイコン（artworkUrl512・商標）",
+  "seller": "V POINT MARKETING Co., Ltd.",
+  "fetched": "2026-09-23",
+  "task": "ops/tasks/t185-appstore-icons.sh",
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json",
+  "file": "vpoint.png"
+ },
+ "docomo.png": {
+  "brand": "NTTドコモ",
+  "file": "docomo.png",
+  "source": "https://www.docomo.ne.jp/smt/images/common/favicon.png",
+  "page": "https://www.docomo.ne.jp/",
+  "license_note": "公式サイト（商標）",
+  "width": 107,
+  "height": 20,
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json"
+ },
+ "smbccard.png": {
+  "brand": "三井住友カード",
+  "source": "（既存。`credit-card-kaiaku-2026` からコピー）",
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json",
+  "copied": "2026-09-23",
+  "license_note": "商標。識別目的で使用",
+  "file": "smbccard.png"
+ },
+ "rakuten.png": {
+  "brand": "楽天ポイントクラブ〜楽天ポイント公式アプリ〜",
+  "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/33/aa/ae33aa79-3c36-82e9-1531-6ed59f1a540e/AppIconPrd-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "page": "https://apps.apple.com/jp/app/id641501350",
+  "source_type": "App Store の登録アイコン（artworkUrl512・商標）",
+  "seller": "Rakuten Group, Inc.",
+  "fetched": "2026-09-23",
+  "task": "ops/tasks/t186-appstore-byid.sh",
+  "note": "**楽天ペイは別サービス。** t185 の検索では 1 件目にそれを掴んでいたので、id 指定で引き直した",
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json",
+  "file": "rakuten.png"
+ },
+ "rakuten-card.png": {
+  "brand": "楽天カード",
+  "source": "（既存。この記事で以前から使用）",
+  "fetched": "不明",
+  "license_note": "商標。識別目的で使用",
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json",
+  "copied": "2026-09-22",
+  "file": "rakuten-card.png"
+ },
+ "paypaycard.png": {
+  "brand": "PayPayカード",
+  "source": "https://www.paypay-card.co.jp/company/ の SVG",
+  "page": "https://www.paypay-card.co.jp/company/",
+  "fetched": "2026-09-20",
+  "license_note": "公式サイトのロゴ画像（商標）。**SVG を Chromium で PNG にした**",
+  "task": "ops/tasks/t133-logos-retry5.sh",
+  "copied_from": "public/images/point-economy-real-results-2026/logos/_manifest.json",
+  "copied": "2026-09-22",
+  "file": "paypaycard.png"
+ },
+ "rakutenpay.png": {
+  "brand": "楽天ペイ",
+  "source": "https://pay.rakuten.co.jp/",
+  "page": "https://pay.rakuten.co.jp/",
+  "fetched": "2026-09-20",
+  "license_note": "商標。識別目的で使用",
+  "task": "ops/tasks/t132-*.sh",
+  "copied_from": "public/images/point-kaiaku-timeline-2026/logos/_manifest.json",
+  "copied": "2026-09-22",
+  "file": "rakutenpay.png"
+ },
+ "hapitas.png": {
+  "brand": "ハピタス-歩く＆お買物でポイ活できるアプリ",
+  "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/bc/df/9cbcdf62-fc92-cdfd-0b2b-11d9db75bdf0/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+  "page": "https://apps.apple.com/jp/app/id1475444626",
+  "source_type": "App Store の登録アイコン（artworkUrl512・商標）",
+  "seller": "OZVISION.INC.",
+  "fetched": "2026-09-23",
+  "task": "ops/tasks/t185-appstore-icons.sh",
+  "file": "hapitas.png",
+  "copied_from": "public/images/point-service-complete-guide-2026/logos/_manifest.json"
+ },
+ "chobirich.png": {
+  "brand": "ちょびリッチ- 外食やアンケートでもポイントが貯まる",
+  "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/4a/c7/f24ac7a2-feb6-4c52-c5a5-26186189181c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "page": "https://apps.apple.com/jp/app/id1454342811",
+  "source_type": "App Store の登録アイコン（artworkUrl512・商標）",
+  "seller": "chobirich Co.,Ltd.",
+  "fetched": "2026-09-23",
+  "task": "ops/tasks/t185-appstore-icons.sh",
+  "file": "chobirich.png",
+  "copied_from": "public/images/point-service-complete-guide-2026/logos/_manifest.json"
+ },
+ "ecnavi.png": {
+  "brand": "ポイ活 ECナビアンケート　ポイント稼げるポイ活アプリ",
+  "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/42/70/4c42703c-9938-797a-b5fe-0eff0dfd8e2e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "page": "https://apps.apple.com/jp/app/id1467172022",
+  "source_type": "App Store の登録アイコン（artworkUrl512・商標）",
+  "seller": "ECNAVI APPS LLC.",
+  "fetched": "2026-09-23",
+  "task": "ops/tasks/t185-appstore-icons.sh",
+  "file": "ecnavi.png",
+  "copied_from": "public/images/point-service-complete-guide-2026/logos/_manifest.json"
+ },
+ "pointincome.png": {
+  "brand": "歩いてポイントが貯まるポイ活アプリ-ポイントインカム",
+  "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/78/30/f4783095-4e06-1dc5-93a0-fe202df9d7ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "page": "https://apps.apple.com/jp/app/id1540024939",
+  "source_type": "App Store の登録アイコン（artworkUrl512・商標）",
+  "seller": "Ceres Inc",
+  "fetched": "2026-09-23",
+  "task": "ops/tasks/t185-appstore-icons.sh",
+  "file": "pointincome.png",
+  "copied_from": "public/images/point-service-complete-guide-2026/logos/_manifest.json"
+ }
+}
