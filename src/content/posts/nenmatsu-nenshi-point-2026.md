@@ -7,7 +7,7 @@ tags: ["ポイ活", "年末年始", "dカード改悪", "PayPay", "楽天ポイ�
 isPR: true
 draft: false
 eyecatchUrl: "/images/nenmatsu-nenshi-point-2026/eyecatch.jpg"
-eyecatchAlt: "年末年始のポイントの期限と改悪を日付順に並べた記事。神社の写真に「2026年12月〜2027年2月」「期限・倍率・改悪」の文字を重ねたアイキャッチ"
+eyecatchAlt: "年末年始のポイントの期限と改悪を日付順に並べた記事。表紙は PayPay スクラッチくじの公式キービジュアル（PayPay 株式会社）"
 author: "hacker-ko"
 references:
   - "https://www.docomo.ne.jp/info/notice/page/260901_00.html"

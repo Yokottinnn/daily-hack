@@ -1,25 +1,25 @@
 {
- "paypay-scratch-ogp.png": {
-  "brand": "PayPay スクラッチくじ（2026年11月・超PayPay祭）",
-  "source": "https://paypay.ne.jp/uploads/event/img_matsuri202606-paypay-scratch_ogp_01.png",
-  "page": "https://paypay.ne.jp/event/matsuri202611-paypay-scratch/",
-  "fetched": "2026-12-16",
-  "license_note": "PayPay公式キャンペーンページのキービジュアル（og:image）。権利は PayPay 株式会社。キャンペーンの紹介目的の引用。X の候補の画像にも使える（出所は画像の中に出さず ALT に書く）"
- },
- "paypay-gift-ogp.png": {
-  "brand": "PayPay はじめてのPayPayギフト100ポイント（2026年12月18日〜2027年1月17日）",
-  "source": "https://paypay.ne.jp/uploads/event/img_gift-20261218_ogp_01.png",
-  "page": "https://paypay.ne.jp/event/gift-20261218/",
-  "fetched": "2026-12-16",
-  "license_note": "PayPay公式キャンペーンページのキービジュアル（og:image）。権利は PayPay 株式会社。キャンペーンの紹介目的の引用"
- },
- "hero.jpg": {
-  "file": "中央区佃島 住吉神社.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Ysakuma14",
-  "page": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%BD%83%E5%B3%B6_%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE.jpg",
-  "fetched": "2026-12-16",
-  "copied_from": "public/images/wangan-festivals-2026/photos/_manifest.json (sumiyoshi)",
-  "note": "アイキャッチ用。初詣の神社の写真（Commons の再取得が 429 で取れなかったため既存の取得済みを複製）"
- }
+  "paypay-scratch-ogp.png": {
+    "brand": "PayPay スクラッチくじ（2026年11月・超PayPay祭）",
+    "source": "https://paypay.ne.jp/uploads/event/img_matsuri202606-paypay-scratch_ogp_01.png",
+    "page": "https://paypay.ne.jp/event/matsuri202611-paypay-scratch/",
+    "fetched": "2026-12-16",
+    "license_note": "PayPay公式キャンペーンページのキービジュアル（og:image）。権利は PayPay 株式会社。キャンペーンの紹介目的の引用。X の候補の画像にも使える（出所は画像の中に出さず ALT に書く）"
+  },
+  "paypay-gift-ogp.png": {
+    "brand": "PayPay はじめてのPayPayギフト100ポイント（2026年12月18日〜2027年1月17日）",
+    "source": "https://paypay.ne.jp/uploads/event/img_gift-20261218_ogp_01.png",
+    "page": "https://paypay.ne.jp/event/gift-20261218/",
+    "fetched": "2026-12-16",
+    "license_note": "PayPay公式キャンペーンページのキービジュアル（og:image）。権利は PayPay 株式会社。キャンペーンの紹介目的の引用"
+  },
+  "hero.jpg": {
+    "file": "中央区佃島 住吉神社.jpg",
+    "lic": "CC BY-SA 4.0",
+    "artist": "Ysakuma14",
+    "page": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%BD%83%E5%B3%B6_%E4%BD%8F%E5%90%89%E7%A5%9E%E7%A4%BE.jpg",
+    "fetched": "2026-12-16",
+    "copied_from": "public/images/wangan-festivals-2026/photos/_manifest.json (sumiyoshi)",
+    "note": "アイキャッチ用。初詣の神社の写真（Commons の再取得が 429 で取れなかったため既存の取得済みを複製） ／ 2026-12-16 に表紙は PayPay スクラッチくじの公式キービジュアル（paypay-scratch-ogp.png・--fit）に差し替えた。この写真は今は表紙に使っていない"
+  }
 }
