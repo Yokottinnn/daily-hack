@@ -1,0 +1,5 @@
+{
+  "garden.png": {"brand": "ガーデン（保険の無料相談サイト）", "source": "https://www.hokengarden.com/price/assets/images/logo.png", "fetched": "2026-12-16", "note": "公式ページのロゴ画像。改変なし"},
+  "fpcafe.png": {"brand": "FP Cafe", "source": "https://d1m4pyqttof4cg.cloudfront.net/images/img_logo.png", "fetched": "2026-12-16", "note": "公式 fpcafe.jp のロゴ画像（CDN）。改変なし"},
+  "_todo": "保険ランドリーのロゴは公式のロゴ画像（foot-logo.gif）が取得できなかったため置かない（2026-12-16）"
+}
