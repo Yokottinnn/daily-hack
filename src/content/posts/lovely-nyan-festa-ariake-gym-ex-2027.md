@@ -184,6 +184,16 @@ event:
 <p style="margin:0">朝10:00の開場に合わせて来る人は、有明・豊洲・お台場のホテルを<a href="https://px.a8.net/svt/ejp?a8mat=4BESU9+BNQN16+AD2+3B4MFL" target="_blank" rel="sponsored noopener nofollow">エアトリの国内ホテル予約</a>（PR）で比べておくと、当日の移動が楽になるわ。猫を連れて行く人は、ホテルが猫を泊めてくれるかは別の話。会場に入れることと、泊まれることを分けて確かめてね。</p>
 </div>
 
+## SNS ではこう言われている
+
+チケットを扱うイープラスの公式アカウントは、2026年12月14日に開催を案内している。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/eplusjp/status/2132309614175936834"></a></blockquote>
+
+2026年12月15日には、毎年通っている人が、2027年のチケットを予約したと投稿している。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/nero_whip/status/2132747271292985498"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

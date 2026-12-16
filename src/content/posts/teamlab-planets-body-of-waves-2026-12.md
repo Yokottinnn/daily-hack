@@ -141,6 +141,16 @@ event:
   </ul>
 </aside>
 
+## SNS ではこう言われている
+
+チームラボプラネッツの公式アカウントは、2026年10月6日に新作《波の塊》の公開を知らせている。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/teamLabPlanets/status/2107410548715590118"></a></blockquote>
+
+2026年12月9日には、《波の塊》を体験したレポート記事を紹介した投稿がある。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/getnewsfeed/status/2130482567803494844"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
