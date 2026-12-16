@@ -1,0 +1,4 @@
+{
+ "tokyo-christmas-market.png": {"brand": "東京クリスマスマーケット", "source": "https://tokyochristmas.net/wp/wp-content/themes/tokyochristmas_rwd/common/images/footer_logo.png?20231010", "page": "https://tokyochristmas.net/", "fetched": "2026-10-25", "note": "公式サイトのフッターのロゴ。改変なし（新豊洲の記事から流用）"},
+ "aruaru-city.png": {"brand": "あるあるCity", "source": "https://prtimes.jp/main/html/rd/p/000000101.000047941.html", "page": "https://prtimes.jp/main/html/rd/p/000000101.000047941.html", "fetched": "2026-12-17", "note": "公式サイト（aruaru-city.com）はこの環境から開けなかったため、プレスリリースのチラシ画像からロゴの部分だけを切り出し（余白の切り取りのみ・色や形は改変なし）"}
+}
