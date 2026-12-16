@@ -166,6 +166,16 @@ references:
   </ul>
 </aside>
 
+## SNS ではこう言われている
+
+2026年12月15日には、PICKLR TOKYO TOYOSU の初心者向けの取り組みのプレスリリースが、PR TIMES から投稿されている。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/PRTIMES_STUP/status/2132689075262144969"></a></blockquote>
+
+2026年11月25日には、動画番組が PICKLR TOKYO TOYOSU を紹介した投稿もある。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/hadanoo59/status/2125585282724774017"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
