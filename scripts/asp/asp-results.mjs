@@ -122,7 +122,10 @@ try {
     let urls = e.urls || [];
     if (!urls.length) {
       await go(e.top);
-      const links = await p.evaluate((src) => { const re = new RegExp(src); return [...new Set([...document.querySelectorAll('a[href]')].filter((a) => re.test((a.innerText || '').trim())).map((a) => a.href))].slice(0, 3); }, e.link.source);
+      const findLinks = () => p.evaluate((src) => { const re = new RegExp(src); return [...new Set([...document.querySelectorAll('a[href]')].filter((a) => re.test((a.innerText || '').trim())).map((a) => a.href))].slice(0, 3); }, e.link.source);
+      let links = await findLinks();
+      // 12/17: バリューコマースは 12/13・12/16 に「レポート」のリンクが 0 件で読めなかった（断続的）。画面の描き終わりを待って 2 回まで探し直す
+      for (let t = 0; t < 2 && !links.length; t++) { await p.waitForTimeout(5000); await p.reload({ waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {}); await p.waitForTimeout(3000); links = await findLinks(); }
       lines.push(`- 「レポート」のリンク: ${links.length} 件`);
       urls = links;
     }
