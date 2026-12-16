@@ -1,0 +1,25 @@
+{
+  "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-news-junkai-bus.panels.json",
+  "_note": "2026-12-16 毎日の候補づくり（湾岸ニュース）。素材は有明ガーデン公式サイトのお知らせの画像（blog3 の記事 ariake-garden-junkai-bus-extension-2027-01 が取得済み）。1枚目は公式のキービジュアルを加工せず（ぼかし余白）、2枚目は公式のルート図に要点を足した自作。出所は画像に出さず ALT に書く。",
+  "imageBase": "public/images/ariake-garden-junkai-bus-extension-2027-01",
+  "out": "public/images/xc-news-junkai-bus/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-official.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"photos/key.jpg\" alt=\"\"><img class=\"fg\" src=\"photos/key.jpg\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.7)}\n.fg{position:absolute;left:20px;top:20px;width:1040px;height:1040px;object-fit:contain;border-radius:28px;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+      "alt": "有明ガーデンの無料巡回バスの告知画像。「無料 巡回バス」の文字と黄色いバスの写真、有明ガーデン施設ご利用者様限定（For our guests only.）と書かれている。画像：有明ガーデン「近隣巡回バスの運行について」（© Sumitomo Fudosan Retail Management Co.,Ltd.）"
+    },
+    {
+      "file": "2-route.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">有明ガーデンの無料巡回バス</div><div class=\"t\">1/31まで<em>延長</em>。乗る条件はこれ</div><div class=\"row\"><div class=\"map\"><img src=\"photos/route.jpg\" alt=\"\"></div><div class=\"cards\"><div class=\"c\"><b>運行</b>毎日7便・定員33名・無料<br>有明ガーデン発 9:30〜17:15</div><div class=\"c\"><b>まわる所</b>東雲1丁目・晴海・月島<br>1周 約52分</div><div class=\"c\"><b>乗れる人</b>当日に有明ガーデンの店を使う人だけ</div><div class=\"c\"><b>見せるもの</b>イオンカード・有明ネイバーズカード・ホテルの客室キーのどれか</div></div></div><div class=\"f\">乗り場どうしの移動・途中下車はできない。2026年12月15日に有明ガーデンの公式で確認</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:40px 44px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:16px 0 22px;font-size:60px;font-weight:900;line-height:1.18}.t em{font-style:normal;color:#FF7FAF}\n.row{display:flex;gap:22px;flex:1;min-height:0}\n.map{flex:0 0 470px;height:412px;align-self:center;border-radius:20px;overflow:hidden;position:relative}.map img{position:absolute;left:-34px;top:-128px;width:538px;height:auto}\n.cards{flex:1;display:flex;flex-direction:column;gap:14px}\n.c{background:#3a2331;border-radius:18px;padding:16px 20px;font-size:29px;font-weight:700;line-height:1.45}.c b{display:block;font-size:24px;color:#F5C518;margin-bottom:3px}\n.f{margin-top:14px;font-size:23px;font-weight:600;color:#f0dfe7;line-height:1.5}",
+      "alt": "有明ガーデンの無料巡回バスの要点。運行は2027年1月31日まで、毎日7便・定員33名・無料、有明ガーデン発は9:30から17:15。東雲1丁目・晴海・月島をまわり1周約52分。乗れるのは当日に有明ガーデンの店を使う人だけで、イオンカード・有明ネイバーズカード・ホテルの客室キーのどれかを見せる。乗り場どうしの移動と途中下車はできない。左はバスのルート図。出典：有明ガーデン「近隣巡回バスのご案内」（PDF・2026年12月11日更新）と公式のお知らせ（2026年12月15日に確認）に、記事の内容を足して作成"
+    }
+  ]
+}
