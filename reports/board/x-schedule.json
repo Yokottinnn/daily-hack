@@ -1,22 +1,6 @@
 {
-  "generated": "2026-12-15T22:01:59.858Z",
+  "generated": "2026-12-16T22:03:01.227Z",
   "posts": [
-    {
-      "id": "x-news-20261209-tsukiji-december",
-      "scheduled_at": "2026-12-09T12:11:00+09:00",
-      "kind": "thread",
-      "slug": "20261209-tsukiji-december",
-      "text": "築地場外市場の年末の買い出し、空いてるうちに行くなら12/11（金）ごろまでよ。",
-      "status": "posted"
-    },
-    {
-      "id": "x-news-20261209-daibakushow",
-      "scheduled_at": "2026-12-09T18:23:00+09:00",
-      "kind": "thread",
-      "slug": "20261209-daibakushow",
-      "text": "『DAIBAKUSHOW 2026』、一般発売で買えるのは各回10,000円の指",
-      "status": "posted"
-    },
     {
       "id": "x-poikatsu-20261213-lalaport-paypay",
       "scheduled_at": "2026-12-13T08:43:00+09:00",
@@ -56,14 +40,6 @@
       "slug": "20261215-subway-station-ranking",
       "text": "「新宿駅でいちばん利用されてる路線」って知ってる？ 都営新宿線の新宿は1日30万",
       "status": "posted"
-    },
-    {
-      "id": "x-blog-20261216-jleague-attendance",
-      "scheduled_at": "2026-12-16T12:14:00+09:00",
-      "kind": "thread",
-      "slug": "20261216-jleague-attendance",
-      "text": "Jリーグの浦和の観客員数は1試合平均37,350人よ。プロ野球12球団の平均（3",
-      "status": "reserved"
     },
     {
       "id": "x-news-20261217-teamlab-shuttle",
