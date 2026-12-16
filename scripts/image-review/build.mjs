@@ -31,6 +31,7 @@ const FILES = {
   "xc-fukubukuro-2027-mie": ["1-hario.jpg", "2-yojiya.jpg"],
   "xc-news-tokyo-atlas-bouteille": ["1-bottle.jpg"],
   "xc-furusato-osechi-shimekiri": ["1-deadlines.jpg", "2-rules.jpg"],
+  "xc-mealkit-otameshi": ["1-prices.jpg"],
   "xc-poikatsu-lalaport-paypay-1208": ["1-official.jpg", "2-calendar.jpg"],
   "xc-news-ariake-shinshun-300-1208": ["1-official.jpg", "2-numbers.jpg"],
   "xc-blog-xmas-cake-tsuhan": ["1-henri.jpg", "2-stock.jpg", "3-thaw.jpg"],

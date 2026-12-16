@@ -1,0 +1,17 @@
+{
+  "_doc": "CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome node scripts/gen-x-panels.mjs ops/data/x-cards/xc-mealkit-otameshi.panels.json",
+  "_note": "2026-12-16 毎日の候補づくり。blog3 の記事 mealkit-otameshi-2026（12/15）の数字から。公式の写真は無い（依頼表の記載）ので、各社のロゴ（記事の logos・商標・識別目的）と数字で組んだ自作の図 1 枚。出所の行は出さない（表記が要る写真を使っていない）。",
+  "imageBase": "public/images/mealkit-otameshi-2026",
+  "out": "public/images/xc-mealkit-otameshi/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-prices.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">宅食・ミールキットのおためし</div><div class=\"t\">初回の安さは<em>2回目から</em>上がる</div><div class=\"rows\"><div class=\"r\"><div class=\"lg\"><img src=\"logos/yoshikei.png\" alt=\"\"><span class=\"nm\">ヨシケイ</span></div><div class=\"a\"><small>初回の1食</small><b>280〜340円</b></div><div class=\"ar\">→</div><div class=\"a z\"><small>2回目以降</small><b>約690円</b></div></div><div class=\"r\"><div class=\"lg\"><img src=\"logos/nosh.png\" alt=\"\"><span class=\"nm\">nosh（ナッシュ）</span></div><div class=\"a\"><small>初回の1食（送料込み）</small><b>約603〜630円</b></div><div class=\"ar\">→</div><div class=\"a z\"><small>4回目以降</small><b>約790〜817円</b></div></div><div class=\"r\"><div class=\"lg\"><img src=\"logos/mogumo.png\" alt=\"\"><span class=\"nm\">モグモ</span></div><div class=\"a\"><small>初回の1食（送料別）</small><b>602円</b></div><div class=\"ar\">→</div><div class=\"a z\"><small>2回目以降</small><b>約639円</b></div></div></div><div class=\"f\">いずれも公式の料金ページ（2026年12月15日確認・税込・一部は計算）。noshは1回（8食）で約1,500円の差</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#FFF6E5;color:#2A1923;padding:34px 36px 30px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:28px;font-weight:900;color:#fff;background:#D63E76;border-radius:999px;padding:5px 22px}\n.t{font-size:52px;font-weight:900;line-height:1.2;margin:14px 0 18px}.t em{font-style:normal;background:linear-gradient(transparent 58%,#F5C518 58%);padding:0 4px}\n.rows{display:flex;flex-direction:column;gap:14px;flex:1}\n.r{flex:1;display:flex;align-items:center;gap:22px;background:#fff;border:3px solid #F1DCE5;border-radius:24px;padding:12px 26px}\n.r .lg{flex:0 0 230px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;height:100%}.r .lg .nm{font-size:28px;font-weight:900}.r .lg img{max-width:230px;max-height:78px;object-fit:contain}\n.r .a{flex:1;text-align:center}.r .a small{display:block;font-size:24px;font-weight:700;color:#5A4651}.r .a b{display:block;font-size:44px;font-weight:900;line-height:1.15}\n.r .ar{flex:0 0 auto;font-size:56px;font-weight:900;color:#D63E76}\n.r .z b{color:#A82959}\n.f{margin-top:14px;background:#2A1923;color:#fff;border-radius:22px;padding:14px 24px;font-size:25px;font-weight:700;line-height:1.5}",
+      "alt": "宅食・ミールキットのおためしの、初回と2回目以降の1食あたりの値段。ヨシケイは初回280〜340円から2回目以降は約690円、nosh（ナッシュ）は初回約603〜630円（送料込み）から4回目以降は約790〜817円、モグモは初回602円（送料別）から2回目以降は約639円。出典：各社の公式の料金ページ（2026年12月15日に確認・税込・一部は計算）。各社のロゴ：公式サイト"
+    }
+  ]
+}
