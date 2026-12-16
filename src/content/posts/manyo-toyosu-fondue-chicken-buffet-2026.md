@@ -133,6 +133,20 @@ event:
   </ul>
 </aside>
 
+## SNS ではこう言われている
+
+2026年12月15日、万葉倶楽部豊洲の公式アカウントは、夜景とドライブの話題を投稿している。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/toyosu_manyo/status/2132747616127537377"></a></blockquote>
+
+2026年12月13日の公式の投稿では、チーズフォンデュとローストチキンの食べ放題ビュッフェを案内している。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/toyosu_manyo/status/2131962375431422222"></a></blockquote>
+
+2026年12月12日には、クリスマスマーケットのあとに万葉倶楽部豊洲で過ごした人の投稿もある。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/pandaxxx66/status/2131743192395751522"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

@@ -168,6 +168,12 @@ event:
   <li><div class="checklist-body"><strong>チケットはVリーグチケット</strong><p>東京グレートベアーズのページから日を選んで買う。</p></div></li>
 </ul>
 
+## SNS ではこう言われている
+
+東京グレートベアーズの公式アカウントは、2026年12月15日にホームゲームの情報（12月26日・27日・14時5分試合開始）を投稿している。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/greatbears_vb/status/2132656892786667840"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">

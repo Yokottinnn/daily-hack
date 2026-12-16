@@ -153,6 +153,16 @@ references:
 </div>
 <p class="source-note">出典: <a href="https://ariake.shopping-sumitomo-rd.com/facility_notice/3049/" target="_blank" rel="noopener">有明ガーデン「近隣巡回バスの運行について」</a>。</p>
 
+## SNS ではこう言われている
+
+2026年12月14日に、延長の発表を受けて運行の先行きに触れた投稿がある。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/Chuoinfom/status/2132412667596062865"></a></blockquote>
+
+2026年9月2日には、10月からの経路の変更（東雲1丁目の追加など）をまとめた投稿もある。
+
+<blockquote class="twitter-tweet" data-lang="ja"><a href="https://twitter.com/yuki_23rd/status/2095117009638109296"></a></blockquote>
+
 ## よくある質問
 
 <div class="cmp-table-wrap">
