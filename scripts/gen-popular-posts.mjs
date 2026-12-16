@@ -13,7 +13,11 @@ if (!src) { console.error('使い方: node scripts/gen-popular-posts.mjs <snap.j
 const snap = JSON.parse(fs.readFileSync(src, 'utf8'));
 // 2026-11-08: 記事の一覧はスナップショットの隣の <名前>.arts.json に分かれた（snapshot/latest が大きくなりすぎたため）。無ければ本体の articles を読む
 const artsPath = src.replace(/\.json$/, '.arts.json');
-const articles = snap.articles?.length ? snap.articles : (fs.existsSync(artsPath) ? JSON.parse(fs.readFileSync(artsPath, 'utf8')).articles || [] : []);
+// 2026-12-16: 記事の一覧が前半（<名前>.arts.json の articles）と後半（<名前>.arts2.json の articlesB）に分かれた。両方をつなぐ
+const arts2Path = src.replace(/\.json$/, '.arts2.json');
+const articlesA = snap.articles?.length ? snap.articles : (fs.existsSync(artsPath) ? JSON.parse(fs.readFileSync(artsPath, 'utf8')).articles || [] : []);
+const articlesB = fs.existsSync(arts2Path) ? JSON.parse(fs.readFileSync(arts2Path, 'utf8')).articlesB || [] : [];
+const articles = articlesA.concat(articlesB);
 if (!articles.length) { console.error(`記事の一覧が見つからない（${src} の articles も ${artsPath} も空）。書き換えずに止める`); process.exit(1); }
 const pv = {};
 for (const a of articles) {
