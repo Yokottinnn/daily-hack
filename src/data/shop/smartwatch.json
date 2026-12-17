@@ -24,7 +24,7 @@
       "label": "タッチ決済"
     }
   ],
-  "pricesCheckedAt": "2026-12-15T21:46:49.560Z",
+  "pricesCheckedAt": "2026-12-16T21:47:14.459Z",
   "items": [
     {
       "id": "apple-watch-series-12",
@@ -105,7 +105,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "Apple Watch Series 12",
@@ -187,7 +187,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ウインクデジタル ヤフー店",
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "Apple Watch SE 3",
@@ -262,14 +262,14 @@
           "並行輸入",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028441.html",
-        "price": 147851,
+        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028430.html",
+        "price": 139676,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
+        "reviewCount": 0,
         "shop": "愛グループヤフー店",
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "Apple Watch Ultra 4",
@@ -352,7 +352,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "Quality Shop",
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "Google Pixel Watch 5",
@@ -438,7 +438,7 @@
         "reviewAverage": 5,
         "reviewCount": 3,
         "shop": "スマホとウォッチのNCモバイル Yahoo!店",
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "Galaxy Watch9",
@@ -520,7 +520,7 @@
         "reviewAverage": 4.67,
         "reviewCount": 12,
         "shop": "oomiyaオンラインストア Yahoo!店",
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "vivoactive 6",
@@ -606,7 +606,7 @@
         "reviewAverage": 4.76,
         "reviewCount": 82,
         "shop": "HUAWEI 公式 Yahoo!店",
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "HUAWEI WATCH GT 7",
@@ -688,7 +688,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "測定の森Yahoo!ショッピング店",
-        "checkedAt": "2026-12-15T21:46:49.560Z"
+        "checkedAt": "2026-12-16T21:47:14.459Z"
       },
       "amazon": {
         "keyword": "Xiaomi Watch S5 46mm",
