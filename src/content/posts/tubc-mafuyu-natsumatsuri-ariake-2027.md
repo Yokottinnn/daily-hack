@@ -2,6 +2,7 @@
 title: "TUBC「真冬の夏祭り」｜2027年1月19日（火）・23日（土）・24日（日）有明アリーナ、3試合パックは2Fスタンド自由席3試合で3,000円（2026年12月1日19時から）"
 description: "東京ユナイテッドバスケットボールクラブ（TUBC）が2027年1月19日（火）・23日（土）・24日（日）に有明アリーナで「真冬の夏祭り」。クラウドファンディングは2026年12月1日（火）19:00〜12月31日（木）。2Fスタンド自由席3試合パックは通常7,500円が3,000円、提灯・法被・ユニフォームも。"
 publishDate: 2026-12-01
+updatedDate: 2026-12-17
 category: ["wangan-life"]
 tags: ["湾岸ニュース", "有明", "有明アリーナ", "東京ユナイテッド", "Bリーグ", "バスケットボール", "2027年"]
 isPR: true
@@ -10,6 +11,7 @@ eyecatchUrl: "/images/tubc-mafuyu-natsumatsuri-ariake-2027/eyecatch.jpg"
 eyecatchAlt: "TUBCみんなで創る真冬の夏祭りのメイン画像。真冬の東京に、最高に熱い夏祭りを。（東京ユナイテッドバスケットボールクラブのクラウドファンディングより）"
 author: "hacker-ko"
 references:
+  - "https://prtimes.jp/main/html/rd/p/000000093.000084313.html"
   - "https://www.spportunity.com/tokyo/team/1237/invest/827/detail"
   - "https://tubc.tokyo/game_lp_20270119_1/"
   - "https://tubc.tokyo/game_lp_20270123_20270124_1/"
@@ -215,6 +217,28 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
   </ul>
 </aside>
 
+## 2027年1月23日（土）のスペシャルゲスト｜TUBE・前田亘輝公認ものまね芸人のマエダ夏男
+
+<figure class="rn-figure">
+  <img src="/images/tubc-mafuyu-natsumatsuri-ariake-2027/photos/maeda-natsuo.png" alt="真冬の夏祭りのロゴと、1月23日ゲスト マエダ夏男の告知画像" loading="lazy" />
+  <figcaption>1月23日のゲストの告知画像。<cite>画像：<a href="https://prtimes.jp/main/html/rd/p/000000093.000084313.html" target="_blank" rel="noopener">株式会社東京ユナイテッドバスケットボールのプレスリリース（PR TIMES）</a></cite></figcaption>
+</figure>
+
+TUBCは2026年12月16日、<strong>2027年1月23日（土）の金沢サムライズ戦</strong>に、<strong>TUBEのボーカル・前田亘輝さん公認のものまね芸人「マエダ夏男」さん</strong>が来場すると発表した。真冬の有明アリーナに、夏の歌を持ってくるわけね。
+
+<div class="cmp-table-wrap">
+<table class="cmp-table spec-table">
+<tbody>
+<tr><th>いつ</th><td><strong>2027年1月23日（土）</strong>。B.LEAGUE ONE 2026-27 第19節 TUBC vs 金沢サムライズ、<strong>17:05 ティップオフ</strong></td></tr>
+<tr><th>何をする</th><td><strong>ハーフタイムにスペシャルパフォーマンス</strong>を披露する予定。出演時間などは確定しだいTUBC公式サイトで発表</td></tr>
+<tr><th>どんな人</th><td>元イタリア料理人。シェフや総料理長として20年以上飲食業界に携わったあと、ものまね芸人に転身。TUBE本人の野外ライブや横浜スタジアムのライブにも出演している。合言葉は「ベサメムーチョ！」</td></tr>
+<tr><th>チケット</th><td><a href="https://ticket.bleague.jp/clubs/tu/events" target="_blank" rel="noopener">B.LEAGUEチケット</a>（買うにはB.LEAGUEアカウントの登録が必要）。値段はリリースに載っていない</td></tr>
+<tr><th>特設ページ</th><td><a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">TUBC 真冬の夏祭り（1月23日・24日）</a></td></tr>
+</tbody>
+</table>
+</div>
+<p class="source-note">出典：<a href="https://prtimes.jp/main/html/rd/p/000000093.000084313.html" target="_blank" rel="noopener">株式会社東京ユナイテッドバスケットボール「真冬の有明アリーナが真夏のライブ会場に！？TUBE・前田亘輝公認ものまね芸人『マエダ夏男』さんがTUBCホームゲームに来場決定！」</a>（PR TIMES・2026年12月16日）</p>
+
 ## 試合の日の楽しみ方
 
 <ul class="checklist">
@@ -250,6 +274,7 @@ TUBCは江東区を拠点にするBリーグのクラブ。深川の祭りのよ
 <div class="cmp-table-wrap">
   <table class="cmp-table spec-table faq-table">
     <tbody>
+      <tr><th>1月23日にゲストは来る？</th><td>来る。TUBE・前田亘輝さん公認ものまね芸人のマエダ夏男さんが、2027年1月23日（土）のハーフタイムにスペシャルパフォーマンスをする予定（TUBC・2026年12月16日の発表）。出演時間は確定しだい公式サイトで発表。</td></tr>
       <tr><th>TUBCの真冬の夏祭りはいつ？</th><td>2027年1月19日（火）・23日（土）・24日（日）の3試合。試合開始は19日が19:05、23日が17:05、24日が16:05。</td></tr>
       <tr><th>会場はどこ？</th><td>有明アリーナ（メイン）（東京都江東区有明1丁目11-1）。ゆりかもめの新豊洲駅・有明テニスの森駅から徒歩約8分。</td></tr>
       <tr><th>3試合パックはいくら？</th><td>2Fスタンド自由席の3試合パックは、説明文で3試合セット3,000円（税込）、リターンの支援額の欄は3,300円。通常は1試合2,500円×3試合＝7,500円。限定1,000。</td></tr>
