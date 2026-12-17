@@ -24,7 +24,7 @@
       "label": "画面"
     }
   ],
-  "pricesCheckedAt": "2026-12-16T21:47:14.459Z",
+  "pricesCheckedAt": "2026-12-17T21:46:26.437Z",
   "items": [
     {
       "id": "kenko-pieni3",
@@ -66,14 +66,14 @@
           "ケース",
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ksdenki/4961607603581.html",
-        "price": 6600,
+        "url": "https://store.shopping.yahoo.co.jp/y-sofmap/4961607603604.html",
+        "price": 5980,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "ケーズデンキ Yahoo!ショップ",
-        "checkedAt": "2026-12-16T21:47:14.459Z"
+        "shop": "ソフマップ Yahoo!店",
+        "checkedAt": "2026-12-17T21:46:26.437Z"
       },
       "amazon": {
         "keyword": "Kenko トイカメラ Pieni III",
@@ -121,7 +121,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ケンコー・トキナー ヤフー店",
-        "checkedAt": "2026-12-16T21:47:14.459Z"
+        "checkedAt": "2026-12-17T21:46:26.437Z"
       },
       "amazon": {
         "keyword": "Kenko レトロデジ90",
@@ -173,7 +173,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "カメラのキタムラヤフー店",
-        "checkedAt": "2026-12-16T21:47:14.459Z"
+        "checkedAt": "2026-12-17T21:46:26.437Z"
       },
       "amazon": {
         "keyword": "Kenko PIENI 8",
@@ -223,7 +223,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "フォトクリエイション",
-        "checkedAt": "2026-12-16T21:47:14.459Z"
+        "checkedAt": "2026-12-17T21:46:26.437Z"
       },
       "amazon": {
         "keyword": "Kenko PIENIFLEX M",
@@ -275,7 +275,7 @@
         "reviewAverage": 4.8,
         "reviewCount": 10,
         "shop": "Camp Snap公式 ヤフー店",
-        "checkedAt": "2026-12-16T21:47:14.459Z"
+        "checkedAt": "2026-12-17T21:46:26.437Z"
       },
       "amazon": {
         "keyword": "Camp Snap カメラ CS-V105",
