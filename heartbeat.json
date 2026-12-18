@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T03:50:13Z",
+  "generated_at": "2026-12-18T04:20:27Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
   "last_reply": {"at": "2026-12-18T03:23:51.074Z", "age_hours": 0, "stale": false},
   "supervisor": {"at":"2026-12-17T20:09:53Z","date_jst":"2026-12-18","ran":4,"total":9,"not_run":["comment-warmup","competitor-follower-follow","hashtag-follow","badge-followback","mutual-prune"],"fixed":[]},
-  "followback_bands": {"with_count":733,"total_rows":1118,"bands":{"1000-4999":{"n":250,"back":36,"mature":247,"mature_back":36,"rate":14.6},"300-999":{"n":191,"back":21,"mature":188,"mature_back":21,"rate":11.2},"0-99":{"n":128,"back":12,"mature":128,"mature_back":12,"rate":9.4},"5000-49999":{"n":120,"back":6,"mature":120,"mature_back":6,"rate":5},"100-299":{"n":41,"back":6,"mature":41,"mature_back":6,"rate":14.6},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":861,"revenge_ghost_already_unfollowed":125,"yes_late":17,"yes":106,"no":6,"pending":3},"note":"mature の率で見る"},
+  "followback_bands": {"with_count":733,"total_rows":1118,"bands":{"1000-4999":{"n":250,"back":32,"mature":247,"mature_back":32,"rate":13},"300-999":{"n":191,"back":20,"mature":188,"mature_back":20,"rate":10.6},"0-99":{"n":128,"back":11,"mature":128,"mature_back":11,"rate":8.6},"5000-49999":{"n":120,"back":5,"mature":120,"mature_back":5,"rate":4.2},"100-299":{"n":41,"back":5,"mature":41,"mature_back":5,"rate":12.2},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":861,"revenge_ghost_already_unfollowed":134,"yes_late":17,"yes":97,"no":6,"pending":3},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
   "job_count": 95,
   "jobs": [
