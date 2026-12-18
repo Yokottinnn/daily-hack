@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T01:19:07Z",
+  "generated_at": "2026-12-18T01:49:19Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
-  "last_reply": {"at": "2026-12-17T23:20:50.278Z", "age_hours": 1, "stale": false},
+  "last_reply": {"at": "2026-12-18T01:25:33.305Z", "age_hours": 0, "stale": false},
   "supervisor": {"at":"2026-12-17T20:09:53Z","date_jst":"2026-12-18","ran":4,"total":9,"not_run":["comment-warmup","competitor-follower-follow","hashtag-follow","badge-followback","mutual-prune"],"fixed":[]},
-  "followback_bands": {"with_count":731,"total_rows":1116,"bands":{"1000-4999":{"n":249,"back":36,"mature":247,"mature_back":36,"rate":14.6},"300-999":{"n":190,"back":21,"mature":188,"mature_back":21,"rate":11.2},"0-99":{"n":128,"back":12,"mature":128,"mature_back":12,"rate":9.4},"5000-49999":{"n":120,"back":6,"mature":120,"mature_back":6,"rate":5},"100-299":{"n":41,"back":6,"mature":41,"mature_back":6,"rate":14.6},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":861,"revenge_ghost_already_unfollowed":125,"yes_late":17,"yes":106,"no":6,"pending":1},"note":"mature の率で見る"},
+  "followback_bands": {"with_count":732,"total_rows":1117,"bands":{"1000-4999":{"n":250,"back":36,"mature":247,"mature_back":36,"rate":14.6},"300-999":{"n":190,"back":21,"mature":188,"mature_back":21,"rate":11.2},"0-99":{"n":128,"back":12,"mature":128,"mature_back":12,"rate":9.4},"5000-49999":{"n":120,"back":6,"mature":120,"mature_back":6,"rate":5},"100-299":{"n":41,"back":6,"mature":41,"mature_back":6,"rate":14.6},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":861,"revenge_ghost_already_unfollowed":125,"yes_late":17,"yes":106,"no":6,"pending":2},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
   "job_count": 96,
   "jobs": [
@@ -116,11 +116,11 @@
   },
   "activity": {
     "date": "2026-12-18",
-    "posted_today": 24,
+    "posted_today": 36,
     "detail": "ログを走査した",
     "sources": [
-      {"file": "comment-orchestrator.log", "count": 8},
-      {"file": "comment-warmup.log", "count": 16}
+      {"file": "comment-orchestrator.log", "count": 12},
+      {"file": "comment-warmup.log", "count": 24}
     ]
   },
   "autoload": {
