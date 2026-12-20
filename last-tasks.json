@@ -1,3 +1,5 @@
 [
-      {"task": "t1894-rakuten-ws-open-1220.sh", "rc": 0, "out": "Reference #18.e5a52917.1797780229.546bdfe5  © Rakuten Group, Inc. ``` - rc=0"}
+      {"task": "x738-read-spam-label-weekly.sh", "rc": 0, "out": "- 読めた行 127・当てはまった行 0 - 読めた行 135・当てはまった行 0"},
+      {"task": "x739-read-reserved-post-status.sh", "rc": 0, "out": " ``` 対象 15 件 x-news-20261213-ariake-xmas-ws superseded tweet_id=なし scheduled=2026-12-13T03:07:00.000Z posted_at=- err= x-blog-20261214-subway-station-ranking superseded tweet_id=なし scheduled=2026-12-14T02:58"},
+      {"task": "x740-buzz-posts-1220.sh", "rc": 0, "out": "---  **対象 6 / X が読めた 6**  LLM 不使用。**$0/回**（1 回きり）。"}
   ]
