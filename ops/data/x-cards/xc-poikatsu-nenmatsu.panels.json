@@ -1,0 +1,24 @@
+{
+  "_note": "2026-12-17 毎日の候補づくり（ポイ活）。1枚目はPayPay公式のキービジュアルを加工せず（ぼかし余白）、2枚目は記事の内容を並べた自作。出所は画像に出さずALTに書く。",
+  "imageBase": "public/images/xc-poikatsu-nenmatsu",
+  "out": "public/images/xc-poikatsu-nenmatsu/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-official.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"paypay-scratch-ogp.png\" alt=\"\"><img class=\"fg\" src=\"paypay-scratch-ogp.png\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.7)}\n.fg{position:absolute;left:20px;top:20px;width:1040px;height:1040px;object-fit:contain;border-radius:28px;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}",
+      "alt": "PayPayスクラッチくじ（超PayPay祭）の告知画像。画像：PayPay 株式会社 公式キャンペーンページのキービジュアル（© PayPay Corporation）"
+    },
+    {
+      "file": "2-dates.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">年末年始のポイント</div><div class=\"t\">期限が近い順に<em>3つ</em></div><div class=\"r\"><div class=\"d\">12/27</div><div class=\"m\"><b>PayPayスクラッチくじが終了</b>1回200円以上の決済で最大全額戻る</div></div><div class=\"r\"><div class=\"d\">12/31</div><div class=\"m\"><b>楽天の期間限定ポイントが失効</b>10月24〜27日の10倍キャンペーンで付与された分</div></div><div class=\"r\"><div class=\"d\">1月分から</div><div class=\"m\"><b>dカードの通常還元が半分</b>100円で1pt→200円で1pt。d払いの支払いをdカードにすれば200円2ptのまま</div></div><div class=\"f\">dカードのGOLD U・GOLD・PLATINUMは対象外。2026年12月16日に公式で確認</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:44px 48px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:16px 0 22px;font-size:58px;font-weight:900;line-height:1.2}.t em{font-style:normal;color:#FF7FAF}\n.r{flex:1;display:flex;gap:20px;align-items:stretch;background:#3a2331;border-radius:20px;margin-bottom:16px;overflow:hidden}\n.d{flex:0 0 190px;background:#F5C518;color:#2A1923;font-size:40px;font-weight:900;white-space:nowrap;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1}\n.m{align-self:center;padding:16px 18px 16px 0;font-size:31px;font-weight:700;line-height:1.4}.m b{display:block;font-size:34px;color:#FF7FAF}\n.f{font-size:22px;font-weight:600;color:#f0dfe7;line-height:1.5}",
+      "alt": "年末年始のポイントの期限を近い順に並べた表。12月27日PayPayスクラッチくじ終了（1回200円以上の決済で最大全額戻る）、12月31日楽天の期間限定ポイント失効（10月の10倍分）、2027年1月分からdカードの通常還元が100円1ポイントから200円1ポイントに半分（GOLD U・GOLD・PLATINUMは対象外、d払いの支払い方法をdカードにすれば200円2ポイント）。出典：ドコモ・PayPay・楽天市場の公式ページ（2026年12月16日確認）に記事の内容を足して作成"
+    }
+  ]
+}
