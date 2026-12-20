@@ -28,7 +28,7 @@
       "label": "スマホ充電"
     }
   ],
-  "pricesCheckedAt": "2026-12-17T21:46:26.437Z",
+  "pricesCheckedAt": "2026-12-19T21:46:34.066Z",
   "items": [
     {
       "id": "francfranc-kurikaeshi-2026",
@@ -56,14 +56,14 @@
         "must": [
           "繰り返し使えるカイロ"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/zozo/111963074.html",
-        "price": 2430,
+        "url": "https://store.shopping.yahoo.co.jp/zozo/111963056.html",
+        "price": 2780,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ZOZOTOWN Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "フランフラン 繰り返し使えるカイロ",
@@ -96,14 +96,14 @@
         "must": [
           "両手"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/zozo/111963066.html",
+        "url": "https://store.shopping.yahoo.co.jp/zozo/111963073.html",
         "price": 3830,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
+        "reviewCount": 0,
         "shop": "ZOZOTOWN Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "フランフラン 両手で使える充電式カイロ",
@@ -140,9 +140,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.34,
-        "reviewCount": 519,
+        "reviewCount": 520,
         "shop": "mottole Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "mottole MTL-E007",
@@ -180,9 +180,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.34,
-        "reviewCount": 113,
+        "reviewCount": 115,
         "shop": "mottole Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "mottole MTL-E029",
@@ -215,14 +215,14 @@
         "must": [
           "MTL-E030"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/mottole/mtl-e030.html",
-        "price": 3704,
-        "shippingFree": true,
-        "point": 0,
-        "reviewAverage": 4.24,
-        "reviewCount": 74,
-        "shop": "mottole Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
+        "reviewAverage": null,
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": null,
@@ -264,7 +264,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "BINOTOKI Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": null,
@@ -306,7 +306,7 @@
         "reviewAverage": null,
         "reviewCount": 2,
         "shop": "BINOTOKI Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "e-Kairo Carre EK-CR25",
@@ -346,7 +346,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "e-Kairo Share EK-SH25",
@@ -386,7 +386,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "400-TOY052W",
