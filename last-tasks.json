@@ -1,3 +1,3 @@
 [
-      {"task": "x745-read-alt-dom.sh", "rc": 0, "out": "## post-via-playwright.js の ALT の箇所（110〜165 行） ```         process.exit(1);       }       console.error(`[post-"}
+      {"task": "x746-patch-alt-classic.sh", "rc": 0, "out": "[post-via-playwright] attached 2/2 image(s) [post-via-playwright] alt set for image 1 (13 chars) {ok:false,step:alt-text,error:ALT の入口が見つからない（2 枚目・2-list.jpg）} ``` 投稿していない。LLM 不使用・$0。"}
   ]
