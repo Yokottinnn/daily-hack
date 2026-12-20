@@ -1,0 +1,24 @@
+{
+  "_note": "2026-12-20 週まとめ（湾岸）。1枚目は東京クリスマスマーケットのプレスリリースのチラシ（加工なし・ぼかし余白）、2枚目は自作の一覧。出所はALT。",
+  "imageBase": "public/images/x-news-wangan-week-1220",
+  "out": "public/images/x-news-wangan-week-1220/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-flyer.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"flyer.jpg\" alt=\"\"><img class=\"fg\" src=\"flyer.jpg\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.7)}\n.fg{position:absolute;left:20px;top:20px;width:1040px;height:1040px;object-fit:contain;border-radius:28px}",
+      "alt": "東京クリスマスマーケット（新豊洲・あるあるCity、12月26日・27日）のチラシ。画像：プレスリリース（東京クリスマスマーケット実行委員会／株式会社ビー・エフ・シー）"
+    },
+    {
+      "file": "2-list.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">今週の湾岸ニュース 12/14〜12/20</div><div class=\"t\">動く順に<em>4つ</em></div><div class=\"r\"><div class=\"d\">12/26・27</div><div class=\"m\"><b>東京クリスマスマーケット（新豊洲）</b>入場 大人2,000円（1,000円分の券つき）11:00〜21:30</div></div><div class=\"r\"><div class=\"d\">12/26・27</div><div class=\"m\"><b>グレートベアーズ（有明コロシアム）</b>各日先着3,000名にGiGOソーダ</div></div><div class=\"r\"><div class=\"d\">新作</div><div class=\"m\"><b>チームラボプラネッツ《波の塊》</b>大人3,800円・1/14と2/4は休み</div></div><div class=\"r\"><div class=\"d\">2/5・6</div><div class=\"m\"><b>デビスカップ 日本対ハンガリー</b>有明コロシアム・チケットは未発表</div></div><div class=\"f\">日付・料金は各公式で2026年12月17〜18日に確認</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:44px 48px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:14px 0 20px;font-size:56px;font-weight:900;line-height:1.2}.t em{font-style:normal;color:#FF7FAF}\n.r{flex:1;display:flex;gap:18px;background:#3a2331;border-radius:20px;margin-bottom:14px;overflow:hidden}\n.d{flex:0 0 200px;background:#F5C518;color:#2A1923;font-size:38px;font-weight:900;white-space:nowrap;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15}\n.m{align-self:center;padding:10px 16px 10px 0;font-size:29px;font-weight:700;line-height:1.35}.m b{display:block;font-size:33px;color:#FF7FAF}\n.f{font-size:21px;font-weight:600;color:#f0dfe7}",
+      "alt": "今週の湾岸ニュース（12/14〜12/20）を動く順に4つ。12/26・27 東京クリスマスマーケット（新豊洲、入場大人2,000円・1,000円分の券つき、11:00〜21:30）、12/26・27 東京グレートベアーズのホームゲーム（有明コロシアム、各日先着3,000名にGiGOソーダ）、チームラボプラネッツ新作《波の塊》（大人3,800円、1/14と2/4は休み）、2027年2月5・6日 デビスカップ日本対ハンガリー（有明コロシアム、チケット未発表）。各公式の情報に記事の内容を足して作成"
+    }
+  ]
+}

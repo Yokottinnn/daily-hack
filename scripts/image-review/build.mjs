@@ -34,6 +34,7 @@ const FILES = {
   "xc-mealkit-otameshi": ["1-prices.jpg"],
   "xc-news-junkai-bus": ["1-official.jpg", "2-route.jpg"],
   "xc-poikatsu-nenmatsu": ["1-official.jpg", "2-dates.jpg"],
+  "x-news-wangan-week-1220": ["1-flyer.jpg", "2-list.jpg"],
   "xc-poikatsu-lalaport-paypay-1208": ["1-official.jpg", "2-calendar.jpg"],
   "xc-news-ariake-shinshun-300-1208": ["1-official.jpg", "2-numbers.jpg"],
   "xc-blog-xmas-cake-tsuhan": ["1-henri.jpg", "2-stock.jpg", "3-thaw.jpg"],
