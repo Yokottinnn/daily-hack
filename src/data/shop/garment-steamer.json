@@ -28,7 +28,7 @@
       "label": "本体の重さ"
     }
   ],
-  "pricesCheckedAt": "2026-12-17T21:46:26.437Z",
+  "pricesCheckedAt": "2026-12-19T21:46:34.066Z",
   "items": [
     {
       "id": "panasonic-ni-fs70c",
@@ -106,7 +106,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "電子問屋",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "パナソニック 衣類スチーマー NI-FS70C",
@@ -183,13 +183,13 @@
           "カップのみ"
         ],
         "url": "https://store.shopping.yahoo.co.jp/dshopone/4550719157350.html",
-        "price": 7673,
+        "price": 7752,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "D-SHOP ONE",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "パナソニック 衣類スチーマー NI-FS40C",
@@ -265,14 +265,14 @@
           "フィルター",
           "カップのみ"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/dejikura/3121040097823.html",
-        "price": 13780,
+        "url": "https://store.shopping.yahoo.co.jp/anchor/dt8732j0.html",
+        "price": 13580,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "デジ倉",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "reviewCount": 1,
+        "shop": "Anchor Shop",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "ティファール ピュアフォース DT8732J0",
@@ -355,7 +355,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ユープラン",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "ティファール エアロスチーム S DT9302J0",
@@ -438,7 +438,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "TOOL&MEAL",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "ティファール スチーム ラフレ DV8070J0",
@@ -514,14 +514,14 @@
           "フィルター",
           "カップのみ"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ecjoyecj25/20740377.html",
-        "price": 12050,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/eccurrent/4526044017515.html",
+        "price": 12444,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "HJN ヤフー店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "reviewCount": 1,
+        "shop": "ECカレント",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "日立 衣類スチーマー CSI-RX71",
@@ -597,14 +597,14 @@
           "フィルター",
           "カップのみ"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/procure-a/354-0226.html",
-        "price": 13732,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/berg0228/3863-039388.html",
+        "price": 6320,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "プロキュアエース",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "shop": "BERG",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "アイリスオーヤマ プレススチーマー IRS-P2",

@@ -24,7 +24,7 @@
       "label": "大きさ・重さ"
     }
   ],
-  "pricesCheckedAt": "2026-12-17T21:46:26.437Z",
+  "pricesCheckedAt": "2026-12-19T21:46:34.066Z",
   "items": [
     {
       "id": "panasonic-ds-fas1200",
@@ -70,14 +70,14 @@
           "フィルター",
           "カバー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4549980971604.html",
-        "price": 9420,
+        "url": "https://store.shopping.yahoo.co.jp/joshin/4549980971598-22-33188.html",
+        "price": 9418,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.6,
-        "reviewCount": 10,
-        "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "reviewCount": 15,
+        "shop": "Joshin web",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "パナソニック DS-FAS1200",
@@ -128,14 +128,14 @@
           "フィルター",
           "カバー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/yamada-denki/7345271010.html",
-        "price": 8845,
+        "url": "https://store.shopping.yahoo.co.jp/beisiadenki/4549980971611.html",
+        "price": 8839,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.54,
-        "reviewCount": 37,
-        "shop": "ヤマダデンキ Yahoo!店",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "Bサプライズ(ベイシア電器)",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "パナソニック DS-FAN1200",
@@ -186,14 +186,14 @@
           "フィルター",
           "カバー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/joshin/4549980793084-22-33186.html",
-        "price": 18428,
+        "url": "https://store.shopping.yahoo.co.jp/yamada-denki/7344898010.html",
+        "price": 18426,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.3,
-        "reviewCount": 10,
-        "shop": "Joshin web",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "reviewAverage": 4.56,
+        "reviewCount": 9,
+        "shop": "ヤマダデンキ Yahoo!店",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "パナソニック DS-FZX1200",
@@ -251,7 +251,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ダイユーエイト.com",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "山善 DSF-VE122",
@@ -367,7 +367,7 @@
         "reviewAverage": 4.5,
         "reviewCount": 243,
         "shop": "くらしのeショップ",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "山善 DMSF-J063",
