@@ -32,7 +32,7 @@
       "label": "本を買うストア"
     }
   ],
-  "pricesCheckedAt": "2026-12-19T21:46:34.066Z",
+  "pricesCheckedAt": "2026-12-20T21:47:41.255Z",
   "items": [
     {
       "id": "kindle-16gb",
@@ -136,7 +136,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ウェルフェア奈良店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Kindle 16GB 2026",
@@ -241,7 +241,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Joshin web",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Kindle Paperwhite 2026",
@@ -348,7 +348,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Joshin web",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Kindle Colorsoft 2026",
@@ -453,7 +453,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Kindle Scribe 2026",
@@ -552,7 +552,7 @@
         "reviewAverage": null,
         "reviewCount": 2,
         "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Kobo Clara BW",
@@ -644,14 +644,14 @@
           "延長保証",
           "BW"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/joshin/4560470103794-41-25489.html",
+        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4560470103794.html",
         "price": 29800,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "Joshin web",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "shop": "コジマYahoo!店",
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Kobo Clara Colour",
@@ -748,7 +748,7 @@
         "reviewAverage": 5,
         "reviewCount": 3,
         "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Kobo Libra Colour",
@@ -851,7 +851,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "BOOX Go7",
