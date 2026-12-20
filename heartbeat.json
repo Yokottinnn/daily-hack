@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:49:49Z",
+  "generated_at": "2026-12-20T17:20:05Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
@@ -105,7 +105,9 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [],
+  "tasks": [
+      {"task": "x748-patch-alt-carousel.sh", "rc": 0, "out": "[post-via-playwright] alt set for image 1 (13 chars) [post-via-playwright] alt set for image 2 (13 chars) {ok:true,dry:true,state:{post:true,dis:false,removes:2,ta:0}} ``` 投稿していない。LLM 不使用・$0。"}
+  ],
   "running": null,
   "auth": {
     "ok": true,
