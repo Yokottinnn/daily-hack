@@ -28,7 +28,7 @@
       "label": "タンク"
     }
   ],
-  "pricesCheckedAt": "2026-12-17T21:46:26.437Z",
+  "pricesCheckedAt": "2026-12-19T21:46:34.066Z",
   "items": [
     {
       "id": "zojirushi-ee-tc60",
@@ -67,14 +67,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/jhb-store/4974305232502.html",
-        "price": 24900,
+        "url": "https://store.shopping.yahoo.co.jp/sanrex/ee-tc60-bm.html",
+        "price": 24100,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 1,
-        "shop": "JHBストア",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "shop": "サンサン マーケット",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "象印 EE-TC60",
@@ -120,14 +120,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/irodorikukan/23410613.html",
-        "price": 19470,
+        "url": "https://store.shopping.yahoo.co.jp/sanrex/ee-dg50-ha.html",
+        "price": 18940,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.4,
-        "reviewCount": 15,
-        "shop": "彩り空間",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "reviewAverage": null,
+        "reviewCount": 2,
+        "shop": "サンサン マーケット",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "象印 EE-DG50",
@@ -173,14 +173,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/jhb-store/4974305232526.html",
-        "price": 18669,
+        "url": "https://store.shopping.yahoo.co.jp/sanrex/ee-dg35-wa.html",
+        "price": 16980,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "JHBストア",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "shop": "サンサン マーケット",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "象印 EE-DG35",
@@ -226,14 +226,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/irodorikukanin/23410615.html",
-        "price": 15750,
+        "url": "https://store.shopping.yahoo.co.jp/wink-digital/276168.html",
+        "price": 15700,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.86,
-        "reviewCount": 7,
-        "shop": "彩り空間ホームライフ館",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "ウインクデジタル ヤフー店",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "象印 EE-RV50",
@@ -279,14 +279,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/akibaoo/4974305232557.html",
-        "price": 14622,
+        "url": "https://store.shopping.yahoo.co.jp/pc-akindo/ee-rv35-wa.html",
+        "price": 14580,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "あきばおー ヤフーショップ",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "shop": "PCあきんど",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "象印 EE-RV35",
@@ -330,14 +330,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/discount-spirits2/a000000149309.html",
-        "price": 15259,
+        "url": "https://store.shopping.yahoo.co.jp/murauchi3/2501000388467.html",
+        "price": 15000,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "Earth Wing",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "shop": "NEXT!",
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "象印 EE-MC20",
@@ -382,13 +382,13 @@
           "部品"
         ],
         "url": "https://store.shopping.yahoo.co.jp/jhb-store/4974305231000.html",
-        "price": 32900,
+        "price": 32899,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "JHBストア",
-        "checkedAt": "2026-12-17T21:46:26.437Z"
+        "checkedAt": "2026-12-19T21:46:34.066Z"
       },
       "amazon": {
         "keyword": "象印 EE-FA50",
