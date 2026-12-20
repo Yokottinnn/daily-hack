@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-19T21:12:06.266Z**
+生成: **2026-12-20T21:12:06.190Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -18,10 +18,8 @@
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 冬季休業のお知らせ（アフィリエイトサイト向け） | https://www.valuecommerce.ne.jp/support/maintenance/23362.html |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
-| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
 | Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
-| 【JTB】国内宿泊予約(旅館・ホテル)と国内ツアー予約プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2024978 |
+| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | 若手ハイエンド特化の転職サイト『ASSIGN』 | https://aff.valuecommerce.ne.jp/ad/adDetail/2167501 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
@@ -36,8 +34,9 @@
 ```text
 ログアウト
 人気ワード：
-UNITED|
-Renta!
+Amazon|
+国内ツアー|
+ビズリーチ
 ダッシュボード
 レポート
 詳細検索
@@ -68,19 +67,19 @@ Chrome拡張機能
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/18 ～ 2026/12/19
+レポート期間： 2026/11/19 ～ 2026/12/20
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
-ジャルパック 国内ツアー [提携申請済] 278 69 広告プログラムを見る
+ジャルパック 国内ツアー [提携申請済] 286 70 広告プログラムを見る
 ふるさと納税「ふるなび」 [提携申請済] 235 68 広告プログラムを見る
 Softbank 光 119 42 広告プログラムを見る
 ふるさとチョイス 28 28 広告プログラムを見る
+サムスンオンラインショップ 162 27 広告プログラムを見る
 エアトリ 39 26 広告プログラムを見る
-サムスンオンラインショップ 156 26 広告プログラムを見る
 LOHACO by ASKUL 77 24 広告プログラムを見る
 TOWER RECORDS ONLINE 28 14 広告プログラムを見る
 サンワダイレクト 11 11 広告プログラムを見る
-ジャルパック 海外ツアー [提携申請済] 54 11 広告プログラムを見る
+ジャルパック 海外ツアー [提携申請済] 38 9 広告プログラムを見る
 1 (current)
 管理画面ガイド
 ステップアップガイド
