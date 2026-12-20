@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x745-read-alt-dom.sh", "rc": 0, "out": "## post-via-playwright.js の ALT の箇所（110〜165 行） ```         process.exit(1);       }       console.error(`[post-"}
+  ]
