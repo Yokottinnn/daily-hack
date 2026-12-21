@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-20T21:46:53.132Z",
+ "generated": "2026-12-21T21:46:02.226Z",
  "handle": "heng_ji31590",
  "header": {
-  "following": 541,
-  "followers": 817,
+  "following": 542,
+  "followers": 823,
   "raw": {
-   "following": "541 フォロー中",
-   "followers": "817 フォロワー"
+   "following": "542 フォロー中",
+   "followers": "823 フォロワー"
   }
  },
  "d7": {
-  "impressions": 43000,
-  "profileVisits": 116,
-  "engagements": 203,
-  "verifiedFollowers": 500,
-  "followersOnPage": 817
+  "impressions": 40000,
+  "profileVisits": 112,
+  "engagements": 186,
+  "verifiedFollowers": 501,
+  "followersOnPage": 823
  },
  "d90": {
-  "impressions": 340000,
-  "profileVisits": 1586
+  "impressions": 3157,
+  "profileVisits": 1571
  },
  "ocr": {
   "verifiedFollowers": null,
-  "verifiedImpressions90": 715,
+  "verifiedImpressions90": 712,
   "eligible": false
  }
 }
