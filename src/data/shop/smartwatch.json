@@ -24,7 +24,7 @@
       "label": "タッチ決済"
     }
   ],
-  "pricesCheckedAt": "2026-12-19T21:46:34.066Z",
+  "pricesCheckedAt": "2026-12-20T21:47:41.255Z",
   "items": [
     {
       "id": "apple-watch-series-12",
@@ -105,7 +105,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Apple Watch Series 12",
@@ -180,14 +180,14 @@
           "並行輸入",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/wink-digital/278351.html",
-        "price": 38180,
+        "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995707847.html",
+        "price": 39979,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "ウインクデジタル ヤフー店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "reviewCount": 2,
+        "shop": "KizunaStore",
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Apple Watch SE 3",
@@ -262,14 +262,14 @@
           "並行輸入",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028437.html",
+        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028430.html",
         "price": 139676,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "愛グループヤフー店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Apple Watch Ultra 4",
@@ -345,14 +345,14 @@
           "対応",
           "専用"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-pixel-watch5-41mm-olive.html",
-        "price": 48868,
+        "url": "https://store.shopping.yahoo.co.jp/smart-park/cb0hgf7jks9.html",
+        "price": 13800,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "Quality Shop",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "shop": "SMART PARK Yストア",
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Google Pixel Watch 5",
@@ -438,7 +438,7 @@
         "reviewAverage": 5,
         "reviewCount": 4,
         "shop": "スマホとウォッチのNCモバイル Yahoo!店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Galaxy Watch9",
@@ -520,7 +520,7 @@
         "reviewAverage": 4.67,
         "reviewCount": 12,
         "shop": "oomiyaオンラインストア Yahoo!店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "vivoactive 6",
@@ -604,9 +604,9 @@
         "shippingFree": true,
         "point": 0,
         "reviewAverage": 4.76,
-        "reviewCount": 82,
+        "reviewCount": 83,
         "shop": "HUAWEI 公式 Yahoo!店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "HUAWEI WATCH GT 7",
@@ -688,7 +688,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "測定の森Yahoo!ショッピング店",
-        "checkedAt": "2026-12-19T21:46:34.066Z"
+        "checkedAt": "2026-12-20T21:47:41.255Z"
       },
       "amazon": {
         "keyword": "Xiaomi Watch S5 46mm",
