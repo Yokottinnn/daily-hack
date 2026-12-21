@@ -28,7 +28,7 @@
       "label": "焼き方の特徴"
     }
   ],
-  "pricesCheckedAt": "2026-12-20T21:47:41.255Z",
+  "pricesCheckedAt": "2026-12-21T21:46:38.701Z",
   "items": [
     {
       "id": "balmuda-the-toaster",
@@ -108,7 +108,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "PCあきんど",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "BALMUDA The Toaster KTT02JP",
@@ -193,7 +193,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "SmartKitchen",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "アラジン AET-GP14C",
@@ -278,7 +278,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ディーショップワン Yahoo!店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "アラジン AET-GS13D",
@@ -356,14 +356,14 @@
           "ケース",
           "ジャンク"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/idosawa/4549980535318.html",
+        "url": "https://store.shopping.yahoo.co.jp/joshin/4549980611944-24-51624.html",
         "price": 29972,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 2,
-        "shop": "イドサワヤフーショップ",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "reviewAverage": 4.74,
+        "reviewCount": 199,
+        "shop": "Joshin web",
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "パナソニック NT-D700",
@@ -448,7 +448,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "PCジャングル2号店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "パナソニック NT-D500",
@@ -526,14 +526,14 @@
           "ケース",
           "ジャンク"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/8306981.html",
-        "price": 13424,
+        "url": "https://store.shopping.yahoo.co.jp/ecjoyecj28/8306981.html",
+        "price": 13974,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "エクセレントショップ",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "shop": "RING RING",
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "象印 EQ-JA22",
@@ -618,7 +618,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "タイガー KAT-B131",
@@ -703,7 +703,7 @@
         "reviewAverage": 5,
         "reviewCount": 3,
         "shop": "eightloop 2nd",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "シロカ ST-2D451",
