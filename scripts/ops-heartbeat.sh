@@ -635,8 +635,23 @@ try{
   printf '  "cdp": {"healthy": %s, "port": 18810},\n' "$cdp"
   printf '  "x_jobs": {"loaded": %s, "expected": 8, "ai_total": %s, "halted": %s, "missing": [%s]},\n' \
     "$loaded" "${ai_n:-0}" "$halted" "$missing"
+  # ─── 予約した投稿が時刻を過ぎても出ていないか（2026-12-21・12/16〜12/19 の 4 本が 5 日間 出ず、誰も気づかなかった）───
+  # 一次情報はキューの x_tweet_id。予約時刻から 20 分たっても投稿番号が無く、承認待ちのままの行を数える。
+  local ov_json='{"count": 0, "ids": []}' ov_r
+  if [ -f "$q" ]; then
+    ov_r=$(/usr/local/bin/node -e '
+const fs=require("fs");
+try{
+  const q=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));
+  const lim=Date.now()-20*60000, from=Date.now()-14*86400000;
+  const ids=(q.queue||[]).filter(e=>e&&/^x-(news|analogy|blog|poikatsu|social)-/.test(e.id||"")&&e.status==="awaiting_approval"&&!(e.x_tweet_id||e.tweet_id)&&e.scheduled_at&&new Date(e.scheduled_at).getTime()<lim&&new Date(e.scheduled_at).getTime()>from).map(e=>e.id);
+  console.log(JSON.stringify({count:ids.length,ids:ids}));
+}catch(e){ console.log("{\"count\": 0, \"ids\": []}"); }
+' "$q" 2>/dev/null) && ov_json="$ov_r"
+  fi
   printf '  "last_reply": {"at": %s, "age_hours": %s, "stale": %s},\n' \
     "$last_reply" "$reply_age" "$stale"
+  printf '  "reserved_overdue": %s,\n' "$ov_json"
 
   # ─── 番人（daily-supervisor）の判定を そのまま載せる（2026-09-13） ───
   #
@@ -768,6 +783,25 @@ try {
     fi
   elif [ "$stale" != "true" ]; then
     rm -f "$alerted" 2>/dev/null
+  fi
+  # 予約が出ていないときも、同じ顔ぶれでは 1 回だけ鳴らす（顔ぶれが変わったらまた鳴る）
+  local ov_n ov_alerted="/tmp/.x-reserved-overdue-alerted"
+  ov_n=$(printf '%s' "$ov_json" | sed -n 's/.*"count": *\([0-9][0-9]*\).*/\1/p' | head -1)
+  if [ "${ov_n:-0}" != "0" ] && [ "$(cat "$ov_alerted" 2>/dev/null)" != "$ov_json" ]; then
+    if [ -f "$HOME/openclaw/config/.env" ]; then
+      # shellcheck disable=SC1091
+      . "$HOME/openclaw/config/.env" 2>/dev/null || true
+      if [ -n "${OPENCLAW_BOT_TOKEN:-}" ]; then
+        curl -s -X POST https://slack.com/api/chat.postMessage \
+          -H "Authorization: Bearer $OPENCLAW_BOT_TOKEN" \
+          -H 'Content-type: application/json; charset=utf-8' \
+          --data "$(printf '{"channel":"C0B4CJHH797","text":"%s"}' \
+            ":rotating_light: *予約した投稿が時刻を過ぎても出ていない* — ${ov_json}")" \
+          >/dev/null 2>&1 && printf '%s' "$ov_json" > "$ov_alerted"
+      fi
+    fi
+  elif [ "${ov_n:-0}" = "0" ]; then
+    rm -f "$ov_alerted" 2>/dev/null
   fi
 }
 # ─── /X_HEALTH_BLOCK ────────────────────────────────────────────────────
