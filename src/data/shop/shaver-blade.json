@@ -16,7 +16,7 @@
       "label": "公式の値段"
     }
   ],
-  "pricesCheckedAt": "2026-12-20T21:47:41.255Z",
+  "pricesCheckedAt": "2026-12-21T21:46:38.701Z",
   "items": [
     {
       "id": "braun-fc96m",
@@ -61,7 +61,7 @@
         "reviewAverage": 4.5,
         "reviewCount": 16,
         "shop": "秋葉原　アウトレットプラザ",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "ブラウン 替刃 F/C96M",
@@ -104,14 +104,14 @@
           "◆",
           "並行輸入"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/partscom/es9610.html",
+        "url": "https://store.shopping.yahoo.co.jp/miraclepowermkt/4549980809648.html",
         "price": 10890,
-        "shippingFree": false,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "パーツコム",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "reviewCount": 1,
+        "shop": "ミラクルパワーマーケット",
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "パナソニック ラムダッシュ 替刃 ES9610",
@@ -161,7 +161,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Chanto3588",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "パナソニック パームイン 替刃 ES-9S62",
@@ -211,7 +211,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ワンズマートYahoo!ショッピング店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "パナソニック 外刃 ES9092",
@@ -261,7 +261,7 @@
         "reviewAverage": 4.69,
         "reviewCount": 16,
         "shop": "イーベスト",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "パナソニック 内刃 ES9068",
@@ -305,13 +305,13 @@
           "並行輸入"
         ],
         "url": "https://store.shopping.yahoo.co.jp/ailandstore/8710103945802.html",
-        "price": 5300,
+        "price": 5190,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "アイランド Yahoo!店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "フィリップス 替刃 SH71",
