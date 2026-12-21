@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x749-read-wish-neon-status.sh", "rc": 0, "out": "## wish-neon-park のジョブとログ ``` Bad request. Could not find service com.dailyhack.publish-wish-neon-park-oneshot in domain for user gui: 501 [x154] article が無い。いいねは飛�"}
+  ]
