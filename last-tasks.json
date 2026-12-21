@@ -1,1 +1,6 @@
-[]
+[
+      {"task": "x750-resched-artists-2027.sh", "rc": 0, "out": "来日まとめを 12/19 12:09 に予約した / x750-schedule-artists-2027.md"},
+      {"task": "x751-resched-live-2027.sh", "rc": 0, "out": "ライブ2027を 12/18 12:13 に予約した / x751-schedule-live-2027.md"},
+      {"task": "x752-resched-teamlab-shuttle.sh", "rc": 0, "out": "無料シャトルバスを 12/17 12:07 に予約した / x752-schedule-teamlab-shuttle.md"},
+      {"task": "x753-resched-jleague-attendance.sh", "rc": 0, "out": "Jリーグの観客動員を 12/16 12:14 に予約した / x753-schedule-jleague-attendance.md"}
+  ]
