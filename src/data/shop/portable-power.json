@@ -24,7 +24,7 @@
       "label": "公式ストアの価格"
     }
   ],
-  "pricesCheckedAt": "2026-12-20T21:47:41.255Z",
+  "pricesCheckedAt": "2026-12-21T21:46:38.701Z",
   "items": [
     {
       "id": "jackery-1000-new-v3",
@@ -93,7 +93,7 @@
         "reviewAverage": 5,
         "reviewCount": 4,
         "shop": "Jackery Japan ヤフーショッピング店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "Jackery ポータブル電源 1000 New V3 JE-1000G",
@@ -173,7 +173,7 @@
         "reviewAverage": 4.67,
         "reviewCount": 3,
         "shop": "ディーショップワン Yahoo!店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "EcoFlow DELTA 3 Plus ポータブル電源",
@@ -249,7 +249,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "株式会社 モノワールド",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "EcoFlow DELTA 3 Classic ポータブル電源",
@@ -312,14 +312,14 @@
           "保護",
           "BP1000"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/dshopone-y/4571651001358.html",
+        "url": "https://store.shopping.yahoo.co.jp/dshopone/4571651001358.html",
         "price": 74800,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 2,
-        "shop": "ディーショップワン Yahoo!店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "reviewCount": 0,
+        "shop": "D-SHOP ONE",
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "Anker Solix C1000 Gen 2 Portable Power Station",
@@ -393,7 +393,7 @@
         "reviewAverage": 3.67,
         "reviewCount": 3,
         "shop": "ディーショップワン Yahoo!店",
-        "checkedAt": "2026-12-20T21:47:41.255Z"
+        "checkedAt": "2026-12-21T21:46:38.701Z"
       },
       "amazon": {
         "keyword": "Anker Solix C1000 Portable Power Station A1761",
