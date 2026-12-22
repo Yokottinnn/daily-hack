@@ -1,3 +1,3 @@
 [
-      {"task": "x755-read-1222-reserved-after.sh", "rc": 0, "out": " ``` 対象 4 件 x-news-20261222-artists-2027 awaiting_approval tweet_id=なし scheduled=2026-12-22T03:11:00.000Z posted_at=- x-news-20261222-live-2027 awaiting_approval tweet_id=なし scheduled=2026-12-22T11:08:00.000Z p"}
+      {"task": "x756-read-writeback-gap.sh", "rc": 0, "out": "## 書き戻しスクリプト ``` -rw-r--r--  1 ny  staff  1045 Dec 21 18:55 /Users/ny/.openclaw/workspace/scripts/.publish-artists-2027-writeback.js const fs=require(fs);const [qp,id]=process.argv.slice(2);let raw=; pro"}
   ]
