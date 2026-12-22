@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:12:06.071Z",
+  "generated": "2026-12-22T21:12:06.295Z",
   "providers": {
     "a8": {
       "name": "A8.net",
@@ -12,6 +12,7 @@
       "formSeen": [
         "input[type=text name=username id=username]",
         "input[type=password name=password id=password]",
+        "button「」",
         "input[type=checkbox name=a8_trust_device id=a8-trust-device]",
         "input[type=submit name=login id=kc-login]"
       ]
