@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T14:21:59Z",
-  "login_lock": {"present": true, "age_hours": 0},
+  "generated_at": "2026-12-22T14:52:18Z",
+  "login_lock": {"present": true, "age_hours": 1},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 44, "halted": false, "missing": ["hashtag-follow"]},
   "last_reply": {"at": "2026-12-22T13:12:29.148Z", "age_hours": 1, "stale": false},
