@@ -1,3 +1,1 @@
-[
-      {"task": "x756-read-writeback-gap.sh", "rc": 0, "out": "## 書き戻しスクリプト ``` -rw-r--r--  1 ny  staff  1045 Dec 21 18:55 /Users/ny/.openclaw/workspace/scripts/.publish-artists-2027-writeback.js const fs=require(fs);const [qp,id]=process.argv.slice(2);let raw=; pro"}
-  ]
+[]

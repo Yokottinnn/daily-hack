@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T09:47:18Z",
+  "generated_at": "2026-12-22T10:17:43Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
-  "last_reply": {"at": "2026-12-22T07:21:04.233Z", "age_hours": 2, "stale": false},
+  "last_reply": {"at": "2026-12-22T10:12:01.428Z", "age_hours": 0, "stale": false},
   "reserved_overdue": {"count":1,"ids":["x-news-20261222-artists-2027"]},
   "supervisor": {"at":"2026-12-22T08:00:13Z","date_jst":"2026-12-22","ran":8,"total":9,"not_run":["hashtag-follow"],"fixed":[]},
-  "followback_bands": {"with_count":745,"total_rows":1130,"bands":{"1000-4999":{"n":254,"back":28,"mature":250,"mature_back":28,"rate":11.2},"300-999":{"n":194,"back":15,"mature":192,"mature_back":15,"rate":7.8},"0-99":{"n":131,"back":9,"mature":129,"mature_back":9,"rate":7},"5000-49999":{"n":120,"back":4,"mature":120,"mature_back":4,"rate":3.3},"100-299":{"n":43,"back":6,"mature":41,"mature_back":5,"rate":12.2},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":864,"revenge_ghost_already_unfollowed":156,"yes_late":13,"yes":80,"no":12,"pending":5},"note":"mature の率で見る"},
+  "followback_bands": {"with_count":745,"total_rows":1130,"bands":{"1000-4999":{"n":254,"back":28,"mature":250,"mature_back":28,"rate":11.2},"300-999":{"n":194,"back":15,"mature":192,"mature_back":15,"rate":7.8},"0-99":{"n":131,"back":9,"mature":130,"mature_back":9,"rate":6.9},"5000-49999":{"n":120,"back":4,"mature":120,"mature_back":4,"rate":3.3},"100-299":{"n":43,"back":6,"mature":42,"mature_back":5,"rate":11.9},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":864,"revenge_ghost_already_unfollowed":156,"yes_late":13,"yes":80,"no":12,"pending":5},"note":"mature の率で見る"},
   "host": "NaokinoMacBook-Pro-2.local",
   "job_count": 96,
   "jobs": [
@@ -117,11 +117,11 @@
   },
   "activity": {
     "date": "2026-12-22",
-    "posted_today": 63,
+    "posted_today": 78,
     "detail": "ログを走査した",
     "sources": [
-      {"file": "comment-orchestrator.log", "count": 21},
-      {"file": "comment-warmup.log", "count": 42}
+      {"file": "comment-orchestrator.log", "count": 26},
+      {"file": "comment-warmup.log", "count": 52}
     ]
   },
   "autoload": {
