@@ -1,0 +1,24 @@
+{
+  "_note": "2026-12-22 毎日の候補づくり（湾岸ニュース）。1枚目は公式の画像を加工せず（ぼかし余白）、2枚目は自作の一覧。出所は ALT に書く。",
+  "imageBase": "public/images/xc-news-ariake-new-shops",
+  "out": "public/images/xc-news-ariake-new-shops/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-official.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"keyvisual.jpg\" alt=\"\"><img class=\"fg\" src=\"keyvisual.jpg\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.7)}\n.fg{position:absolute;left:20px;top:20px;width:1040px;height:1040px;object-fit:contain;border-radius:28px}",
+      "alt": "有明ガーデンの新店・リニューアルを知らせるプレスリリースのキービジュアル。画像：住友不動産商業マネジメント プレスリリース（2026年12月21日）"
+    },
+    {
+      "file": "2-list.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">有明ガーデンの新店 9つ</div><div class=\"t\">2月から<em>順に</em>オープン</div><div class=\"r\"><div class=\"d\">2/2（火）</div><div class=\"m\"><b>京商ビレッジ（移転拡張）</b>いちばん早い。ミニッツレーサー・R/C など</div></div><div class=\"r\"><div class=\"d\">2/5（金）</div><div class=\"m\"><b>Purse（パース）</b>5,000円相当のお楽しみ袋が1,500円（14日まで）</div></div><div class=\"r\"><div class=\"d\">2/10（水）</div><div class=\"m\"><b>サンキューマート</b>ALL390円（税込429円）・期間限定</div></div><div class=\"r\"><div class=\"d\">2/12（金）</div><div class=\"m\"><b>ECOLIFE COCO</b>全品20%OFF（21日まで）・期間限定</div></div><div class=\"f\">2/27 トモズ拡張、3/12 セカンドストリート、4月 MISO HANAMICHI ほか。公式のプレスリリース（2026年12月21日）で確認</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:44px 48px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:14px 0 20px;font-size:54px;font-weight:900;line-height:1.2}.t em{font-style:normal;color:#FF7FAF}\n.r{flex:1;display:flex;gap:18px;background:#3a2331;border-radius:20px;margin-bottom:14px;overflow:hidden}\n.d{flex:0 0 200px;background:#F5C518;color:#2A1923;font-size:38px;font-weight:900;white-space:nowrap;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15}\n.m{align-self:center;padding:10px 16px 10px 0;font-size:29px;font-weight:700;line-height:1.35}.m b{display:block;font-size:33px;color:#FF7FAF}\n.f{font-size:21px;font-weight:600;color:#f0dfe7}",
+      "alt": "有明ガーデンの新しい店 9つの先頭4つ。2月2日 京商ビレッジ（移転拡張）、2月5日 Purse（5,000円相当のお楽しみ袋が1,500円・14日まで）、2月10日 サンキューマート（ALL390円・期間限定）、2月12日 ECOLIFE COCO（全品20%OFF・21日まで・期間限定）。ほかに2月27日トモズ拡張、3月12日セカンドストリート、4月 MISO HANAMICHI。出典：住友不動産商業マネジメントのプレスリリース（2026年12月21日）に記事の内容を足して作成"
+    }
+  ]
+}
