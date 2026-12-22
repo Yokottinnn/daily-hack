@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T15:22:36Z",
-  "login_lock": {"present": true, "age_hours": 1},
+  "generated_at": "2026-12-22T15:53:02Z",
+  "login_lock": {"present": true, "age_hours": 2},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 44, "halted": false, "missing": ["hashtag-follow"]},
   "last_reply": {"at": "2026-12-22T13:12:29.148Z", "age_hours": 2, "stale": false},
@@ -168,11 +168,11 @@
     "dirty": 0
   },
   "followers": {
-    "now": 586,
+    "now": 617,
     "prev": 615,
     "prev_date": "2026-12-19",
-    "span_days": 2,
-    "record_age_days": 1,
+    "span_days": 3,
+    "record_age_days": 0,
     "record_stale": false,
     "target": 300,
     "deadline": "2026-09-30"
