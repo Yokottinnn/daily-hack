@@ -28,7 +28,7 @@
       "label": "言語数"
     }
   ],
-  "pricesCheckedAt": "2026-12-21T21:46:38.701Z",
+  "pricesCheckedAt": "2026-12-22T21:46:21.658Z",
   "items": [
     {
       "id": "plaud-note-pro",
@@ -81,14 +81,14 @@
           "アプリ",
           "セット"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ecjoyecj25/22025810.html",
-        "price": 27541,
+        "url": "https://store.shopping.yahoo.co.jp/softbank-selection/0199284926073.html",
+        "price": 29700,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "HJN ヤフー店",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "reviewAverage": 4.59,
+        "reviewCount": 143,
+        "shop": "トレテク!ソフトバンクセレクション",
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE Pro",
@@ -157,7 +157,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "イルーナ本舗",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE ボイスレコーダー",
@@ -220,7 +220,7 @@
         "reviewAverage": 4.46,
         "reviewCount": 13,
         "shop": "トレテク!ソフトバンクセレクション",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "PLAUD NotePin S",
@@ -277,7 +277,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Notta Memo 公式 Yahoo!店",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "Notta Memo",
@@ -331,7 +331,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Notta Memo 公式 Yahoo!店",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "Notta Memo Pro",
@@ -374,7 +374,7 @@
         "reviewAverage": 4.11,
         "reviewCount": 9,
         "shop": "ヤマダデンキ Yahoo!店",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "オートメモ S AMSWH",

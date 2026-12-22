@@ -28,7 +28,7 @@
       "label": "電源"
     }
   ],
-  "pricesCheckedAt": "2026-12-21T21:46:38.701Z",
+  "pricesCheckedAt": "2026-12-22T21:46:21.658Z",
   "items": [
     {
       "id": "braun-mq55254m",
@@ -101,10 +101,10 @@
         "price": 15180,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.9,
-        "reviewCount": 21,
+        "reviewAverage": 4.91,
+        "reviewCount": 22,
         "shop": "デロンギ公式Yahoo!ショッピング店",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "ブラウン マルチクイック5 Pro MQ55254M",
@@ -185,7 +185,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "B-サプライズ",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "ブラウン マルチクイック7 MQ7035XBG",
@@ -268,7 +268,7 @@
         "reviewAverage": 4.75,
         "reviewCount": 8,
         "shop": "リベルタヴィラ",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "バーミックス M300 スマート02",
@@ -349,7 +349,7 @@
         "reviewAverage": 4.29,
         "reviewCount": 7,
         "shop": "グラスゴー",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "ティファール ハンドブレンダー ベビーマルチ HB65H8JP",
@@ -423,14 +423,14 @@
           "別売",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/moum/euc17145683816153.html",
+        "url": "https://store.shopping.yahoo.co.jp/e-selection/scb17145683813574.html",
         "price": 7787,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "Moum",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "shop": "E Selection",
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "パナソニック ハンドブレンダー MX-S302",
@@ -511,7 +511,7 @@
         "reviewAverage": 4.37,
         "reviewCount": 38,
         "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "クイジナート コードレス ハンドブレンダー RHB-1070J",
@@ -585,14 +585,14 @@
           "別売",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4550533008302.html",
-        "price": 4876,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/e-kurashi/r4r88.html",
+        "price": 6279,
+        "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "reviewAverage": 4.45,
+        "reviewCount": 132,
+        "shop": "くらしのeショップ",
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "山善 マルチブレンダー YHBA-T120",
@@ -673,7 +673,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "JetPrice",
-        "checkedAt": "2026-12-21T21:46:38.701Z"
+        "checkedAt": "2026-12-22T21:46:21.658Z"
       },
       "amazon": {
         "keyword": "山善 コードレスハンドブレンダー MHBC-DC74",
