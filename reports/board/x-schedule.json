@@ -1,14 +1,6 @@
 {
-  "generated": "2026-12-21T22:02:16.662Z",
+  "generated": "2026-12-22T22:01:35.039Z",
   "posts": [
-    {
-      "id": "x-blog-20261215-subway-station-ranking",
-      "scheduled_at": "2026-12-15T11:56:00+09:00",
-      "kind": "thread",
-      "slug": "20261215-subway-station-ranking",
-      "text": "「新宿駅でいちばん利用されてる路線」って知ってる？ 都営新宿線の新宿は1日30万",
-      "status": "posted"
-    },
     {
       "id": "x-news-20261221-wish-neon-park",
       "scheduled_at": "2026-12-21T11:56:00+09:00",
@@ -23,7 +15,7 @@
       "kind": "thread",
       "slug": "20261222-artists-2027",
       "text": "2027年、海外の超大物が日本に来るわよ。東京ドームだけで5組、年明けから春まで",
-      "status": "reserved"
+      "status": "posted"
     },
     {
       "id": "x-news-20261222-live-2027",
@@ -31,7 +23,7 @@
       "kind": "thread",
       "slug": "20261222-live-2027",
       "text": "年明け以降もまだ受付が残っている有明・豊洲の4本を、日付と値段と締め切りで並べた",
-      "status": "reserved"
+      "status": "posted"
     },
     {
       "id": "x-news-20261223-teamlab-shuttle",
