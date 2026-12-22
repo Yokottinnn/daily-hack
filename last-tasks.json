@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x758-read-queue-writers.sh", "rc": 0, "out": "5  poll-approvals.js 5  auto-blog-promo-publisher.js 4  queue-manager.js 4  auto-reply.js 3  space-approved-po"}
+  ]
