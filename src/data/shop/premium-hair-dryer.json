@@ -24,7 +24,7 @@
       "label": "髪のための機能"
     }
   ],
-  "pricesCheckedAt": "2026-12-22T21:46:21.658Z",
+  "pricesCheckedAt": "2026-12-23T21:46:32.872Z",
   "items": [
     {
       "id": "dyson-supersonic-nural-shine",
@@ -85,7 +85,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ディーライズ2号",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "Dyson Supersonic Nural Shine HD16",
@@ -151,7 +151,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ディーライズ2号",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "Dyson Supersonic Travel HD19",
@@ -202,14 +202,14 @@
           "スタンド",
           "ホルダー"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/densidonya/4549980975039.html",
-        "price": 32500,
+        "url": "https://store.shopping.yahoo.co.jp/densidonya/4549980975039-a.html",
+        "price": 31500,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.82,
-        "reviewCount": 11,
+        "reviewAverage": null,
+        "reviewCount": 0,
         "shop": "電子問屋",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "パナソニック ナノケア EH-NA0K",
@@ -269,7 +269,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "電子問屋",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "パナソニック ナノケア EH-NB70",
@@ -331,7 +331,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ブランドハンズ",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "ReFa BEAUTECH DRYER SMART W",
@@ -378,14 +378,14 @@
           "ノズル",
           "交換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/y-furusato/3406487.html",
-        "price": 150000,
+        "url": "https://store.shopping.yahoo.co.jp/youplan/100000519225.html",
+        "price": 77440,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "Yahoo!ふるさと納税",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "shop": "ユープラン",
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "シャープ IB-WX903",
@@ -443,7 +443,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "PURECO HOUSE forBusiness",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "SALONIA スムースシャインドライヤー",
