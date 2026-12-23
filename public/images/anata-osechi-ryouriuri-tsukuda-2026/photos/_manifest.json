@@ -1,0 +1,7 @@
+{
+ "keyvisual.jpg": {"page": "https://prtimes.jp/main/html/rd/p/000000026.000026467.html", "credit": "「anata to osechi」のキービジュアル（プレスリリースの画像）", "rights": "株式会社ニード", "fetched": "2026-12-24"},
+ "interior1.jpg": {"page": "https://prtimes.jp/main/html/rd/p/000000026.000026467.html", "credit": "喫茶と居酒 anata の店内（プレスリリースの画像）", "rights": "株式会社ニード", "fetched": "2026-12-24"},
+ "interior2.jpg": {"page": "https://prtimes.jp/main/html/rd/p/000000026.000026467.html", "credit": "喫茶と居酒 anata の店内・カウンター（プレスリリースの画像）", "rights": "株式会社ニード", "fetched": "2026-12-24"},
+ "slot.png": {"page": "https://prtimes.jp/main/html/rd/p/000000026.000026467.html", "credit": "「おせちスロット」の結果一覧（プレスリリースの画像）", "rights": "株式会社ニード", "fetched": "2026-12-24"},
+ "eyecatch.jpg": {"page": "https://prtimes.jp/main/html/rd/p/000000026.000026467.html", "credit": "keyvisual.jpg を gen-news-cover.py --fit で 1600×900 に整えたもの", "rights": "株式会社ニード", "fetched": "2026-12-24"}
+}
