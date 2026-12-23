@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T22:01:35.039Z",
+  "generated": "2026-12-23T22:02:10.719Z",
   "posts": [
     {
       "id": "x-news-20261221-wish-neon-park",
@@ -31,7 +31,7 @@
       "kind": "thread",
       "slug": "20261223-teamlab-shuttle",
       "text": "東京駅からチームラボ豊洲まで、無料のバスが走るの知ってた？😏 12/14（月）",
-      "status": "reserved"
+      "status": "posted"
     },
     {
       "id": "x-blog-20261223-jleague-attendance",
@@ -39,7 +39,7 @@
       "kind": "thread",
       "slug": "20261223-jleague-attendance",
       "text": "Jリーグの浦和の観客員数は1試合平均37,350人よ。プロ野球12球団の平均（3",
-      "status": "reserved"
+      "status": "posted"
     }
   ]
 }
