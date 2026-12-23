@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-22T21:12:06.295Z**
+生成: **2026-12-23T21:12:02.586Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -18,16 +18,14 @@
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 冬季休業のお知らせ（アフィリエイトサイト向け） | https://www.valuecommerce.ne.jp/support/maintenance/23362.html |
 | 【重要】広告主サイトの稼働状況に関するお知らせ | https://www.valuecommerce.ne.jp/support/maintenance/22906.html |
-| ★ホテル・宿予約サイト「じゃらんnet」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2021810?tag=cm&spot=d |
-| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
 | 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
+| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
 | Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
 | FRONTIER基本プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2143156 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
 | 広告主のセール・キャンペーン情報が一覧に。成果につながる投稿ネタがすぐ見つかる！ | https://www.valuecommerce.ne.jp/event/ad_calendar/ |
 | オーダーカーテンEC「ジャストカーテン」販売促進プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176134 |
 | 不動産投資【ランドネット】無料個別相談プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176334 |
-| 旅行サイト「Yahoo!トラベル」 | https://aff.valuecommerce.ne.jp/ad/adDetail/2026983 |
 | アフィリエイトサイト運営者利用規約 | http://www.valuecommerce.ne.jp/st_affiliate/terms.html |
 
 ## 「提携候補先」の行
@@ -35,9 +33,9 @@
 ```text
 ログアウト
 人気ワード：
-TOWER RECORDS|
-タイムズ|
-ABEMA
+楽天証券|
+カメラのキタムラ|
+軒先パーキング
 ダッシュボード
 レポート
 詳細検索
@@ -64,23 +62,23 @@ MyLink一括変換
 ITPタグ
 レポートAPI
 Chrome拡張機能
-メッセージ 4
+メッセージ 3
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/21 ～ 2026/12/22
+レポート期間： 2026/11/22 ～ 2026/12/23
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
-ジャルパック 国内ツアー [提携申請済] 298 76 広告プログラムを見る
-ふるさと納税「ふるなび」 [提携申請済] 235 68 広告プログラムを見る
+ジャルパック 国内ツアー [提携申請済] 310 79 広告プログラムを見る
+ふるさと納税「ふるなび」 [提携申請済] 219 65 広告プログラムを見る
 Softbank 光 119 42 広告プログラムを見る
 ふるさとチョイス 30 30 広告プログラムを見る
 サムスンオンラインショップ 162 27 広告プログラムを見る
 エアトリ 39 26 広告プログラムを見る
 LOHACO by ASKUL 77 24 広告プログラムを見る
-ジャルパック 海外ツアー [提携申請済] 45 15 広告プログラムを見る
+ジャルパック 海外ツアー [提携申請済] 43 14 広告プログラムを見る
 サンワダイレクト 11 11 広告プログラムを見る
-TOWER RECORDS ONLINE 20 10 広告プログラムを見る
+TOWER RECORDS ONLINE 18 9 広告プログラムを見る
 SoftBank Air 1 1 広告プログラムを見る
 1 (current)
 管理画面ガイド
