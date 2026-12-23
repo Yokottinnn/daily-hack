@@ -1,0 +1,17 @@
+{
+  "_note": "他の記事で出典を確認済みの写真を再利用。ライセンスと撮影者は記事の figcaption に書いた。公式画像（MoN Takanawa・築地まちづくり）は引用。",
+  "shibuya.jpg": {"lic": "CC0", "artist": "Syced", "page": "https://commons.wikimedia.org/wiki/File:Shibuya_station_renewal_8.jpg"},
+  "tokyo.jpg": {"lic": "CC BY-SA 4.0", "artist": "Alexandr3126", "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Station_(Marunouchi_Building).jpg"},
+  "shinjuku.jpg": {"lic": "CC BY-SA 4.0", "artist": "MaedaAkihiko", "page": "https://commons.wikimedia.org/wiki/File:JRE-Shinjuku-STA_South-entrance.jpg"},
+  "jingu-gaien.jpg": {"lic": "CC BY 2.0", "artist": "Dick Thomas Johnson", "page": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Gaien_Ginkgo_Festival_(53441835008).jpg"},
+  "jingu-gaien-2.jpg": {"lic": "CC BY 2.0", "artist": "Dick Thomas Johnson", "page": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Gaien_Ginkgo_Festival_(53441835123).jpg"},
+  "mitsukoshi.jpg": {"lic": "CC BY-SA 4.0", "artist": "Kakidai", "page": "https://commons.wikimedia.org/wiki/File:Mitsukoshi_Nihonbashi_main_store_5.jpg"},
+  "station.jpg": {"lic": "CC BY-SA 4.0", "artist": "江戸村のとくぞう", "page": "https://commons.wikimedia.org/wiki/File:Takanawa_Gateway_Station_200316a1.jpg"},
+  "city-night.jpg": {"lic": "引用（MoN Takanawa 公式）", "page": "https://montakanawa.jp/"},
+  "mon-exterior.jpg": {"lic": "引用（MoN Takanawa 公式）", "page": "https://montakanawa.jp/"},
+  "aerial.jpg": {"lic": "引用（築地まちづくり株式会社）", "page": "https://tsukiji-machizukuri.jp/news/oshirase-20261105/"},
+  "perspective-day.jpg": {"lic": "引用（築地まちづくり株式会社）", "page": "https://tsukiji-machizukuri.jp/"},
+  "jingu2.jpg": {"lic": "CC BY-SA 4.0", "artist": "江戸村のとくぞう", "page": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_Stadium_2019c.jpg"},
+  "otemachi.jpg": {"lic": "CC BY-SA 4.0", "artist": "MaedaAkihiko", "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Otemachi-STA_Otemachi_2_chome-Gate.jpg"},
+  "harumi-skyline.jpg": {"lic": "Public domain", "artist": "妖精書士", "page": "https://commons.wikimedia.org/wiki/File:Harumi_from_Rainbow_Bridge090505.JPG"}
+}

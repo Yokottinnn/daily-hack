@@ -1,0 +1,17 @@
+{
+ "nomura-fudosan": {
+  "source": "https://www.nomura-re.co.jp/assets/imgs/common/logo_nomura_re.svg",
+  "fetched": "2026-12-23",
+  "note": "野村不動産株式会社の公式サイトのロゴ（識別目的・改変なし。余白を削りPNG化）"
+ },
+ "mec-residence": {
+  "source": "https://www.mec-r.com/app-files/img/cmn_logo01.svg",
+  "fetched": "2026-12-23",
+  "note": "三菱地所レジデンス株式会社の公式サイトのロゴ（識別目的・改変なし。余白を削りPNG化）"
+ },
+ "yamatane": {
+  "source": "https://www.yamatane.co.jp/assets/images/common/logo_03.png",
+  "fetched": "2026-12-23",
+  "note": "株式会社ヤマタネの公式サイトのロゴ（識別目的・改変なし。余白を削った）"
+ }
+}
