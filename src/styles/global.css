@@ -1584,3 +1584,6 @@ main img[src^="/images/expr-"], main img[src^="/images/mascot"], .comic-band .st
    正体は Mac の Chrome で実ページを読んで確かめた（t1741）: 親が div.google-anno-skip.google-anno-sc で、1 記事に 8 個。
    本文を巻き込まないよう、段落・見出し・表・リストを中に含む箱は隠さない */
 div.google-anno-skip.google-anno-sc:not(:has(p, h1, h2, h3, h4, table, ul, ol, figure, img)) { display: none !important; }
+
+/* 門前仲町の再開発の記事（monzen-nakacho-redevelopment-2027）の地図・図解（2026-12-23） */
+.mn-fig, .mn-map { display: block; max-width: 100%; height: auto; }
