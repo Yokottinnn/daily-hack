@@ -24,7 +24,7 @@
       "label": "公式の価格"
     }
   ],
-  "pricesCheckedAt": "2026-12-22T21:46:21.658Z",
+  "pricesCheckedAt": "2026-12-23T21:46:32.872Z",
   "items": [
     {
       "id": "panasonic-nc-a58",
@@ -76,7 +76,7 @@
         "reviewAverage": 5,
         "reviewCount": 4,
         "shop": "イドサワヤフーショップ",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "パナソニック コーヒーメーカー NC-A58",
@@ -133,7 +133,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ラクデン",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "象印 コーヒーメーカー EC-RT40",
@@ -192,7 +192,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "eightloop 2nd",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "シロカ カフェばこPRO SC-C261",
@@ -244,14 +244,14 @@
           "◆",
           "並行輸入"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/bakuyasuearth/4975058445713.html",
-        "price": 30980,
+        "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4975058445713.html",
+        "price": 29979,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.75,
-        "reviewCount": 4,
-        "shop": "World Free Store",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "reviewAverage": null,
+        "reviewCount": 1,
+        "shop": "測定の森Yahoo!ショッピング店",
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "ツインバード 全自動コーヒーメーカー CM-D457B",
@@ -313,7 +313,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "リファン Yahoo!ショップ",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "デロンギ マグニフィカS ECAM22112B",
@@ -368,13 +368,13 @@
           "並行輸入"
         ],
         "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4988371024756-wake.html",
-        "price": 77000,
+        "price": 76780,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "測定の森Yahoo!ショッピング店",
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "デロンギ マグニフィカ スタート ECAM22020B",
@@ -476,7 +476,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-22T21:46:21.658Z"
+        "checkedAt": "2026-12-23T21:46:32.872Z"
       },
       "amazon": {
         "keyword": "デロンギ リヴェリア EXAM44055B",
