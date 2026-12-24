@@ -707,7 +707,7 @@ X では、「話題性はあるが街として根付いていない」という
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【渋谷】渋谷二丁目西地区再開発 29年着工へ 組合施行による渋谷二丁目西地区の再開発事業が東京都から権利変換計画の認可を受けました。2029年の本体工事着手、35年の竣工を目指しています。 A街区に5階建て4200㎡、B街区に38階建て23万5000㎡の建物を建設。</p>&mdash; 建通新聞社【公式】 (@kentsumedia) <a href="https://twitter.com/kentsumedia/status/2125775407983305160">2026年11月26日</a></blockquote>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-<p class="source-note">X の投稿は、検索結果に出た本文・投稿者・日付をそのまま載せている。埋め込みが表示されないときは、リンクから元の投稿を開ける。</p>
+<p class="source-note">X の投稿は、本文と投稿者を 2026年12月24日に X の公式の埋め込み情報で確かめて、そのまま載せている。埋め込みが表示されないときは、リンクから元の投稿を開ける。</p>
 
 動画では、<strong>渋谷の完成が7年先送りになった</strong>ニュースと、<strong>八重洲の3地区</strong>を扱ったものが目立つ。どれも<strong>事業者の発表と照らして見る</strong>のがいい。
 
