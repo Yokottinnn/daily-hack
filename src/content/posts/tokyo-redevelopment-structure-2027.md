@@ -320,6 +320,11 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
 
 ### 虎ノ門ヒルズ｜ステーションタワーは2023年10月6日に開業
 
+<figure class="rn-figure">
+  <img src="/images/tokyo-redevelopment-structure-2027/photos/toranomon-hills-station.jpg" alt="虎ノ門ヒルズ ステーションタワーの吹き抜けの広場" loading="lazy" />
+  <figcaption>虎ノ門ヒルズ ステーションタワーの広場。地下鉄駅と地上がつながる。<cite>画像: <a href="https://www.toranomonhills.com/ja/" target="_blank" rel="noopener">虎ノ門ヒルズ公式サイト</a>（公式サイトの掲載画像）</cite></figcaption>
+</figure>
+
 虎ノ門ヒルズの公式サイトには、<strong>2023年10月6日の「TORANOMON HILLS STATION TOWER GRAND OPEN」</strong>と書かれている。<strong>日比谷線の虎ノ門ヒルズ駅に直結</strong>し、森ビルの2023年7月20日付の発表では<strong>7月14日に竣工</strong>。
 
 <div class="cmp-table-wrap">
@@ -342,6 +347,11 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
 <a id="麻布台ヒルズ"></a>
 
 ### 麻布台ヒルズ｜開発区域約8.1ha、森JPタワーは約330m
+
+<figure class="rn-figure">
+  <img src="/images/tokyo-redevelopment-structure-2027/photos/azabudai-garden.jpg" alt="麻布台ヒルズの中央広場の芝生と高層棟" loading="lazy" />
+  <figcaption>麻布台ヒルズの中央広場。緑の広場を囲んで高層棟が建つ。<cite>画像: <a href="https://www.azabudai-hills.com/" target="_blank" rel="noopener">麻布台ヒルズ公式サイト</a>（公式サイトの掲載画像）</cite></figcaption>
+</figure>
 
 麻布台ヒルズの公式「麻布台ヒルズについて」には、規模が数字で並んでいる。<strong>開発区域面積は約8.1ha、延床面積は約861,700㎡</strong>で、この記事に出てくる地区のなかで最大。
 
@@ -426,6 +436,11 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
 <a id="八重洲二丁目中地区"></a>
 
 ### 八重洲二丁目中地区｜施行区域約2.2ha、事業費約3,740億円、完了は令和11年1月（予定）
+
+<figure class="rn-figure">
+  <img src="/images/tokyo-redevelopment-structure-2027/photos/yaesu-midtown-light.jpg" alt="東京ミッドタウン八重洲のイルミネーション" loading="lazy" />
+  <figcaption>東京ミッドタウン八重洲の季節の演出（公式サイトの掲載画像）。<cite>画像: <a href="https://www.yaesu.tokyo-midtown.com/" target="_blank" rel="noopener">東京ミッドタウン八重洲公式サイト</a>（公式サイトの掲載画像）</cite></figcaption>
+</figure>
 
 東京駅の八重洲口では、<strong>八重洲一丁目・二丁目の3地区</strong>の再開発が進む。東京都の「八重洲二丁目中地区第一種市街地再開発事業」のページを読むと、次のように書かれている。
 
