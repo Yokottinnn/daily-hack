@@ -81,7 +81,7 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
       <tr><td>1</td><td><a href="https://www.toranomonhills.com/ja/" target="_blank" rel="noopener">虎ノ門ヒルズ ステーションタワー</a></td><td>2023年10月6日に開業（開業済み）</td><td><a href="#虎ノ門ヒルズ">→</a></td></tr>
       <tr><td>2</td><td><a href="https://www.azabudai-hills.com/about/index.html" target="_blank" rel="noopener">麻布台ヒルズ</a></td><td>2023年に竣工・開業（開業済み）</td><td><a href="#麻布台ヒルズ">→</a></td></tr>
       <tr><td>3</td><td><a href="https://www.shibuya-scramble-square.com/about/" target="_blank" rel="noopener">渋谷駅周辺</a></td><td>一部開業済み・全体は2034年度（工事中）</td><td><a href="#渋谷駅周辺">→</a></td></tr>
-      <tr><td>4</td><td><a href="https://www.mec.co.jp/" target="_blank" rel="noopener">大手町 TOKYO TORCH</a></td><td>Torch Tower は2028年3月竣工予定（工事中）</td><td><a href="#大手町tokyo-torch">→</a></td></tr>
+      <tr><td>4</td><td><a href="https://www.mec.co.jp/" target="_blank" rel="noopener">大手町 TOKYO TORCH</a></td><td>Torch Tower は2027年度〜2028年の竣工予定（工事中・公式の記載が分かれる）</td><td><a href="#大手町tokyo-torch">→</a></td></tr>
       <tr><td>5</td><td><a href="https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/shigaichi_seibi/sai-kai/saikaihatsu/yaesuni__2" target="_blank" rel="noopener">八重洲二丁目中地区</a></td><td>令和11年1月（予定）（工事中）</td><td><a href="#八重洲二丁目中地区">→</a></td></tr>
       <tr><td>6</td><td><a href="https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/shigaichi_seibi/sai-kai/saikaihatsu/nihonbashi_2_22" target="_blank" rel="noopener">日本橋一丁目中地区</a></td><td>2026年9月30日に竣工、グランドオープンは2027年内の予定</td><td><a href="#日本橋一丁目中地区">→</a></td></tr>
       <tr><td>7</td><td><a href="https://www.takanawagateway-city.com/" target="_blank" rel="noopener">高輪ゲートウェイシティ</a></td><td>2026年3月28日にグランドオープン（開業済み）</td><td><a href="#高輪ゲートウェイシティ">→</a></td></tr>
@@ -224,7 +224,7 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
       <tr><td>2026年9月30日</td><td>日本橋一丁目中地区が竣工（グランドオープンは2027年内の予定）</td><td>開業前</td></tr>
       <tr><td>令和9年度（2027年度）</td><td>浜松町二丁目地区の工事完了（予定）</td><td>工事中</td></tr>
       <tr><td>2027年10月31日</td><td>虎ノ門の「TORANOGATE」竣工予定（動画の紹介による）</td><td>工事中</td></tr>
-      <tr><td>2028年3月</td><td>大手町 TOKYO TORCH の Torch Tower が竣工予定（高さ390m）</td><td>工事中</td></tr>
+      <tr><td>2027年度〜2028年</td><td>大手町 TOKYO TORCH の Torch Tower が竣工予定（高さ約385m。公式の記載が2027年度と2028年で分かれる）</td><td>工事中</td></tr>
       <tr><td>令和11年1月（2029年1月）</td><td>八重洲二丁目中地区の完了予定（東京都の表記）</td><td>工事中</td></tr>
       <tr><td>2029年度</td><td>新宿駅西口地区が完成予定。渋谷アッパー・ウエストの竣工も2029年度と報じられた</td><td>工事中</td></tr>
       <tr><td>2030年度</td><td>内幸町の北地区ノースタワー（2022年発表時点の予定）</td><td>計画</td></tr>
@@ -278,7 +278,7 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
       <tr><td><a href="#虎ノ門ヒルズ">虎ノ門ヒルズ ステーションタワー</a></td><td>2023年10月6日開業</td><td>49階・約266m</td><td>森ビル</td></tr>
       <tr><td><a href="#麻布台ヒルズ">麻布台ヒルズ</a></td><td>2023年</td><td>約8.1ha・延床約861,700㎡・最高約330m</td><td>森ビル</td></tr>
       <tr><td><a href="#渋谷駅周辺">渋谷駅周辺</a></td><td>全体は2034年度</td><td>スクランブルスクエア東棟 47階・約230m</td><td>東急・JR東日本・東京メトロ</td></tr>
-      <tr><td><a href="#大手町tokyo-torch">TOKYO TORCH</a></td><td>2028年3月（予定）</td><td>390m・63階・約544,000㎡</td><td>三菱地所</td></tr>
+      <tr><td><a href="#大手町tokyo-torch">TOKYO TORCH</a></td><td>2027年度〜2028年（予定）</td><td>385m・62階・約544,000㎡</td><td>三菱地所</td></tr>
       <tr><td><a href="#八重洲二丁目中地区">八重洲二丁目中地区</a></td><td>令和11年1月（予定）</td><td>約2.2ha・約389,290㎡・事業費約3,740億円</td><td>再開発組合</td></tr>
       <tr><td><a href="#日本橋一丁目中地区">日本橋一丁目中地区</a></td><td>2026年9月竣工・2027年内に開業予定</td><td>約3.0ha・最高約284m・事業費約3,320億円</td><td>再開発組合（三井不動産・野村不動産）</td></tr>
       <tr><td><a href="#高輪ゲートウェイシティ">高輪ゲートウェイシティ</a></td><td>2026年3月28日</td><td>約74,000㎡・延床約845,000㎡・6,000億円以上</td><td>JR東日本</td></tr>
@@ -409,9 +409,14 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
 
 <a id="大手町tokyo-torch"></a>
 
-### 大手町 TOKYO TORCH｜日本一の高さ390mのTorch Towerは2028年3月竣工予定
+### 大手町 TOKYO TORCH｜Torch Towerの高さは約385m、竣工は公式の記載が2027年度と2028年に分かれる
 
-三菱地所の「TOKYO TORCH」は、<strong>Torch Tower（高さ390m・地上63階・地下4階）を2028年3月に竣工させ、日本一の高さの超高層ビルにする</strong>計画。設計・事業者の資料では<strong>延べ面積約544,000㎡</strong>で、別の集計（森ビル2024年5月のデータをもとにした統計）では553,000㎡と、数え方で数字が分かれる。
+<figure class="rn-figure">
+  <img src="/images/tokyo-redevelopment-structure-2027/photos/torch-plaza.jpg" alt="TOKYO TORCH の広場と建物の完成イメージ" loading="lazy" />
+  <figcaption>TOKYO TORCH の広場と建物の完成イメージ。<cite>画像: <a href="https://tokyotorch.mec.co.jp/" target="_blank" rel="noopener">TOKYO TORCH 公式サイト</a>（公式サイトの掲載画像）</cite></figcaption>
+</figure>
+
+三菱地所の「TOKYO TORCH」は、<strong>Torch Tower（高さ約385m・地上62階・地下4階）を建てて街区全体を開業させる</strong>計画。数字は<strong>2026年12月25日に三菱地所の公式ページで確かめた</strong>もの。<strong>三菱地所オフィス情報の「TOKYO TORCH」ページは「2028年、高さ385mのタワー」と書き、オフィス情報の物件ページは地上62階・地下4階</strong>。一方、<strong>TOKYO TORCH のプロジェクトページは、全体開業を「2027年度」としてTorch Tower（B棟）の竣工を挙げている</strong>。2020年・2023年の発表は約390mだったので、<strong>公式の数字が途中で変わった</strong>可能性がある。設計・事業者の資料では<strong>延べ面積約544,000㎡</strong>で、別の集計（森ビル2024年5月のデータをもとにした統計）では553,000㎡と、数え方で数字が分かれる。
 
 <figure class="rn-figure">
   <img src="/images/tokyo-redevelopment-structure-2027/photos/tokyo.jpg" alt="東京駅の丸の内駅舎" loading="lazy" />
@@ -421,8 +426,8 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
 <div class="cmp-table-wrap">
   <table class="cmp-table spec-table">
     <tbody>
-      <tr><th><a href="https://www.mec.co.jp/" target="_blank" rel="noopener">TOKYO TORCH Torch Tower</a></th><td>高さ<strong>390m</strong>、地上63階・地下4階</td></tr>
-      <tr><th>竣工予定</th><td><strong>2028年3月</strong></td></tr>
+      <tr><th><a href="https://www.mec.co.jp/" target="_blank" rel="noopener">TOKYO TORCH Torch Tower</a></th><td>高さ<strong>約385m</strong>、地上62階・地下4階</td></tr>
+      <tr><th>竣工予定</th><td><strong>2027年度（TOKYO TORCH プロジェクトページ）／2028年（三菱地所オフィス情報）</strong></td></tr>
       <tr><th>延べ面積</th><td>約544,000㎡（設計資料）。別の集計は553,000㎡（タワー部分のみ・低層部を除く）</td></tr>
       <tr><th>事業者</th><td>三菱地所</td></tr>
     </tbody>
