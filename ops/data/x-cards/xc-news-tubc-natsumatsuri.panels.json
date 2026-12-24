@@ -1,0 +1,24 @@
+{
+  "_note": "2026-12-23 年始向けの候補づくり（湾岸ニュース）。1枚目は公式の画像を加工せず（ぼかし余白）、2枚目は自作の一覧。出所は ALT に書く。",
+  "imageBase": "public/images/xc-news-tubc-natsumatsuri",
+  "out": "public/images/xc-news-tubc-natsumatsuri/x",
+  "theme": "ink",
+  "panels": [
+    {
+      "file": "1-official.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"pack3.jpg\" alt=\"\"><img class=\"fg\" src=\"pack3.jpg\" alt=\"\"></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.7)}\n.fg{position:absolute;left:20px;top:20px;width:1040px;height:1040px;object-fit:contain;border-radius:28px}",
+      "alt": "TUBC「真冬の夏祭り」の3試合パックのリターン画像。画像：スポチュニティ「TUBCみんなで創る真冬の夏祭り」"
+    },
+    {
+      "file": "2-list.jpg",
+      "kind": "html",
+      "noHeader": true,
+      "html": "<div class=\"w\"><div class=\"k\">TUBC「真冬の夏祭り」（有明アリーナ）</div><div class=\"t\">3試合パックは<em>12/31</em>まで</div><div class=\"r\"><div class=\"d\">1/19（火）</div><div class=\"m\"><b>有明アリーナ ホーム戦</b>「真冬の夏祭り」の 1 試合目</div></div><div class=\"r\"><div class=\"d\">1/23（土）</div><div class=\"m\"><b>有明アリーナ ホーム戦</b>2 試合目</div></div><div class=\"r\"><div class=\"d\">1/24（日）</div><div class=\"m\"><b>有明アリーナ ホーム戦</b>3 試合目</div></div><div class=\"r\"><div class=\"d\">12/31（木）まで</div><div class=\"m\"><b>3試合パック</b>2Fスタンド自由席 3 試合で 3,000円（通常 7,500円・限定 1,000）</div></div><div class=\"f\">受付は12/31 23:59まで。公式のクラウドファンディングのページ（スポチュニティ）で2026年12月に確認</div></div>",
+      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:44px 48px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:14px 0 20px;font-size:54px;font-weight:900;line-height:1.2}.t em{font-style:normal;color:#FF7FAF}\n.r{flex:1;display:flex;gap:18px;background:#3a2331;border-radius:20px;margin-bottom:14px;overflow:hidden}\n.d{flex:0 0 210px;background:#F5C518;color:#2A1923;font-size:36px;font-weight:900;white-space:nowrap;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15}\n.m{align-self:center;padding:10px 16px 10px 0;font-size:29px;font-weight:700;line-height:1.35}.m b{display:block;font-size:33px;color:#FF7FAF}\n.f{font-size:21px;font-weight:600;color:#f0dfe7}",
+      "alt": "TUBC（東京ユナイテッドバスケットボールクラブ）の真冬の夏祭り。2027年1月19日（火）・23日（土）・24日（日）有明アリーナ。3試合パックは2Fスタンド自由席3試合で3,000円（通常7,500円、限定1,000）、受付は12月31日23:59まで。出典：スポチュニティのクラウドファンディングページに記事の内容を足して作成"
+    }
+  ]
+}
