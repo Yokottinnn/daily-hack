@@ -1,3 +1,3 @@
 [
-      {"task": "x761-read-fukubukuro-official.sh", "rc": 0, "out": " ## スターバックス（starbucks.co.jp） - 公式ドメインの検索結果なし  ## カルディコーヒーファーム（kaldi.co.jp）"}
+      {"task": "x762-read-fukubukuro-official-top.sh", "rc": 0, "out": " ## スターバックス（https://www.starbucks.co.jp/） - トップに福袋のリンクなし  ## カルディコーヒ�"}
   ]
