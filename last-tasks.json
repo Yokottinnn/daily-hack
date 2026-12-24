@@ -1,1 +1,3 @@
-[]
+[
+      {"task": "x760-read-gomi-post.sh", "rc": 0, "out": "# ごみの予約の状態（2026-12-24 21:48:46 JST・読むだけ・$0） ``` x-news-20261222-artists-2027 posted tweet_id=2135212289485840678 scheduled=2026-12-22T03:11:00.000Z posted_at=2026-12-22T03:14:53.000Z x-news-20261222-live-2027 posted tweet_id=2135331957407961392 scheduled=2026-12-22T11"}
+  ]
