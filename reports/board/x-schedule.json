@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T22:02:10.719Z",
+  "generated": "2026-12-24T22:02:44.441Z",
   "posts": [
     {
       "id": "x-news-20261221-wish-neon-park",
@@ -39,6 +39,14 @@
       "kind": "thread",
       "slug": "20261223-jleague-attendance",
       "text": "Jリーグの浦和の観客員数は1試合平均37,350人よ。プロ野球12球団の平均（3",
+      "status": "posted"
+    },
+    {
+      "id": "x-news-20261224-chuo-gomi",
+      "scheduled_at": "2026-12-24T20:43:00+09:00",
+      "kind": "thread",
+      "slug": "20261224-chuo-gomi",
+      "text": "中央区の年末年始のごみ、もう間に合わない日と、まだ間に合う日を町ごとに並べたわ。",
       "status": "posted"
     }
   ]
