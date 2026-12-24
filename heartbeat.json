@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:48:55Z",
+  "generated_at": "2026-12-24T15:19:16Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
@@ -105,7 +105,9 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [],
+  "tasks": [
+      {"task": "x763-read-fukubukuro-roundups.sh", "rc": 0, "out": "# 福袋 2027 のまとめ記事（2026-12-25 00:15:37 JST・読むだけ）  ## https://macaro-ni.jp/178912 - タイトル: 【福袋2027】おすすめ96選！スタバやカルディ、ジェラピケなど今買うべき人気ブランド一覧 - macaroni／読めた行 2100・該当 1152   - 20"}
+  ],
   "running": null,
   "auth": {
     "ok": true,
