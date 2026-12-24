@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T15:19:16Z",
+  "generated_at": "2026-12-24T15:50:42Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
-  "last_reply": {"at": "2026-12-24T13:26:30.678Z", "age_hours": 1, "stale": false},
+  "last_reply": {"at": "2026-12-24T13:26:30.678Z", "age_hours": 2, "stale": false},
   "reserved_overdue": {"count":0,"ids":[]},
   "supervisor": {"at":"2026-12-24T08:00:20Z","date_jst":"2026-12-24","ran":8,"total":9,"not_run":["hashtag-follow"],"fixed":[]},
   "followback_bands": {"with_count":748,"total_rows":1133,"bands":{"1000-4999":{"n":254,"back":26,"mature":251,"mature_back":26,"rate":10.4},"300-999":{"n":194,"back":14,"mature":194,"mature_back":14,"rate":7.2},"0-99":{"n":134,"back":7,"mature":130,"mature_back":7,"rate":5.4},"5000-49999":{"n":120,"back":4,"mature":120,"mature_back":4,"rate":3.3},"100-299":{"n":43,"back":6,"mature":43,"mature_back":6,"rate":14},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":865,"revenge_ghost_already_unfollowed":170,"yes_late":12,"yes":67,"no":16,"pending":3},"note":"mature の率で見る"},
@@ -105,9 +105,7 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [
-      {"task": "x763-read-fukubukuro-roundups.sh", "rc": 0, "out": "# 福袋 2027 のまとめ記事（2026-12-25 00:15:37 JST・読むだけ）  ## https://macaro-ni.jp/178912 - タイトル: 【福袋2027】おすすめ96選！スタバやカルディ、ジェラピケなど今買うべき人気ブランド一覧 - macaroni／読めた行 2100・該当 1152   - 20"}
-  ],
+  "tasks": [],
   "running": null,
   "auth": {
     "ok": true,
@@ -171,12 +169,12 @@
     "dirty": 0
   },
   "followers": {
-    "now": 617,
+    "now": 619,
     "prev": 586,
     "prev_date": "2026-12-21",
-    "span_days": 1,
-    "record_age_days": 2,
-    "record_stale": true,
+    "span_days": 3,
+    "record_age_days": 0,
+    "record_stale": false,
     "target": 300,
     "deadline": "2026-09-30"
   },
