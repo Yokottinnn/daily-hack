@@ -1,0 +1,84 @@
+# 福袋の公式リンク（2026-12-25 00:37:00 JST・読むだけ）
+リンク数 92
+- 評価・コメント | https://www.starbucks.co.jp/youkou/luckybag/
+- 評価・コメント | https://www.misterdonut.jp/m_menu/goods/fukubukuro2027_lp/
+- ゴンチャ | https://campaign.gongcha.co.jp/happinessbag2027/index.html
+- 評価・コメント | https://www.tullys.co.jp/cpn/happybag2027/
+- 猿田彦珈琲 | https://sarutahiko.jp/
+- 評価・コメント | https://www.komeda.co.jp/news/detail.html?cat=2&article=20251391
+- 上島珈琲店 | https://www.ueshima-coffee-ten.jp/
+- 珈琲館 | https://c-united.co.jp/search/khk/
+- ドトール | https://www.doutor.co.jp/dcs/campaign/2027_fukubukuro/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027fuku
+- サンマルクカフェ | https://saintmarc-cafe-happybag.com/
+- ゴディバ | https://www.godiva.co.jp/items/happy_bag_newyear.html
+- 不二家 | https://fujiya.oneqr.io/shops/shp_89ff804e74fbf5e25ef8538
+- クリスピー・クリーム・ドーナツ | https://krispykreme.jp/news/16718/
+- ビアードパパ | https://www.beardpapa.jp/
+- ベイク チーズタルト | https://bake-the-online.com/products/bake-cheese-tart-happy-box2027
+- RINGO | https://bake-the-online.com/products/ringo-happy-box2027
+- チーズガーデン | https://cheesegarden.jp/pages/onlineshop
+- ザ・メープルマニア | https://sucreyshopping.jp/shop/g/gtmm00000008/
+- 祇園辻利 | https://shop.giontsujiri.co.jp/collections/happybag2027?utm_source=prtimes&utm_medium=referral&utm_campaign=20261110
+- 弁才天 | https://benzaiten-daifuku.jp/
+- nana's green tea | https://www.nanasgreentea.com/pages/2027fukubukuro
+- 台湾甜商店 | https://taiwan-ten.com/
+- エクセルシオール カフェ | https://www.doutor.co.jp/exc/products/happybag/2027_winter/index.html?utm_source=pr&utm_medium=official&utm_campaign=pr2027hp
+- プロント | https://www.pronto.co.jp/special/pandorobo-anime/
+- エッグスンシングス | https://eggsnthings.shop-pro.jp/
+- 丸山珈琲 | https://www.maruyamacoffee.com/ec/
+- 評価・コメント | https://www.mos.jp/oc/haikyu2611/
+- 評価・コメント | https://www.kfc-fukubukuro2027.com/
+- すかいらーくグループ | https://item.rakuten.co.jp/skylark-group/23stgift/
+- かっぱ寿司 | https://www.kappasushi.jp/2027/kappa-no-fukubukuro
+- 評価・コメント | https://subway.co.jp/news/9p61j8ilw/
+- ウェンディーズ・ファーストキッチン | https://wendys-firstkitchen.co.jp/news/?nwid=1369
+- ファーストキッチン | https://www.first-kitchen.co.jp/news/?nwid=1377
+- フレッシュネスバーガー | https://www.freshnessburger.co.jp/campaign/2027happybag/?utm_source=release&utm_medium=release-2027happybag
+- ジョリーパスタ | https://www.jolly-pasta.co.jp/special/fukubukuro_winter_01/
+- ブロンコビリー | https://www.bronco.co.jp/2027_fukubukuro/
+- ココス | https://www.cocos-jpn.co.jp/luckybag2027/
+- ロイヤルホスト デリ | https://www.shoproyal.jp/
+- とんでん | https://www.tonden.co.jp/info/detail/2736053
+- 松屋フーズ | https://e-shop.matsuyafoods.co.jp/products/fuku-k2027
+- すき家 | https://netstore.zensho.co.jp/shop/r/rluckybag/
+- なか卯 | https://www.nakau.co.jp/jp/index.html
+- CoCo壱番屋 | https://www.ichibanya.co.jp/cp/fukubukuro2027/
+- 焼肉きんぐ | https://www.yakiniku-king.jp/lp/fukubukuro2027/
+- ステーキ宮 | https://fuku-atom.com/
+- カルビ大将 | https://fuku-atom.com/
+- ペッパーランチ | https://pepperlunch.com/news/16509/
+- 丸源ラーメン | https://www.syodai-marugen.jp/lp/fukubukuro2027/
+- 天下一品 | https://www.tenkaippin.co.jp/fukubukuro2027/
+- 一蘭 | https://www.ichiranstore.com/shop/default.aspx
+- 幸楽苑 | https://www.kourakuen.co.jp/
+- ラーメン魁力屋 | https://kairikiya.take-eats.jp/product/110351
+- スガキヤ | https://www.sugakico.co.jp/news/fukubukuro2027
+- 大戸屋 | https://www.ootoya.com/news/292.html
+- デニーズ | https://www.dennys.jp/campaign/fukubukuro/
+- 評価・コメント | https://www.kaldi.co.jp/news/pickup/fukubukuro.html
+- ロッテ | https://lotte-shop.jp/shop/e/eLshinfukubako202612/
+- ブラックサンダー | https://shop.yurakuseika.co.jp/pages/campaign202612
+- 評価・コメント | https://kuzefuku.com/?p=117855
+- 紀ノ国屋 | https://www.super-kinokuniya.jp/c/feature/happy-box
+- 店頭限定福袋 2027 | https://www.seijoishii.jp/products/list?category_id=102
+- オンラインショップ限定福袋 2027 | https://seijoishii.com/pages/fukubukuro_2027winter
+- 一般販売 | https://www.deandeluca.co.jp/contents/special/detail/happy-bag
+- サンクゼール | https://www.stcousair.co.jp/
+- 評価・コメント | https://www.lupicia.com/shop/e/efuku/
+- UCC公式オンラインストア | https://store.ucc.co.jp/ext/happybag.html
+- COFFEE STYLE UCC | https://www.coffeestyleucc.co.jp/
+- Afternoon Tea | https://www.afternoon-tea.net/article/tearoom-campaign/newyearsbag2027/
+- 日東紅茶 | https://www.nittoh-teamart.com/html/page120.html
+- エスビー食品 | https://www.sbotodoke.com/shop/pages/fukubukuro2027.aspx?srsltid=AY6E961Oj7KHZum7EMroDukGkhhluqtb5LoKhsKnAKmshXgXb7_mq7Xq
+- エバラ食品 | https://item.rakuten.co.jp/ebarafoods/set420/
+- ニシキヤキッチン | https://nishikiya-shop.com/pages/hukubukuro2027
+- 柿安 | https://www.kakiyasuhonten.co.jp/nikuyoyaku/
+- ヴィ・ド・フランス | https://www.viedefrance.co.jp/%e3%80%8e%e6%96%b0%e6%98%a5%e7%a6%8f%e8%a2%8b2027%e3%80%8f%ef%bd%9e2026%e5%b9%b412%e6%9c%881%e6%97%a5%e3%82%88%e3%82%8a%e4%ba%88%e7%b4%84%e9%96%8b%e5%a7%8b%ef
+- 八天堂 | https://hattendo.jp/shop/r/rhappybag-winter2027/
+- パパブブレ | https://papabubble.co.jp/pages/2027happybag
+- ジェラートピケ | https://usagi-online.com/s/261102FK_PIQ/
+- 3COINS | https://www.palcloset.jp/display/article/detail/?acd=2611133co_001&b=3coins
+- salut! | https://www.palcloset.jp/display/article/detail/?acd=261111sal_006
+- 貝印 | https://store.kai-group.com/shop/g/g950RC1168/
+
+何も押していない。LLM 不使用・$0。
