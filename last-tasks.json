@@ -1,3 +1,3 @@
 [
-      {"task": "t1913-x-embed-oembed-verify-1224.sh", "rc": 0, "out": "## 2046162699944616178（HTTP 301） - 取れなかった:   ## 2125775407983305160（HTTP 301） - 取れなかった: "}
+      {"task": "t1914-x-embed-oembed-verify-1224b.sh", "rc": 0, "out": "## 2046162699944616178（HTTP 000） - 取れなかった: curl: (6) Could not resolve host: publish.twitter.com  ## 2125775407983305160（HTTP 000） - 取れなかった: curl: (6) Could not resolve host: publish.twitter.com"}
   ]
