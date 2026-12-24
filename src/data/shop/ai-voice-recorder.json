@@ -28,7 +28,7 @@
       "label": "言語数"
     }
   ],
-  "pricesCheckedAt": "2026-12-23T21:46:32.872Z",
+  "pricesCheckedAt": "2026-12-24T21:47:09.343Z",
   "items": [
     {
       "id": "plaud-note-pro",
@@ -81,14 +81,14 @@
           "アプリ",
           "セット"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/softbank-selection/0199284926073.html",
-        "price": 29700,
+        "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000996541.html",
+        "price": 23740,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.59,
-        "reviewCount": 143,
-        "shop": "トレテク!ソフトバンクセレクション",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "ディーライズ2号",
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE Pro",
@@ -157,7 +157,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "イルーナ本舗",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE ボイスレコーダー",
@@ -214,13 +214,13 @@
           "プラン"
         ],
         "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001122688.html",
-        "price": 24631,
+        "price": 25001,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "秋葉原　アウトレットプラザ",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "PLAUD NotePin S",
@@ -277,7 +277,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Notta Memo 公式 Yahoo!店",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "Notta Memo",
@@ -331,7 +331,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "Notta Memo 公式 Yahoo!店",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "Notta Memo Pro",
@@ -374,7 +374,7 @@
         "reviewAverage": 4.11,
         "reviewCount": 9,
         "shop": "ヤマダデンキ Yahoo!店",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "オートメモ S AMSWH",
