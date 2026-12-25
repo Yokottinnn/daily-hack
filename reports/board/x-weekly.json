@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:46:26.223Z",
+ "generated": "2026-12-25T21:45:49.802Z",
  "followers": [
   {
    "date": "2026-05-23",
@@ -822,6 +822,12 @@
    "count": 619,
    "following": null,
    "at": "2026-12-24T15:36:55.162Z"
+  },
+  {
+   "date": "2026-12-25",
+   "count": 622,
+   "following": null,
+   "at": "2026-12-25T15:36:40.942Z"
   }
  ],
  "posts": [
@@ -970,15 +976,15 @@
    "firstSeen": "2026-10-11T01:30:54.946Z"
   },
   {
-   "at": "2026-12-24T20:21:53.532Z",
+   "at": "2026-12-25T20:28:26.248Z",
    "id": "blog-promo-20261011-momiji",
    "tweet_id": "2109272420473585757",
    "posted_at": "2026-10-11T13:18:58.028Z",
-   "age_h": 1783,
+   "age_h": 1807.2,
    "replies": 1,
    "reposts": 1,
    "likes": 8,
-   "views": 1138,
+   "views": 1146,
    "firstSeen": "2026-10-11T13:34:15.862Z"
   },
   {
@@ -994,75 +1000,75 @@
    "firstSeen": "2026-10-12T13:40:41.929Z"
   },
   {
-   "at": "2026-12-24T20:21:48.066Z",
+   "at": "2026-12-25T20:28:20.666Z",
    "id": "blog-promo-20261018-prime-vs-rakuten",
    "tweet_id": "2111660452979847604",
    "posted_at": "2026-10-18T03:28:05.430Z",
-   "age_h": 1624.9,
+   "age_h": 1649,
    "replies": 1,
    "reposts": 2,
    "likes": 10,
-   "views": 1160,
+   "views": 1169,
    "firstSeen": "2026-10-18T05:14:31.157Z"
   },
   {
-   "at": "2026-12-24T20:21:42.744Z",
+   "at": "2026-12-25T20:28:15.136Z",
    "id": "blog-promo-20261018-follower-500",
    "tweet_id": "2111788774405570868",
    "posted_at": "2026-10-18T11:57:33.000Z",
-   "age_h": 1616.4,
+   "age_h": 1640.5,
    "replies": 1,
    "reposts": 1,
    "likes": 21,
-   "views": 997,
+   "views": 1005,
    "firstSeen": "2026-10-18T14:17:00.805Z"
   },
   {
-   "at": "2026-12-24T20:21:31.793Z",
+   "at": "2026-12-25T20:28:04.416Z",
    "id": "blog-promo-20261023-tokyo-bay-hanabi-r2",
    "tweet_id": "2113412348195283225",
    "posted_at": "2026-10-22T23:29:03.000Z",
-   "age_h": 1508.9,
+   "age_h": 1533,
    "replies": 2,
    "reposts": 1,
    "likes": 17,
-   "views": 1088,
+   "views": 1098,
    "firstSeen": "2026-10-22T23:43:27.761Z"
   },
   {
-   "at": "2026-12-24T20:21:26.222Z",
+   "at": "2026-12-25T20:27:58.845Z",
    "id": "blog-promo-20261029-cinema-toyosu-r7",
    "tweet_id": "2115835952753201375",
    "posted_at": "2026-10-29T15:59:43.417Z",
-   "age_h": 1348.4,
+   "age_h": 1372.5,
    "replies": null,
    "reposts": null,
    "likes": 5,
-   "views": 888,
+   "views": 898,
    "firstSeen": "2026-10-29T18:45:57.377Z"
   },
   {
-   "at": "2026-12-24T20:21:20.540Z",
+   "at": "2026-12-25T20:27:53.274Z",
    "id": "blog-promo-20261031-hamarikyu-a",
    "tweet_id": "2116399877550936189",
    "posted_at": "2026-10-31T05:21:22.960Z",
-   "age_h": 1311,
+   "age_h": 1335.1,
    "replies": 1,
    "reposts": null,
    "likes": 7,
-   "views": 938,
+   "views": 949,
    "firstSeen": "2026-10-31T06:54:34.815Z"
   },
   {
-   "at": "2026-12-24T20:21:15.137Z",
+   "at": "2026-12-25T20:27:47.916Z",
    "id": "blog-promo-20261101-points",
    "tweet_id": "2116727000358646078",
    "posted_at": "2026-11-01T03:00:40.460Z",
-   "age_h": 1289.3,
+   "age_h": 1313.5,
    "replies": 3,
    "reposts": null,
    "likes": 13,
-   "views": 1180,
+   "views": 1194,
    "firstSeen": "2026-11-01T07:00:15.693Z"
   }
  ],
@@ -1085,5 +1091,5 @@
    "views"
   ]
  },
- "impressionLines": 4778
+ "impressionLines": 4834
 }
