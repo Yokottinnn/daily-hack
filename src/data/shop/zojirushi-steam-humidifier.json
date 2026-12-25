@@ -28,7 +28,7 @@
       "label": "タンク"
     }
   ],
-  "pricesCheckedAt": "2026-12-24T21:47:09.343Z",
+  "pricesCheckedAt": "2026-12-25T21:46:26.408Z",
   "items": [
     {
       "id": "zojirushi-ee-tc60",
@@ -67,14 +67,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/kitazawa/ee-tc60-bm.html",
-        "price": 24990,
+        "url": "https://store.shopping.yahoo.co.jp/sanrex/ee-tc60-bm.html",
+        "price": 24100,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "ライフワンダーキタザワ",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "reviewCount": 1,
+        "shop": "サンサン マーケット",
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "象印 EE-TC60",
@@ -120,14 +120,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/irodorikukan/23410613.html",
-        "price": 19470,
+        "url": "https://store.shopping.yahoo.co.jp/sanrex/ee-dg50-wa.html",
+        "price": 19000,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.44,
-        "reviewCount": 18,
-        "shop": "彩り空間",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "サンサン マーケット",
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "象印 EE-DG50",
@@ -180,7 +180,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "JHBストア",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "象印 EE-DG35",
@@ -226,14 +226,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/jhb-store/4974305232564.html",
-        "price": 15560,
+        "url": "https://store.shopping.yahoo.co.jp/to-rulease/1-240001019658.html",
+        "price": 15550,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.67,
-        "reviewCount": 3,
-        "shop": "JHBストア",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "reviewAverage": null,
+        "reviewCount": 0,
+        "shop": "ディスカウントショップとーるりーす",
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "象印 EE-RV50",
@@ -286,7 +286,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "公式 ギフトフィールドマリー Yahoo!店",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "象印 EE-RV35",
@@ -330,14 +330,14 @@
           "交換用",
           "部品"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/kitazawa/ee-mc20-cm.html",
+        "url": "https://store.shopping.yahoo.co.jp/kitazawa/ee-mc20-gm.html",
         "price": 14980,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
+        "reviewCount": 2,
         "shop": "ライフワンダーキタザワ",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "象印 EE-MC20",
@@ -388,7 +388,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "公式 ギフトフィールドマリー Yahoo!店",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "象印 EE-FA50",

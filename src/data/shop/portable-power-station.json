@@ -28,7 +28,7 @@
       "label": "公式ストアの価格"
     }
   ],
-  "pricesCheckedAt": "2026-12-24T21:47:09.343Z",
+  "pricesCheckedAt": "2026-12-25T21:46:26.408Z",
   "items": [
     {
       "id": "anker-c300-dc",
@@ -106,7 +106,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "D-SHOP ONE",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "Anker Solix C300 DC",
@@ -268,7 +268,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "Jackery ポータブル電源 240 New",
@@ -344,14 +344,14 @@
           "1000",
           "240"
         ],
-        "url": null,
-        "price": null,
-        "shippingFree": null,
-        "point": null,
-        "reviewAverage": null,
-        "reviewCount": null,
-        "shop": null,
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "url": "https://store.shopping.yahoo.co.jp/jackery-japan/21-0001-000321.html",
+        "price": 69800,
+        "shippingFree": true,
+        "point": 0,
+        "reviewAverage": 4.51,
+        "reviewCount": 79,
+        "shop": "Jackery Japan ヤフーショッピング店",
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "Jackery ポータブル電源 500 New",
@@ -438,7 +438,7 @@
         "reviewAverage": null,
         "reviewCount": 2,
         "shop": "ビバホーム オンライン ヤフー店",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "EcoFlow RIVER 2 Pro",
@@ -519,7 +519,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "すまこれ",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "Anker Solix C800 Plus",
