@@ -24,7 +24,7 @@
       "label": "食洗機（公式の記載）"
     }
   ],
-  "pricesCheckedAt": "2026-12-24T21:47:09.343Z",
+  "pricesCheckedAt": "2026-12-25T21:46:26.408Z",
   "items": [
     {
       "id": "bruno-boe122",
@@ -67,9 +67,9 @@
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
+        "reviewCount": 2,
         "shop": "BRUNOブルーノ公式ヤフーショッピング店",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "BRUNO ガラスエアフライヤー BOE122",
@@ -165,7 +165,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "EPEIOS ガラスボウルエアフライヤー EPAO248",
@@ -210,10 +210,10 @@
         "price": 16500,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4.51,
-        "reviewCount": 202,
+        "reviewAverage": 4.52,
+        "reviewCount": 203,
         "shop": "セレクトショップAQUA・アクア",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "レコルト エアーオーブン 4L RAO-4",
@@ -261,7 +261,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "daily-3.com",
-        "checkedAt": "2026-12-24T21:47:09.343Z"
+        "checkedAt": "2026-12-25T21:46:26.408Z"
       },
       "amazon": {
         "keyword": "ティファール EY8228J0",
