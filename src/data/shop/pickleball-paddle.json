@@ -24,7 +24,7 @@
       "label": "中身"
     }
   ],
-  "pricesCheckedAt": "2026-12-23T21:46:32.872Z",
+  "pricesCheckedAt": "2026-12-24T21:47:09.343Z",
   "items": [
     {
       "id": "kenko-paddle",
@@ -67,14 +67,14 @@
           "サンテ",
           "PSPR"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/uchiyama-sports/nag-pbpdkny-a.html",
-        "price": 5500,
-        "shippingFree": true,
+        "url": "https://store.shopping.yahoo.co.jp/javasports/pb-lim.html",
+        "price": 1155,
+        "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "内山スポーツ ヤフー店",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "shop": "JAVASPORTS",
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "ナガセケンコー KENKO ピックルボールパドル",
@@ -120,7 +120,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "イシダスポーツ",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "ナガセケンコー ピックルボール スターターセット",
@@ -159,14 +159,14 @@
         "exclude": [
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/spocore/63gpb690.html",
-        "price": 14553,
+        "url": "https://store.shopping.yahoo.co.jp/spo-stk/63gpb690.html",
+        "price": 13200,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "SPORTS CORE",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "reviewCount": 1,
+        "shop": "ソフトテニス館",
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "ミズノ ピックルボール パドル CALIBER 63GPB690",
@@ -212,7 +212,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "HEDが街にやって来る!",
-        "checkedAt": "2026-12-23T21:46:32.872Z"
+        "checkedAt": "2026-12-24T21:47:09.343Z"
       },
       "amazon": {
         "keyword": "ナガセケンコー PROJECT sante ピックルボール",
