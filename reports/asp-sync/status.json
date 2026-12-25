@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T21:12:06.295Z",
+  "generated": "2026-12-25T21:12:01.141Z",
   "providers": {
     "a8": {
       "name": "A8.net",
@@ -156,7 +156,7 @@
           ]
         }
       ],
-      "menus": 15
+      "menus": 14
     },
     "rakuten": {
       "name": "楽天アフィリエイト",
@@ -167,7 +167,7 @@
       "url": "https://affiliate.rakuten.co.jp/report/summary",
       "title": "【楽天アフィリエイト】 - レポート",
       "affiliateIds": [],
-      "menus": 7
+      "menus": 6
     }
   }
 }
