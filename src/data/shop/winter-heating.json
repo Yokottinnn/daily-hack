@@ -20,7 +20,7 @@
       "label": "暖める範囲"
     }
   ],
-  "pricesCheckedAt": "2026-12-26T21:46:21.119Z",
+  "pricesCheckedAt": "2026-12-27T21:46:32.822Z",
   "items": [
     {
       "id": "yamazen-ymm-w402",
@@ -105,7 +105,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "北村商会",
-        "checkedAt": "2026-12-26T21:46:21.119Z"
+        "checkedAt": "2026-12-27T21:46:32.822Z"
       },
       "amazon": {
         "keyword": "パナソニック DB-U12T",
@@ -143,14 +143,14 @@
         "exclude": [
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/e-kurashi/98705.html",
-        "price": 8980,
-        "shippingFree": true,
-        "point": 0,
-        "reviewAverage": 4.44,
-        "reviewCount": 9,
-        "shop": "くらしのeショップ",
-        "checkedAt": "2026-12-26T21:46:21.119Z"
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
+        "reviewAverage": null,
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-27T21:46:32.822Z"
       },
       "amazon": {
         "keyword": "山善 YPHS-160",
@@ -197,7 +197,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "イーベスト",
-        "checkedAt": "2026-12-26T21:46:21.119Z"
+        "checkedAt": "2026-12-27T21:46:32.822Z"
       },
       "amazon": {
         "keyword": "パナソニック CS-227DJR",
@@ -235,14 +235,14 @@
         "exclude": [
           "中古"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ank-shop/1788193899-3322.html",
-        "price": 6890,
+        "url": "https://store.shopping.yahoo.co.jp/jiatentusp4/20211219015352-00511us.html",
+        "price": 8506,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "アンク",
-        "checkedAt": "2026-12-26T21:46:21.119Z"
+        "reviewCount": 0,
+        "shop": "プールトップ9",
+        "checkedAt": "2026-12-27T21:46:32.822Z"
       },
       "amazon": {
         "keyword": "パナソニック DS-FN1200",
