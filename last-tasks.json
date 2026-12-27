@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x775-read-fukubukuro-photos-a.sh", "rc": 0, "out": "# 福袋の写真（a・2026-12-27 18:47:41 JST・読むだけ）  ## misdo（ミスタードーナツ 福袋 2027） 候補 8 - 保存: misdo-1.jpg (90921 bytes) ／ 元ページ https://news.yahoo.co.jp/articles/fe5c040e08b6841684a5c720a92828aa0f0ae2e1 ／ 【2027年福袋】ミスドから2種類"},
+      {"task": "x776-read-fukubukuro-photos-b.sh", "rc": 0, "out": "# 福袋の写真（b・2026-12-27 18:48:27 JST・読むだけ）  ## pokemon（ポケモンセンター ピカピカボックス 2027） 候補 8 - 保存: pokemon-1.jpg (132898 bytes) ／ 元ページ https://jp.mercari.com/item/m49025640262 ／ 【新品未開封】ポケモンセンター ピカ"}
+  ]
