@@ -1,6 +1,6 @@
 # バリューコマース（asp-sync）
 
-生成: **2026-12-26T21:12:06.020Z**
+生成: **2026-12-27T21:12:06.437Z**
 
 - ログイン: **できている**
 - 最終 URL: https://aff.valuecommerce.ne.jp/home
@@ -17,8 +17,13 @@
 | MyLink一括変換 | https://aff.valuecommerce.ne.jp/tools/mylinkEcList |
 | サイト設定 | https://aff.valuecommerce.ne.jp/account/siteManage |
 | 冬季休業のお知らせ（アフィリエイトサイト向け） | https://www.valuecommerce.ne.jp/support/maintenance/23362.html |
+| Amazon(アマゾン)アソシエイトプログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2090096?recommendOid=5138661 |
+| 世界最大級！ツアーアクティビティの検索サイト「Liigo」販促プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2161122?tag=cm&spot=d |
+| Audibleアフィリエイト紹介プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2174874 |
+| FRONTIER基本プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2143156 |
 | 広告主を組み合わせて紹介することで、注文数アップ。相性の良いカテゴリーの組み合わせとおすすめ広告主、効果的な紹介方法をご | https://www.valuecommerce.ne.jp/event/advertiser-combination/ |
 | 広告主のセール・キャンペーン情報が一覧に。成果につながる投稿ネタがすぐ見つかる！ | https://www.valuecommerce.ne.jp/event/ad_calendar/ |
+| オーダーカーテンEC「ジャストカーテン」販売促進プログラム | https://aff.valuecommerce.ne.jp/ad/adDetail/2176134 |
 | アフィリエイトサイト運営者利用規約 | http://www.valuecommerce.ne.jp/st_affiliate/terms.html |
 
 ## 「提携候補先」の行
@@ -26,6 +31,8 @@
 ```text
 ログアウト
 人気ワード：
+サプライス|
+LINEMO
 ダッシュボード
 レポート
 詳細検索
@@ -56,14 +63,15 @@ Chrome拡張機能
 自己アフィリエイト
 Daily Hack あんたバカぁ?まだ損してるの? （ID:3776384）
 LinkSwitch提携候補先
-レポート期間： 2026/11/25 ～ 2026/12/26
+レポート期間： 2026/11/26 ～ 2026/12/27
 1 (current)
 広告主名 リンク先URL数 リンク先URL表示回数 広告プログラム
 ジャルパック 国内ツアー [提携申請済] 157 37 広告プログラムを見る
 サムスンオンラインショップ 132 22 広告プログラムを見る
-ジャルパック 海外ツアー [提携申請済] 45 15 広告プログラムを見る
-LOHACO by ASKUL 49 14 広告プログラムを見る
+ジャルパック 海外ツアー [提携申請済] 34 13 広告プログラムを見る
+LOHACO by ASKUL 42 12 広告プログラムを見る
 エアトリ 18 12 広告プログラムを見る
+Amazon.co.jp通販サイト(アマゾン) 87 6 広告プログラムを見る
 サンワダイレクト 4 4 広告プログラムを見る
 ふるさとチョイス 3 3 広告プログラムを見る
 TOWER RECORDS ONLINE 4 2 広告プログラムを見る
