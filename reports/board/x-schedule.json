@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T22:01:36.733Z",
+  "generated": "2026-12-27T22:01:57.294Z",
   "posts": [
     {
       "id": "x-news-20261221-wish-neon-park",
@@ -47,6 +47,14 @@
       "kind": "thread",
       "slug": "20261224-chuo-gomi",
       "text": "中央区の年末年始のごみ、もう間に合わない日と、まだ間に合う日を町ごとに並べたわ。",
+      "status": "posted"
+    },
+    {
+      "id": "x-news-20261227-wangan-week-1227",
+      "scheduled_at": "2026-12-27T20:11:00+09:00",
+      "kind": "thread",
+      "slug": "20261227-wangan-week-1227",
+      "text": "【今週の湾岸ニュース 12/21〜12/27】 年内に動けるのは、豊洲の歳末と佃",
       "status": "posted"
     }
   ]
