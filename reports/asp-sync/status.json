@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T21:12:06.437Z",
+  "generated": "2026-12-28T21:12:06.206Z",
   "providers": {
     "a8": {
       "name": "A8.net",
@@ -99,14 +99,14 @@
           ]
         }
       ],
-      "menus": 9
+      "menus": 10
     },
     "vc": {
       "name": "バリューコマース",
-      "loggedIn": true,
+      "loggedIn": false,
       "needsHuman": false,
       "credentialsInKeychain": true,
-      "reason": "",
+      "reason": "ログアウトのリンクが見当たらない。ログインできているか確かめられない",
       "autoLoginTried": true,
       "url": "https://aff.valuecommerce.ne.jp/home",
       "title": "ダッシュボード | アフィリエイト管理画面",
@@ -155,8 +155,7 @@
             "a「2要素認証を有効化」"
           ]
         }
-      ],
-      "menus": 15
+      ]
     },
     "rakuten": {
       "name": "楽天アフィリエイト",
