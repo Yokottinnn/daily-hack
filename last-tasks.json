@@ -1,1 +1,4 @@
-[]
+[
+      {"task": "x778-read-spam-label-weekly.sh", "rc": 0, "out": "- 読めた行 121・当てはまった行 0 - 読めた行 110・当てはまった行 0"},
+      {"task": "x779-read-follow-balance-log.sh", "rc": 0, "out": " ## follow-balance.log ``` [2026-12-28T02:53:54.923Z]   ✂ @Dexsport — 未認証・反応なしの相互（フォロー日不明） [2026-12-28T02:53:54.923Z]   ✂ @Dexsport — 未認証・反応なしの相互（フォ"}
+  ]
