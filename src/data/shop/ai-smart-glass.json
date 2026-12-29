@@ -28,7 +28,7 @@
       "label": "翻訳"
     }
   ],
-  "pricesCheckedAt": "2026-12-28T21:46:48.106Z",
+  "pricesCheckedAt": "2026-12-29T21:46:23.394Z",
   "items": [
     {
       "id": "ray-ban-meta-gen3",
@@ -71,14 +71,14 @@
           "中古",
           "互換"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/janpara/236012707-236.html",
-        "price": 75980,
+        "url": "https://store.shopping.yahoo.co.jp/refun/064805.html",
+        "price": 67980,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "じゃんぱら Yahoo!店",
-        "checkedAt": "2026-12-28T21:46:48.106Z"
+        "shop": "リファン Yahoo!ショップ",
+        "checkedAt": "2026-12-29T21:46:23.394Z"
       },
       "amazon": {
         "keyword": "Ray-Ban Meta Gen3",
@@ -131,7 +131,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "メガネ・サングラスのThats",
-        "checkedAt": "2026-12-28T21:46:48.106Z"
+        "checkedAt": "2026-12-29T21:46:23.394Z"
       },
       "amazon": {
         "keyword": "Ray-Ban Meta Optics",
@@ -182,7 +182,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "GDOゴルフショップ Yahoo!店",
-        "checkedAt": "2026-12-28T21:46:48.106Z"
+        "checkedAt": "2026-12-29T21:46:23.394Z"
       },
       "amazon": {
         "keyword": "Oakley Meta HSTN",
@@ -252,14 +252,14 @@
           "Style",
           "RV203"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/fujisirokamera/3691.html",
-        "price": 119980,
-        "shippingFree": true,
-        "point": 0,
+        "url": null,
+        "price": null,
+        "shippingFree": null,
+        "point": null,
         "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "フジシロカメラ",
-        "checkedAt": "2026-12-28T21:46:48.106Z"
+        "reviewCount": null,
+        "shop": null,
+        "checkedAt": "2026-12-29T21:46:23.394Z"
       },
       "amazon": {
         "keyword": "Rokid スマートAIグラス",
