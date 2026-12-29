@@ -1,5 +1,3 @@
 [
-      {"task": "x790-cancel-lalaport-newyear.sh", "rc": 0, "out": "取り消し前: awaiting_approval (投稿番号なし) 取り消し後: superseded --- 載っているか（無ければ消えた） --- 載っていない（取り消し済み） ```"},
-      {"task": "x791-read-lalaport-hatsuuri.sh", "rc": 0, "out": "# ららぽーと豊洲 初売り（2026-12-30 07:23:23 JST・読むだけ） ## 検索「ららぽーと豊洲 初売り 2027 福袋」 - ららぽーと豊洲の年末年始2026-2027の営業時間は？初売りや ... | https://www.bing.com/ck/a?!&&p=fd56bcdf5a395e4d677e1d57af9fde01008f962a2ea27"},
-      {"task": "x792-schedule-dept-store.sh", "rc": 0, "out": "百貨店の売上ランキングを 1/2 12:13 に予約した / x792-schedule-dept-store.md"}
+      {"task": "x793-read-lalaport-hatsuuri-2.sh", "rc": 0, "out": "# ららぽーと豊洲 初売り（2026-12-30 07:27:51 JST・読むだけ） ## 検索「2027年福袋販売のご案内 アーバンドック ららぽーと豊洲」 - 2027年福袋販売のご案内 | アーバンドック ららぽーと豊洲 - ショップニュース | アーバンドック "}
   ]
