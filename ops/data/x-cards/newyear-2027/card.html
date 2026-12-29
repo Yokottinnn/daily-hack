@@ -1,0 +1,38 @@
+<!-- 2027 年の新年あいさつ B案（2026-12-29・参考画像「あけおめ！」風のやさしい版）。白地に茶色の大きな文字、紙吹雪、キャラは両手を上げる表情（expr-04-cheer）。gen.mjs で撮る。 -->
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Z;src:url(../follower-500/ZenMaru-900.woff2);font-weight:900}
+@font-face{font-family:Z;src:url(../follower-500/ZenMaru-700.woff2);font-weight:700}
+@font-face{font-family:Z;src:url(../follower-500/ZenMaru-latin-900.woff2);font-weight:900;unicode-range:U+0000-00FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1080px}
+body{font-family:Z,sans-serif;overflow:hidden;position:relative;background:radial-gradient(800px 700px at 50% 55%,#fff 0%,#FFF6EC 60%,#FFE9D2 100%)}
+svg{position:absolute;left:0;top:0}
+.t{position:absolute;top:70px;left:0;right:0;text-align:center;font-weight:900;font-size:230px;letter-spacing:.02em;color:#7A4A2B;-webkit-text-stroke:6px #7A4A2B;line-height:1.05;z-index:2}
+.t i{font-style:normal;color:#C8102E;-webkit-text-stroke:6px #C8102E}
+.sub{position:absolute;top:330px;left:0;right:0;text-align:center;font-weight:900;font-size:58px;color:#7A4A2B;letter-spacing:.12em;z-index:2}
+.sub b{background:#F5C518;color:#7A0A1B;border-radius:999px;padding:4px 30px 8px;margin-right:12px;font-size:50px}
+.mascot{position:absolute;left:50%;bottom:-20px;transform:translateX(-50%);width:640px;-webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent 99%);z-index:2}
+.bubble{position:absolute;left:40px;top:440px;width:300px;z-index:3}
+.bubble .in{background:#fff;border:6px solid #F09DBB;color:#2A1923;border-radius:30px;padding:16px 20px;text-align:center}
+.bubble .a{font-weight:900;font-size:42px;color:#D63E76;line-height:1.25}
+.bubble .b{font-weight:700;font-size:20px;margin-top:4px;color:#46293A}
+.bubble:after{content:"";position:absolute;left:180px;bottom:-30px;border:18px solid transparent;border-top:30px solid #F09DBB;border-bottom:0}
+.vow{position:absolute;right:30px;top:440px;width:430px;z-index:3;background:#fff;border-left:12px solid #F5C518;border-radius:26px;padding:20px 26px 22px;box-shadow:0 14px 26px -16px rgba(122,74,43,.5);color:#2A1923}
+.vow .h{font-weight:900;font-size:24px;color:#D63E76;letter-spacing:.06em}
+.vow .l{font-weight:900;font-size:31px;white-space:nowrap;line-height:1.38;margin-top:4px}
+.vow .l em{font-style:normal;color:#D63E76}
+</style></head><body>
+<svg width="1080" height="1080" id="bg"></svg>
+<div class="t">あけ<i>おめ</i>!</div>
+<div class="sub"><b>2027</b>あけましておめでとう</div>
+<div class="bubble"><div class="in"><div class="a">今年も<br>よろしくね</div><div class="b">ふん、別にあんたのためじゃないけど</div></div></div>
+<div class="vow"><div class="h">2027年も</div><div class="l"><em>毎日のお得</em>を置いて、<br>あんたの<em>損</em>を見逃さないわよ</div></div>
+<img class="mascot" src="../../../../public/images/expr-04-cheer.png">
+<script>
+const s=document.getElementById('bg');const ns='http://www.w3.org/2000/svg';
+const add=(t,a)=>{const e=document.createElementNS(ns,t);for(const x in a)e.setAttribute(x,a[x]);s.appendChild(e);return e};
+let k=5;const r=()=>{k=(k*9301+49297)%233280;return k/233280};
+const cols=['#E34A4A','#F5C518','#F09DBB','#C8A24A','#E34A4A'];
+for(let i=0;i<46;i++){const x=r()*1080,y=r()*1080;if(y>380&&y<700&&x>40&&x<1040&&(x<420||x>680))continue;add('rect',{x,y,width:14+r()*12,height:24+r()*14,rx:2,fill:cols[i%5],opacity:.9,transform:`rotate(${r()*360} ${x} ${y})`})}
+</script></body></html>

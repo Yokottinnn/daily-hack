@@ -26,6 +26,7 @@ const OUT = process.argv[2] || path.join(ROOT, ".image-review.built.html");
 const FILES = {
   "x-news-wangan-week-1213": ["1-cover.jpg", "2-yotei.jpg"],
   "x-news-wangan-week-1227": ["1-cover.jpg", "2-yotei.jpg"],
+  "x-social-newyear-2027": ["1-card-a.jpg", "2-card-b.jpg"],
   "xc-analogy-bichiku-1211": ["1-three.jpg", "2-three-plans.jpg"],
   "xc-news-wish-neon-park-1211": ["1-official.jpg", "2-neon.jpg"],
   "xc-news-teamlab-shuttle-1211": ["1-official.jpg", "2-timetable.jpg"],
