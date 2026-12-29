@@ -1,0 +1,68 @@
+<!-- 2027 年の新年あいさつ A案（2026-12-29・利用者が共有した参考画像＝金と赤の新年告知・門松のあいさつ・あけおめ の 3 枚を受けて作り直し）。金×赤、扇・梅・小判・門松、キャラは手を振る表情。gen.mjs で撮る。 -->
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Z;src:url(../follower-500/ZenMaru-700.woff2);font-weight:700}
+@font-face{font-family:Z;src:url(../follower-500/ZenMaru-900.woff2);font-weight:900}
+@font-face{font-family:Z;src:url(../follower-500/ZenMaru-latin-900.woff2);font-weight:900;unicode-range:U+0000-00FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1080px}
+body{font-family:Z,sans-serif;overflow:hidden;position:relative;background:radial-gradient(700px 600px at 50% 38%,#E8202F 0%,#C8102E 55%,#8E0A1F 100%)}
+svg.bg{position:absolute;left:0;top:0}
+.top{position:absolute;top:44px;left:0;right:0;text-align:center;color:#FFE58A;font-weight:900;font-size:24px;letter-spacing:.4em}
+.t1{position:absolute;top:92px;left:0;right:0;text-align:center;font-weight:900;font-size:104px;letter-spacing:.06em;color:#fff;-webkit-text-stroke:14px #7A0A1B;paint-order:stroke fill;text-shadow:0 8px 0 #5E0715}
+.t2{position:absolute;top:212px;left:0;right:0;height:210px;text-align:center;font-weight:900;font-size:196px;letter-spacing:.02em;line-height:1.05;filter:drop-shadow(0 10px 0 #5E0715)}
+.t2 span{position:absolute;left:0;right:0;top:0}
+.t2 .bk{color:transparent;-webkit-text-stroke:34px #7A0A1B}
+.t2 .fr{background:linear-gradient(180deg,#FFF4B0 0%,#F5C518 46%,#D99A00 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.year{position:absolute;top:470px;left:70px;transform:rotate(-3deg);background:#fff;color:#C8102E;font-weight:900;font-size:92px;letter-spacing:.14em;padding:6px 60px 12px;border-radius:18px;border:8px solid #F5C518;box-shadow:0 12px 0 #7A0A1B}
+.mascot{position:absolute;right:-20px;bottom:-30px;width:520px;-webkit-mask-image:linear-gradient(to bottom,#000 86%,transparent 99%);z-index:3}
+.bubble{position:absolute;right:36px;top:462px;width:330px;z-index:4}
+.bubble .in{background:#fff;color:#2A1923;border-radius:28px;padding:18px 22px;text-align:center;box-shadow:0 14px 26px -12px rgba(0,0,0,.55)}
+.bubble .a{font-weight:900;font-size:44px;color:#D63E76;line-height:1.25}
+.bubble .b{font-weight:700;font-size:21px;margin-top:4px;color:#46293A}
+.bubble:after{content:"";position:absolute;left:170px;bottom:-24px;border:16px solid transparent;border-top:28px solid #fff;border-bottom:0}
+.band{position:absolute;left:40px;bottom:46px;width:640px;z-index:4;background:linear-gradient(180deg,#3A0A14,#5E0715);border:6px solid #F5C518;border-radius:24px;padding:18px 26px 22px;text-align:center;box-shadow:0 14px 26px -12px rgba(0,0,0,.6)}
+.band .h{color:#FFE58A;font-weight:900;font-size:28px;letter-spacing:.1em}
+.band .l{color:#fff;font-weight:900;font-size:40px;line-height:1.3;margin-top:4px}
+.band .l em{font-style:normal;background:linear-gradient(180deg,#FFF4B0,#F5C518);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style></head><body>
+<svg class="bg" width="1080" height="1080" id="bg"><defs>
+<pattern id="asa" width="60" height="104" patternUnits="userSpaceOnUse" patternTransform="scale(1)"><g fill="none" stroke="#FF5A5F" stroke-opacity=".28" stroke-width="2"><path d="M30 0L60 17.3V52L30 69.3L0 52V17.3Z"/><path d="M30 0V69.3M0 17.3L60 52M60 17.3L0 52"/><path d="M0 52V86.6L30 104L60 86.6V52" /></g></pattern>
+<radialGradient id="coin" cx="35%" cy="30%"><stop offset="0" stop-color="#FFF4B0"/><stop offset=".55" stop-color="#F5C518"/><stop offset="1" stop-color="#B87900"/></radialGradient>
+<linearGradient id="fan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE58A"/><stop offset="1" stop-color="#D99A00"/></linearGradient></defs>
+<rect width="1080" height="1080" fill="url(#asa)"/>
+</svg>
+<div class="top">DAILY HACK</div>
+<div class="t1">あけまして</div>
+<div class="t2"><span class="bk">おめでとう</span><span class="fr">おめでとう</span></div>
+<div class="year">2027</div>
+<img class="mascot" src="../../../../public/images/expr-01-wave.png">
+<div class="bubble"><div class="in"><div class="a">今年も<br>よろしくね</div><div class="b">ふん、別にあんたのためじゃないけど</div></div></div>
+<div class="band"><div class="h">2027年も</div><div class="l"><em>毎日のお得</em>を置いて、<br>あんたの<em>損</em>を見逃さないわよ</div></div>
+<script>
+const s=document.getElementById('bg');const ns='http://www.w3.org/2000/svg';
+const add=(t,a,p)=>{const e=document.createElementNS(ns,t);for(const x in a)e.setAttribute(x,a[x]);(p||s).appendChild(e);return e};
+const g=(x,y,sc,rot)=>add('g',{transform:`translate(${x},${y}) rotate(${rot||0}) scale(${sc||1})`});
+// 扇
+function fan(x,y,sc,rot){const G=g(x,y,sc,rot);const R=200;const a0=-150*Math.PI/180,a1=-30*Math.PI/180;
+ const p=(r,a)=>`${(r*Math.cos(a)).toFixed(1)} ${(r*Math.sin(a)).toFixed(1)}`;
+ add('path',{d:`M${p(60,a0)} L${p(R,a0)} A${R} ${R} 0 0 1 ${p(R,a1)} L${p(60,a1)} A60 60 0 0 0 ${p(60,a0)}Z`,fill:'url(#fan)',stroke:'#7A0A1B','stroke-width':6},G);
+ for(let i=1;i<9;i++){const a=a0+(a1-a0)*i/9;add('path',{d:`M${p(60,a)} L${p(R,a)}`,stroke:'#B87900','stroke-width':3,opacity:.8},G)}
+ add('path',{d:`M${p(130,a0)} A130 130 0 0 1 ${p(130,a1)}`,fill:'none',stroke:'#C8102E','stroke-width':14,opacity:.85},G)}
+fan(150,900,1.25,-12);fan(930,880,1.25,12);
+// 梅
+function ume(x,y,r,c){const G=g(x,y,1,0);for(let i=0;i<5;i++){const a=i*72*Math.PI/180;add('circle',{cx:Math.cos(a)*r*.78,cy:Math.sin(a)*r*.78,r:r*.62,fill:c||'#fff',stroke:'#7A0A1B','stroke-width':4},G)}
+ add('circle',{cx:0,cy:0,r:r*.34,fill:'#F5C518',stroke:'#7A0A1B','stroke-width':3},G)}
+[[90,120,38,'#fff'],[990,150,44,'#FFD0DC'],[60,520,30,'#fff'],[1020,470,34,'#fff'],[200,40,26,'#FFD0DC'],[880,60,28,'#fff'],[520,1030,30,'#fff']].forEach(a=>ume(...a));
+// 小判・コイン
+function coin(x,y,r){const G=g(x,y,1,0);add('circle',{cx:0,cy:0,r,fill:'url(#coin)',stroke:'#7A4A00','stroke-width':5},G);add('circle',{cx:0,cy:0,r:r*.72,fill:'none',stroke:'#B87900','stroke-width':3},G);const t=add('text',{x:0,y:r*.34,'text-anchor':'middle','font-size':r*1.0,'font-weight':900,fill:'#B87900','font-family':'Z'},G);t.textContent='¥'}
+[[70,330,46],[1010,330,52],[110,700,38],[990,690,40],[300,60,30],[760,40,34]].forEach(a=>coin(...a));
+// 紙吹雪
+let k=11;const r=()=>{k=(k*9301+49297)%233280;return k/233280};
+const cols=['#FFE58A','#fff','#FF8FB0','#F5C518'];
+for(let i=0;i<60;i++){const x=r()*1080,y=r()*1080;if(x>120&&x<960&&y>80&&y<560)continue;add('rect',{x,y,width:7+r()*9,height:14+r()*14,rx:2,fill:cols[i%4],opacity:.8,transform:`rotate(${r()*360} ${x} ${y})`})}
+// 門松（左下）
+(function(){const G=g(70,1030,1,0);[[0,0,34,150],[60,0,34,190],[120,0,34,130]].forEach(([x,y,w,h])=>{add('rect',{x:x,y:y-h,width:w,height:h,rx:6,fill:'#3FA34D',stroke:'#1E5E2B','stroke-width':4},G);add('ellipse',{cx:x+w/2,cy:y-h,rx:w/2,ry:9,fill:'#F5E6A8',stroke:'#1E5E2B','stroke-width':3},G)});
+ add('rect',{x:-14,y:-8,width:190,height:30,rx:8,fill:'#8A5A2B',stroke:'#4A2E12','stroke-width':4},G)})();
+</script>
+</body></html>
