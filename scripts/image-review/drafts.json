@@ -1,6 +1,6 @@
 {
   "_doc": "レビューページの書き換え（drafts）のスナップショット。sync-drafts.mjs が書く。build.mjs と guard-post-approval.py が読む",
-  "syncedAt": "2026-12-29T12:35:23.623Z",
+  "syncedAt": "2026-12-29T22:20:06.682Z",
   "drafts": {
     "analogy-bf-matome/text-2": {
       "text": "出回ってる一覧と違うところもあるわ。majicaの宝箱は一時停止中、ゴディバのハッピーバッグは終了、ニトリは公式ページに期間なし。\n\n店ごとの中身はこっちで確認。総集編を見れるわよ。\nhttps://daily-hack.fieldbeside.com/posts/black-friday-2026-matome/",
@@ -81,6 +81,10 @@
     "prime/text-2": {
       "text": "Amazon・楽天それぞれの公式の条件はここに置いたわよ。買う前に寄るポイントサイトの入口も書いてあるわよ。\n\nhttps://daily-hack.fieldbeside.com/posts/prime-sale-vs-rakuten-autumn-2026/",
       "updatedAt": "2026-10-17T12:57:28.653Z"
+    },
+    "social-newyear-2027/text-1": {
+      "text": "あけましておめでとう🎍\n2027年も、あんたの損は見逃さないわよ。\n\n5月はフォロワー19人だったのに、いまは900人超え。\n読んでくれた人、全員に言っとくわ。\nありがと。今年もついてきなさい。\n\n今年も毎日、お得を置いていくわよ💸",
+      "updatedAt": "2026-12-29T15:41:37.038Z"
     },
     "takanawa/text-1": {
       "text": "高輪ゲートウェイに「朝7時から開いてる店」があるの、知らなかったでしょ？😏\n\n☕ VERVE COFFEE ROASTERS と MIMURE のベーカリーは7:00から\n🌳 28階 LUFTBAUM は8〜24時\n🧖 高輪SAUNAS は26時まで\n\n「休日に遊びに行く場所」だと思ってると、平日の朝と夜を丸ごと見落とすわよ。",
