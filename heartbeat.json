@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T22:00:02Z",
+  "generated_at": "2026-12-29T22:30:14Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
-  "last_reply": {"at": "2026-12-29T20:27:07.590Z", "age_hours": 1, "stale": false},
+  "last_reply": {"at": "2026-12-29T20:27:07.590Z", "age_hours": 2, "stale": false},
   "reserved_overdue": {"count":0,"ids":[]},
   "supervisor": {"at":"2026-12-29T20:09:52Z","date_jst":"2026-12-30","ran":4,"total":9,"not_run":["comment-warmup","competitor-follower-follow","hashtag-follow","badge-followback","mutual-prune"],"fixed":[]},
   "followback_bands": {"with_count":761,"total_rows":1146,"bands":{"1000-4999":{"n":261,"back":27,"mature":258,"mature_back":26,"rate":10.1},"300-999":{"n":195,"back":15,"mature":194,"mature_back":14,"rate":7.2},"0-99":{"n":137,"back":10,"mature":135,"mature_back":9,"rate":6.7},"5000-49999":{"n":120,"back":4,"mature":120,"mature_back":4,"rate":3.3},"100-299":{"n":45,"back":6,"mature":43,"mature_back":6,"rate":14},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":873,"revenge_ghost_already_unfollowed":170,"yes_late":12,"yes":72,"no":18,"pending":1},"note":"mature の率で見る"},
@@ -86,9 +86,9 @@
     "com.dailyhack.publish-bf-pay-oneshot",
     "com.dailyhack.publish-camp-koyomi-oneshot",
     "com.dailyhack.publish-cruise-ranking-oneshot",
+    "com.dailyhack.publish-dept-store-oneshot",
     "com.dailyhack.publish-furusato-portal-comparison-2026-oneshot",
     "com.dailyhack.publish-hanabi-oneshot",
-    "com.dailyhack.publish-lalaport-newyear-oneshot",
     "com.dailyhack.publish-lalaport-toyosu-black-friday-2026-oneshot",
     "com.dailyhack.publish-newyear-2027-oneshot",
     "com.dailyhack.publish-onsen-ranking-oneshot",
@@ -108,7 +108,9 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [],
+  "tasks": [
+      {"task": "x793-read-lalaport-hatsuuri-2.sh", "rc": 0, "out": "# ららぽーと豊洲 初売り（2026-12-30 07:27:51 JST・読むだけ） ## 検索「2027年福袋販売のご案内 アーバンドック ららぽーと豊洲」 - 2027年福袋販売のご案内 | アーバンドック ららぽーと豊洲 - ショップニュース | アーバンドック "}
+  ],
   "running": null,
   "auth": {
     "ok": true,
