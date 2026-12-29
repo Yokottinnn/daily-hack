@@ -34,5 +34,15 @@ const s=document.getElementById('bg');const ns='http://www.w3.org/2000/svg';
 const add=(t,a)=>{const e=document.createElementNS(ns,t);for(const x in a)e.setAttribute(x,a[x]);s.appendChild(e);return e};
 let k=5;const r=()=>{k=(k*9301+49297)%233280;return k/233280};
 const cols=['#E34A4A','#F5C518','#F09DBB','#C8A24A','#E34A4A'];
-for(let i=0;i<46;i++){const x=r()*1080,y=r()*1080;if(y>380&&y<700&&x>40&&x<1040&&(x<420||x>680))continue;add('rect',{x,y,width:14+r()*12,height:24+r()*14,rx:2,fill:cols[i%5],opacity:.9,transform:`rotate(${r()*360} ${x} ${y})`})}
+window.CF=[];for(let i=0;i<46;i++){const x=r()*1080,y=r()*1080;if(y>380&&y<700&&x>40&&x<1040&&(x<420||x>680))continue;const w=14+r()*12,h=24+r()*14,rot=r()*360;const e=add('rect',{x:0,y:0,width:w,height:h,rx:2,fill:cols[i%5],opacity:.9});CF.push({e,x,y,w,h,rot,sp:1+(i%2),sw:i%3+1})}
+
+window.setT=t=>{const P=2*Math.PI;
+ CF.forEach((c,i)=>{const y=((c.y+1080*t*c.sp)%1080+1080)%1080-30;const x=c.x+16*Math.sin(P*(t*c.sw)+i);c.e.setAttribute('transform',`translate(${x},${y}) rotate(${c.rot+360*t*c.sp} ${c.w/2} ${c.h/2})`)});
+ const q=document.querySelector.bind(document);
+ q('.mascot').style.transform=`translateX(-50%) translateY(${-16*Math.abs(Math.sin(P*t))}px) rotate(${2*Math.sin(P*t)}deg)`;
+ q('.t').style.transform=`scale(${1+.03*Math.sin(P*2*t)})`;
+ q('.sub').style.transform=`translateY(${-4*Math.sin(P*t)}px)`;
+ q('.bubble').style.transform=`translateY(${-6*Math.sin(P*t+1)}px)`;
+ q('.vow').style.transform=`translateY(${-6*Math.sin(P*t+2)}px)`;
+};
 </script></body></html>
