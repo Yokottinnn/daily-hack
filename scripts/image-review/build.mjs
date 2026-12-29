@@ -26,7 +26,7 @@ const OUT = process.argv[2] || path.join(ROOT, ".image-review.built.html");
 const FILES = {
   "x-news-wangan-week-1213": ["1-cover.jpg", "2-yotei.jpg"],
   "x-news-wangan-week-1227": ["1-cover.jpg", "2-yotei.jpg"],
-  "x-social-newyear-2027": ["1-card-a.jpg", "2-card-b.jpg"],
+  "x-social-newyear-2027": ["1-card-a.gif", "2-card-b.gif"],
   "xc-analogy-bichiku-1211": ["1-three.jpg", "2-three-plans.jpg"],
   "xc-news-wish-neon-park-1211": ["1-official.jpg", "2-neon.jpg"],
   "xc-news-teamlab-shuttle-1211": ["1-official.jpg", "2-timetable.jpg"],
@@ -81,7 +81,7 @@ const FILES = {
   "funds-invite-2026-10": ["1-gift.jpg", "2-service.jpg", "3-fund.jpg", "4-story.jpg"],
   // **未投稿**（2026-10-11）。blog3 から依頼の告知 3 本。scripts/gen-x-panels.mjs で ops/data/x-cards/<slug>.panels.json から作る。
   // 写真は Commons の CC0 / パブリックドメイン（x/src/_manifest.json）とロゴだけなので、出所の行が要らない
-  "momiji-2026-kanto": ["1-calendar.jpg", "1b-spots.jpg", "2-takao.jpg", "4-nikko.jpg"],
+  // "momiji-2026-kanto": ["1-calendar.jpg", "1b-spots.jpg", "2-takao.jpg", "4-nikko.jpg"], は投稿済み（2026-10-11）。2026-12-29 にページの容量（16MB）のため外した。戻すときは page.html の同じ組も戻す
   // "prime-sale-vs-rakuten-autumn-2026" は 2026-10-18 12:27 に投稿済み。同日、ページの容量（16MB）のため外した
   "point-economy-real-results-2026": ["1-calc.jpg", "2-rules.jpg", "3-real.jpg", "4-how.jpg"],
   // **未投稿**（2026-10-20）。東京湾大華火祭の直前・引用ポスト。素材は自作の図だけなので出所の行は要らない
@@ -143,7 +143,7 @@ const FILES = {
   "electronics-retailer-sales-ranking-2026": ["1-rank.jpg", "2-merge.jpg"],
   "onsen-ranking-2026": ["1-source.jpg", "2-stay.jpg", "3-others.jpg"],
   "jleague-attendance-ranking-2026": ["1-rank.jpg", "2-hiroshima.jpg"],
-  "black-friday-2026-matome": ["0-cover.jpg", "1-now.jpg", "2-week.jpg", "3-later.jpg", "4-pay5.jpg"],
+  // "black-friday-2026-matome": ["0-cover.jpg", "1-now.jpg", "2-week.jpg", "3-later.jpg", "4-pay5.jpg"], は投稿済み。2026-12-29 にページの容量（16MB）のため外した。戻すときは page.html の同じ組も戻す
   // **未投稿**（2026-11-20）。湾岸ニュース
   "tokyobay-light-wish-odaiba-2026": ["1-official.jpg", "2-point.jpg"],
   // **未投稿**（2026-11-21）。湾岸ニュース・アナロジー型
@@ -157,12 +157,12 @@ const FILES = {
   // **未投稿**（2026-11-23）。湾岸の週まとめ・ランキング以外の候補
   "x-news-wangan-week-1123": ["1-cover.jpg", "2-kimatta.jpg"],
   "x-news-wangan-week-1206": ["1-cover.jpg", "2-yotei.jpg"],
-  "x-osechi-2027-1206": ["1-ichiran.jpg", "2-hishou.jpg", "3-nozomi.jpg", "4-hakata.jpg", "5-saiko.jpg", "6-kouga.jpg", "7-omoiyari.jpg", "8-omotenashi.jpg", "9-tsunuga.jpg"],
+  // "x-osechi-2027-1206": ["1-ichiran.jpg", "2-hishou.jpg", "3-nozomi.jpg", "4-hakata.jpg", "5-saiko.jpg", "6-kouga.jpg", "7-omoiyari.jpg", "8-omotenashi.jpg", "9-tsunuga.jpg"], は投稿済み（2026-12）。2026-12-29 にページの容量（16MB）のため外した。戻すときは page.html の同じ組も戻す
   "x-poikatsu-tax-1206": ["1-san.jpg", "2-line.jpg"],
   "x-ariake-mochitsuki-1206": ["1-flyer.jpg", "2-oya.jpg"],
   "x-analogy-oil-heater-1206": ["1-num.jpg", "2-hikaku.jpg"],
   "x-social-points-1206": ["1-which.jpg"],
-  "x-news-wangan-yearend-1205": ["1-ichiran.jpg", "2-comiket.jpg", "3-daibaku.jpg", "4-momoiro.jpg", "5-tsukiji.jpg", "6-washington.jpg"],
+  // "x-news-wangan-yearend-1205": ["1-ichiran.jpg", "2-comiket.jpg", "3-daibaku.jpg", "4-momoiro.jpg", "5-tsukiji.jpg", "6-washington.jpg"], は投稿済み（2026-12）。2026-12-29 にページの容量（16MB）のため外した。戻すときは page.html の同じ組も戻す
   "tokyo-garden-theater-owarai-2026-12": ["x1-official.jpg", "x2-point.jpg", "x3-first.jpg", "x4-second.jpg", "x5-added.jpg"],
   "ariake-garden-christmas-workshops-2026-12": ["x1-official.jpg", "x2-steps.jpg", "x3-cookie.jpg"],
   "kani-tsuhan-kaitougo-tanka-2026": ["xv1-shoumi-calc.jpg", "xv2-shoumi-4.jpg"],
