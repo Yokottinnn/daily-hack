@@ -1,6 +1,6 @@
 # もしもアフィリエイト（asp-sync）
 
-生成: **2026-12-28T21:12:06.206Z**
+生成: **2026-12-29T21:12:04.042Z**
 
 - ログイン: **できている**
 - 最終 URL: https://af.moshimo.com/af/shop/index
@@ -13,7 +13,6 @@
 | 提携中 | https://af.moshimo.com/af/shop/promotion/search?apply_status=2 |
 | 狙い目！プロモーション | https://af.moshimo.com/af/shop/interview/index |
 | ソーシャルグッドリンク特集 | https://af.moshimo.com/af/shop/special/socialgood-link |
-| テックリンクス｜システム開発サービスの契約完了 | https://af.moshimo.com/af/shop/promotion/detail?promotion_id=7947&shop_site_id= |
 | かんたんリンク | https://af.moshimo.com/af/shop/service/easy-link-card |
 | Instagramでアフィリエイトリンクを掲載する方法 | https://af.moshimo.com/af/shop/support/instagram/how-to |
 | 検索連動型広告、ディスプレイ広告／SNS広告 出稿ガイドライン | https://af.moshimo.com/af/shop/support/ppcGuideline |
