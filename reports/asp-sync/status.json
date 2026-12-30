@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:12:04.042Z",
+  "generated": "2026-12-30T21:12:06.251Z",
   "providers": {
     "a8": {
       "name": "A8.net",
@@ -156,7 +156,7 @@
           ]
         }
       ],
-      "menus": 14
+      "menus": 15
     },
     "rakuten": {
       "name": "楽天アフィリエイト",
