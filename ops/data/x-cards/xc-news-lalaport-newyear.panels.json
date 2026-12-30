@@ -1,24 +1,40 @@
 {
-  "_note": "2026-12-22 毎日の候補づくり（湾岸ニュース）。1枚目は公式の画像を加工せず（ぼかし余白）、2枚目は自作の一覧。出所は ALT に書く。",
-  "imageBase": "public/images/xc-news-lalaport-newyear",
-  "out": "public/images/xc-news-lalaport-newyear/x",
-  "theme": "ink",
-  "panels": [
-    {
-      "file": "1-official.jpg",
-      "kind": "html",
-      "noHeader": true,
-      "html": "<div class=\"ey\"><img class=\"bgb\" src=\"lottery-poster.jpg\" alt=\"\"><img class=\"fg\" src=\"lottery-poster.jpg\" alt=\"\"></div>",
-      "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.7)}\n.fg{position:absolute;left:20px;top:20px;width:1040px;height:1040px;object-fit:contain;border-radius:28px}",
-      "alt": "アーバンドック ららぽーと豊洲の新春1000本引き抽選会の公式の案内画像。画像：アーバンドック ららぽーと豊洲 公式サイト（© 三井不動産）"
-    },
-    {
-      "file": "2-list.jpg",
-      "kind": "html",
-      "noHeader": true,
-      "html": "<div class=\"w\"><div class=\"k\">年末年始のららぽーと豊洲</div><div class=\"t\">元日も<em>開いてる</em></div><div class=\"r\"><div class=\"d\">12/31（木）</div><div class=\"m\"><img class=\"bg\" src=\"countdown.jpg\" alt=\"\"><b>10〜18時</b><span>物販・サービスの営業時間</span></div></div><div class=\"r\"><div class=\"d\">1/1（金）</div><div class=\"m\"><img class=\"bg\" src=\"countdown.jpg\" alt=\"\"><b>10〜19時（元日）</b><span>物販・サービスの営業時間</span></div></div><div class=\"r\"><div class=\"d\">1/2（土）</div><div class=\"m\"><img class=\"bg\" src=\"lottery.jpg\" alt=\"\"><b>通常営業</b><span>1000本引きは1/2・3の各日先着500名・5,000円・末等でも5,500円分</span></div></div><div class=\"r\"><div class=\"d\">1/1〜1/11</div><div class=\"m\"><img class=\"bg\" src=\"bargain.jpg\" alt=\"\"><b>ららぽーとバーゲン</b><span>1月11日まで</span></div></div><div class=\"f\">整理券は各日8:30から。徹夜・早朝の待機は禁止。公式で2026年12月に確認</div></div>",
-      "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:52px 56px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:16px 0 26px;font-size:54px;font-weight:900;line-height:1.2}.t em{font-style:normal;color:#FF7FAF}\n.r{flex:1;display:flex;gap:0;background:#3a2331;border-radius:22px;margin-bottom:18px;overflow:hidden}\n.d{flex:0 0 250px;width:250px;background:#F5C518;color:#2A1923;font-size:34px;font-weight:900;white-space:nowrap;display:flex;align-items:center;justify-content:center;text-align:center}\n.m{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;padding:14px 40px 14px 36px;font-size:28px;font-weight:700;line-height:1.5;overflow:hidden}\n.m .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.30}\n.m::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,25,35,.80),rgba(42,25,35,.55))}\n.m>*:not(.bg){position:relative;z-index:1}.m b{display:block;font-size:34px;color:#FF7FAF;margin-bottom:4px}\n.f{margin-top:2px;font-size:21px;font-weight:600;color:#f0dfe7}",
-      "alt": "アーバンドック ららぽーと豊洲の年末年始の営業時間。12月31日10〜18時、1月1日10〜19時、1月2日から通常営業。新春1000本引きは1月2日・3日の各日先着500名・参加費5,000円・末等でも5,500円分の券。ららぽーとバーゲンは1月1日〜11日。整理券は各日8:30から。公式サイトの情報に記事の内容を足して作成"
-    }
-  ]
+ "_note": "2026-12-22 毎日の候補づくり（湾岸ニュース）。1枚目は公式の画像を加工せず（ぼかし余白）、2枚目は自作の一覧。出所は ALT に書く。",
+ "imageBase": "public/images/xc-news-lalaport-newyear",
+ "out": "public/images/xc-news-lalaport-newyear/x",
+ "theme": "ink",
+ "panels": [
+  {
+   "file": "1-official.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"ey\"><img class=\"bgb\" src=\"lottery-poster.jpg\" alt=\"\"><img class=\"fg\" src=\"lottery-poster.jpg\" alt=\"\"></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.ey{position:relative;height:1080px;overflow:hidden;background:#111}\n.bgb{position:absolute;left:-60px;top:-60px;width:1200px;height:1200px;object-fit:cover;filter:blur(34px) brightness(.7)}\n.fg{position:absolute;left:20px;top:20px;width:1040px;height:1040px;object-fit:contain;border-radius:28px}",
+   "alt": "アーバンドック ららぽーと豊洲の新春1000本引き抽選会の公式の案内画像。画像：アーバンドック ららぽーと豊洲 公式サイト（© 三井不動産）"
+  },
+  {
+   "file": "2-list.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">年末年始のららぽーと豊洲</div><div class=\"t\">元日も<em>開いてる</em></div><div class=\"r\"><div class=\"d\">12/31（木）</div><div class=\"m\"><img class=\"bg\" src=\"countdown.jpg\" alt=\"\"><b>10〜18時</b><span>物販・サービスの営業時間</span></div></div><div class=\"r\"><div class=\"d\">1/1（金）</div><div class=\"m\"><img class=\"bg\" src=\"countdown.jpg\" alt=\"\"><b>10〜19時（元日）</b><span>物販・サービスの営業時間</span></div></div><div class=\"r\"><div class=\"d\">1/2（土）</div><div class=\"m\"><img class=\"bg\" src=\"lottery.jpg\" alt=\"\"><b>通常営業</b><span>1000本引きは1/2・3の各日先着500名・5,000円・末等でも5,500円分</span></div></div><div class=\"r\"><div class=\"d\">1/1〜1/11</div><div class=\"m\"><img class=\"bg\" src=\"bargain.jpg\" alt=\"\"><b>ららぽーとバーゲン</b><span>1月11日まで</span></div></div><div class=\"f\">整理券は各日8:30から。徹夜・早朝の待機は禁止。公式で2026年12月に確認</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:52px 56px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:30px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:6px 22px}\n.t{margin:16px 0 26px;font-size:54px;font-weight:900;line-height:1.2}.t em{font-style:normal;color:#FF7FAF}\n.r{flex:1;display:flex;gap:0;background:#3a2331;border-radius:22px;margin-bottom:18px;overflow:hidden}\n.d{flex:0 0 250px;width:250px;background:#F5C518;color:#2A1923;font-size:34px;font-weight:900;white-space:nowrap;display:flex;align-items:center;justify-content:center;text-align:center}\n.m{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;padding:14px 40px 14px 36px;font-size:28px;font-weight:700;line-height:1.5;overflow:hidden}\n.m .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.30}\n.m::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,25,35,.80),rgba(42,25,35,.55))}\n.m>*:not(.bg){position:relative;z-index:1}.m b{display:block;font-size:34px;color:#FF7FAF;margin-bottom:4px}\n.f{margin-top:2px;font-size:21px;font-weight:600;color:#f0dfe7}",
+   "alt": "アーバンドック ららぽーと豊洲の年末年始の営業時間。12月31日10〜18時、1月1日10〜19時、1月2日から通常営業。新春1000本引きは1月2日・3日の各日先着500名・参加費5,000円・末等でも5,500円分の券。ららぽーとバーゲンは1月1日〜11日。整理券は各日8:30から。公式サイトの情報に記事の内容を足して作成"
+  },
+  {
+   "file": "3-fuku.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">ららぽーと豊洲 公式のお知らせ</div><div class=\"t\">年始の<em>福袋・初売り</em></div><div class=\"g\"><div class=\"c\"><img src=\"photos/kerastase.jpg\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>12/26〜1/7</i>ケラスターゼ福袋 <s>14,500円・24,800円</s>（限定10・5セット）</div></div><div class=\"c\"><img src=\"photos/sabon.jpg\" alt=\"\" style=\"object-position:50% 60%\"><div class=\"lb\"><i>1/1 10時〜</i>SABONの福袋（フルーツギャザリング）</div></div><div class=\"c\"><img src=\"photos/akachan-fuku.jpg\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>12/26〜1/3</i>アカチャンホンポの福袋（出産準備セット）</div></div><div class=\"c\"><img src=\"photos/akachan-hatsuuri.jpg\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>1/1〜1/11</i>アカチャンホンポの初売り</div></div><div class=\"c\"><img src=\"photos/fennel-scratch.png\" alt=\"\" style=\"object-position:50% 30%\"><div class=\"lb\"><i>1/1〜1/3</i>FENNEL お年玉スクラッチ <s>1,000円・2,000円OFF</s></div></div><div class=\"c tx\"><b>グローバルワーク<br>お正月限定アイテム</b><span>お年玉つきで、次回に使える<b style=\"color:#F5C518;font-size:34px\"> 20%OFF</b>クーポン（2/28まで）</span></div></div><div class=\"f\">各店舗のお知らせ（2026年12月）。数量限定・なくなり次第終了。年始の営業日は店舗ごとに違う</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:26px 28px 18px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:24px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:4px 18px}\n.t{margin:8px 0 12px;font-size:42px;font-weight:900;line-height:1.15}.t em{font-style:normal;color:#FF7FAF}\n.g{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:12px;min-height:0}\n.c{position:relative;border-radius:16px;overflow:hidden;background:#3a2331;min-height:0;display:flex;flex-direction:column}\n.c img{flex:1;min-height:0;width:100%;object-fit:cover;background:#fff}\n.c .lb{flex:0 0 auto;padding:8px 14px 10px;background:#1E1219;font-size:23px;font-weight:900;line-height:1.28}\n.c .lb i{display:inline-block;font-style:normal;font-size:20px;color:#2A1923;background:#F5C518;border-radius:8px;padding:1px 9px;margin-right:8px;vertical-align:2px}\n.c .lb s{text-decoration:none;color:#FF9FBF}\n.c.tx{display:flex;flex-direction:column;justify-content:center;padding:18px 20px;background:linear-gradient(135deg,#C8102E,#8E0A1F)}\n.c.tx b{font-size:34px;line-height:1.25}.c.tx span{font-size:23px;font-weight:700;margin-top:8px;opacity:.95}\n.f{font-size:15px;font-weight:600;color:#f0dfe7;margin-top:8px}",
+   "alt": "ららぽーと豊洲 公式のお知らせから、年始の福袋・初売り。ケラスターゼ福袋（12/26〜1/7、14,500円・24,800円、限定10・5セット）、SABONの福袋（フルーツギャザリング、1/1 10時から）、アカチャンホンポの福袋（12/26〜1/3）と初売り（1/1〜1/11）、FENNELのお年玉スクラッチ（1/1〜1/3、1,000円・2,000円OFF）、グローバルワークのお正月限定アイテム（次回に使える20%OFFクーポン）。画像は各店の公式の告知画像（ららぽーと豊洲のショップニュース）"
+  },
+  {
+   "file": "4-sale.jpg",
+   "kind": "html",
+   "noHeader": true,
+   "html": "<div class=\"w\"><div class=\"k\">ららぽーと豊洲 公式のお知らせ</div><div class=\"t\">年末年始の<em>セール</em></div><div class=\"g\"><div class=\"c\"><img src=\"photos/gifthat.jpg\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>期間限定</i>gifthat アビエイターハット <s>9,900円→4,950円</s>（半額）</div></div><div class=\"c\"><img src=\"photos/gap.jpg\" alt=\"\" style=\"object-position:50% 30%\"><div class=\"lb\"><i>12/26〜12/31</i>GAP 冬物セール <s>最大50%OFF</s></div></div><div class=\"c\"><img src=\"photos/samsonite.jpg\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>〜1/31</i>サムソナイト 対象のスーツケース・ビジネスバッグ <s>25%OFF</s></div></div><div class=\"c\"><img src=\"photos/rayban.png\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>12/25〜1/31</i>Ray-Ban 冬のアイウェアセール <s>最大50%OFF</s></div></div><div class=\"c\"><img src=\"photos/fennel-sale.jpg\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>12/26〜</i>FENNEL ウィンターセール（新規アプリ入会で1,000円分）</div></div><div class=\"c\"><img src=\"photos/hands.jpg\" alt=\"\" style=\"object-position:50% 40%\"><div class=\"lb\"><i>12/21〜12/31</i>ハンズ 年末大感謝祭</div></div></div><div class=\"f\">各店舗のお知らせ（2026年12月）。一部対象外の商品あり。詳しくは各店で</div></div>",
+   "css": "main{padding:0;height:1080px;display:block}\n.w{height:1080px;background:#2A1923;color:#fff;padding:26px 28px 18px;display:flex;flex-direction:column}\n.k{align-self:flex-start;font-size:24px;font-weight:900;color:#2A1923;background:#F5C518;border-radius:999px;padding:4px 18px}\n.t{margin:8px 0 12px;font-size:42px;font-weight:900;line-height:1.15}.t em{font-style:normal;color:#FF7FAF}\n.g{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:12px;min-height:0}\n.c{position:relative;border-radius:16px;overflow:hidden;background:#3a2331;min-height:0;display:flex;flex-direction:column}\n.c img{flex:1;min-height:0;width:100%;object-fit:cover;background:#fff}\n.c .lb{flex:0 0 auto;padding:8px 14px 10px;background:#1E1219;font-size:23px;font-weight:900;line-height:1.28}\n.c .lb i{display:inline-block;font-style:normal;font-size:20px;color:#2A1923;background:#F5C518;border-radius:8px;padding:1px 9px;margin-right:8px;vertical-align:2px}\n.c .lb s{text-decoration:none;color:#FF9FBF}\n.c.tx{display:flex;flex-direction:column;justify-content:center;padding:18px 20px;background:linear-gradient(135deg,#C8102E,#8E0A1F)}\n.c.tx b{font-size:34px;line-height:1.25}.c.tx span{font-size:23px;font-weight:700;margin-top:8px;opacity:.95}\n.f{font-size:15px;font-weight:600;color:#f0dfe7;margin-top:8px}",
+   "alt": "ららぽーと豊洲 公式のお知らせから、年末年始のセール。gifthat アビエイターハット9,900円が4,950円、GAP 12/26〜12/31 最大50%OFF、サムソナイト 〜1/31 25%OFF、Ray-Ban 12/25〜1/31 最大50%OFF、FENNEL ウィンターセール、ハンズ 年末大感謝祭 12/21〜12/31。画像は各店の公式の告知画像（ららぽーと豊洲のショップニュース）"
+  }
+ ]
 }
