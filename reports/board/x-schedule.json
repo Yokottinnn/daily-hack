@@ -1,22 +1,6 @@
 {
-  "generated": "2026-12-29T22:01:39.187Z",
+  "generated": "2026-12-30T22:02:13.866Z",
   "posts": [
-    {
-      "id": "x-news-20261223-teamlab-shuttle",
-      "scheduled_at": "2026-12-23T11:53:00+09:00",
-      "kind": "thread",
-      "slug": "20261223-teamlab-shuttle",
-      "text": "東京駅からチームラボ豊洲まで、無料のバスが走るの知ってた？😏 12/14（月）",
-      "status": "posted"
-    },
-    {
-      "id": "x-blog-20261223-jleague-attendance",
-      "scheduled_at": "2026-12-23T19:57:00+09:00",
-      "kind": "thread",
-      "slug": "20261223-jleague-attendance",
-      "text": "Jリーグの浦和の観客員数は1試合平均37,350人よ。プロ野球12球団の平均（3",
-      "status": "posted"
-    },
     {
       "id": "x-news-20261224-chuo-gomi",
       "scheduled_at": "2026-12-24T20:43:00+09:00",
@@ -42,14 +26,6 @@
       "status": "posted"
     },
     {
-      "id": "x-news-20261230-lalaport-newyear",
-      "scheduled_at": "2026-12-30T12:06:00+09:00",
-      "kind": "thread",
-      "slug": "20261230-lalaport-newyear",
-      "text": "アーバンドック ららぽーと豊洲、元日も開いてるわよ。 12/31（木）は10〜1",
-      "status": "reserved"
-    },
-    {
       "id": "x-news-20261231-ariake-shinshun-300",
       "scheduled_at": "2026-12-31T12:02:00+09:00",
       "kind": "thread",
@@ -63,6 +39,14 @@
       "kind": "thread",
       "slug": "social-20270101-newyear",
       "text": "あけましておめでとう🎍 2027年も、あんたの損は見逃さないわよ。 5月はフォ",
+      "status": "reserved"
+    },
+    {
+      "id": "x-blog-20270102-dept-store-ranking",
+      "scheduled_at": "2027-01-02T12:13:00+09:00",
+      "kind": "thread",
+      "slug": "20270102-dept-store-ranking",
+      "text": "日本でいちばん売れる百貨店は、伊勢丹新宿本店。1年で4,250億円よ。 ・1位 ",
       "status": "reserved"
     }
   ]
