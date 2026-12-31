@@ -1,14 +1,6 @@
 {
-  "generated": "2026-12-30T22:02:13.866Z",
+  "generated": "2026-12-31T22:02:02.279Z",
   "posts": [
-    {
-      "id": "x-news-20261224-chuo-gomi",
-      "scheduled_at": "2026-12-24T20:43:00+09:00",
-      "kind": "thread",
-      "slug": "20261224-chuo-gomi",
-      "text": "中央区の年末年始のごみ、もう間に合わない日と、まだ間に合う日を町ごとに並べたわ。",
-      "status": "posted"
-    },
     {
       "id": "x-news-20261227-wangan-week-1227",
       "scheduled_at": "2026-12-27T20:11:00+09:00",
@@ -31,7 +23,7 @@
       "kind": "thread",
       "slug": "20261231-ariake-shinshun-300",
       "text": "有明ガーデンの新春300本引き、元日から3日間よ。 5,000円で、6,000円",
-      "status": "reserved"
+      "status": "posted"
     },
     {
       "id": "x-social-20270101-newyear",
