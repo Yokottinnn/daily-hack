@@ -28,7 +28,7 @@
       "label": "言語数"
     }
   ],
-  "pricesCheckedAt": "2026-12-30T21:46:43.206Z",
+  "pricesCheckedAt": "2026-12-31T21:46:28.687Z",
   "items": [
     {
       "id": "plaud-note-pro",
@@ -157,7 +157,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "イルーナ本舗",
-        "checkedAt": "2026-12-30T21:46:43.206Z"
+        "checkedAt": "2026-12-31T21:46:28.687Z"
       },
       "amazon": {
         "keyword": "PLAUD NOTE ボイスレコーダー",
@@ -220,7 +220,7 @@
         "reviewAverage": 4.46,
         "reviewCount": 13,
         "shop": "トレテク!ソフトバンクセレクション",
-        "checkedAt": "2026-12-30T21:46:43.206Z"
+        "checkedAt": "2026-12-31T21:46:28.687Z"
       },
       "amazon": {
         "keyword": "PLAUD NotePin S",
@@ -270,14 +270,14 @@
           "フィルム",
           "アウトレット"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/nottamemo-y/y-notta-memo-cc-32g.html",
-        "price": 21600,
+        "url": "https://store.shopping.yahoo.co.jp/y-kojima/0860013896409.html",
+        "price": 18700,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": null,
-        "reviewCount": 0,
-        "shop": "Notta Memo 公式 Yahoo!店",
-        "checkedAt": "2026-12-30T21:46:43.206Z"
+        "reviewAverage": 4.22,
+        "reviewCount": 9,
+        "shop": "コジマYahoo!店",
+        "checkedAt": "2026-12-31T21:46:28.687Z"
       },
       "amazon": {
         "keyword": "Notta Memo",
@@ -324,14 +324,14 @@
           "ケース",
           "フィルム"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/nottamemo-y/y-notta-memo-pro.html",
-        "price": 29700,
+        "url": "https://store.shopping.yahoo.co.jp/y-kojima/4595430577216.html",
+        "price": 25300,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 5,
-        "reviewCount": 3,
-        "shop": "Notta Memo 公式 Yahoo!店",
-        "checkedAt": "2026-12-30T21:46:43.206Z"
+        "reviewAverage": null,
+        "reviewCount": 2,
+        "shop": "コジマYahoo!店",
+        "checkedAt": "2026-12-31T21:46:28.687Z"
       },
       "amazon": {
         "keyword": "Notta Memo Pro",
@@ -374,7 +374,7 @@
         "reviewAverage": 4.11,
         "reviewCount": 9,
         "shop": "ヤマダデンキ Yahoo!店",
-        "checkedAt": "2026-12-30T21:46:43.206Z"
+        "checkedAt": "2026-12-31T21:46:28.687Z"
       },
       "amazon": {
         "keyword": "オートメモ S AMSWH",
