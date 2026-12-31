@@ -1,6 +1,6 @@
 # 楽天アフィリエイト（asp-sync）
 
-生成: **2026-12-30T21:12:06.251Z**
+生成: **2026-12-31T21:12:06.207Z**
 
 - ログイン: **できている**
 - 最終 URL: https://affiliate.rakuten.co.jp/report/summary
@@ -13,7 +13,6 @@
 | レポート | https://affiliate.rakuten.co.jp/report?l-id=af_header_mypage_02 |
 | レポート | https://affiliate.rakuten.co.jp/report/summary?l-id=af_header_mypage_02 |
 | サイト情報の登録 | https://affiliate.rakuten.co.jp/user/sites?l-id=af_header_mypage_03 |
-| 2026年12月1日(火) 【12月応募開始】SNSリンク別レポートキャンペーン | https://affiliate.rakuten.co.jp/info/#20261201 |
 | レポート | https://affiliate.rakuten.co.jp/report/summary?l-id=af_footer_mypage_02 |
 | サイト情報の登録 | https://affiliate.rakuten.co.jp/user/sites?l-id=af_footer_mypage_03 |
 
@@ -54,10 +53,9 @@ SNSでの紹介方法
 ログアウト
 トップページ
 アフィリエイトレポート
-2026年12月1日(火) 【12月応募開始】SNSリンク別レポートキャンペーン
 ショップ別
 注文明細
-クリック数 725
+クリック数 695
 売上件数 未確定 1
 CVR 0.14%
 売上金額
