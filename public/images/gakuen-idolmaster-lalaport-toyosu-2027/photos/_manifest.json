@@ -1,0 +1,5 @@
+{
+ "keyvisual.jpg": {"page": "https://gkms.remoment.jp/", "credit": "「学園アイドルマスター × 三井ショッピングパーク ららぽーと」キービジュアル（公式サイト mv_pc）", "rights": "THIS IDOLM@STER™& ©Bandai Namco Entertainment Inc.／RE:MOMENT STORE", "fetched": "2027-01-02"},
+ "goods.jpg": {"page": "https://gkms.remoment.jp/", "credit": "POP UP STORE 商品一覧（公式サイト itemlist0）", "rights": "THE IDOLM@STER™& ©Bandai Namco Entertainment Inc.", "fetched": "2027-01-02"},
+ "eyecatch.jpg": {"page": "https://gkms.remoment.jp/", "credit": "keyvisual.jpg を gen-news-cover.py で 1600×900 に切り取ったもの", "rights": "同上", "fetched": "2027-01-02"}
+}
