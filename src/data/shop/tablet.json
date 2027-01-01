@@ -24,7 +24,7 @@
       "label": "重さ"
     }
   ],
-  "pricesCheckedAt": "2026-12-31T21:46:28.687Z",
+  "pricesCheckedAt": "2027-01-01T21:46:53.444Z",
   "items": [
     {
       "id": "ipad-a16",
@@ -110,14 +110,14 @@
           "エアー",
           "ミニ"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017122.html",
-        "price": 75824,
+        "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017124.html",
+        "price": 78520,
         "shippingFree": true,
         "point": 0,
-        "reviewAverage": 4,
-        "reviewCount": 10,
+        "reviewAverage": 5,
+        "reviewCount": 3,
         "shop": "愛グループヤフー店",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Apple iPad A16 11インチ",
@@ -204,14 +204,14 @@
           "mini",
           "Pro"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/janpara/108217464-222.html",
-        "price": 110980,
+        "url": "https://store.shopping.yahoo.co.jp/janpara/96120605-96.html",
+        "price": 112980,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "じゃんぱら Yahoo!店",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Apple iPad Air M4 11インチ",
@@ -296,14 +296,14 @@
           "A17",
           "Air"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/mobilestation/wi-ipadmini8128gb-k-s-7jk0.html",
-        "price": 108980,
+        "url": "https://store.shopping.yahoo.co.jp/janpara/38064908-38.html",
+        "price": 112980,
         "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
-        "shop": "モバステ",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "shop": "じゃんぱら Yahoo!店",
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Apple iPad mini A20 Pro",
@@ -401,7 +401,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "うさぎのほっぺ",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Galaxy Tab A11+ SM-X230",
@@ -493,7 +493,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ツクモ パソコン Yahoo!店",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Xiaomi Pad 8",
@@ -581,13 +581,13 @@
           "SIMフリー"
         ],
         "url": "https://store.shopping.yahoo.co.jp/y-kojima/6932554401689.html",
-        "price": 2470,
+        "price": 2564,
         "shippingFree": false,
         "point": 0,
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "コジマYahoo!店",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "REDMI Pad 2 9.7",
@@ -683,7 +683,7 @@
         "reviewAverage": null,
         "reviewCount": null,
         "shop": null,
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Fire HD 10 タブレット",
