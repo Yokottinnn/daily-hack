@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:12:06.207Z",
+  "generated": "2027-01-01T21:12:06.829Z",
   "providers": {
     "a8": {
       "name": "A8.net",
@@ -103,71 +103,17 @@
     },
     "vc": {
       "name": "バリューコマース",
-      "loggedIn": true,
+      "loggedIn": false,
       "needsHuman": false,
-      "credentialsInKeychain": true,
-      "reason": "",
-      "autoLoginTried": true,
-      "url": "https://aff.valuecommerce.ne.jp/home",
-      "title": "ダッシュボード | アフィリエイト管理画面",
-      "loginSteps": [
-        {
-          "label": "パスワードを打った直後",
-          "url": "https://aff.valuecommerce.ne.jp/",
-          "ins": [
-            "email:login_form[emailAddress]=24文字",
-            "password:login_form[encryptedPasswd]=15文字",
-            "checkbox:login_form[remember]=1文字"
-          ],
-          "msgs": [],
-          "btns": [
-            "button「ログイン」",
-            "a「パスワードをリセット」",
-            "a「個人情報保護方針」",
-            "a「管理画面ガイド」",
-            "a「ヘルプ」",
-            "a「ステップアップガイド」",
-            "a「イベント・セミナー情報」",
-            "a「特集・キャンペーン」",
-            "a「よくあるご質問」",
-            "a「お問い合わせ」",
-            "a「アフィリエイトサイト運営者利用規」",
-            "a「アフィリエイト運営ポリシー」"
-          ]
-        },
-        {
-          "label": "パスワードを送ったあと",
-          "url": "https://aff.valuecommerce.ne.jp/mfa/promotion",
-          "ins": [],
-          "msgs": [],
-          "btns": [
-            "a「後で設定」",
-            "a「2要素認証を有効化」"
-          ]
-        },
-        {
-          "label": "さらに 4 秒後",
-          "url": "https://aff.valuecommerce.ne.jp/mfa/promotion",
-          "ins": [],
-          "msgs": [],
-          "btns": [
-            "a「後で設定」",
-            "a「2要素認証を有効化」"
-          ]
-        }
-      ],
-      "menus": 14
+      "credentialsInKeychain": false,
+      "reason": "失敗: Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://aff.valuecommerce.ne.jp/\nCall log:\n  - navigating to \"https://aff.valuecommerce.ne.jp/\", waiting until \""
     },
     "rakuten": {
       "name": "楽天アフィリエイト",
-      "loggedIn": true,
+      "loggedIn": false,
       "needsHuman": false,
-      "credentialsInKeychain": true,
-      "reason": "",
-      "url": "https://affiliate.rakuten.co.jp/report/summary",
-      "title": "【楽天アフィリエイト】 - レポート",
-      "affiliateIds": [],
-      "menus": 5
+      "credentialsInKeychain": false,
+      "reason": "失敗: Error: page.goto: Navigation to \"https://affiliate.rakuten.co.jp/report/summary\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall lo"
     }
   }
 }
