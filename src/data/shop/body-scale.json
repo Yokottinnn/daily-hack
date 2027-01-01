@@ -20,7 +20,7 @@
       "label": "アプリ"
     }
   ],
-  "pricesCheckedAt": "2026-12-31T21:46:28.687Z",
+  "pricesCheckedAt": "2027-01-01T21:46:53.444Z",
   "items": [
     {
       "id": "tanita-rd-917l",
@@ -78,7 +78,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "D-SHOP ONE",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "タニタ インナースキャンデュアル RD-917L",
@@ -134,14 +134,14 @@
           "フィルム",
           "セット"
         ],
-        "url": "https://store.shopping.yahoo.co.jp/excellar-plus/1100065337.html",
-        "price": 17400,
-        "shippingFree": false,
+        "url": "https://store.shopping.yahoo.co.jp/murauchi3/4904785196032.html",
+        "price": 17118,
+        "shippingFree": true,
         "point": 0,
         "reviewAverage": null,
-        "reviewCount": 1,
-        "shop": "エクセラープラス",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "reviewCount": 0,
+        "shop": "NEXT!",
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "タニタ 左右部位別体組成計 BC-623L",
@@ -204,7 +204,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "タニタオンラインショップYahoo!店",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "タニタ 体組成計 BC-774L",
@@ -269,7 +269,7 @@
         "reviewAverage": null,
         "reviewCount": 1,
         "shop": "ソフトバンクセレクション",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Withings Body Smart 体組成計",
@@ -332,7 +332,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "ケーズデンキ Yahoo!ショップ",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "エレコム エクリア 体組成計 HCS-WFS03",
@@ -395,7 +395,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "TKネットショップ",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "オムロン 体重体組成計 KRD-703T",
@@ -458,7 +458,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "MONAKA-STORE",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "オムロン 体重体組成計 KRD-603T2",
@@ -529,7 +529,7 @@
         "reviewAverage": null,
         "reviewCount": 0,
         "shop": "Xiaomi公式ストア",
-        "checkedAt": "2026-12-31T21:46:28.687Z"
+        "checkedAt": "2027-01-01T21:46:53.444Z"
       },
       "amazon": {
         "keyword": "Xiaomi 体組成計 S400",
