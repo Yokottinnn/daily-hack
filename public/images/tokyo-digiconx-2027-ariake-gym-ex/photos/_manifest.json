@@ -1,0 +1,16 @@
+{
+ "og.jpg": {
+  "src": "https://xr-meta-biz.tokyo/assets/images/common/og_image.jpg",
+  "page": "https://xr-meta-biz.tokyo/",
+  "credit": "TOKYO DIGICONX 2027 公式サイトのキービジュアル（OGP）",
+  "rights": "XR・メタバース等産業展実行委員会",
+  "fetched": "2026-12-31"
+ },
+ "uni-one.jpg": {
+  "src": "https://xr-meta-biz.tokyo/assets/images/experience/e-uni-one.jpg",
+  "page": "https://xr-meta-biz.tokyo/",
+  "credit": "TOKYO DIGICONX 2027 公式サイトの体験企画「UNI-ONE × AR」の画像",
+  "rights": "XR・メタバース等産業展実行委員会",
+  "fetched": "2026-12-31"
+ }
+}
