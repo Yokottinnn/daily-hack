@@ -1,0 +1,4 @@
+{
+ "stage.jpg": {"page": "https://www.kcf.or.jp/toyosu/event/detail/?id=9795", "credit": "歌劇「ウェルテル」の公演ページに掲載の舞台写真（江東区豊洲文化センター）", "rights": "江東区豊洲文化センター／江東オペラ", "fetched": "2027-01-02"},
+ "eyecatch.jpg": {"page": "https://www.kcf.or.jp/toyosu/event/detail/?id=9795", "credit": "stage.jpg を gen-news-cover.py で 1600×900 に切り取ったもの", "rights": "同上", "fetched": "2027-01-02"}
+}
