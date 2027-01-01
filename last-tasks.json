@@ -1,4 +1,3 @@
 [
-      {"task": "x797-read-queue-0101.sh", "rc": 0, "out": "# 予約キューの状態（2027-01-01 16:50:45 JST・読むだけ・$0） ``` x-news-20261227-wangan-week-1227 | posted | 2026-12-27T11:11:00.000Z | 2137144613794374018 x-blog-20261229-fukubukuro-matome | posted | 2026-12-29T12:07:00.000Z | 2137883855000662036 x-news-20261230-lalaport-newyear | su"},
-      {"task": "x798-read-target-2138835700.sh", "rc": 0, "out": "- 失敗: TimeoutError: page.waitForSelector: Timeout 12000ms exceeded. Call log:   - waiting for locator('art  何も押していない。LLM 不使用・$0。"}
+      {"task": "x799-read-target-2138835700.sh", "rc": 0, "out": "```text あけましておめでとう🎍 2027年も、あんたの損は見逃さないわよ。  5月はフォロワー19人�"}
   ]
