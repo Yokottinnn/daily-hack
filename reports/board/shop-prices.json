@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T21:46:28.687Z",
+ "generatedAt": "2027-01-01T21:46:53.444Z",
  "keys": {
   "rakuten": true,
   "rakutenAccessKey": false,
@@ -32,14 +32,14 @@
     "yahoo": {
      "found": true,
      "candidates": 23,
-     "name": "レイバン Ray-Ban RayBan RW7001 2077 50 54 レイバンMETA メタ GEN2 第2世代 メガネ BLAYZER OPTICS ブレイザーオプティクス  伊達メガネ 眼鏡 AIグラス",
-     "url": "https://store.shopping.yahoo.co.jp/upup/10044010.html",
+     "name": "レイバンメタ Ray-Ban META GEN2 GLASSES SCRIBER OPTICS レイバン メタ スクライバー RW7002 2000 49 メガネ 純正 対応 度数付き 対応",
+     "url": "https://store.shopping.yahoo.co.jp/thats-net/rw7002-2000-49.html",
      "price": 82500,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "ワッツアップ",
+     "shop": "メガネ・サングラスのThats",
      "net": 82500
     }
    },
@@ -198,15 +198,15 @@
     "yahoo": {
      "found": true,
      "candidates": 2,
-     "name": "【1月上旬から中旬頃発送予定】VeSync COSORI TurboBlaze 6.0L ノンフライヤー コンボ DC601 CAF-DC601-KJPR ブラック 串ラックセット付 エアフライヤー 6L",
-     "url": "https://store.shopping.yahoo.co.jp/digital7/0810123674169.html",
-     "price": 19800,
+     "name": "COSORI TurboBlaze 6.0L ノンフライヤー ホワイト （9つの調理モード搭載 電気フライヤー エアフライヤー コソリ）",
+     "url": "https://store.shopping.yahoo.co.jp/smart-kitchen/s1001243302.html",
+     "price": 20980,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 2,
-     "shop": "トキワダイレクト ヤフー店",
-     "net": 19800
+     "reviewCount": 1,
+     "shop": "SmartKitchen",
+     "net": 20980
     }
    },
    "braun-hf3030jbk": {
@@ -238,7 +238,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 18,
+     "candidates": 19,
      "name": "【1〜2日で発送】COSORI コソリ ノンフライヤー 4.7L CAF-L501-KJP グレー 最高温230℃/北海道・沖縄以外 送料無料",
      "url": "https://store.shopping.yahoo.co.jp/bright-treasure/0810043375757.html",
      "price": 12390,
@@ -263,7 +263,7 @@
      "shippingFree": true,
      "point": 0,
      "reviewAverage": 4.73,
-     "reviewCount": 728,
+     "reviewCount": 729,
      "shop": "良品生活館",
      "net": 8980
     }
@@ -274,16 +274,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 24,
-     "name": "アイリスオーヤマ(Iris Ohyama) アイリスオーヤマ FV-M30A-C 過熱水蒸気エア フライヤー スチームモード搭載 冷凍食品対応 アイボリー",
-     "url": "https://store.shopping.yahoo.co.jp/onesmart/4967576809078.html",
-     "price": 10063,
+     "candidates": 17,
+     "name": "【ＷＥＢ限定】アイリスオーヤマ FV-M30A-C 過熱水蒸気エア フライヤー スチームモード搭載 冷凍食品対応 アイボリー",
+     "url": "https://store.shopping.yahoo.co.jp/yamada-denki/6614433012.html",
+     "price": 10465,
      "shippingFree": true,
      "point": 0,
-     "reviewAverage": null,
-     "reviewCount": 0,
-     "shop": "ワンズマートYahoo!ショッピング店",
-     "net": 10063
+     "reviewAverage": 4.62,
+     "reviewCount": 13,
+     "shop": "ヤマダデンキ Yahoo!店",
+     "net": 10465
     }
    },
    "yamazen-yah-ac120": {
@@ -330,16 +330,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 4,
-     "name": "TANITA 左右部位別体組成計 BC-623L メタリックブルー",
-     "url": "https://store.shopping.yahoo.co.jp/excellar-plus/1100065337.html",
-     "price": 17400,
-     "shippingFree": false,
+     "candidates": 6,
+     "name": "TANITA タニタ 左右部位別体組成計 BC-623L メタリックブルー",
+     "url": "https://store.shopping.yahoo.co.jp/murauchi3/4904785196032.html",
+     "price": 17118,
+     "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 1,
-     "shop": "エクセラープラス",
-     "net": 17400
+     "reviewCount": 0,
+     "shop": "NEXT!",
+     "net": 17118
     }
    },
    "tanita-bc-774l": {
@@ -476,7 +476,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 7,
+     "candidates": 8,
      "name": "非常食 アルファ米 白飯 100g 尾西食品 白米 スタンドパック 防災グッズ キャンプ アウトドア [M便 1/4]",
      "url": "https://store.shopping.yahoo.co.jp/bousai/422081.html",
      "price": 348,
@@ -560,7 +560,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 7,
+     "candidates": 8,
      "name": "特典付 正規品10年保証 サムソナイト スーツケース Samsonite ミンター MINTER スピナー55 キャリーケース 機内持ち込み S 33L 1泊 2泊 HH5-001",
      "url": "https://store.shopping.yahoo.co.jp/galleria-onlineshop/sam00058.html",
      "price": 63800,
@@ -616,16 +616,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 4,
-     "name": "山善 蓄熱式 湯たんぽ ラビットファー調のふわふわ感触 コードレス 省エネ デスクワーク グレージュ YTY-S401H(GG)",
-     "url": "https://store.shopping.yahoo.co.jp/goodlifemedia/tg47e74bc4bb.html",
-     "price": 3222,
+     "candidates": 5,
+     "name": "[山善] 蓄熱式 湯たんぽ ラビットファー調のふわふわ感触 コードレス 省エネ デスクワーク グレージュ YTY-S401H(GG)",
+     "url": "https://store.shopping.yahoo.co.jp/mitinokugood/2736-022514.html",
+     "price": 2780,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "グッドライフメディアセンター本店",
-     "net": 3222
+     "shop": "みちのくグット ヤフー店",
+     "net": 2780
     }
    },
    "yamazen-yts-m402": {
@@ -895,7 +895,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 11,
+     "candidates": 12,
      "name": "マキタ makita 18V 充電式クリーナ CL287FDZG グレー CL287FDZW ホワイト 本体のみ",
      "url": "https://store.shopping.yahoo.co.jp/shibax/s765704.html",
      "price": 38830,
@@ -933,16 +933,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 29,
+     "candidates": 28,
      "name": "パナソニック 食器洗い乾燥機 SOLOTA NP-TML1-W タンク式 工事不要 コンパクトタイプ パーソナル食洗機 ホワイト",
      "url": "https://store.shopping.yahoo.co.jp/ank-shop/1788155132-3549.html",
-     "price": 20630,
+     "price": 22480,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "アンク",
-     "net": 20630
+     "net": 22480
     }
    },
    "panasonic-np-tsp2": {
@@ -1061,16 +1061,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 4,
-     "name": "【即日発送！※特別価格 限定2台！新品未開封品・日本製/3年保証】●コムテック 前後2カメラ 高精細WQHD370万画素 高性能ドライブレコーダー【ZDR065】●",
-     "url": "https://store.shopping.yahoo.co.jp/daikokuyastore/zdr065.html",
-     "price": 28780,
-     "shippingFree": false,
+     "candidates": 2,
+     "name": "コムテック ドライブレコーダー ZDR065 フロントカメラWQHD 前後STARVIS 2搭載で夜間撮影性能向上 前後2カメラ GPS内蔵 後続車両接近お知らせ 運転支",
+     "url": "https://store.shopping.yahoo.co.jp/harenohi77/b0fdk55flz.html",
+     "price": 36510,
+     "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 2,
-     "shop": "家電問屋 大黒やストア ヤフー店",
-     "net": 28780
+     "reviewCount": 0,
+     "shop": "ハレノヒマーケット",
+     "net": 36510
     }
    },
    "comtec-zdr-851r": {
@@ -1121,8 +1121,8 @@
      "price": 42800,
      "shippingFree": true,
      "point": 0,
-     "reviewAverage": null,
-     "reviewCount": 2,
+     "reviewAverage": 4.67,
+     "reviewCount": 3,
      "shop": "Joshin web",
      "net": 42800
     }
@@ -1169,7 +1169,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 29,
+     "candidates": 30,
      "name": "DVR-DM1200A2-IC ALPINE アルパイン ドライブレコーダー搭載12型デジタルミラー 前後2カメラ録画 純正ミラー交換タイプ/車内用リアカメラ STARVIS2搭載",
      "url": "https://store.shopping.yahoo.co.jp/skydragon/alpine-dvrdm1200a2ic.html",
      "price": 74780,
@@ -1225,16 +1225,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 14,
-     "name": "シャープ ハイブリッド衣類乾燥除湿機 アッシュブラック CV-UH160-H",
-     "url": "https://store.shopping.yahoo.co.jp/jhb-store/4550556190114.html",
-     "price": 62800,
+     "candidates": 13,
+     "name": "衣類乾燥除湿機 シャープ SHARP オールシーズン・ハイブリッド方式 最大除湿能力60Hz：16L/日 50Hz：14L/日 低騒音 CV-UH160-H グレー系/srm",
+     "url": "https://store.shopping.yahoo.co.jp/gioncard/cv-uh160-h.html",
+     "price": 64000,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "JHBストア",
-     "net": 62800
+     "shop": "スーパーぎおん ヤフーショップ",
+     "net": 64000
     }
    },
    "sharp-cv-u71": {
@@ -1243,16 +1243,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 24,
-     "name": "シャープ  SHARP 衣類乾燥除湿機 CV-U71-W ホワイト",
-     "url": "https://store.shopping.yahoo.co.jp/jhb-store/4550556189699.html",
-     "price": 27200,
+     "candidates": 25,
+     "name": "SHARP シャープ 【梱包B級品】衣類乾燥除湿機 コンプレッサー式 プラズマクラスター[除湿能力7.1L/日] CV-U71 W ホワイト",
+     "url": "https://store.shopping.yahoo.co.jp/murauchi/2399001016249.html",
+     "price": 25680,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "JHBストア",
-     "net": 27200
+     "shop": "murauchi.co.jp",
+     "net": 25680
     }
    },
    "mitsubishi-mj-m120zx": {
@@ -1407,7 +1407,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 5,
+     "candidates": 4,
      "name": "ティファール T-fal ラクラ・クッカー ミニ 電気圧力鍋 ホワイト 2.3L CY3401JP 送料無料 / ラクラクッカー コンパクト レシピ付き",
      "url": "https://store.shopping.yahoo.co.jp/somurie/t-fal-282.html",
      "price": 11499,
@@ -1476,13 +1476,13 @@
      "candidates": 30,
      "name": "洗濯機 東芝 TW-137XP6R(W) [ルナホワイト] ★大型家財便 ドライバー2名でご指定の場所までお運び致します。 ※お客様のお手伝いは不要です。",
      "url": "https://store.shopping.yahoo.co.jp/archholesale/1313649.html",
-     "price": 261929,
+     "price": 261599,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "ア-チホ-ルセ-ル",
-     "net": 261929
+     "net": 261599
     }
    },
    "sharp-es-12x2": {
@@ -1512,13 +1512,13 @@
      "candidates": 30,
      "name": "【標準設置料金込】アクア(AQUA) AQW-DX12B-R-K サファイアブラック まっ直ぐドラム ドラム式洗濯乾燥機 右開き 洗濯12kg 乾燥6kg",
      "url": "https://store.shopping.yahoo.co.jp/ebest/iset000006161.html",
-     "price": 251029,
+     "price": 251028,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "イーベスト",
-     "net": 251029
+     "net": 251028
     }
    },
    "sharp-es-8xs1": {
@@ -1621,16 +1621,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 20,
-     "name": "パナソニック 電気毛布 掛け敷き兼用 約200×140cm シングルL 電気かけしき毛布 DB-R41L-D オレンジ",
-     "url": "https://store.shopping.yahoo.co.jp/pc-akindo-y/db-r41l-d.html",
-     "price": 11680,
+     "candidates": 19,
+     "name": "パナソニック(Panasonic) DB-R41L-D オレンジ 電気かけしき毛布 シングルLサイズ",
+     "url": "https://store.shopping.yahoo.co.jp/eccurrent/4550719167373.html",
+     "price": 12254,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "PCあきんどデジタル館",
-     "net": 11680
+     "shop": "ECカレント",
+     "net": 12254
     }
    },
    "koizumi-kdk-60261": {
@@ -1750,15 +1750,15 @@
     "yahoo": {
      "found": true,
      "candidates": 28,
-     "name": "象印 ZOJIRUSHI 電気ケトル 1時間保温搭載 1.0L スレートブラック CK-KA10-BM",
-     "url": "https://store.shopping.yahoo.co.jp/sanrex/ck-ka10-bm.html",
-     "price": 7550,
+     "name": "象印 ZOJIRUSHI 電気ケトル 1時間保温搭載 1.0L ペールホワイト CK-KA10-WM",
+     "url": "https://store.shopping.yahoo.co.jp/sanrex/ck-ka10-wm.html",
+     "price": 7580,
      "shippingFree": true,
      "point": 0,
-     "reviewAverage": null,
-     "reviewCount": 2,
+     "reviewAverage": 4,
+     "reviewCount": 4,
      "shop": "サンサン マーケット",
-     "net": 7550
+     "net": 7580
     }
    },
    "tiger-ptv-a080": {
@@ -1785,7 +1785,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 16,
+     "candidates": 17,
      "name": "バルミューダ 電気ケトル 550ml BALMUDA The Pot バルミューダ ザ・ポット ドリップケトル KPT03JP-WH ホワイト",
      "url": "https://store.shopping.yahoo.co.jp/pc-akindo/kpt03jp-wh.html",
      "price": 15478,
@@ -1859,16 +1859,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 12,
-     "name": "ボーナスストアPlus【美品】ブラウン シリーズ9 Pro+ 9660cc マットブラック メンズシェーバー アルコール洗浄システム付き 4枚刃 BRAUN 本体",
-     "url": "https://store.shopping.yahoo.co.jp/refun/064515.html",
-     "price": 37950,
+     "candidates": 11,
+     "name": "★BRAUN / ブラウン ブラウン シリーズ9 Pro+ 9660cc [マットブラック]【シェーバー】【送料無料】",
+     "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000924170.html",
+     "price": 41040,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 0,
-     "shop": "リファン Yahoo!ショップ",
-     "net": 37950
+     "reviewCount": 1,
+     "shop": "ディーライズ2号",
+     "net": 41040
     }
    },
    "braun-70-n1200s": {
@@ -1975,13 +1975,13 @@
      "candidates": 30,
      "name": "5年保証 マクセルイズミ IZF-V855W-T ブラウン 5枚刃 電動シェーバー 長寿命刃「サステバ」搭載 V8シリーズ USB-C充電/丸洗いOK 往復式 髭剃り 本体",
      "url": "https://store.shopping.yahoo.co.jp/gion/izf-v855w-t.html",
-     "price": 9821,
+     "price": 9809,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": 4.33,
      "reviewCount": 3,
      "shop": "ぎおん",
-     "net": 9821
+     "net": 9809
     }
    }
   },
@@ -2138,13 +2138,13 @@
      "candidates": 2,
      "name": "『新品』Kindle Paperwhite 16GB 7インチディスプレイ グラファイト 2026年モデル",
      "url": "https://store.shopping.yahoo.co.jp/noahshoping/0840268907280.html",
-     "price": 39848,
+     "price": 39814,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "ノア商社Yahoo!店",
-     "net": 39848
+     "net": 39814
     }
    },
    "kindle-colorsoft": {
@@ -2311,7 +2311,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 5,
+     "candidates": 4,
      "name": "小傷あり　アウトレット　リファ　カラット　リフト　ReFa CARAT LIFT　EMS　美容器　送料無料",
      "url": "https://store.shopping.yahoo.co.jp/ec-nandemo/26070002.html",
      "price": 9980,
@@ -2611,15 +2611,15 @@
     "yahoo": {
      "found": true,
      "candidates": 14,
-     "name": "衣類スチーマー パナソニック NI-FS40C-W [衣類スチーマー(ホワイト)]",
-     "url": "https://store.shopping.yahoo.co.jp/etrend-y/1298041.html",
-     "price": 8480,
+     "name": "パナソニック スチームアイロン 衣類スチーマー NI-FS40C-W ホワイト コンパクト 軽量 プレスもできる2WAY 脱臭 除菌",
+     "url": "https://store.shopping.yahoo.co.jp/tenorinta/trebe85c8c00.html",
+     "price": 7662,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 2,
-     "shop": "イートレンドヤフー店",
-     "net": 8480
+     "reviewCount": 0,
+     "shop": "てのりんた",
+     "net": 7662
     }
    },
    "tfal-pureforce-dt8732": {
@@ -2683,14 +2683,14 @@
     "yahoo": {
      "found": true,
      "candidates": 27,
-     "name": "日立(HITACHI) CSI-RX71-A ネイビー コード付き衣類スチーマー",
-     "url": "https://store.shopping.yahoo.co.jp/eccurrent/4526044017515.html",
+     "name": "日立(HITACHI) CSI-RX71-C ベージュ コード付き衣類スチーマー",
+     "url": "https://store.shopping.yahoo.co.jp/onesmart/4526044017508.html",
      "price": 11936,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 1,
-     "shop": "ECカレント",
+     "reviewCount": 0,
+     "shop": "ワンズマートYahoo!ショッピング店",
      "net": 11936
     }
    },
@@ -2811,8 +2811,8 @@
     "yahoo": {
      "found": true,
      "candidates": 30,
-     "name": "ボーナスストアPlus【美品】Dyson Airstrait ストレイトナー HT01 VLP セラミックピンク ヘアドライヤー ヘアアイロン ダイソン エアストレート 本体",
-     "url": "https://store.shopping.yahoo.co.jp/refun/063849.html",
+     "name": "ボーナスストアPlus【美品】Dyson Airstrait ストレイトナー HT01 DBBC ダークブルー/コッパー ヘアドライヤー ヘアアイロン ダイソン エアストレート 本体",
+     "url": "https://store.shopping.yahoo.co.jp/refun/062955.html",
      "price": 18920,
      "shippingFree": true,
      "point": 0,
@@ -2828,7 +2828,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 16,
+     "candidates": 17,
      "name": "SALONIA (サロニア) ストレートヘアアイロン 24mm SL-004S #ブラック",
      "url": "https://store.shopping.yahoo.co.jp/pureco/prc-s-8737450058.html",
      "price": 3025,
@@ -2956,7 +2956,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 18,
+     "candidates": 19,
      "name": "クイジナート　コードレス充電式ハンドブレンダー シルバー　RHB-1070J",
      "url": "https://store.shopping.yahoo.co.jp/y-kojima/4533022518063.html",
      "price": 13090,
@@ -3113,8 +3113,8 @@
     "yahoo": {
      "found": true,
      "candidates": 30,
-     "name": "マキタ CV202DZ(Sサイズ) (本体のみ) 10.8V/14.4V/18V充電式暖房ベスト バッテリ・ケーブルユニットB別売■安心の純正/新品■",
-     "url": "https://store.shopping.yahoo.co.jp/kabutechno/cv202dzs.html",
+     "name": "マキタ CV202DZ(Mサイズ) (本体のみ) 10.8V/14.4V/18V充電式暖房ベスト バッテリ・ケーブルユニットB別売■安心の純正/新品■",
+     "url": "https://store.shopping.yahoo.co.jp/kabutechno/cv202dzm.html",
      "price": 15463,
      "shippingFree": false,
      "point": 0,
@@ -3153,13 +3153,13 @@
      "candidates": 22,
      "name": "第２類医薬品 ヒルマイルドローション 60g 乾燥肌 乾皮症 角化症 (1個)",
      "url": "https://store.shopping.yahoo.co.jp/minoku-value/1758912603-1-e.html",
-     "price": 1156,
+     "price": 1220,
      "shippingFree": false,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "みんなのお薬バリュープライス(みんなのお薬)",
-     "net": 1156
+     "net": 1220
     }
    },
    "pierson-hp-lotion": {
@@ -3244,7 +3244,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 15,
+     "candidates": 14,
      "name": "BRUNO コンパクトホットプレート レッド BOE021-RD",
      "url": "https://store.shopping.yahoo.co.jp/hikawamachibook/3388-004233.html",
      "price": 9800,
@@ -3280,7 +3280,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 21,
+     "candidates": 23,
      "name": "ホットプレート タイガー TIGER CRV-G301T これ1台ホットプレート 本体ガード丸洗いOK 3mコード ブラウン",
      "url": "https://store.shopping.yahoo.co.jp/aprice/4904710434895.html",
      "price": 19980,
@@ -3298,16 +3298,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 26,
-     "name": "【新品(開封のみ・箱きず・やぶれ)】 Panasonic ホットプレート NF-HM310-K ブラック",
-     "url": "https://store.shopping.yahoo.co.jp/excellar-plus/1100061565.html",
-     "price": 18200,
-     "shippingFree": false,
+     "candidates": 24,
+     "name": "パナソニック ホットプレート Panasonic NF-HM310-K 返品種別A",
+     "url": "https://store.shopping.yahoo.co.jp/joshin/4549980858837-24-77503.html",
+     "price": 19981,
+     "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "エクセラープラス",
-     "net": 18200
+     "shop": "Joshin web",
+     "net": 19981
     }
    },
    "iris-apa-139": {
@@ -3397,7 +3397,7 @@
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 0,
+     "reviewCount": 1,
      "shop": "ディーライズ2号",
      "net": 45140
     }
@@ -3429,13 +3429,13 @@
      "candidates": 30,
      "name": "ダイキン DAIKIN 加湿 空気清浄機 MCK557A-W ホワイト 最大適用床面積16畳",
      "url": "https://store.shopping.yahoo.co.jp/sunbaikal/4573535586777.html",
-     "price": 53497,
+     "price": 53492,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "サンバイカル ヤフー店",
-     "net": 53497
+     "net": 53492
     }
    },
    "panasonic-f-vx70d": {
@@ -3574,8 +3574,8 @@
     "yahoo": {
      "found": true,
      "candidates": 16,
-     "name": "エレコム ELECOM 半固体 モバイルバッテリー DE-C86-10000BU 10000m 水色",
-     "url": "https://store.shopping.yahoo.co.jp/pandaz/p4549550417419--blue.html",
+     "name": "エレコム ELECOM 半固体 モバイルバッテリー DE-C86-10000PN 100 ピンク",
+     "url": "https://store.shopping.yahoo.co.jp/pandaz/p4549550417419.html",
      "price": 7980,
      "shippingFree": true,
      "point": 0,
@@ -3710,16 +3710,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 12,
-     "name": "SONY ソニー ワイヤレスヘッドホン WH-1000XM6 (B) ブラック Bluetooth ノイキャン ハイレゾ ワイヤレス ヘッドホン ヘッドフォン[ラッピング可] R-LOGI",
-     "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736162600.html",
-     "price": 57668,
+     "candidates": 14,
+     "name": "SONY ワイヤレスヘッドフォン WH-1000XM6 (S) [プラチナシルバー]【お取り寄せ（1週間から10営業日程度）での入荷、発送】（2100000017350）",
+     "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017350.html",
+     "price": 57731,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 2,
-     "shop": "測定の森Yahoo!ショッピング店",
-     "net": 57668
+     "reviewCount": 0,
+     "shop": "愛グループヤフー店",
+     "net": 57731
     }
    },
    "bose-qc-ultra-2": {
@@ -3729,15 +3729,15 @@
     "yahoo": {
      "found": true,
      "candidates": 8,
-     "name": "『新品』BOSE(ボーズ) QuietComfort Ultra Headphones 第2世代 [ホワイトスモーク]",
-     "url": "https://store.shopping.yahoo.co.jp/noahshoping/4969929261328.html",
-     "price": 43899,
+     "name": "【新品 箱不良・シュリンク破れ品】Bose ボーズ ヘッドホン QuietComfort Ultra Headphones 第2世代 ホワイトスモーク",
+     "url": "https://store.shopping.yahoo.co.jp/densidonya/4969929261328-a.html",
+     "price": 43900,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "ノア商社Yahoo!店",
-     "net": 43899
+     "shop": "電子問屋",
+     "net": 43900
     }
    },
    "apple-airpods-max-2": {
@@ -3746,7 +3746,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 12,
+     "candidates": 13,
      "name": "【新品 保証開始済み品】AirPods Max 2 MHWN4ZA/A オレンジ",
      "url": "https://store.shopping.yahoo.co.jp/densidonya/4549995687170-b.html",
      "price": 72500,
@@ -3867,15 +3867,15 @@
     "yahoo": {
      "found": true,
      "candidates": 30,
-     "name": "エアーマッサージャー パナソニック EW-RA192-H [ダークグレー]",
-     "url": "https://store.shopping.yahoo.co.jp/archholesale/1309776.html",
-     "price": 47474,
+     "name": "Panasonic パナソニック エアーマッサージャー　はくだけキュッとリフレ EW-RA192-H ダークグレー 2710070127641 【北海道沖縄離島は送料別途】-NA-",
+     "url": "https://store.shopping.yahoo.co.jp/hows-yho/4549980860274.html",
+     "price": 47475,
      "shippingFree": true,
      "point": 0,
-     "reviewAverage": 4.42,
-     "reviewCount": 12,
-     "shop": "ア-チホ-ルセ-ル",
-     "net": 47474
+     "reviewAverage": null,
+     "reviewCount": 0,
+     "shop": "ハウズ Yahoo!店",
+     "net": 47475
     }
    },
    "fuji-kc-330": {
@@ -3938,7 +3938,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 7,
+     "candidates": 5,
      "name": "【ボーナスストアPlus】ドクターエア エクサガン ハイパー REG-04WH パールホワイト 振動 ボディケア 本体",
      "url": "https://store.shopping.yahoo.co.jp/refun/060856.html",
      "price": 5940,
@@ -3975,17 +3975,9 @@
      "skipped": "RAKUTEN_ACCESS_KEY が無い"
     },
     "yahoo": {
-     "found": true,
-     "candidates": 3,
-     "name": "【在庫有・即納】　DeLonghi (デロンギ) オイルヒーター RHJ10F0812-SG",
-     "url": "https://store.shopping.yahoo.co.jp/daiyu8-y/4988371012722.html",
-     "price": 17990,
-     "shippingFree": true,
-     "point": 0,
-     "reviewAverage": null,
-     "reviewCount": 0,
-     "shop": "ダイユーエイト.com ヤフー店",
-     "net": 17990
+     "found": false,
+     "candidates": 0,
+     "searched": 2
     }
    },
    "delonghi-rhj21f1015": {
@@ -3994,7 +3986,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 8,
+     "candidates": 9,
      "name": "デロンギ オイルヒーター ヴェルティカルド 10-13畳 ゼロ風暖房 静音 電気ヒーター ホワイト×ブラウン RHJ21F1015-BR",
      "url": "https://store.shopping.yahoo.co.jp/tata-netshop/b0cf8f9kzr.html",
      "price": 20860,
@@ -4048,7 +4040,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 10,
+     "candidates": 12,
      "name": "アイリスオーヤマ オイルヒーター ストレートトフィン ホワイト IOH-1208KS-W",
      "url": "https://store.shopping.yahoo.co.jp/diy-tool/i14-15547.html",
      "price": 12473,
@@ -4104,7 +4096,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 28,
+     "candidates": 29,
      "name": "ソニー SONY LinkBuds Clip WF-LC900 (BZ) [ブラック] ワイヤレス Bluetoothイヤホン【新品・国内正規品】",
      "url": "https://store.shopping.yahoo.co.jp/digimart-shop/hp00299.html",
      "price": 17674,
@@ -4125,13 +4117,13 @@
      "candidates": 26,
      "name": "★Shokz OpenDots 2 SKZ-EP-000069 [ブラック]【イヤホン・ヘッドホン】【送料無料】",
      "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000982786.html",
-     "price": 24820,
+     "price": 24700,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "ディーライズ2号",
-     "net": 24820
+     "net": 24700
     }
    },
    "shokz-opendots-one": {
@@ -4158,7 +4150,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 29,
+     "candidates": 28,
      "name": "Bose Ultra Open Earbuds 空間オーディオ イヤホン オープンイヤー 完全 ワイヤレス Bluetooth接続",
      "url": "https://store.shopping.yahoo.co.jp/idea-marche/ultraopen.html",
      "price": 20558,
@@ -4335,15 +4327,15 @@
     "yahoo": {
      "found": true,
      "candidates": 6,
-     "name": "10月29日発売 Aladdin アラジン グラファイト グリル＆トースター フラッグシップモデル AET-GP14C （4枚焼き 1台13役 新モデル 時短調理 オーブントースター）",
-     "url": "https://store.shopping.yahoo.co.jp/smart-kitchen/s10011910.html",
-     "price": 38999,
+     "name": "ALADDIN アラジン AET-GP14C G グリーン グラファイトグリル&amp;トースター フラッグシップモデル 調理メニュー13種類",
+     "url": "https://store.shopping.yahoo.co.jp/murauchi/4962365071018.html",
+     "price": 38995,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 1,
-     "shop": "SmartKitchen",
-     "net": 38999
+     "reviewCount": 0,
+     "shop": "murauchi.co.jp",
+     "net": 38995
     }
    },
    "aladdin-aet-gs13d": {
@@ -4389,15 +4381,15 @@
     "yahoo": {
      "found": true,
      "candidates": 30,
-     "name": "パナソニック オーブントースター 未使用 Panasonic NT-D500-W ホワイト 1200W 4枚焼き たて開き 石英管ヒーター 調理家電 アウトレット 2026年 美品 Aランク",
-     "url": "https://store.shopping.yahoo.co.jp/pcj-second/pkd-nt-d500-w-a.html",
-     "price": 6336,
-     "shippingFree": false,
+     "name": "★Panasonic / パナソニック NT-D500-K [ブラック]【トースター】【送料無料】",
+     "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000976575.html",
+     "price": 9860,
+     "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "PCジャングル2号店",
-     "net": 6336
+     "shop": "ディーライズ2号",
+     "net": 9860
     }
    },
    "zojirushi-eq-ja22": {
@@ -4409,13 +4401,13 @@
      "candidates": 28,
      "name": "ZOJIRUSHI 象印 象印 オーブントースター こんがり倶楽部 EQ-JA22-BA",
      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj25/8306981.html",
-     "price": 13974,
+     "price": 13561,
      "shippingFree": false,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "HJN ヤフー店",
-     "net": 13974
+     "net": 13561
     }
    },
    "tiger-kat-b131": {
@@ -4455,15 +4447,15 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 17,
-     "name": "【クーポン1/1限定】DC-PKD4-H Panasonic パナソニック デスクヒーター グレー",
-     "url": "https://store.shopping.yahoo.co.jp/life-marketkyoto/dc-pkd4-h.html",
+     "candidates": 16,
+     "name": "DC-PKD4-H Panasonic パナソニック デスクヒーター グレー",
+     "url": "https://store.shopping.yahoo.co.jp/life-ma/dc-pkd4-h.html",
      "price": 12551,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "ライフマーケットYahoo!店",
+     "shop": "ライフマーケットPLUS Yahoo!店",
      "net": 12551
     }
    },
@@ -4747,7 +4739,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 7,
+     "candidates": 8,
      "name": "エコフロー ポータブル電源 1024Wh DELTA 3 Plus EFDELTA3P-JP-CBOX EcoFlow",
      "url": "https://store.shopping.yahoo.co.jp/dshopone-y/4895251630023.html",
      "price": 83380,
@@ -4842,13 +4834,13 @@
      "candidates": 21,
      "name": "★dyson / ダイソン Dyson Supersonic Travelヘアドライヤー HD19 VLP [セラミックピンク]【ヘアドライヤー】【送料無料】",
      "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000978954.html",
-     "price": 31860,
+     "price": 32190,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "ディーライズ2号",
-     "net": 31860
+     "net": 32190
     }
    },
    "panasonic-eh-na0k": {
@@ -4858,15 +4850,15 @@
     "yahoo": {
      "found": true,
      "candidates": 30,
-     "name": "ドライヤー 本体 ヘアードライヤー 2025年新モデル ナノケア 高浸透 ナノイー パナソニック Panasonic ミストグレー EH-NA0K-H",
-     "url": "https://store.shopping.yahoo.co.jp/gion/eh-na0k-h.html",
-     "price": 31972,
+     "name": "【新品】Panasonic パナソニック ヘアドライヤー ナノケア EH-NA0K-P さくらピンク",
+     "url": "https://store.shopping.yahoo.co.jp/densidonya/4549980975039.html",
+     "price": 32500,
      "shippingFree": true,
      "point": 0,
-     "reviewAverage": null,
-     "reviewCount": 2,
-     "shop": "ぎおん",
-     "net": 31972
+     "reviewAverage": 4.83,
+     "reviewCount": 12,
+     "shop": "電子問屋",
+     "net": 32500
     }
    },
    "panasonic-eh-nb70": {
@@ -4876,15 +4868,15 @@
     "yahoo": {
      "found": true,
      "candidates": 28,
-     "name": "★Panasonic / パナソニック ナノケア EH-NB70-E [シアーベージュ]【ヘアドライヤー】【送料無料】",
-     "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000994343.html",
-     "price": 37670,
+     "name": "★Panasonic / パナソニック ナノケア EH-NB70-P [ミスティローズ]【ヘアドライヤー】【送料無料】",
+     "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000994345.html",
+     "price": 37240,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "ディーライズ2号",
-     "net": 37670
+     "net": 37240
     }
    },
    "refa-beautech-dryer-smart-w": {
@@ -4893,7 +4885,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 22,
+     "candidates": 21,
      "name": "ITQFQVZB6JU2 即決 本物 MTG ReFa リファ ヘアドライヤー BEAUTECH DRYER SMART W ビューテックドライヤースマートダブル RE-AX-02A 美容家電",
      "url": "https://store.shopping.yahoo.co.jp/brand-shopping-store/rc-itqfqvzb6ju2-aqto.html",
      "price": 20211,
@@ -4914,13 +4906,13 @@
      "candidates": 18,
      "name": "【新品】SHARP シャープ ドライヤー Plasmacluster Beauty IB-WX903-B カームブラック",
      "url": "https://store.shopping.yahoo.co.jp/densidonya/4550556218405.html",
-     "price": 44287,
+     "price": 44119,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 1,
      "shop": "電子問屋",
-     "net": 44287
+     "net": 44119
     }
    },
    "salonia-smooth-shine": {
@@ -4949,16 +4941,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 11,
-     "name": "繰り返し使えるカイロ ピンク",
-     "url": "https://store.shopping.yahoo.co.jp/zozo/111963074.html",
-     "price": 2430,
-     "shippingFree": false,
+     "candidates": 8,
+     "name": "名入れ可 カイロ フランフラン 手のひらサイズ 繰り返し使えるカイロ Francfranc HAND WARMER 携帯カイロ 使い捨てない 軽量USB充電",
+     "url": "https://store.shopping.yahoo.co.jp/selene/francfranc-020.html",
+     "price": 3980,
+     "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 0,
-     "shop": "ZOZOTOWN Yahoo!店",
-     "net": 2430
+     "reviewCount": 2,
+     "shop": "モノコレクション ソラーラ",
+     "net": 3980
     }
    },
    "francfranc-ryote-2026": {
@@ -5187,15 +5179,15 @@
     "yahoo": {
      "found": true,
      "candidates": 5,
-     "name": "iRobot ルンバ Max 775 Combo + AutoWash 充電ステーション X285060 ブラック【お取り寄せ商品（３週間から４週間程度での入荷、発送）】（2100000028594）",
-     "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028594.html",
-     "price": 194605,
-     "shippingFree": true,
+     "name": "アイロボット 掃除機 X285060 ルンバ Max 775 Combo +AutoWash 充電ステーション",
+     "url": "https://store.shopping.yahoo.co.jp/a-denki/79383.html",
+     "price": 193965,
+     "shippingFree": false,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "愛グループヤフー店",
-     "net": 194605
+     "shop": "インボイス対応 アサヒデンキヤフー店",
+     "net": 193965
     }
    }
   },
@@ -5209,13 +5201,13 @@
      "candidates": 15,
      "name": "Google グーグル Fitbit Air Lavender",
      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/22137338.html",
-     "price": 17595,
+     "price": 17440,
      "shippingFree": false,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "エクセレントショップ",
-     "net": 17595
+     "net": 17440
     }
    },
    "amazfit-helio-strap": {
@@ -5283,13 +5275,13 @@
      "candidates": 15,
      "name": "パナソニック Panasonic セラミックファンヒーター DS-FAN1200-W ホワイト 防滴 小型 脱衣所",
      "url": "https://store.shopping.yahoo.co.jp/beisiadenki/4549980971611.html",
-     "price": 8823,
+     "price": 7979,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "Bサプライズ(ベイシア電器)",
-     "net": 8823
+     "net": 7979
     }
    },
    "panasonic-ds-fzx1200": {
@@ -5298,7 +5290,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 27,
+     "candidates": 28,
      "name": "パナソニック セラミックファンヒーター(ホワイト) (暖房器具)Panasonic nanoeX搭載 DS-FZX1200-W 返品種別A",
      "url": "https://store.shopping.yahoo.co.jp/joshin/4549980793084-22-33186.html",
      "price": 18426,
@@ -5323,7 +5315,7 @@
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 0,
+     "reviewCount": 1,
      "shop": "ダイユーエイト.com",
      "net": 9970
     }
@@ -5444,7 +5436,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 12,
+     "candidates": 13,
      "name": "パナソニック(Panasonic) ES9068 シェーバー 替刃/内刃",
      "url": "https://store.shopping.yahoo.co.jp/ebest/4547441355239.html",
      "price": 1951,
@@ -5492,16 +5484,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 5,
-     "name": "【年末年始プレゼント】【新品未開封】 Apple Watch SE 3 GPSモデル 40mm MJKR4J/A スターライト-S/M 4549995707823",
-     "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995707823.html",
-     "price": 39000,
+     "candidates": 6,
+     "name": "【年末年始プレゼント】26年最新モデル【新品未開封】 Apple Watch SE 3 GPSモデル 40mm MJKY4J/A ミッドナイト-S/M 4549995707847",
+     "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995707847.html",
+     "price": 39500,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 2,
      "shop": "KizunaStore",
-     "net": 39000
+     "net": 39500
     }
    },
    "apple-watch-ultra-4": {
@@ -5513,13 +5505,13 @@
      "candidates": 2,
      "name": "Apple Watch Ultra 4 GPS + Cellularモデル 49mm フリー MJAY4X/A【お取り寄せ（２週から３週間程度での入荷、発送）】（2100000028441）",
      "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000028441.html",
-     "price": 142874,
+     "price": 147842,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 1,
      "shop": "愛グループヤフー店",
-     "net": 142874
+     "net": 147842
     }
    },
    "pixel-watch-5": {
@@ -5528,16 +5520,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 1,
-     "name": "【新品】Google グーグル スマートウォッチ Pixel Watch 5 Wi-Fiモデル 45mm GA10896-US Satin Pyrite/オリーブ",
-     "url": "https://store.shopping.yahoo.co.jp/densidonya/0840353962170.html",
-     "price": 52000,
+     "candidates": 3,
+     "name": "[新品未開封] Google Pixel Watch 5 Wi-Fi 41mm canyon   [国内正規品]",
+     "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-pixel-watch5-41mm-canyon.html",
+     "price": 49759,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 1,
-     "shop": "電子問屋",
-     "net": 52000
+     "shop": "Quality Shop",
+     "net": 49759
     }
    },
    "galaxy-watch9": {
@@ -5564,16 +5556,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 17,
+     "candidates": 16,
      "name": "GARMIN ガーミン 0100298530 010-02985-30 vivoactive 6 (ヴィヴォアクティブ 6) GPSスマートウォッチ Black / Slate",
      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21392732.html",
-     "price": 44532,
+     "price": 43292,
      "shippingFree": false,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "エクセレントショップ",
-     "net": 44532
+     "net": 43292
     }
    },
    "huawei-watch-gt7": {
@@ -5638,7 +5630,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 28,
+     "candidates": 29,
      "name": "炊飯器 象印 NW-YD10-BA [ブラック]",
      "url": "https://store.shopping.yahoo.co.jp/archholesale/1313945.html",
      "price": 29399,
@@ -5657,15 +5649,15 @@
     "yahoo": {
      "found": true,
      "candidates": 28,
-     "name": "タイガー 土鍋圧力IHジャー炊飯器 ご泡火炊き スミクロ(墨黒) JRT-A100KS",
-     "url": "https://store.shopping.yahoo.co.jp/jhb-store/4904710451816.html",
-     "price": 97261,
+     "name": "タイガー　TIGER 炊飯器 5.5合 炊きたて 土鍋圧力IHジャー 土鍋ご泡火炊き とろ火IH 匠おひつ保温 月白（げっぱく） JRT-A100WG",
+     "url": "https://store.shopping.yahoo.co.jp/jhb-store/4904710451823.html",
+     "price": 97377,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "JHBストア",
-     "net": 97261
+     "net": 97377
     }
    },
    "tiger-jpv-l100": {
@@ -5767,15 +5759,15 @@
     "yahoo": {
      "found": true,
      "candidates": 10,
-     "name": "Apple iPad タブレット 11インチ (A16) Wi-Fi 128GB MD3Y4J/A シルバー【お取り寄せ ※1ヶ月から2ヶ月見込み】（2100000017122）",
-     "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017122.html",
-     "price": 75824,
+     "name": "Apple iPad タブレット 11インチ (A16) Wi-Fi 128GB MD4E4J/A ピンク【お取り寄せ商品（３週間から４週間程度での入荷、発送）】（2100000017124）",
+     "url": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017124.html",
+     "price": 78520,
      "shippingFree": true,
      "point": 0,
-     "reviewAverage": 4,
-     "reviewCount": 10,
+     "reviewAverage": 5,
+     "reviewCount": 3,
      "shop": "愛グループヤフー店",
-     "net": 75824
+     "net": 78520
     }
    },
    "ipad-air-m4": {
@@ -5784,16 +5776,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 12,
-     "name": "【未使用】Apple 【Wi-Fi】 11インチ iPad Air（M4/2026) 128GB スターライト MH334J/A【ECセンター】保証期間６ヶ月",
-     "url": "https://store.shopping.yahoo.co.jp/janpara/108217464-222.html",
-     "price": 110980,
+     "candidates": 11,
+     "name": "【未使用】Apple 【Wi-Fi】 11インチ iPad Air（M4/2026) 128GB スターライト MH334J/A【吉祥寺】保証期間６ヶ月",
+     "url": "https://store.shopping.yahoo.co.jp/janpara/96120605-96.html",
+     "price": 112980,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "じゃんぱら Yahoo!店",
-     "net": 110980
+     "net": 112980
     }
    },
    "ipad-mini-a20": {
@@ -5803,15 +5795,15 @@
     "yahoo": {
      "found": true,
      "candidates": 19,
-     "name": "iPad mini8 (A20 Pro) Wi-Fi 128GB ミッドナイト MJ6F4J/A Apple 新品・未使用 本体 7JK0",
-     "url": "https://store.shopping.yahoo.co.jp/mobilestation/wi-ipadmini8128gb-k-s-7jk0.html",
-     "price": 108980,
+     "name": "【未使用】Apple 【Wi-Fi】 iPad mini（A20 Pro/2026） 128GB ミッドナイト MJ6F4J/A【柏】保証期間６ヶ月",
+     "url": "https://store.shopping.yahoo.co.jp/janpara/38064908-38.html",
+     "price": 112980,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "モバステ",
-     "net": 108980
+     "shop": "じゃんぱら Yahoo!店",
+     "net": 112980
     }
    },
    "galaxy-tab-a11plus": {
@@ -5859,13 +5851,13 @@
      "candidates": 9,
      "name": "XIAOMI シャオミ　REDMI Pad 2 Cover 9.7 Xiaomi グレー　BHR098WGL",
      "url": "https://store.shopping.yahoo.co.jp/y-kojima/6932554401689.html",
-     "price": 2470,
+     "price": 2564,
      "shippingFree": false,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
      "shop": "コジマYahoo!店",
-     "net": 2470
+     "net": 2564
     }
    },
    "fire-hd-10": {
@@ -5995,15 +5987,15 @@
     "yahoo": {
      "found": true,
      "candidates": 27,
-     "name": "【送料無料】 オムロン 替えブラシ 歯垢除去替 SB-172 詰替え用 (タイプ2) 2本入",
-     "url": "https://store.shopping.yahoo.co.jp/goodsania2/4975479198762.html",
-     "price": 900,
+     "name": "オムロン 電動歯ブラシ 替えブラシ 歯垢除去ブラシ 2本入り タイプ2 SB-172 8762",
+     "url": "https://store.shopping.yahoo.co.jp/aoyama-market-store/2578-009728.html",
+     "price": 996,
      "shippingFree": true,
      "point": 0,
-     "reviewAverage": 4.67,
-     "reviewCount": 3,
-     "shop": "Goodsaniaマック土居店2ndstore",
-     "net": 900
+     "reviewAverage": 4.76,
+     "reviewCount": 17,
+     "shop": "青山マーケットストア",
+     "net": 996
     }
    }
   },
@@ -6032,16 +6024,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 21,
-     "name": "即配 (KT) レトロデジ90 クラシック KC-RD90CL ケンコー KENKO ラッピング無料 プレゼント 誕生日 トイデジ",
-     "url": "https://store.shopping.yahoo.co.jp/kenkotokina/4961607446867.html",
-     "price": 7707,
-     "shippingFree": true,
+     "candidates": 22,
+     "name": "カメラ kenko トイデジタルカメラ レトロデジ90",
+     "url": "https://store.shopping.yahoo.co.jp/zozo/107193786.html",
+     "price": 7623,
+     "shippingFree": false,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "ケンコー・トキナー ヤフー店",
-     "net": 7707
+     "shop": "ZOZOTOWN Yahoo!店",
+     "net": 7623
     }
    },
    "kenko-pieni8": {
@@ -6201,7 +6193,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 21,
+     "candidates": 20,
      "name": "パナソニック 電気しき毛布 シングル 140×80cm 丸洗い可 室温センサー付 グリーン DB-U12T-G",
      "url": "https://store.shopping.yahoo.co.jp/oimus725/20251230062740-01077.html",
      "price": 5390,
@@ -6287,9 +6279,9 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 5,
-     "name": "【未使用】KENWOOD GLASS Core Pro KH-CRZ100T【京都】保証期間１ヶ月",
-     "url": "https://store.shopping.yahoo.co.jp/janpara/69283713-69.html",
+     "candidates": 6,
+     "name": "【未使用】KENWOOD GLASS Core Pro KH-CRZ100T【広島本通】保証期間１ヶ月",
+     "url": "https://store.shopping.yahoo.co.jp/janpara/233017120-233.html",
      "price": 44980,
      "shippingFree": true,
      "point": 0,
@@ -6323,7 +6315,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 18,
+     "candidates": 17,
      "name": "【新品 箱不良・シュリンク破れ品】SONY ソニー ワイヤレスイヤホン WF-1000XM6 SZ プラチナシルバー",
      "url": "https://store.shopping.yahoo.co.jp/densidonya/4548736171817-a.html",
      "price": 35500,
@@ -6378,15 +6370,15 @@
     "yahoo": {
      "found": true,
      "candidates": 26,
-     "name": "Technics テクニクス ノイズキャンセリング搭載完全ワイヤレスBluetoothイヤホン EAH-AZ100-S [シルバー][ラッピング可] R-LOGI",
-     "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549980797297.html",
-     "price": 26537,
+     "name": "『新品』Panasonic(パナソニック) Technics EAH-AZ100-S [シルバー]",
+     "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549980797297.html",
+     "price": 26510,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 1,
-     "shop": "測定の森Yahoo!ショッピング店",
-     "net": 26537
+     "shop": "ノア商社Yahoo!店",
+     "net": 26510
     }
    }
   },
@@ -6407,16 +6399,16 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 26,
-     "name": "象印 スチーム式加湿器 ソフトブラック EE-TC60-BM",
-     "url": "https://store.shopping.yahoo.co.jp/jhb-store/4974305232502.html",
-     "price": 24679,
+     "candidates": 27,
+     "name": "象印 加湿器 大容量 スチーム式 4L 10畳〜17畳 ブラック 黒 家電 おしゃれ 加湿 寝室 おすすめ ZOJIRUSHI 象印マホービン EE-TC60-BM",
+     "url": "https://store.shopping.yahoo.co.jp/marry-gift/zft-ee-tc60-bm.html",
+     "price": 24200,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
-     "reviewCount": 1,
-     "shop": "JHBストア",
-     "net": 24679
+     "reviewCount": 0,
+     "shop": "公式 ギフトフィールドマリー Yahoo!店",
+     "net": 24200
     }
    },
    "zojirushi-ee-dg50": {
@@ -6432,7 +6424,7 @@
      "shippingFree": true,
      "point": 0,
      "reviewAverage": 5,
-     "reviewCount": 3,
+     "reviewCount": 4,
      "shop": "サンサン マーケット",
      "net": 19000
     }
@@ -6479,7 +6471,7 @@
     },
     "yahoo": {
      "found": true,
-     "candidates": 27,
+     "candidates": 26,
      "name": "象印マホービン　ZOJIRUSHI 加湿器 スチーム式 木造6畳 鉄筋10畳  EE-RV35-WA ホワイト",
      "url": "https://store.shopping.yahoo.co.jp/jhb-store/4974305232557.html",
      "price": 14190,
@@ -6498,15 +6490,15 @@
     "yahoo": {
      "found": true,
      "candidates": 27,
-     "name": "象印 加湿器 スチーム式 卓上 小型 2.2L 3.0L 自動加湿3段階 寝室 スチーム 大容量 EE-MC20 静音 6畳 8畳 10畳 13畳 お手入れ簡単 ベッド 象印マホービン",
-     "url": "https://store.shopping.yahoo.co.jp/discount-spirits2/a000000149309.html",
-     "price": 15259,
+     "name": "ZOJIRUSHI 象印 次回入荷1月末頃 加湿器  スチーム式加湿器(木造3畳まで/プレハブ洋室6畳まで)サンドベージュ EE-MC20 CM",
+     "url": "https://store.shopping.yahoo.co.jp/murauchi3/2501000388467.html",
+     "price": 15000,
      "shippingFree": true,
      "point": 0,
      "reviewAverage": null,
      "reviewCount": 0,
-     "shop": "Earth Wing",
-     "net": 15259
+     "shop": "NEXT!",
+     "net": 15000
     }
    },
    "zojirushi-ee-fa50": {
