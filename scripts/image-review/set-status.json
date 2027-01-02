@@ -2029,5 +2029,14 @@
   "scheduledAt": "2027-01-01T08:08:00+09:00",
   "image": "1-card-a.gif",
   "x_tweet_id": "2138774447985447094"
+ },
+ "reply-mamepoint-0101": {
+  "status": "dropped",
+  "date": "2027-01-01",
+  "purpose": "social",
+  "why": "利用者が指した、あけおめ投稿への返信へのお返し（返信は確認なしで出してよい決まり）",
+  "check": [
+   "いいねも押す"
+  ]
  }
 }
