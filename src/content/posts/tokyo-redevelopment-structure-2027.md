@@ -342,7 +342,7 @@ references: ["https://www.toshiseibi.metro.tokyo.lg.jp/machizukuri/kozo_seibi/ky
 
 <strong>まだ終わっていない。</strong> 虎ノ門では次の計画がX（旧Twitter）で話題になっている。建通新聞社は、<strong>港区虎ノ門1丁目の一部と千代田区霞が関1丁目の一部（敷地面積約7,320㎡）で「虎ノ門・霞が関地区再開発」が31年度着工</strong>と投稿している（2026年2月17日）。別の投稿者は<strong>森ビルが虎ノ門三丁目で新たな大規模再開発を進める</strong>概要が分かってきたと書いている（2026年5月26日）。<strong>動画では「TORANOGATE」（高さ171.31m・地上29階、2027年10月31日竣工予定）</strong>も紹介されている。
 
-> <strong>枝記事の予告（今後）</strong>：虎ノ門ヒルズの拡張と虎ノ門三丁目・霞が関の計画。
+> <strong>枝記事</strong>：[虎ノ門・麻布台の再開発](/posts/toranomon-azabudai-redevelopment-2027/)（霞が関・虎ノ門地区ほか7事業を公式の数字で整理）。
 
 <a id="麻布台ヒルズ"></a>
 
