@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T15:49:37Z",
+  "generated_at": "2027-01-02T16:20:51Z",
   "login_lock": {"present": false, "age_hours": 0},
   "cdp": {"healthy": true, "port": 18810},
   "x_jobs": {"loaded": 7, "expected": 8, "ai_total": 62, "halted": false, "missing": ["hashtag-follow"]},
-  "last_reply": {"at": "2027-01-02T13:09:11.921Z", "age_hours": 2, "stale": false},
+  "last_reply": {"at": "2027-01-02T13:09:11.921Z", "age_hours": 3, "stale": false},
   "reserved_overdue": {"count":0,"ids":[]},
   "supervisor": {"at":"2027-01-02T08:00:06Z","date_jst":"2027-01-02","ran":8,"total":9,"not_run":["hashtag-follow"],"fixed":[]},
-  "followback_bands": {"with_count":772,"total_rows":1157,"bands":{"1000-4999":{"n":264,"back":27,"mature":261,"mature_back":27,"rate":10.3},"300-999":{"n":197,"back":15,"mature":195,"mature_back":15,"rate":7.7},"0-99":{"n":142,"back":10,"mature":139,"mature_back":10,"rate":7.2},"5000-49999":{"n":120,"back":4,"mature":120,"mature_back":4,"rate":3.3},"100-299":{"n":46,"back":6,"mature":45,"mature_back":6,"rate":13.3},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":878,"revenge_ghost_already_unfollowed":172,"yes_late":13,"yes":71,"no":17,"pending":6},"note":"mature の率で見る"},
+  "followback_bands": {"with_count":772,"total_rows":1157,"bands":{"1000-4999":{"n":264,"back":27,"mature":261,"mature_back":27,"rate":10.3},"300-999":{"n":197,"back":15,"mature":195,"mature_back":15,"rate":7.7},"0-99":{"n":142,"back":10,"mature":139,"mature_back":10,"rate":7.2},"5000-49999":{"n":120,"back":4,"mature":120,"mature_back":4,"rate":3.3},"100-299":{"n":46,"back":6,"mature":45,"mature_back":6,"rate":13.3},"50000-up":{"n":3,"back":1,"mature":3,"mature_back":1,"rate":33.3}},"status_values":{"unfollowed":878,"revenge_ghost_already_unfollowed":172,"yes_late":13,"yes":71,"no":18,"pending":5},"note":"mature の率で見る"},
   "host": "NaokinoMBP-2",
   "job_count": 93,
   "jobs": [
@@ -105,9 +105,7 @@
     "com.dailyhack.x-impressions"
   ],
   "reconnect": "既に起動している",
-  "tasks": [
-      {"task": "x801-reply-mamepoint-0101.sh", "rc": 0, "out": "文面: あけおめ🎍 ずっとついてきてくれてありがと、心強いわ。今年もポイ活、いっしょにお得を拾っていきましょ✨（152 文字） {ok:true,reply_tweet_id:2139388455054635072,url:https://x.com/heng_ji31590/status/2139388455054635072,captured_via:graphql_"}
-  ],
+  "tasks": [],
   "running": null,
   "auth": {
     "ok": false,
